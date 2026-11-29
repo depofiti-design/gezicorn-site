@@ -48,5 +48,10 @@
   "pin_id": "284923113921949176",
   "board": "vize",
   "at": "2026-11-27T23:28:24.732Z"
+ },
+ "henley-pasaport-endeksi-2026-turkiye-kacinci-sirada": {
+  "pin_id": "284923113922003042",
+  "board": "pasaport",
+  "at": "2026-11-29T01:26:30.315Z"
  }
 }
