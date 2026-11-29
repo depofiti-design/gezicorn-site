@@ -4774,7 +4774,7 @@ Mantık aynı ama uygulama ülkeden ülkeye değişir, bazı ülkeler tek giriş
 
 ---
 
-# Pasaport Fotoğrafı Nasıl Olmalı? ICAO Standartları
+# Pasaport Fotoğrafı Nasıl Olmalı? Ölçü, Kıyafet, Sakal (ICAO)
 
 URL: https://www.gezicorn.com/yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/
 Kategori: Güncel haberler
@@ -4816,6 +4816,15 @@ Hayır, ikisi görünüşte benzese de biyometrik fotoğrafın arka plan, ölç�
 
 ### Fotoğrafı kendim telefonla çekip yazdırabilir miyim?
 Teknik olarak mümkün ama arka planın tamamen düzgün beyaz olması, ışığın eşit dağılması ve çözünürlüğün yeterli olması gerektiği için pratikte çoğu kişi bir fotoğrafçıya gidiyor, özellikle ilk pasaport başvurusunda hata riskini azaltmak için bu tercih ediliyor.
+
+### Türkiye'de pasaport için fotoğraf ölçüsü ve şartları ne?
+Nüfus ve Vatandaşlık İşleri'nin (NVİ) pasaport sorularında yazan şart şu: ICAO standardına uygun, son 6 ay içinde ön cepheden çekilmiş, **50x60 mm**, gözler, alın, yüz ve çene açık, renkli cam ya da güneş gözlüğü olmayan biyometrik fotoğraf. Fotokopi ya da bilgisayarda çoğaltılmış fotoğraf kabul edilmiyor, bebekler dahil her yaş için biyometrik fotoğraf gerekiyor. Vize başvurularında çoğu zaman 35x45 mm istendiği için iki ölçüyü karıştırma.
+
+### Pasaport fotoğrafında kıyafet nasıl olmalı?
+Resmi metinlerde belirli bir kıyafet zorunluluğu yok, kural yüzün tamamen ve net görünmesi. Pratikte beyaz fon önünde beyaz ya da çok açık renk üst giymek omuz ve boyun sınırını kaybettirdiği için koyu ya da renkli, sade bir üst tercih ediliyor. Yüzü ya da çeneyi kapatan boğazlı yaka, atkı, şapka ve kamuflaj desenli giysilerden kaçın.
+
+### Pasaport fotoğrafında sakal olur mu?
+Olur, sakal tek başına engel değil. NVİ'nin aradığı şart gözlerin, alnın, yüzün ve çenenin açık görünmesi, yani yüz hatlarının seçilebilmesi. Sakalını çok değiştirdiysen (tamamen kesmek ya da uzatmak gibi) fotoğrafı başvurudan hemen önce yeni görünümünle çektirmek, kapıdaki yüz eşleştirmesinde sorun yaşamamak için daha güvenli.
 
 ## Nereden çekilir, neye dikkat edilmeli
 
