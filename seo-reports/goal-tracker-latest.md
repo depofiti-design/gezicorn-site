@@ -1,26 +1,26 @@
 # Gezicorn büyüme hedefi takibi
-Oluşturulma: 2026-11-28T15:52:22.038Z
+Oluşturulma: 2026-11-29T15:54:37.950Z
 
 **Tanım:** Görüntüleme = GSC gösterimi + Instagram reach + Facebook reach. Etkileşim = GSC tıklama + Instagram (beğeni+yorum) + Facebook (reaksiyon+yorum+paylaşım).
 
 ## Hedefler
 | Hedef | Değer | Son gün durumu |
 |---|---|---|
-| Günlük görüntüleme | ≥ 100 | 3649 ✅ |
-| Günlük etkileşim artışı (bir önceki güne göre) | ≥ 20 | 19 ❌ |
-| Haftalık (son 7 gün) toplam görüntüleme | ≥ 1000 | 18399 ✅ |
-| Haftalık toplam etkileşim | takip | 4433 |
+| Günlük görüntüleme | ≥ 100 | 14329 ✅ |
+| Günlük etkileşim artışı (bir önceki güne göre) | ≥ 20 | 165 ✅ |
+| Haftalık (son 7 gün) toplam görüntüleme | ≥ 1000 | 31749 ✅ |
+| Haftalık toplam etkileşim | takip | 4710 |
 
 ## Son 7 gün günlük detay
 | Gün | Görüntüleme | Etkileşim |
 |---|---|---|
-| 2026-11-21 | 1065 | 576 |
-| 2026-11-22 | 3022 | 604 |
-| 2026-11-23 | 2116 | 617 |
-| 2026-11-24 | 2998 | 629 |
-| 2026-11-25 | 3333 | 636 |
-| 2026-11-26 | 2216 | 676 |
-| 2026-11-27 | 3649 | 695 |
+| 2026-11-22 | 3021 | 603 |
+| 2026-11-23 | 2115 | 616 |
+| 2026-11-24 | 2997 | 628 |
+| 2026-11-25 | 3332 | 635 |
+| 2026-11-26 | 2215 | 675 |
+| 2026-11-27 | 3740 | 694 |
+| 2026-11-28 | 14329 | 859 |
 
 ## Not
 - Instagram hesap seviyesi `total_interactions` metriği düşük hacimli hesaplarda boş dönebiliyor (Meta API davranışı), bu yüzden etkileşim son gönderilerin beğeni+yorum sayıları toplanarak hesaplanıyor.
