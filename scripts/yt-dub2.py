@@ -64,12 +64,38 @@ def tts(text, cache, engine, voice):
     return p
 
 
+OR_MODELS = ['google/gemma-4-31b-it:free', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'google/gemma-4-26b-a4b-it:free']
+CUR = {'es': 'dólares', 'en': 'dollars', 'ru': 'долларов', 'zh': '美元', 'ar': 'دولار'}
+
+
+def spoken(text, lang):
+    """TTS '$300'ü yanlış okumasın: '300 dólares'."""
+    w = CUR.get(lang)
+    return re.sub(r'\$\s?(\d[\d.,]*)', lambda m: f'{m.group(1)} {w}', text) if w else text
+
+
+def openrouter(prompt, data):
+    key = os.environ.get('OPENROUTER_API_KEY', '')
+    if not key:
+        return ''
+    for m in OR_MODELS:
+        try:
+            body = json.dumps({'model': m, 'messages': [{'role': 'user', 'content': prompt + '\n\nINPUT:\n' + data}]}).encode()
+            req = urllib.request.Request('https://openrouter.ai/api/v1/chat/completions', data=body, headers={'Authorization': 'Bearer ' + key, 'Content-Type': 'application/json'})
+            out = json.loads(urllib.request.urlopen(req, timeout=180).read())['choices'][0]['message']['content'] or ''
+            if '[' in out:
+                return out
+        except Exception as e:
+            print('openrouter', m, 'hata:', str(e)[:80])
+    return ''
+
+
 def shorten(lang, items):
     """items: [{i, t, max_chars, tr}] -> {i: kısa metin}. 15'erli parçalar halinde (büyük istek boş dönüyordu)."""
     res = {}
     prompt = (f"These are {LANG_NAMES.get(lang, lang)} dubbing lines for a Turkish travel vlog. Each line is too long to be spoken in its time slot. "
               "Rewrite each line 't' in the same language so it is at most 'max_chars' characters, as natural spoken language. "
-              "Keep the core meaning and EVERY number, price and $ amount. Drop filler, repetition and minor details first. "
+              "Keep the core meaning and EVERY number and price (write currency as a word, e.g. '300 dollars' in the target language, never a $ sign). Drop filler, repetition and minor details first. "
               "'tr' is the original Turkish for context. Output ONLY JSON: [{\"i\":0,\"t\":\"...\"}] one item per input, same order.")
     for k in range(0, len(items), 15):
         part = items[k:k + 15]
@@ -77,13 +103,17 @@ def shorten(lang, items):
             json.dump(part, f, ensure_ascii=False)
             fp = f.name
         for attempt in range(3):
-            r = subprocess.run(['node', GEMINI, prompt, '--file', fp, '--json'], capture_output=True, text=True, encoding='utf8', timeout=600)
+            if attempt < 2:
+                r = subprocess.run(['node', GEMINI, prompt, '--file', fp, '--json'], capture_output=True, text=True, encoding='utf8', timeout=600)
+                txt = r.stdout or r.stderr
+            else:
+                txt = openrouter(prompt, json.dumps(part, ensure_ascii=False))
             try:
-                for x in json.loads(re.search(r'\[.*\]', r.stdout, re.S).group(0)):
+                for x in json.loads(re.search(r'\[.*\]', txt, re.S).group(0)):
                     res[x['i']] = x['t']
                 break
             except Exception:
-                print(f'kısaltma parça {k // 15 + 1} deneme {attempt + 1} başarısız:', (r.stdout or r.stderr)[:160].replace('\n', ' '))
+                print(f'kısaltma parça {k // 15 + 1} deneme {attempt + 1} başarısız:', (txt or '')[:160].replace('\n', ' '))
         os.unlink(fp)
     return res
 
@@ -127,7 +157,7 @@ def main():
     cache = os.path.join(outdir, 'tts_cache'); os.makedirs(cache, exist_ok=True)
     segs = json.load(open(segp, encoding='utf8'))
     tr = {x['i']: x['t'] for x in json.loads(re.search(r'\[.*\]', open(trp, encoding='utf8').read(), re.S).group(0))}
-    texts = {s['i']: (tr.get(s['i']) or '').strip() for s in segs}
+    texts = {s['i']: spoken((tr.get(s['i']) or '').strip(), lang) for s in segs}
     slot = {}
     for k, s in enumerate(segs):
         nxt = segs[k + 1]['start'] if k + 1 < len(segs) else s['end'] + 1.5
@@ -148,7 +178,7 @@ def main():
         new = shorten(lang, need)
         for i, t in new.items():
             if t and t.strip():
-                texts[i] = t.strip(); shortened += 1
+                texts[i] = spoken(t.strip(), lang); shortened += 1
     raw = subprocess.run([ffmpeg(), '-v', 'error', '-i', video, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout
     orig = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
     track = np.zeros(len(orig) + SR * 60, np.float32)

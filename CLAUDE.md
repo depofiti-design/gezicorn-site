@@ -507,3 +507,5 @@ Sıradaki (sırayla, her biri 2 tur kontrol, kullanıcı: acele yok, kredi tasar
 4. Facebook: tüm videolara EN (+diğer) altyazı, Chrome profilinde FB girişi gerekecek; Meta AI çeviri Türkçe destekliyor mu bak.
 5. YouTube kanal ayarı: otomatik dublajı kapat.
 Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/karar. Bağlam büyüyünce yeni sohbet.
+
+- **29 Kasım 2026: Phnom Penh (xPEahGagzjw) dublaj v2 TAMAM.** 5 dil `yt-dub2.py` + `yt-dub-qa.py` ile 2 tur kontrolden geçti (kayma 0, tempo ≤1.08). Ses: en/es/zh/ar ücretsiz edge (en-US-AndrewNeural), ru ElevenLabs Roger (edge ru-RU-DmitryNeural bozuk). Altyazılar dublaj metniyle (`final_LANG.json` hem segs hem tr olarak `yt-captions.mjs`'e) yeniden yüklendi, zh-Hans dahil. Studio'da eski sesler silinip yenileri yüklendi (CDP adımı `scratchpad/cdp/replace.mjs`: menü > Sil > Onayla > Ekle > Güncelle; yükleme bazen sessiz kalıyor, tabloda "İşleniyor" görünene kadar tekrar et). yt-dub2: Gemini cevap vermezse OpenRouter :free yedek, "$300" -> "300 dólares". YouTube otomatik EN dublajı (en-US) taslakta duruyor.
