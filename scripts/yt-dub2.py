@@ -70,6 +70,7 @@ CUR = {'es': 'dólares', 'en': 'dollars', 'ru': 'долларов', 'zh': '美�
 
 def spoken(text, lang):
     """TTS '$300'ü yanlış okumasın: '300 dólares'."""
+    text = re.sub(r'\s*\[[^\]]*\]\s*', ' ', text).strip()  # [music], [inhales] gibi ses etiketleri okunmasın
     w = CUR.get(lang)
     return re.sub(r'\$\s?(\d[\d.,]*)', lambda m: f'{m.group(1)} {w}', text) if w else text
 

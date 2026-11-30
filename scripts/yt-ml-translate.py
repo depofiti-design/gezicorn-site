@@ -19,8 +19,11 @@ def ask(prompt, data):
     try:
         for attempt in range(3):
             if attempt < 2:
-                r = subprocess.run(['node', dub2.GEMINI, prompt, '--file', fp, '--json'], capture_output=True, text=True, encoding='utf8', timeout=900)
-                txt = r.stdout or ''
+                try:
+                    r = subprocess.run(['node', dub2.GEMINI, prompt, '--file', fp, '--json', '--no-lite'], capture_output=True, text=True, encoding='utf8', timeout=420)
+                    txt = r.stdout or ''
+                except subprocess.TimeoutExpired:
+                    txt = 'zaman aşımı'
             else:
                 txt = dub2.openrouter(prompt, data)
             m = re.search(r'[\[{].*[\]}]', txt or '', re.S)
@@ -43,20 +46,25 @@ def seg_translate(d, lang):
     prompt = (f"Translate these Turkish travel-vlog segments into {NAMES[lang]} for a DUB voice-over. The Turkish is raw speech recognition: "
               "silently fix obvious ASR mistakes using context. " + GLOSS + " Keep every number, price and place. "
               "Natural spoken style, first person, friendly ('friends' for 'dostlar'). IMPORTANT: keep each translation about as short as the Turkish "
-              "(it must be spoken in the same time), drop filler words like 'yani', 'falan filan', 'e'. Write currency as words, never '$'. "
+              "(it must be spoken in the same time), drop filler words like 'yani', 'falan filan', 'e'. Write currency as words, never '$'. Never add sound tags like [music] or [laughs]; if a segment is only noise/music output an empty string. "
               "Output ONLY a JSON array [{\"i\":0,\"t\":\"...\"}] with one item for every input i, same order.")
-    res = {}
-    for k in range(0, len(segs), 100):
-        part = [{'i': s['i'], 'tr': s['tr']} for s in segs[k:k + 100]]
+    pp = out + '.partial'
+    res = {int(k): v for k, v in json.load(open(pp, encoding='utf8')).items()} if os.path.exists(pp) else {}
+    for k in range(0, len(segs), 30):
+        part = [{'i': s['i'], 'tr': s['tr']} for s in segs[k:k + 30] if s['i'] not in res]
+        if not part:
+            continue
         got = ask(prompt, json.dumps(part, ensure_ascii=False)) or []
         for x in got if isinstance(got, list) else []:
             if isinstance(x, dict) and 'i' in x and x.get('t'):
                 res[x['i']] = x['t']
         miss = [p['i'] for p in part if p['i'] not in res]
-        print(f'{lang} parça {k // 100 + 1}: {len(part) - len(miss)}/{len(part)}' + (f' eksik {miss[:8]}' if miss else ''))
+        print(f'{lang} parça {k // 30 + 1}: {len(part) - len(miss)}/{len(part)}' + (f' eksik {miss[:8]}' if miss else ''))
+        json.dump(res, open(pp, 'w', encoding='utf8'), ensure_ascii=False)
     if len(res) < len(segs) * 0.97:
         raise SystemExit(f'{lang}: çeviri eksik ({len(res)}/{len(segs)}), dosya yazılmadı')
     json.dump([{'i': i, 't': res.get(i, '')} for i in range(len(segs))], open(out, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+    os.path.exists(pp) and os.unlink(pp)
 
 
 def meta_translate(d, langs):

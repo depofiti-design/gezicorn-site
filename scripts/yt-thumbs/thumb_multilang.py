@@ -49,5 +49,6 @@ def make(lang, out):
     d.rounded_rectangle((60, 590, 60 + cw, 680), 14, fill='white', outline='black', width=5)
     d.text((60 + cw / 2, 636), chip, font=f, fill='black', anchor='mm')
     im.convert('RGB').save(out, quality=92)
-for lang in sys.argv[1:]:
-    make(lang, f'thumb_{lang}.jpg')
+if __name__ == '__main__':
+    for lang in sys.argv[1:]:
+        make(lang, f'thumb_{lang}.jpg')

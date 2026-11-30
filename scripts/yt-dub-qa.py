@@ -2,7 +2,8 @@
 Kullanım: python yt-dub-qa.py <klasör> <lang> [--model small|medium]
 - dub_LANG.m4a whisper ile kelime zamanlarıyla yazıya dökülür.
 - Her cue için o zaman aralığında duyulan metin, hedef metinle karşılaştırılır (benzerlik < 0.55 => YUTMA/EKSİK şüphesi).
-- Konuşma hızı (karakter/sn) dilin medyanının 1.35 katından fazlaysa => ÇOK HIZLI.
+- Konuşma hızı (karakter/sn) dilin medyanının 1.35 katından fazla VE cue hızlandırılmışsa (tempo>1.02) => ÇOK HIZLI.
+  (Doğal hızda okunan kısa cümleler hızlı ölçülür ama sesin kendi temposudur, 29 Kasım düzeltmesi.)
 - Sonuç: qa_LANG.json + özet. PASS koşulu: işaretli cue oranı < %5 ve hız ihlali < %3.
 """
 import difflib, json, os, re, subprocess, sys
@@ -35,7 +36,7 @@ def main():
         sim = difflib.SequenceMatcher(None, norm(c['t']), norm(heard)).ratio()
         f = []
         if sim < 0.55: f.append(f'YUTMA/EKSİK sim={sim:.2f}')
-        if r > med * 1.35: f.append(f'ÇOK HIZLI {r:.1f}c/s (medyan {med:.1f})')
+        if r > med * 1.35 and c.get('tempo', 1) > 1.02: f.append(f'ÇOK HIZLI {r:.1f}c/s (medyan {med:.1f})')
         if c.get('tempo', 1) > 1.08: f.append(f'hızlandırma {c["tempo"]}x')
         if f: flags.append({'i': c['i'], 'start': c['start'], 'flags': f, 'text': c['t'][:90], 'heard': heard[:90]})
     bad = len(flags) / max(1, len(cues))
