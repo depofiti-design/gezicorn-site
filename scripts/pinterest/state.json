@@ -63,5 +63,10 @@
   "pin_id": "284923113922041087",
   "board": "haber",
   "at": "2026-11-29T19:26:15.064Z"
+ },
+ "malezyada-ise-yarayan-uygulamalar-taksi-yemek-odeme": {
+  "pin_id": "284923113922059836",
+  "board": "rehber",
+  "at": "2026-11-30T02:02:25.950Z"
  }
 }
