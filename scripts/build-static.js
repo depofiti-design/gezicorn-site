@@ -61,7 +61,13 @@ function parseBlocks(content) {
     const line = raw.trim();
     if (!line) { flush(); continue; }
     let m;
-    if ((m = line.match(/^###\s+(.*)/))) { flush(); blocks.push({ t: 'h3', text: m[1] }); }
+    if (/^\|.*\|$/.test(line)) { // markdown tablo: | a | b |  (ayraç satırı |---| atlanır)
+      if (/^\|[\s:|-]+\|$/.test(line)) continue;
+      const cells = line.slice(1, -1).split('|').map(c => c.trim());
+      if (!list || list.t !== 'table') { flush(); list = { t: 'table', items: [] }; }
+      list.items.push(cells);
+    }
+    else if ((m = line.match(/^###\s+(.*)/))) { flush(); blocks.push({ t: 'h3', text: m[1] }); }
     else if ((m = line.match(/^##\s+(.*)/))) { flush(); blocks.push({ t: 'h2', text: m[1] }); }
     else if ((m = line.match(/^>\s?(.*)/))) { flush(); blocks.push({ t: 'quote', text: m[1] }); }
     else if ((m = line.match(/^[-*]\s+(.*)/))) {
@@ -93,6 +99,10 @@ function renderBody(blocks) {
       case 'quote': return `<p class="callout">${inline(b.text)}</p>`;
       case 'ul': return `<ul>${b.items.map(i => `<li>${inline(i)}</li>`).join('')}</ul>`;
       case 'ol': return `<ol>${b.items.map(i => `<li>${inline(i)}</li>`).join('')}</ol>`;
+      case 'table': {
+        const [head, ...rows] = b.items;
+        return `<div class="tbl-wrap"><table class="tbl"><thead><tr>${head.map(c => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+      }
       default: return `<p>${inline(b.text)}</p>`;
     }
   }).join('\n');
@@ -179,6 +189,7 @@ const CSS = `
 .body strong{font-weight:800;}
 .body a{color:var(--teal-d);font-weight:700;border-bottom:2px solid rgba(15,118,110,.35);}
 .body a:hover{background:var(--yl);}
+.tbl-wrap{overflow-x:auto;margin:18px 0;border:3px solid var(--ink);border-radius:14px;box-shadow:var(--sh-s);background:#fff}.tbl{width:100%;border-collapse:collapse;font-size:16px}.tbl th,.tbl td{padding:10px 12px;text-align:left;border-bottom:1px solid #e5e0d4;vertical-align:top}.tbl th{background:var(--sand);font-weight:800}.tbl tr:last-child td{border-bottom:0}
 .callout{background:var(--sand);border:3px solid var(--ink);border-radius:18px;padding:14px 18px;box-shadow:var(--sh-s);font-size:17px!important;}
 .ad-inline{margin:0 0 26px;}
 .ad-inline img{max-height:180px;object-fit:cover;}

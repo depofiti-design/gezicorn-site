@@ -2349,39 +2349,62 @@ Vize ücretleri ve süreleri zaman zaman güncellenebiliyor. Başvuru öncesi [U
 
 ---
 
-# Ürdün Vizesi: Türkler İçin Kapıda Vize Mümkün mü?
+# Ürdün Vizesi Türkler İçin: Vizesiz mi, Kapıda Ücret Var mı?
 
 URL: https://www.gezicorn.com/yazi/urdun-vizesi-turkler-icin-on-kapida-vize/
 Kategori: Vize rehberleri
 
-> **Kısaca:** Türk vatandaşları Ürdün'e havalimanında kapıda vize alarak girebiliyor. Alternatif olarak önceden online satın alınan Jordan Pass, hem vize ücretini hem de ülkenin önemli tarihi noktalarına (Petra dahil) giriş ücretlerini tek pakette birleştiriyor.
+> **Kısaca:** Türk vatandaşları Ürdün'e **vizesiz** giriyor. T.C. Dışişleri Bakanlığı'na göre umuma mahsus (bordo), hususi, hizmet ve diplomatik pasaport sahipleri turizm ve transit amaçlı girişte, ilk girişten itibaren 6 ay içinde toplam 90 günü aşmamak şartıyla vizeden muaf. Yani havalimanında ya da sınırda **vize ücreti ödenmiyor**. Dikkat edilecek yeni kural: Ürdün'de 2 haftadan uzun kalanlar adres bildirimi yapmak zorunda, yapmayana çıkışta 200 Ürdün dinarı ceza kesiliyor.
 
-Petra gibi dünyaca ünlü bir rotayı barındıran Ürdün, Orta Doğu'da Türk gezginlerin en çok tercih ettiği ülkelerden biri. Ölü Deniz'de yüzmekten Wadi Rum çölünde kamp yapmaya kadar geniş bir deneyim yelpazesi sunması, kısa vize sürecine rağmen ülkeyi rota listelerinde üst sıralara taşıyor.
+Petra, Wadi Rum ve Ölü Deniz'i barındıran Ürdün, Türk gezginler için en kolay Orta Doğu rotalarından biri. İnternette hâlâ "Türklere kapıda vize" ya da "vize ücreti 40 dinar" diyen eski bilgiler dolaşıyor, bunlar Türk pasaportu için geçerli değil.
 
-## Kapıda vize nasıl alınıyor?
+## Ürdün vizesi bir bakışta
 
-Queen Alia Uluslararası Havalimanı başta olmak üzere ana giriş noktalarında, pasaport kontrolünden önce vize gişesinden nakit veya kartla ödeme yapılarak vize alınabiliyor. İşlem genelde hızlı ilerliyor ama yoğun saatlerde kuyruk oluşabiliyor, bu da [havalimaninda pasaport gümrük kontrolü](/yazi/havalimaninda-pasaport-gumruk-kontrolu-nelere-dikkat/) sürecini uzatabiliyor.
+| Konu | Türk vatandaşları için durum |
+|---|---|
+| Vize gerekiyor mu? | Hayır, bordo dahil tüm pasaport türleri vizeden muaf (turizm ve transit) |
+| Kalış süresi | İlk girişten itibaren 6 ay içinde toplam en fazla 90 gün |
+| Kapıda vize ücreti | Yok, vize alınmadığı için ücret de yok |
+| 2 haftadan uzun kalış | Adres bildirimi zorunlu (polis merkezi ya da İkamet ve Sınır Merkezi) |
+| Adres bildirimi yapılmazsa | Çıkışta 200 Ürdün dinarı ceza |
+| Pasaport | Giriş tarihinden itibaren en az 6 ay geçerli olması tavsiye edilir |
+| Resmi kaynak | T.C. Dışişleri Bakanlığı Ürdün sayfası |
 
-## Jordan Pass neden tercih ediliyor?
+## Ürdün'e vizesiz kaç gün kalınır?
 
-Jordan Pass, önceden online satın alındığında vize ücretini kapsıyor (en az 3 gece Ürdün'de kalma şartıyla) ve Petra dahil birçok müze/ören yerine giriş hakkı veriyor. Ayrı ayrı ödemeye göre toplamda daha avantajlı olabiliyor, özellikle Petra'yı birden fazla gün gezmeyi planlayanlar için.
+Dışişleri Bakanlığı'nın Ürdün'e seyahat edecek vatandaşlar için yayımladığı bilgiye göre muafiyet, **ilk girişten itibaren altı ay içinde 90 günü geçmemek kaydıyla** geçerli. Bu süre tek seferde de kullanılabiliyor, birden fazla girişe de bölünebiliyor. 90 günü aşan kalışlarda gün başına gecikme cezası uygulandığı bildiriliyor, bu yüzden dönüş tarihini 90 günün içinde planlamak gerekiyor.
 
-## Kalış süresi ve uzatma nasıl işliyor?
+Muafiyet turizm ve transit amaçlı. Çalışma, eğitim ya da uzun süreli ikamet için Ürdün makamlarından ayrı izin gerekiyor.
 
-Standart turist vizesi genelde 30 gün kalışa izin veriyor. Daha uzun kalmak isteyenler, süre dolmadan Ürdün'deki yetkili makamlardan uzatma talep edebiliyor. Vize süresi aşıldığında çıkışta ek ücret veya işlem gerekebiliyor, bu yüzden uzatma talebini son güne bırakmamak daha güvenli.
+## Yeni kural: 2 haftadan uzun kalanlara adres bildirimi
+
+Ürdün İkamet ve Yabancı İşleri Kanunu'nda Eylül 2025'te yapılan değişiklikle, ülkede **2 haftadan fazla** kalan yabancıların kaldıkları adresi polis merkezlerine ya da İkamet ve Sınır Merkezi ofislerine bildirmesi zorunlu hale geldi. Bildirim yapmayanlara **200 Ürdün dinarı** ceza uygulanıyor ve bu ceza ülkeden çıkış sırasında tahsil ediliyor.
+
+2 haftadan kısa kalanlar, özel şerhli vizesi olanlar (çalışma, eğitim gibi) ve ikamet kartı sahipleri bu yükümlülükten muaf. Otelde kalanlar için de bildirimin yapıldığından emin olmak, çıkışta sürprizle karşılaşmamak için iyi bir adım.
+
+## Jordan Pass hâlâ işe yarar mı?
+
+Jordan Pass, Ürdün'ün turistlere sattığı ve vize ücretini de kapsayan bir paket. Türk vatandaşları zaten vize ücreti ödemediği için paketin bu kısmı bizim için anlamsız, ama içindeki **Petra ve diğer ören yerlerine giriş hakları** hâlâ avantaj sağlayabiliyor. Petra'yı bir günden fazla gezmeyi ve birkaç müze ya da kale görmeyi planlıyorsan, ayrı ayrı bilet fiyatlarıyla paket fiyatını karşılaştırmak mantıklı.
+
+## Havalimanında ve kara sınırında neler beklenir?
+
+Amman Queen Alia Havalimanı'nda pasaport kontrolünde vize işlemi olmadan doğrudan giriş damgası alınıyor. Kara sınırlarında (özellikle İsrail tarafındaki geçişler ve Akabe) kurallar ve ek ücretler kapıya göre farklılaşabiliyor, kara yoluyla girip çıkacaksan geçiş noktasının güncel uygulamasını önceden kontrol et. Genel giriş adımları için [havalimanında pasaport ve gümrük kontrolü](/yazi/havalimaninda-pasaport-gumruk-kontrolu-nelere-dikkat/) yazımıza da bakabilirsin. Vizesiz gidilebilecek diğer ülkeleri [Türk pasaportuyla vizesiz ülkeler ve gün sayıları](/yazi/turk-pasaportuyla-vizesiz-ulkeler-ve-gun-sayilari/) yazısında topladık.
 
 ## Sık sorulan sorular
 
-### Jordan Pass'i havalimanında da alabilir miyim?
-Hayır, Jordan Pass sadece seyahatten önce online olarak satın alınabiliyor, havalimanında bu paket sunulmuyor.
+### Ürdün kapıda vize ücreti ne kadar?
+Türk vatandaşları için kapıda vize ücreti yok. Bordo, yeşil, gri ve siyah pasaport sahipleri 6 ay içinde 90 güne kadar vizesiz girebiliyor. İnternette görülen 40 dinar gibi rakamlar başka ülke vatandaşları için geçerli genel vize ücretleri.
 
-### Kapıda vize ücreti ne kadar?
-Ücret zaman zaman güncellendiği için en güncel tutarı Ürdün'ün resmi turizm veya göçmenlik sitesinden kontrol etmek gerekiyor.
+### Ürdün'e bordo pasaportla vizesiz girilir mi?
+Evet. Dışişleri Bakanlığı umuma mahsus (bordo) pasaport sahiplerini de muafiyet kapsamında sayıyor.
 
-### Kara sınırından girişte de kapıda vize var mı?
-Bazı kara sınır kapılarında farklı uygulamalar olabiliyor, bazı geçişlerde vize önceden alınmış olması isteniyor, giriş noktasına göre araştırma yapmak gerekiyor.
+### Ürdün'de 2 haftadan fazla kalırsam ne yapmalıyım?
+Kaldığın adresi polis merkezine ya da İkamet ve Sınır Merkezi ofisine bildirmen gerekiyor. Bildirmezsen çıkışta 200 Ürdün dinarı ceza ödersin.
 
-Vize ücretleri ve Jordan Pass şartları güncellenebiliyor. Seyahat öncesi [Ürdün resmi turizm sitesinden](https://international.visitjordan.com) güncel bilgiyi doğrula.
+### Ürdün'de 90 günden fazla kalabilir miyim?
+Turist olarak muafiyet 6 ay içinde toplam 90 gün. Daha uzun kalmak için Ürdün makamlarından ikamet ya da uzatma izni alman gerekiyor, aksi halde gün başına gecikme cezası uygulanıyor.
+
+Kurallar değişebiliyor. Seyahatten önce [T.C. Dışişleri Bakanlığı'nın Ürdün sayfasını](https://www.mfa.gov.tr/urdun-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa) kontrol et.
 
 ---
 
@@ -3851,12 +3874,25 @@ Kolaylık özellikle çipli yeni tip kimlik kartı için tanımlanmış, eski ti
 
 ---
 
-# Yurt Dışı Çıkış Harcı Nedir, Kimler Muaf?
+# Yurt Dışı Çıkış Harcı 2026: Kimler Öder, Kimler Muaf?
 
 URL: https://www.gezicorn.com/yazi/yurt-disi-cikis-harci-nedir-kimler-muaf/
 Kategori: Güncel haberler
 
 > **Kısaca:** Türkiye Cumhuriyeti vatandaşları turistik amaçla yurt dışına her çıkışlarında yurt dışı çıkış harcı öder. Yurt dışında oturma izni olanlar, 7 yaşını doldurmamış çocuklar ve bazı özel durumdaki yolcular bu harçtan muaftır.
+
+
+## Çıkış harcı bir bakışta
+
+| Konu | Durum (2026) |
+|---|---|
+| Kimler öder? | Turistik amaçla yurt dışına çıkan T.C. vatandaşları, her çıkışta |
+| Tutar | 1.250 TL (1 Ocak 2026'dan itibaren) |
+| 7 yaşından küçük çocuklar | Muaf |
+| Yurt dışında oturma izni olanlar | Muaf (hangi pasaportla çıkarsa çıksın) |
+| KKTC'ye kimlikle çıkış | Muaf |
+| Yeşil (hususi) pasaport | Tebliğde ayrı muafiyet yok |
+| Nasıl ödenir? | GİB Dijital Vergi Dairesi, GİB mobil ya da banka uygulamaları |
 
 ## Yurt dışı çıkış harcı nedir?
 
@@ -3895,6 +3931,15 @@ Fiziksel pul dönemi bitti, ödeme artık dijital. Pratikte üç yol var:
 Harç ödenmeden çıkış yapılmaya çalışılırsa pasaport kontrolünde gecikme yaşanabilir, bu yüzden uçuştan önce ödemeyi tamamlamak işini kolaylaştırır.
 
 ## Sık sorulan sorular
+
+### Yurt dışı çıkış harcını kimler öder?
+Turistik amaçla yurt dışına çıkan Türkiye Cumhuriyeti vatandaşları her çıkışta öder. 2026 tutarı 1.250 TL. Yurt dışında oturma izni olanlar ve 7 yaşından küçük çocuklar ödemez.
+
+### Çocuklar yurt dışı çıkış harcı öder mi?
+7 yaşını doldurmamış çocuklar muaftır. 7 yaşını dolduran çocuklar için harç yetişkinlerle aynıdır.
+
+### Yeşil pasaport yurt dışı çıkış harcı öder mi?
+Yurt Dışına Çıkış Harcı Genel Tebliği'nde hususi (yeşil) pasaport için ayrı bir muafiyet maddesi yok. Diğer muafiyet şartlarından birine (örneğin yurt dışında oturma izni) girmiyorsan harcı ödemen gerekiyor.
 
 ### Yurt dışı çıkış harcı her çıkışta mı ödenir?
 Evet. Çok girişli vize veya oturma izni olsa bile, Türkiye'den yapılan her ayrı çıkışta harç yeniden ödenir, tek seferlik bir ödeme değildir.
@@ -5178,6 +5223,18 @@ Kamboçya'ya gitmeden önce en çok karıştırılan konulardan biri bu kart. Vi
 ## Kamboçya e-Arrival Card nedir?
 
 Kamboçya e-Arrival Card, giriş yapan yolcuların bilgilerini önceden dijital olarak toplayan resmi bir sistem. Kağıt giriş formunun yerine geçer. Form üç ana bölümden oluşur: seyahat ve pasaport bilgileri, sağlık beyanı ve gümrük beyanı. Turist, yerleşik yabancı ve Kamboçyalı, resmi anlatıma göre herkesin doldurması gerekiyor.
+
+## Arrival card nedir? (genel olarak)
+
+Arrival card, bir ülkeye girerken doldurulan **varış bildirim formu**. Eskiden uçakta dağıtılan kağıt bir karttı, artık çoğu ülkede seyahatten birkaç gün önce internetten dolduruluyor. Vize değil, sadece kim olduğunu, nereden geldiğini ve nerede kalacağını bildirdiğin bir form. Türklerin sık gittiği Güneydoğu Asya'da üç örnek var:
+
+| Ülke | Form adı | Ne zaman doldurulur? | Ücret |
+|---|---|---|---|
+| Kamboçya | e-Arrival Card | Varıştan en fazla 7 gün önce | Ücretsiz |
+| Tayland | TDAC (Thailand Digital Arrival Card) | Varıştan önceki 3 gün içinde | Ücretsiz |
+| Malezya | MDAC (Malaysia Digital Arrival Card) | Varıştan önceki 3 gün içinde | Ücretsiz |
+
+Üçünde de resmi site dışındaki "hızlı başvuru" sitelerine para ödeme, resmi formlar ücretsiz. Tayland ve Malezya için ayrıntılar [Tayland vize muafiyeti](/yazi/tayland-vize-muafiyeti-kuru-sezon-rehberi/) ve [Malezya'ya kaç gün vizesiz kalınır](/yazi/malezyaya-kac-gun-vizesiz-kalinabilir/) yazılarında.
 
 ## Nasıl doldurulur?
 
