@@ -12,5 +12,5 @@ for (const [l, x] of Object.entries(loc)) {
   localizations[l] = { title: x.title, description: x.description };
 }
 const r = await api('videos', { part: 'snippet,localizations' }, { method: 'PUT', body: {
-  id: vid, snippet: { title: s.title, description: s.description, tags: s.tags, categoryId: s.categoryId, defaultLanguage: s.defaultLanguage || 'tr', defaultAudioLanguage: s.defaultAudioLanguage || 'tr' }, localizations } });
+  id: vid, snippet: { title: s.title, description: s.description, tags: s.tags, categoryId: s.categoryId, defaultLanguage: s.defaultLanguage || 'tr', defaultAudioLanguage: 'tr' }, localizations } });
 console.log(vid, 'yerelleştirme:', Object.keys(r.localizations || {}).join(','));
