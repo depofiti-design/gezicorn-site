@@ -4,6 +4,58 @@
 
 ---
 
+# Yurt Dışında Doğan Çocuk Türk Vatandaşlığını Nasıl Alır?
+
+URL: https://www.gezicorn.com/yazi/yurt-disinda-dogan-cocugun-turk-vatandasligi-nasil-alinir/
+Kategori: Güncel haberler
+
+> **Kısaca:** Türk vatandaşı bir anneden veya babadan yurt dışında doğan çocuk, doğduğu anda otomatik olarak Türk vatandaşı olur. Ama bu vatandaşlığın Türkiye nüfus kütüğüne işlenmesi ve çocuğa pasaport çıkarılması için ailenin ayrıca bulunduğu ülkedeki konsolosluğa başvurması gerekir.
+
+## Vatandaşlık doğumla mı kazanılır, yoksa başvuruyla mı?
+
+Burada iki ayrı şey var ve çoğu aile bunu birbirine karıştırıyor. 5901 sayılı Türk Vatandaşlığı Kanunu'na göre soy bağı (yani anne veya babanın Türk vatandaşı olması) yurt dışında doğan çocuğa vatandaşlığı doğumla birlikte, kendiliğinden kazandırır. Bunun için ayrıca bir karar ya da onay beklemeye gerek yok, çocuk doğduğu anda zaten Türk vatandaşı.
+
+Ayrı olan şey ise bu vatandaşlığın resmen kayda geçmesi. Çocuk doğduğunda Türkiye'deki nüfus sisteminde otomatik görünmez, aile bunu bildirmeden sistem bilmez. Bildirim yapılmazsa çocuk fiilen vatandaş olsa da pasaport, kimlik, sağlık sigortası gibi hiçbir resmi işlemde bu durum kullanılamaz.
+
+## Hangi durumda çocuk vatandaş sayılır?
+
+- Evlilik birliği içinde, anne veya baba Türk vatandaşıysa çocuk doğumla Türk vatandaşı olur.
+- Evlilik birliği dışında Türk vatandaşı bir anneden doğan çocuk da yine Türk vatandaşıdır.
+- Evlilik birliği dışında Türk vatandaşı bir babadan doğan çocukta ise babayla soy bağının hukuken kurulmuş olması (örneğin babalık davası veya tanıma) şartı aranır.
+- Hiçbir ülkenin vatandaşlığını kazanamayan (vatansız kalacak) çocuk da doğumdan itibaren Türk vatandaşı sayılır.
+
+## Bildirim nereye ve nasıl yapılır?
+
+Yurt dışındaki işlemler Türkiye'deki nüfus müdürlüğü yerine, bulunulan ülkedeki Türk büyükelçiliği veya başkonsolosluğu üzerinden yürütülür. Genel olarak istenen belgeler şöyle:
+
+1. Çocuğun doğum ülkesinden alınan, apostilli veya onaylı uluslararası doğum belgesi.
+2. Anne ve babanın kimlik ve pasaport fotokopileri.
+3. Evlilik cüzdanı (evlilik birliği içinde doğumlarda).
+4. Konsolosluğun isteyebileceği çok vatandaşlık veya kayıt başvuru formu.
+
+Konsolosluk bu belgeleri Türkiye'ye iletir, kayıt tamamlandıktan sonra çocuk e-Devlet ve nüfus sisteminde görünür hale gelir. Bu adım atlanırsa çocuğun ileride Türkiye'ye girişinde, okul kaydında veya miras gibi işlemlerde ciddi gecikme yaşanabilir.
+
+## Pasaport ne zaman çıkarılabilir?
+
+Nüfus kaydı tamamlanmadan pasaport başvurusu yapılamaz, sıralama hep aynıdır: önce doğum bildirimi ve nüfus kaydı, sonra pasaport. Kayıt bittikten sonra pasaport başvurusu da yine konsolosluktan veya Türkiye'ye gidildiğinde nüfus müdürlüğünden yapılabilir. [Bebek pasaportu için gereken belgeleri ayrı yazımızda](/yazi/bebek-pasaportu-nasil-cikarilir-gerekli-belgeler/) daha ayrıntılı anlattık.
+
+İleride çocuk büyüyüp hem Türk hem de doğduğu ülkenin vatandaşı (çifte vatandaş) olarak kalabilir, bu Türk hukukunda bir sorun oluşturmaz. Çifte vatandaşların Türkiye sınırında hangi belgeyle giriş yapması gerektiğini [bu yazımızda](/yazi/cift-vatandas-hangi-pasaportla-seyahat-etmeli/) işledik.
+
+## Sık sorulan sorular
+
+### Bildirim için süre sınırı var mı?
+Yasal bir son tarih belirtilmese de bildirimin doğumdan sonra mümkün olan en kısa sürede yapılması önerilir, gecikme ileride belge toplamayı zorlaştırabilir.
+
+### Sadece anne Türk vatandaşıysa çocuk yine de vatandaş olur mu?
+Evet, evlilik birliği içinde veya dışında olması fark etmeksizin Türk vatandaşı anneden doğan çocuk doğumla Türk vatandaşı olur.
+
+### Çocuk için ayrıca vatandaşlık başvurusu mu yapılıyor yoksa sadece kayıt mı?
+Soy bağı yeterli olduğu için ayrıca bir vatandaşlığa alınma başvurusu gerekmez, yapılan işlem zaten var olan vatandaşlığın nüfus kaydına geçirilmesidir.
+
+Bu konu ülkeye ve konsolosluğa göre küçük farklar gösterebilir, kesin belge listesi ve süreç için bulunduğunuz ülkedeki [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) temsilciliğinden güncel bilgiyi teyit etmenizi öneririz.
+
+---
+
 # Soldan Trafik İşleyen Ülkelerde Araç Kullanmak Nasıl Olur?
 
 URL: https://www.gezicorn.com/yazi/soldan-trafik-isleyen-ulkelerde-arac-kullanmak-nasil-olur/
