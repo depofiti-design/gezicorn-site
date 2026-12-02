@@ -1,0 +1,1001 @@
+{
+ "note": "v9 reels (2 Aralık 2026). say = seslendirme (rakamlar yazıyla), ekran verisi ayrı. Rakamlar: 2027 YDO %27,83 (Resmî Gazete), harç tahminleri haber hesapları; GİB 10 Ocak kuralı; TCMB 1.12.2026 kuru.",
+ "reels": [
+  {
+   "n": 101,
+   "slug": "pasaport-31-aralik-geri-sayim",
+   "title": "Pasaportun yoksa 31 Aralık'a kadar al",
+   "deadline": true,
+   "caption": "1 Ocak'ta pasaport harcı %27,83 zamlanıyor. 10 yıllık harç ~17.142 TL, defterle ~18.868 TL. Harcı bu yıl öde, başvuruyu yıl bitmeden tamamla. Pasaportu olmayan birine gönder 👇\n\n#pasaport #pasaportharcı #2027 #zam #yurtdışı #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "PASAPORT",
+      "1 OCAK'TA",
+      "ZAMLANIYOR"
+     ],
+     "say": "Pasaportun yoksa bu videoyu kaydet. Bir Ocak'ta pasaport harcı yüzde yirmi yedi zamlanıyor."
+    },
+    {
+     "type": "countdown",
+     "label": "SON GÜN",
+     "date": "31",
+     "month": "ARALIK",
+     "say": "Takvimde tek bir tarih önemli: otuz bir Aralık."
+    },
+    {
+     "type": "number",
+     "label": "10 YILLIK PASAPORT HARCI",
+     "from": 13410,
+     "to": 17142,
+     "unit": "TL",
+     "badge": "+%27,83",
+     "note": "2027 YDO %27,83 ile hesaplanan tutar",
+     "say": "On yıllık pasaportun harcı on üç bin dört yüz liradan, on yedi bin yüz kırk liraya çıkıyor."
+    },
+    {
+     "type": "number",
+     "label": "DEFTER BEDELİ DAHİL TOPLAM",
+     "from": 0,
+     "to": 18868,
+     "unit": "TL",
+     "badge": "YAKLAŞIK",
+     "say": "Defter bedeliyle birlikte yaklaşık on dokuz bin lira."
+    },
+    {
+     "type": "list",
+     "title": "ŞİMDİ NE YAPMALI?",
+     "items": [
+      "Harcı 2026'da öde",
+      "Randevuyu 31 Aralık'tan önceye al",
+      "Başvuruyu yıl bitmeden tamamla"
+     ],
+     "say": "Yapman gereken: harcı bu yıl öde, randevunu otuz bir Aralık'tan önceye al ve başvuruyu yıl bitmeden tamamla."
+    },
+    {
+     "type": "cta",
+     "big": "KAYDET",
+     "small": "Pasaportu olmayan birine gönder",
+     "say": "Pasaportu olmayan birine bu videoyu gönder."
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "slug": "pasaport-fisi-2027",
+   "title": "1 Ocak'tan sonra pasaport fişin böyle olacak",
+   "deadline": true,
+   "caption": "2027'de 10 yıllık pasaportun fişi: harç ~17.142,50 TL + defter ~1.726 TL = ~18.868 TL. Bu yıl aynı pasaport 14.761 TL. Sence makul mü? Yorumlara yaz 👇\n\n#pasaport #pasaportücreti #2027 #zam #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "2027",
+      "PASAPORT",
+      "FİŞİN HAZIR"
+     ],
+     "say": "Bir Ocak'tan sonra on yıllık pasaport çıkaracaksan, fişin aşağı yukarı böyle olacak."
+    },
+    {
+     "type": "receipt",
+     "head": "PASAPORT • 10 YIL • 2027",
+     "rows": [
+      [
+       "Pasaport harcı",
+       "17.142,50"
+      ],
+      [
+       "Defter bedeli",
+       "~1.726,00"
+      ]
+     ],
+     "total": "~18.868 TL",
+     "stamp": "ZAM %27,83",
+     "say": "Harç on yedi bin yüz kırk iki lira. Defter bedeli bin yedi yüz yirmi altı lira. Toplam yaklaşık on sekiz bin sekiz yüz altmış sekiz lira."
+    },
+    {
+     "type": "versus",
+     "left": {
+      "k": "2026",
+      "v": "14.761 TL"
+     },
+     "right": {
+      "k": "2027",
+      "v": "~18.868 TL"
+     },
+     "diff": "+4.107 TL",
+     "say": "Bu yıl aynı pasaport on dört bin yedi yüz altmış bir lira. Aradaki fark dört bin liradan fazla."
+    },
+    {
+     "type": "cta",
+     "big": "SENCE MAKUL MÜ?",
+     "small": "Yorumlara yaz",
+     "comment": true,
+     "say": "Sence bu fiyat makul mü? Yorumlara yaz."
+    }
+   ]
+  },
+  {
+   "n": 103,
+   "slug": "pasaport-fiyat-karsilastirma",
+   "title": "Türkiye'de pasaport 18.868 TL, peki onlarda?",
+   "deadline": true,
+   "caption": "10 yıllık yetişkin pasaportu, resmi ücretler (TCMB 1.12.2026 kuru): Japonya ~2.838 TL, Almanya ~3.884 TL, Fransa ~4.771 TL, İngiltere ~6.790 TL, ABD ~8.388 TL, Türkiye (2027) ~18.868 TL. Sence neden bu kadar pahalı? 👇\n\n#pasaport #karşılaştırma #zam #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "TÜRKİYE'DE",
+      "PASAPORT",
+      "18.868 TL"
+     ],
+     "sub": "PEKİ ONLARDA?",
+     "say": "Türkiye'de on yıllık pasaport bir Ocak'tan sonra yaklaşık on dokuz bin lira. Peki diğer ülkelerde kaç lira?"
+    },
+    {
+     "type": "bars",
+     "title": "10 YILLIK PASAPORT (TL)",
+     "items": [
+      [
+       "JP",
+       "Japonya",
+       2838
+      ],
+      [
+       "DE",
+       "Almanya",
+       3884
+      ],
+      [
+       "FR",
+       "Fransa",
+       4771
+      ],
+      [
+       "GB",
+       "İngiltere",
+       6790
+      ],
+      [
+       "US",
+       "ABD",
+       8388
+      ],
+      [
+       "TR",
+       "Türkiye",
+       18868
+      ]
+     ],
+     "note": "Resmi ücretler, TCMB 1.12.2026 kuru. TR: 2027 tahmini",
+     "say": "Japonya'da iki bin sekiz yüz lira. Almanya'da üç bin dokuz yüz. Fransa'da dört bin sekiz yüz. İngiltere'de altı bin sekiz yüz. Amerika'da sekiz bin dört yüz. Türkiye'de ise on sekiz bin sekiz yüz."
+    },
+    {
+     "type": "number",
+     "label": "NET ASGARİ ÜCRETİN",
+     "from": 0,
+     "to": 67,
+     "prefix": "%",
+     "unit": "",
+     "badge": "28.075 TL",
+     "say": "Bu, net asgari ücretin yüzde altmış yedisi demek."
+    },
+    {
+     "type": "cta",
+     "big": "SENCE NEDEN?",
+     "small": "Yorumlara yaz",
+     "comment": true,
+     "say": "Sence neden bu kadar pahalı? Yorumlara yaz."
+    }
+   ]
+  },
+  {
+   "n": 104,
+   "slug": "pasaport-harc-farki-3732",
+   "title": "Pasaportu şimdi alırsan cebinde 3.732 TL kalır",
+   "deadline": true,
+   "caption": "1 Ocak'tan önce alırsan 10 yıllıkta ~3.732 TL, 3 yıllıkta ~2.648 TL, 6 aylıkta bile ~781 TL fark. Sadece randevu almak yetmeyebilir: harcı öde, başvuruyu yıl bitmeden tamamla.\n\n#pasaport #harç #zam #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "3.732 TL",
+      "CEBİNDE",
+      "KALSIN"
+     ],
+     "say": "Pasaportu bu ay çıkarırsan cebinde üç bin yedi yüz lira kalabilir."
+    },
+    {
+     "type": "number",
+     "label": "10 YILLIK HARÇ FARKI",
+     "from": 13410,
+     "to": 17142,
+     "unit": "TL",
+     "badge": "FARK 3.732 TL",
+     "say": "Çünkü on yıllık harç on üç bin dört yüzden on yedi bin yüz kırka çıkıyor."
+    },
+    {
+     "type": "list",
+     "title": "DİĞER SÜRELERDE FARK",
+     "items": [
+      "3 yıllık: +2.648 TL",
+      "2 yıllık: +1.864 TL",
+      "1 yıllık: +1.142 TL",
+      "6 aylık: +781 TL"
+     ],
+     "say": "Fark kısa süreli pasaportlarda da var. Üç yıllıkta iki bin altı yüz, altı aylıkta bile yedi yüz seksen lira."
+    },
+    {
+     "type": "myth",
+     "wrong": "Randevu aldım, yeter",
+     "right": "Harcı öde, başvuruyu yıl bitmeden tamamla",
+     "say": "Dikkat: sadece randevu almak yetmeyebilir. Harcı öde ve başvuruyu yıl bitmeden tamamla."
+    },
+    {
+     "type": "cta",
+     "big": "KAYDET",
+     "small": "Lazım olacak",
+     "say": "Kaydet, lazım olacak."
+    }
+   ]
+  },
+  {
+   "n": 105,
+   "slug": "6-aylik-pasaport-3587",
+   "title": "6 aylık pasaport bile 3.587 TL oldu",
+   "deadline": true,
+   "caption": "2027 pasaport harçları (YDO %27,83 ile): 6 ay ~3.587,50 • 1 yıl ~5.244,90 • 2 yıl ~8.562,80 • 3 yıl ~12.164,30 • 10 yıl ~17.142,50 TL. Defter bedeli (~1.726 TL) hepsine ayrıca eklenir. Yıllık hesapta en ucuzu 10 yıllık.\n\n#pasaport #2027 #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "6 AYLIK",
+      "PASAPORT BİLE",
+      "3.587 TL"
+     ],
+     "say": "Altı aylık pasaport bile bir Ocak'tan sonra üç bin beş yüz seksen yedi lira."
+    },
+    {
+     "type": "bars",
+     "title": "2027 PASAPORT HARCI (TL)",
+     "items": [
+      [
+       "6A",
+       "6 ay",
+       3588
+      ],
+      [
+       "1Y",
+       "1 yıl",
+       5245
+      ],
+      [
+       "2Y",
+       "2 yıl",
+       8563
+      ],
+      [
+       "3Y",
+       "3 yıl",
+       12164
+      ],
+      [
+       "10Y",
+       "10 yıl",
+       17143
+      ]
+     ],
+     "note": "YDO %27,83 ile hesaplanan tutarlar",
+     "say": "Bir yıllık beş bin iki yüz, iki yıllık sekiz bin beş yüz, üç yıllık on iki bin, on yıllık on yedi bin yüz lira."
+    },
+    {
+     "type": "number",
+     "label": "+ DEFTER BEDELİ (HEPSİNDE AYNI)",
+     "from": 0,
+     "to": 1726,
+     "unit": "TL",
+     "badge": "YAKLAŞIK",
+     "say": "Üstüne her süre için aynı defter bedeli ekleniyor: bin yedi yüz yirmi altı lira."
+    },
+    {
+     "type": "number",
+     "label": "10 YILLIK: YILLIK MALİYET",
+     "from": 5245,
+     "to": 1714,
+     "unit": "TL/yıl",
+     "badge": "EN UCUZU",
+     "say": "Yıllık hesaplarsan en ucuzu on yıllık: yılına bin yedi yüz lira."
+    },
+    {
+     "type": "cta",
+     "big": "KAYDET",
+     "small": "Pasaport alacak birine gönder",
+     "say": "Pasaport alacak birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "slug": "cikis-harci-2027",
+   "title": "Yurt dışı çıkış harcı 1 Ocak'ta zamlanıyor",
+   "deadline": true,
+   "caption": "Yurt dışı çıkış harcı 1 Ocak 2027'de 1.250 TL'den ~1.598 TL'ye çıkıyor (YDO %27,83). e-Devlet, GİB veya banka uygulamasından pasaport numaranla ödenebilir. Tatile çıkacak birine gönder ✈️\n\n#yurtdışıçıkışharcı #harç #2027 #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "ÇIKIŞ HARCI",
+      "ZAMLANIYOR"
+     ],
+     "sub": "1 OCAK 2027",
+     "say": "Yurt dışına çıkış harcı bir Ocak'ta zamlanıyor."
+    },
+    {
+     "type": "number",
+     "label": "YURT DIŞI ÇIKIŞ HARCI",
+     "from": 1250,
+     "to": 1598,
+     "unit": "TL",
+     "badge": "+%27,83",
+     "say": "Bin iki yüz elli lira olan harç, yaklaşık bin altı yüz liraya çıkıyor."
+    },
+    {
+     "type": "list",
+     "title": "NEREDEN ÖDENİR?",
+     "items": [
+      "e-Devlet / GİB İnternet Vergi Dairesi",
+      "Banka uygulamaları",
+      "Havalimanındaki banka şubeleri"
+     ],
+     "say": "Harcı e-Devlet'ten, Gelir İdaresi'nin sitesinden ya da banka uygulamandan pasaport numaranla ödeyebilirsin."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Tatile çıkacak birine",
+     "say": "Tatile çıkacak birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 107,
+   "slug": "imei-kayit-2027",
+   "title": "Yurt dışından telefon getireceklere kötü haber",
+   "deadline": true,
+   "caption": "IMEI kayıt ücreti 1 Ocak 2027'de 54.258 TL'den ~69.358 TL'ye çıkıyor (YDO %27,83). Telefon girişten sonra 120 gün içinde kayıt edilmezse kapanır, hak 3 yılda 1 cihaz.\n\n#imei #telefon #yurtdışı #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "TELEFON",
+      "KAYDI",
+      "69.358 TL"
+     ],
+     "say": "Yurt dışından telefon getirip kayıt ettireceksen kötü haber: ücret yetmiş bin liraya dayanıyor."
+    },
+    {
+     "type": "number",
+     "label": "IMEI KAYIT ÜCRETİ",
+     "from": 54258,
+     "to": 69358,
+     "unit": "TL",
+     "badge": "+15.100 TL",
+     "say": "Bu yıl elli dört bin iki yüz elli sekiz lira olan kayıt ücreti, bir Ocak'ta altmış dokuz bin üç yüz elli sekiz liraya çıkıyor."
+    },
+    {
+     "type": "list",
+     "title": "BİLMEN GEREKENLER",
+     "items": [
+      "Hak: 3 yılda 1 telefon",
+      "Girişten sonra 120 gün içinde kayıt",
+      "Kayıt olmazsa telefon kapanır"
+     ],
+     "say": "Hakkın üç yılda bir telefon. Girişten sonra yüz yirmi gün içinde kayıt ettirmezsen telefon kapanıyor."
+    },
+    {
+     "type": "number",
+     "label": "YIL BİTMEDEN KAYDEDERSEN",
+     "from": 0,
+     "to": 15100,
+     "unit": "TL",
+     "badge": "CEBİNDE",
+     "say": "Telefonu zaten getirdiysen, kaydı yıl bitmeden yaptırmak on beş bin lira kazandırır."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Telefon getirecek birine",
+     "say": "Telefon getirecek birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "slug": "cikis-harci-10-ocak-kurali",
+   "title": "Çıkış harcını eski fiyattan ödemenin yasal yolu",
+   "deadline": true,
+   "caption": "GİB kuralı: yılın sonundaki tutarla 31 Aralık'a kadar ödenen yurt dışı çıkış harcı, 10 Ocak'a kadarki çıkışlarda geçerli, fark istenmez. 11 Ocak ve sonrası yeni tutar. Yılbaşı tatiline çıkacaklara gönder.\n\n#yurtdışıçıkışharcı #yılbaşı #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "ÇIKIŞ HARCI",
+      "ESKİ FİYATTAN",
+      "ÖDENİR Mİ?"
+     ],
+     "say": "Yılbaşında yurt dışına çıkacaksan, çıkış harcını eski fiyattan ödemenin yasal bir yolu var."
+    },
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "31 ARALIK",
+       "Bu yılın tutarıyla öde"
+      ],
+      [
+       "10 OCAK",
+       "Bu tarihe kadar çık"
+      ]
+     ],
+     "say": "Harcı otuz bir Aralık'a kadar bu yılın tutarıyla ödersen, on Ocak'a kadarki çıkışlarda geçerli. Fark ödemezsin."
+    },
+    {
+     "type": "myth",
+     "wrong": "11 Ocak'ta da eski harç geçer",
+     "right": "11 Ocak ve sonrası: yeni tutar",
+     "say": "On bir Ocak ve sonrasında çıkacaksan yeni tutar geçerli."
+    },
+    {
+     "type": "number",
+     "label": "KİŞİ BAŞI KAZANÇ",
+     "from": 0,
+     "to": 348,
+     "unit": "TL",
+     "badge": "4 KİŞİ: 1.392 TL",
+     "say": "Kişi başı yaklaşık üç yüz elli lira. Dört kişilik ailede bin dört yüz lira."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Yılbaşı tatiline çıkacaklara",
+     "say": "Yılbaşı tatiline çıkacaklara gönder."
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "slug": "karadag-vize-bordo-pasaport",
+   "title": "Karadağ'a artık bordo pasaportla vizesiz giremiyoruz",
+   "deadline": false,
+   "caption": "Karadağ 1 Kasım 2026'dan beri bordo pasaportlu Türk vatandaşlarından vize istiyor (AB vize politikasına uyum). Başvurular VFS merkezlerinden. Yeşil/gri pasaportun varsa kuralı ayrıca kontrol et.\n\n#karadağ #vize #pasaport #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "KARADAĞ",
+      "VİZESİZ DÖNEM",
+      "BİTTİ"
+     ],
+     "say": "Karadağ'a artık bordo pasaportla vizesiz giremiyoruz."
+    },
+    {
+     "type": "stamp",
+     "stamp": "VİZE GEREKLİ",
+     "date": "1 KASIM 2026",
+     "say": "Bir Kasım iki bin yirmi altıdan beri Karadağ, bordo pasaportlu Türk vatandaşlarından vize istiyor."
+    },
+    {
+     "type": "number",
+     "label": "NEDEN?",
+     "text": "AB VİZE LİSTESİNE UYUM",
+     "say": "Sebep, Karadağ'ın Avrupa Birliği'nin vize politikasına uyum sağlaması."
+    },
+    {
+     "type": "list",
+     "title": "NE YAPMALI?",
+     "items": [
+      "Başvuru: VFS merkezleri",
+      "Yeşil / gri pasaport: ayrıca kontrol et",
+      "Gitmeden Dışişleri sayfasına bak"
+     ],
+     "say": "Başvurular VFS merkezlerinden yapılıyor. Yeşil ya da gri pasaportun varsa kuralı mutlaka ayrıca kontrol et."
+    },
+    {
+     "type": "cta",
+     "big": "PAYLAŞ",
+     "small": "Balkan turu planlayana",
+     "say": "Balkan turu planlayan birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "slug": "turkiye-karadag-vize-karsilik",
+   "title": "Türkiye de Karadağ'a vize koydu",
+   "deadline": false,
+   "caption": "27 Kasım 2026 Resmî Gazete: 2008'den beri süren vize muafiyeti, Karadağ'ın bordo (umuma mahsus) pasaport sahipleri için askıya alındı. Artık iki taraf da vize istiyor. Sence doğru karar mı?\n\n#karadağ #vize #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "TÜRKİYE'DEN",
+      "KARŞI",
+      "HAMLE"
+     ],
+     "say": "Karadağ bize vize koydu, Türkiye de karşılık verdi."
+    },
+    {
+     "type": "stamp",
+     "stamp": "ASKIYA ALINDI",
+     "date": "27 KASIM 2026 • RESMÎ GAZETE",
+     "say": "Yirmi yedi Kasım'da Resmî Gazete'de yayımlanan kararla, iki bin sekizden beri süren vize muafiyeti Karadağ'ın bordo pasaportluları için askıya alındı."
+    },
+    {
+     "type": "versus",
+     "left": {
+      "k": "TR ➜ KARADAĞ",
+      "v": "VİZE"
+     },
+     "right": {
+      "k": "KARADAĞ ➜ TR",
+      "v": "VİZE"
+     },
+     "diff": "KARŞILIKLI",
+     "say": "Yani artık iki taraf da birbirinden vize istiyor."
+    },
+    {
+     "type": "cta",
+     "big": "SENCE DOĞRU MU?",
+     "small": "Yorumlara yaz",
+     "comment": true,
+     "say": "Sence doğru bir karar mı? Yorumlara yaz."
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "slug": "yilbasi-3-tarih",
+   "title": "Yılbaşında yurt dışına çıkacaksan bu 3 tarihi bil",
+   "deadline": true,
+   "caption": "31 Aralık: harçları eski fiyattan ödemenin son günü. 1 Ocak: tüm harçlara %27,83 zam. 10 Ocak: bu yıl ödenen çıkış harcıyla çıkabileceğin son gün. Kaydet 📌\n\n#yılbaşı #harç #pasaport #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "3 TARİH",
+      "BİLMEYEN",
+      "ZARAR EDER"
+     ],
+     "say": "Yılbaşında yurt dışına çıkacaksan bu üç tarihi bilmeyen para kaybeder."
+    },
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "31 ARALIK",
+       "Harçları eski fiyattan öde"
+      ],
+      [
+       "1 OCAK",
+       "Tüm harçlara %27,83 zam"
+      ],
+      [
+       "10 OCAK",
+       "Eski çıkış harcıyla son gün"
+      ]
+     ],
+     "say": "Otuz bir Aralık: harçları eski fiyattan ödemenin son günü. Bir Ocak: zamlar başlıyor. On Ocak: bu yıl ödediğin çıkış harcıyla çıkabileceğin son gün."
+    },
+    {
+     "type": "cta",
+     "big": "KAYDET",
+     "small": "Tarihleri unutma",
+     "say": "Kaydet, tarihleri unutma."
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "slug": "tayland-30-gun-vizesiz",
+   "title": "Tayland'a artık 60 değil 30 gün vizesiz",
+   "deadline": false,
+   "caption": "Tayland 15 Eylül 2026'dan beri vizesiz kalışı 60 günden 30 güne indirdi, Türkiye 30 günlük listede. Muafiyet alan ülke sayısı 93'ten 60'a düştü. Uzun kalacaksan vizeni önceden al.\n\n#tayland #vize #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "TAYLAND",
+      "60 GÜN",
+      "BİTTİ"
+     ],
+     "say": "Tayland'a artık altmış gün değil, otuz gün vizesiz kalabiliyoruz."
+    },
+    {
+     "type": "number",
+     "label": "VİZESİZ KALIŞ",
+     "from": 60,
+     "to": 30,
+     "unit": "GÜN",
+     "badge": "15 EYLÜL 2026",
+     "say": "On beş Eylül iki bin yirmi altıdan beri Türk vatandaşlarına vizesiz kalış otuz güne indi."
+    },
+    {
+     "type": "list",
+     "title": "BİLMEN GEREKENLER",
+     "items": [
+      "Muafiyet artık 60 ülkede (önce 93)",
+      "Fazla kalmanın cezası günlük işler",
+      "Uzun kalacaksan vizeni önceden al"
+     ],
+     "say": "Muafiyet alan ülke sayısı da doksan üçten altmışa düştü. Uzun kalacaksan vizeni önceden al, fazla kalmanın cezası günlük işliyor."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Tayland'a gidecek birine",
+     "say": "Tayland'a gidecek birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 113,
+   "slug": "avrupa-damga-bitti-ees",
+   "title": "Avrupa sınırında damga bitti",
+   "deadline": false,
+   "caption": "10 Nisan 2026'dan beri Schengen dış sınırlarında Giriş Çıkış Sistemi (EES) tam devrede: damga yerine yüz fotoğrafı ve parmak izi. İlk girişte kayıt uzun sürebilir, kaldığın günler otomatik sayılır.\n\n#schengen #EES #avrupa #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "AVRUPA'DA",
+      "DAMGA",
+      "BİTTİ"
+     ],
+     "say": "Avrupa sınırında pasaporta damga dönemi bitti."
+    },
+    {
+     "type": "scan",
+     "label": "GİRİŞ ÇIKIŞ SİSTEMİ (EES)",
+     "items": [
+      "Yüz fotoğrafı",
+      "Parmak izi"
+     ],
+     "say": "On Nisan iki bin yirmi altıdan beri Schengen dış sınırlarında giriş çıkışlar dijital kaydediliyor: yüz fotoğrafı ve parmak izi."
+    },
+    {
+     "type": "list",
+     "title": "BİLMEN GEREKENLER",
+     "items": [
+      "İlk girişte kayıt uzun sürebilir",
+      "Sonraki girişlerde sistem seni tanır",
+      "Kaldığın günler otomatik sayılır"
+     ],
+     "say": "İlk girişte kayıt uzun sürebilir, havalimanına erken git. Sonraki girişlerde sistem seni tanır ve kaldığın günleri kendisi sayar."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Avrupa'ya gidecek birine",
+     "say": "Avrupa'ya gidecek birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "slug": "schengen-90-gun-asim-ees",
+   "title": "Schengen'de 90 günü 1 gün aşarsan sistem yakalıyor",
+   "deadline": false,
+   "caption": "Schengen kuralı: herhangi bir 180 günde en fazla 90 gün. EES ile günler artık otomatik sayılıyor; 1 gün fazla kalmak bile kayda geçer ve sonraki vize başvurunda görünebilir.\n\n#schengen #vize #EES #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "1 GÜN FAZLA",
+      "KALDIN",
+      "SİSTEM BİLİYOR"
+     ],
+     "say": "Schengen'de bir gün fazla kalırsan, sistem artık bunu biliyor."
+    },
+    {
+     "type": "rule",
+     "total": 180,
+     "used": 90,
+     "label": "HERHANGİ 180 GÜNDE EN FAZLA 90 GÜN",
+     "say": "Kural basit: herhangi bir yüz seksen günde en fazla doksan gün."
+    },
+    {
+     "type": "myth",
+     "wrong": "Damgalar elle sayılır, gözden kaçar",
+     "right": "EES günleri otomatik hesaplıyor",
+     "say": "Eskiden damgalar elle sayılıyordu, gözden kaçabiliyordu. Artık sistem otomatik hesaplıyor."
+    },
+    {
+     "type": "list",
+     "title": "1 GÜN FAZLA KALIRSAN",
+     "items": [
+      "Kayda 'fazla kalan' olarak geçersin",
+      "Sonraki vize başvurunda görünür",
+      "Ret ve yasak riski doğar"
+     ],
+     "say": "Bir gün fazla kalsan bile kayda geçiyor ve sonraki vize başvurunda karşına çıkabiliyor."
+    },
+    {
+     "type": "cta",
+     "big": "KAYDET",
+     "small": "Avrupa'ya gitmeden önce",
+     "say": "Avrupa'ya gitmeden önce kaydet."
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "slug": "schengen-vizesi-gercek-maliyet",
+   "title": "Schengen vizesi 90 €, ama tek masraf bu değil",
+   "deadline": false,
+   "caption": "Schengen vize ücreti 90 € ama tek masraf bu değil: aracı kurum hizmet bedeli, seyahat sağlık sigortası, tercüme/noter, bazen kargo ve fotoğraf. Ret olursa vize ücreti iade edilmez. Sen toplam kaç para ödedin? 👇\n\n#schengen #vize #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "SCHENGEN",
+      "90 €",
+      "SANDIN MI?"
+     ],
+     "say": "Schengen vizesi doksan avro sanıyorsan, hesabı eksik yapıyorsun."
+    },
+    {
+     "type": "receipt",
+     "head": "SCHENGEN VİZESİ • GERÇEK FİŞ",
+     "rows": [
+      [
+       "Konsolosluk vize ücreti",
+       "90 €"
+      ],
+      [
+       "Aracı kurum hizmet bedeli",
+       "+"
+      ],
+      [
+       "Seyahat sağlık sigortası",
+       "+"
+      ],
+      [
+       "Tercüme ve noter",
+       "+"
+      ],
+      [
+       "Kargo, SMS, fotoğraf",
+       "+"
+      ]
+     ],
+     "total": "90 € + ...",
+     "stamp": "GERÇEK MALİYET",
+     "say": "Doksan avro sadece konsolosluk ücreti. Üstüne aracı kurumun hizmet bedeli, seyahat sağlık sigortası, tercüme ve noter, bazen kargo ve fotoğraf ekleniyor."
+    },
+    {
+     "type": "myth",
+     "wrong": "Ret olursa ücret iade edilir",
+     "right": "Ret olursa ücret iade EDİLMEZ",
+     "say": "Ve unutma: vize reddedilirse ücret iade edilmiyor."
+    },
+    {
+     "type": "cta",
+     "big": "SEN KAÇ ÖDEDİN?",
+     "small": "Yorumlara yaz",
+     "comment": true,
+     "say": "Sen toplam kaç para ödedin? Yorumlara yaz."
+    }
+   ]
+  },
+  {
+   "n": 116,
+   "slug": "defter-bedeli-zam-ogrenci-yesil",
+   "title": "Harçsız pasaportta da zam var",
+   "deadline": true,
+   "caption": "Harçtan muaf öğrenciler ve yeşil pasaport sahipleri sadece defter bedeli öder, o da 1 Ocak'ta ~1.351 TL'den ~1.726 TL'ye çıkıyor. Yenileyeceksen bu ay yap.\n\n#pasaport #yeşilpasaport #öğrenci #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "HARÇSIZ",
+      "PASAPORTTA DA",
+      "ZAM VAR"
+     ],
+     "say": "Harçsız pasaport alan öğrenciler ve yeşil pasaportlular da bir Ocak'taki zamdan kaçamıyor."
+    },
+    {
+     "type": "number",
+     "label": "PASAPORT DEFTER BEDELİ",
+     "from": 1351,
+     "to": 1726,
+     "unit": "TL",
+     "badge": "YAKLAŞIK",
+     "say": "Çünkü defter bedeli bin üç yüz elli liradan yaklaşık bin yedi yüz yirmi altı liraya çıkıyor."
+    },
+    {
+     "type": "list",
+     "title": "SADECE DEFTER ÖDEYENLER",
+     "items": [
+      "Yeşil pasaport sahipleri",
+      "Harçtan muaf öğrenciler"
+     ],
+     "say": "Yeşil pasaport sahipleri ve harçtan muaf öğrenciler sadece bu bedeli ödüyor. Yenileyeceksen bu ay yap."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Öğrenci bir arkadaşına",
+     "say": "Öğrenci bir arkadaşına gönder."
+    }
+   ]
+  },
+  {
+   "n": 117,
+   "slug": "konsoloslugun-yapamadigi-5-sey",
+   "title": "Konsolosluğun yapamadığı 5 şey",
+   "deadline": false,
+   "caption": "Konsolosluk cezanı/borcunu ödeyemez, seni hapisten çıkaramaz, avukatlık yapamaz, otel-bilet-para veremez, yabancı mahkemeye karışamaz. Ama geçici belge düzenler, avukat listesi verir, ailene haber ulaştırır. Seyahat sigortası bu yüzden şart.\n\n#konsolosluk #yurtdışı #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "KONSOLOSLUK",
+      "BUNLARI",
+      "YAPAMAZ"
+     ],
+     "say": "Yurt dışında başın derde girerse konsolosluk her şeyi çözer sanıyorsan, bu beşini bil."
+    },
+    {
+     "type": "list",
+     "title": "KONSOLOSLUK YAPAMAZ",
+     "x": true,
+     "items": [
+      "Cezanı ya da borcunu ödeyemez",
+      "Seni hapisten çıkaramaz",
+      "Avukatlık yapamaz",
+      "Otel, bilet, para veremez",
+      "Yabancı mahkemeye karışamaz"
+     ],
+     "say": "Cezanı ya da borcunu ödeyemez. Seni hapisten çıkaramaz. Avukatlık yapamaz. Otel, bilet ya da para veremez. Yabancı mahkemenin kararına karışamaz."
+    },
+    {
+     "type": "list",
+     "title": "AMA ŞUNLARI YAPAR",
+     "items": [
+      "Kaybolan pasaport yerine belge",
+      "Avukat listesi verir",
+      "Ailene haber ulaştırır"
+     ],
+     "say": "Ama yapabildikleri de var: kaybolan pasaport yerine belge düzenler, avukat listesi verir, ailene haber ulaştırır."
+    },
+    {
+     "type": "cta",
+     "big": "SİGORTA ŞART",
+     "small": "Kaydet ve paylaş",
+     "say": "Seyahat sigortası işte bu yüzden şart. Kaydet."
+    }
+   ]
+  },
+  {
+   "n": 118,
+   "slug": "cikis-harci-bilette-degil",
+   "title": "Çıkış harcı biletin içinde değil",
+   "deadline": false,
+   "caption": "Yurt dışı çıkış harcı uçak biletine dahil değil, ayrıca ödenir. Pasaport numaranla ödersen sisteme düşer, makbuz taşımana gerek kalmaz. Havalimanında son dakika stresine girme.\n\n#yurtdışıçıkışharcı #havalimanı #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "PASAPORT",
+      "KONTROLÜNDE",
+      "GERİ DÖNME"
+     ],
+     "say": "Havalimanında pasaport kontrolünde geri dönmemek için bunu bil."
+    },
+    {
+     "type": "myth",
+     "wrong": "Çıkış harcı biletin içinde",
+     "right": "Ayrıca ödenir",
+     "say": "Çıkış harcı uçak biletinin içinde değil. Ayrıca ödeniyor."
+    },
+    {
+     "type": "list",
+     "title": "KOLAY YOLU",
+     "items": [
+      "e-Devlet veya GİB'den öde",
+      "Pasaport numaranla eşleşir",
+      "Makbuz taşımana gerek yok"
+     ],
+     "say": "e-Devlet'ten ya da Gelir İdaresi'nden pasaport numaranla ödersen sisteme düşer, makbuz taşımana gerek kalmaz."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "İlk kez çıkacak birine",
+     "say": "İlk kez yurt dışına çıkacak birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "slug": "pasaport-randevu-ocak-dikkat",
+   "title": "Pasaport randevun Ocak'ta mı? Dikkat",
+   "deadline": true,
+   "caption": "Harcı Aralık'ta ödeyip başvuruyu Ocak'ta yaparsan fark istenip istenmeyeceği net değil. En garantisi randevuyu Aralık'a çekmek. İptal edilen randevular boşa düşüyor, sık kontrol et. Emin değilsen ALO 199.\n\n#pasaport #randevu #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "RANDEVUN",
+      "OCAK'TA MI?",
+      "DİKKAT"
+     ],
+     "say": "Pasaport randevun Ocak ayına mı düştü? O zaman dikkat."
+    },
+    {
+     "type": "myth",
+     "wrong": "Harcı Aralık'ta ödedim, sorun yok",
+     "right": "Başvuru Ocak'taysa kesin değil",
+     "say": "Harcı Aralık'ta ödeyip başvuruyu Ocak'ta yaparsan, fark istenip istenmeyeceği net değil."
+    },
+    {
+     "type": "list",
+     "title": "NE YAPMALI?",
+     "items": [
+      "Randevuyu Aralık'a çek",
+      "İptal edilen randevuları sık kontrol et",
+      "Emin değilsen ALO 199"
+     ],
+     "say": "En garantisi randevuyu Aralık'a çekmek. İptal edilen randevular boşa düşüyor, sık kontrol et. Emin değilsen yüz doksan dokuzu ara."
+    },
+    {
+     "type": "cta",
+     "big": "KAYDET",
+     "small": "Randevu alacak birine gönder",
+     "say": "Randevu alacak birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 120,
+   "slug": "pasaport-6-ay-ucaga-alinmama",
+   "title": "Pasaportunda 6 ay yoksa uçağa bile alınmayabilirsin",
+   "deadline": true,
+   "caption": "Birçok ülke (Tayland, Endonezya, Mısır gibi) pasaportunun en az 6 ay daha geçerli olmasını istiyor. Kontrolü check-in'de havayolu yapar. Süren azsa yenilemeyi 1 Ocak zammından önce yap.\n\n#pasaport #6aykuralı #gezicorn",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "6 AY",
+      "KURALI"
+     ],
+     "sub": "UÇAĞA ALINMAYABİLİRSİN",
+     "say": "Pasaportunun bitmesine altı aydan az kaldıysa uçağa bile alınmayabilirsin."
+    },
+    {
+     "type": "myth",
+     "wrong": "Süresi dolmadı, sorun yok",
+     "right": "En az 6 ay geçerlilik gerekir",
+     "say": "Pasaportun hâlâ geçerli olsa bile birçok ülke en az altı ay daha geçerlilik istiyor."
+    },
+    {
+     "type": "list",
+     "title": "BİLMEN GEREKENLER",
+     "items": [
+      "Tayland, Endonezya, Mısır 6 ay ister",
+      "Kontrolü check-in'de havayolu yapar",
+      "Yenilemeyi 1 Ocak'tan önce yap"
+     ],
+     "say": "Bu kontrolü check-in'de havayolu yapıyor. Süren kısaysa yenilemeyi zamdan önce, bu ay yap."
+    },
+    {
+     "type": "cta",
+     "big": "KONTROL ET",
+     "small": "Pasaportunun bitiş tarihine bak",
+     "say": "Şimdi pasaportunun bitiş tarihine bak."
+    }
+   ]
+  }
+ ]
+}
