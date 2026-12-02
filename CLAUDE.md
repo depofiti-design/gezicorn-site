@@ -521,3 +521,9 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - Kanal varsayılan dili en → tr yapıldı, kanal açıklaması 5 dilde (eski: `scripts/youtube-backup/channel-eski.json`).
 - Canlı yayınlar: 8'inin kapağı yapıldı; kDsRztPjo6c ve MpL0ohROVGk başlık/açıklama/etiket düzeltildi (diğer 6 zaten tamamdı).
 - Reels kuyruğu 3 Aralık'ta bitiyor (2 reel + 2 YT Short kaldı), yeni parti gerekli.
+
+### 2 Aralık 2026: v9 reels hattı (Remotion) + 20 reel
+- Kullanıcı: tek ülke vize soruları (Nepal, Laos, Maldivler) tutmuyor; hedef reel başı 10-20K. IG verisi: para + son tarih + "kural değişti" kazanıyor (yılbaşı pasaport 81K, harç 56K). IG+FB öncelik, YouTube'a otomatik gönderim YOK.
+- `scripts/reels-v9/`: `specs.json` (say = seslendirme, rakamlar yazıyla), `tts.py` (ElevenLabs, ses g8f0cja80b2A5Qs9FNMI, speed 1.07), `qa.py` (whisper, `WM=medium` ikinci tur), `src/Reel.jsx` (13 sahne tipi: hook, countdown, number, receipt, versus, bars, list, myth, stamp, timeline, scan, rule, cta; süpürme geçişi, SFX, altyazıda sayı sözcükleri rakama çevrilir), `render_all.sh [n..]` (0.75 ölçek, 720x1280, loudnorm -14, kapak kare 26), `enqueue.py n:UTC` (article_slug ile ilk yorumda yazı linki). Concurrency 4 (CPU 4 çekirdek).
+- 101-120 kuyrukta: akşam 17:00Z yılbaşı/zam reelleri (3-14 Ara), öğlen 09:30Z diğerleri (3-10 Ara). Yeni yazı `2027-pasaport-harci-ne-kadar`, çıkış harcı yazısına 2027 + 10 Ocak kuralı.
+- Reels zamanlayıcısı `0 * * * *` iken GitHub günde ~2 kez tetikliyordu, `17,47 * * * *` yapıldı.
