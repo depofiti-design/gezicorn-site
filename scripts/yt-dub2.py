@@ -15,7 +15,8 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 SR = 44100
 MAX_TEMPO = 1.12
-MIN_TEMPO = 0.92
+RATIO = 1.0
+MIN_TEMPO = float(sys.argv[sys.argv.index('--min-tempo') + 1]) if '--min-tempo' in sys.argv else 0.92
 DUCK_UNDER, DUCK_GAP = 0.10, 0.28
 
 
@@ -92,7 +93,8 @@ def spoken(text, lang):
     """TTS '$300'ü yanlış okumasın: '300 dólares'."""
     text = re.sub(r'\s*\[[^\]]*\]\s*', ' ', text).strip()  # [music], [inhales] gibi ses etiketleri okunmasın
     w = CUR.get(lang)
-    return re.sub(r'\$\s?(\d[\d.,]*)', lambda m: f'{m.group(1)} {w}', text) if w else text
+    text = re.sub(r'(\d)\.\s+(dollars|dólares|долларов)\b', lambda m: m.group(1) + ' ' + m.group(2), text)  # eski hata: '16. dollars'
+    return re.sub(r'\$\s?(\d[\d.,]*\d|\d)',lambda m: f'{m.group(1)} {w}', text) if w else text
 
 
 def openrouter(prompt, data):
@@ -191,15 +193,24 @@ def main():
         nxt = segs[k + 1]['start'] if k + 1 < len(segs) else s['end'] + 1.5
         slot[s['i']] = max(0.8, nxt - s['start'] - 0.12)
     shortened = 0
+    reuse = sys.argv[sys.argv.index('--reuse') + 1] if '--reuse' in sys.argv else None
+    if reuse:  # önceki final metni (kısaltma/genişletme tekrar yapılmaz, TTS önbelleği tutar)
+        prev = {}
+        for c in json.load(open(reuse, encoding='utf8')):
+            prev.setdefault(c['i'], []).append(c['t'])
+        texts = {i: spoken(' '.join(v), lang) for i, v in prev.items()} | {s['i']: '' for s in segs if s['i'] not in prev}
     # Ölçüm turları ücretsiz edge sesiyle (ElevenLabs kredisi sadece son kayıtta harcanır)
     m_engine, m_voice = ('edge', EDGE_VOICES[lang]) if engine == 'eleven' else (engine, voice)
-    for rnd in range(3):
+    # son sesin edge'e göre süre oranı (klon ses 3 Ara ölçümü: 0.77); ölçümler buna göre düzeltilir
+    global RATIO
+    RATIO = float(sys.argv[sys.argv.index('--speed-ratio') + 1]) if '--speed-ratio' in sys.argv else 1.0
+    for rnd in range(0 if reuse else 3):
         need = []
         for s in segs:
             t = texts[s['i']]
             if not t or not re.search(r'\w', t):
                 continue
-            L = len(decode(tts(t, cache, m_engine, m_voice))) / SR
+            L = len(decode(tts(t, cache, m_engine, m_voice))) / SR * RATIO
             if L > slot[s['i']] * 1.08:
                 need.append({'i': s['i'], 't': t, 'max_chars': max(8, int(len(t) * slot[s['i']] / L * 0.93)), 'tr': s.get('tr', '')})
         print(f'{lang} tur {rnd + 1}: sığmayan {len(need)} / {len(segs)}')
@@ -211,8 +222,8 @@ def main():
                 texts[i] = spoken(t.strip(), lang); shortened += 1
     # Genişletme: Türkçe konuşmanın %65'inden kısa kalan satırları daha eksiksiz çevir (sessiz boşluk olmasın)
     expanded = 0
-    if '--no-expand' not in sys.argv:
-        dur = {s['i']: len(decode(tts(texts[s['i']], cache, m_engine, m_voice))) / SR if texts[s['i']] and re.search(r'\w', texts[s['i']]) else 0 for s in segs}
+    if '--no-expand' not in sys.argv and not reuse:
+        dur = {s['i']: len(decode(tts(texts[s['i']], cache, m_engine, m_voice))) / SR * RATIO if texts[s['i']] and re.search(r'\w', texts[s['i']]) else 0 for s in segs}
         need = [{'i': s['i'], 't': texts[s['i']], 'tr': s.get('tr', ''), 'target_chars': int(len(texts[s['i']]) * min(3.0, slot[s["i"]] * 0.85 / dur[s['i']]))}
                 for s in segs if dur[s['i']] and slot[s['i']] > 3 and dur[s['i']] < slot[s['i']] * 0.65]
         print(f'{lang} genişletilecek: {len(need)}')
@@ -222,7 +233,7 @@ def main():
             for i, t in list(new.items()):
                 t = spoken((t or '').strip(), lang)
                 if t and len(t) > len(texts[i]):
-                    L2 = len(decode(tts(t, cache, m_engine, m_voice))) / SR
+                    L2 = len(decode(tts(t, cache, m_engine, m_voice))) / SR * RATIO
                     if L2 > slot[i] * 1.1:
                         over.append({'i': i, 't': t, 'max_chars': int(len(t) * slot[i] * 0.95 / L2), 'tr': next(x.get('tr', '') for x in segs if x['i'] == i)})
             if over:  # fazla uzayanları hedefe kırp
@@ -230,7 +241,7 @@ def main():
             for i, t in new.items():
                 t = spoken((t or '').strip(), lang)
                 if t and len(t) > len(texts[i]):
-                    L2 = len(decode(tts(t, cache, m_engine, m_voice))) / SR
+                    L2 = len(decode(tts(t, cache, m_engine, m_voice))) / SR * RATIO
                     if L2 <= slot[i] * 1.1:
                         texts[i] = t; expanded += 1
                     else:
@@ -250,7 +261,7 @@ def main():
             continue
         seg_end = min(s['end'], s['start'] + slot[s['i']])
         span = seg_end - s['start']
-        Lm = len(decode(tts(t, cache, m_engine, m_voice))) / SR
+        Lm = len(decode(tts(t, cache, m_engine, m_voice))) / SR * RATIO
         parts = split_text(t, lang) if (span > 4 and Lm < span * 0.75) else [t]
         # her parçanın hedef başlangıcı: metindeki karakter oranı -> konuşma enerjisinin aynı oranı
         f0, f1 = int(s['start'] * 20), max(int(s['start'] * 20) + 1, int(seg_end * 20))
