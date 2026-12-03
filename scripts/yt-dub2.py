@@ -15,6 +15,26 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 SR = 44100
 MAX_TEMPO = 1.12
+MIN_TEMPO = 0.92
+DUCK_UNDER, DUCK_GAP = 0.10, 0.28
+
+
+def split_text(t, lang):
+    """Uzun parçayı cümlelere böl (kısa cümleler birleşir); tek uzun cümle virgülden ikiye ayrılır."""
+    mn = 12 if lang in ('zh', 'ja') else 35
+    sents = [x.strip() for x in re.split(r'(?<=[.!?。！？؟])\s*', t) if x.strip()]
+    out = []
+    for x in sents:
+        if out and (len(out[-1]) < mn or len(x) < mn * 0.6):
+            out[-1] = out[-1] + ('' if lang in ('zh', 'ja') else ' ') + x
+        else:
+            out.append(x)
+    if len(out) == 1 and len(t) > mn * 2.5:
+        cs = [m.end() for m in re.finditer(r'[,，、،;]\s*', t)]
+        if cs:
+            c = min(cs, key=lambda p: abs(p - len(t) / 2))
+            out = [t[:c].strip(), t[c:].strip()]
+    return [x for x in out if x]
 EDGE_VOICES = {'en': 'en-US-AndrewNeural', 'ru': 'ru-RU-DmitryNeural', 'es': 'es-MX-JorgeNeural', 'zh': 'zh-CN-YunxiNeural', 'ar': 'ar-SA-HamedNeural'}
 LANG_NAMES = {'en': 'English', 'ru': 'Russian', 'es': 'Spanish (neutral Latin American)', 'zh': 'Simplified Chinese', 'ar': 'Modern Standard Arabic'}
 GEMINI = os.path.join(os.path.expanduser('~'), '.claude', 'tools', 'gemini-ask.mjs')
@@ -91,10 +111,17 @@ def openrouter(prompt, data):
     return ''
 
 
-def shorten(lang, items):
+EXPAND_PROMPT = ("These are {L} dubbing lines for a Turkish travel vlog. Each line is spoken much faster than the original Turkish, so the dub goes silent while the speaker keeps talking. "
+    "Rewrite each line 't' as a fuller, natural spoken {L} rendering of the Turkish original 'tr', about 'target_chars' characters long. "
+    "Translate everything the speaker actually says, including repetitions, asides and natural spoken connectors (well, you know, so, honestly...). "
+    "Do NOT invent new facts, places, names, prices or numbers. Write currency as a word, never a $ sign. "
+    "Output ONLY JSON: [{{\"i\":0,\"t\":\"...\"}}] one item per input, same order.")
+
+
+def shorten(lang, items, prompt=None):
     """items: [{i, t, max_chars, tr}] -> {i: kısa metin}. 15'erli parçalar halinde (büyük istek boş dönüyordu)."""
     res = {}
-    prompt = (f"These are {LANG_NAMES.get(lang, lang)} dubbing lines for a Turkish travel vlog. Each line is too long to be spoken in its time slot. "
+    prompt = prompt or (f"These are {LANG_NAMES.get(lang, lang)} dubbing lines for a Turkish travel vlog. Each line is too long to be spoken in its time slot. "
               "Rewrite each line 't' in the same language so it is at most 'max_chars' characters, as natural spoken language. "
               "Keep the core meaning and EVERY number and price (write currency as a word, e.g. '300 dollars' in the target language, never a $ sign). Drop filler, repetition and minor details first. "
               "'tr' is the original Turkish for context. Output ONLY JSON: [{\"i\":0,\"t\":\"...\"}] one item per input, same order.")
@@ -164,13 +191,15 @@ def main():
         nxt = segs[k + 1]['start'] if k + 1 < len(segs) else s['end'] + 1.5
         slot[s['i']] = max(0.8, nxt - s['start'] - 0.12)
     shortened = 0
+    # Ölçüm turları ücretsiz edge sesiyle (ElevenLabs kredisi sadece son kayıtta harcanır)
+    m_engine, m_voice = ('edge', EDGE_VOICES[lang]) if engine == 'eleven' else (engine, voice)
     for rnd in range(3):
         need = []
         for s in segs:
             t = texts[s['i']]
             if not t or not re.search(r'\w', t):
                 continue
-            L = len(decode(tts(t, cache, engine, voice))) / SR
+            L = len(decode(tts(t, cache, m_engine, m_voice))) / SR
             if L > slot[s['i']] * 1.08:
                 need.append({'i': s['i'], 't': t, 'max_chars': max(8, int(len(t) * slot[s['i']] / L * 0.93)), 'tr': s.get('tr', '')})
         print(f'{lang} tur {rnd + 1}: sığmayan {len(need)} / {len(segs)}')
@@ -180,42 +209,115 @@ def main():
         for i, t in new.items():
             if t and t.strip():
                 texts[i] = spoken(t.strip(), lang); shortened += 1
+    # Genişletme: Türkçe konuşmanın %65'inden kısa kalan satırları daha eksiksiz çevir (sessiz boşluk olmasın)
+    expanded = 0
+    if '--no-expand' not in sys.argv:
+        dur = {s['i']: len(decode(tts(texts[s['i']], cache, m_engine, m_voice))) / SR if texts[s['i']] and re.search(r'\w', texts[s['i']]) else 0 for s in segs}
+        need = [{'i': s['i'], 't': texts[s['i']], 'tr': s.get('tr', ''), 'target_chars': int(len(texts[s['i']]) * min(3.0, slot[s["i"]] * 0.85 / dur[s['i']]))}
+                for s in segs if dur[s['i']] and slot[s['i']] > 3 and dur[s['i']] < slot[s['i']] * 0.65]
+        print(f'{lang} genişletilecek: {len(need)}')
+        if need:
+            new = shorten(lang, need, EXPAND_PROMPT.format(L=LANG_NAMES.get(lang, lang)))
+            over = []
+            for i, t in list(new.items()):
+                t = spoken((t or '').strip(), lang)
+                if t and len(t) > len(texts[i]):
+                    L2 = len(decode(tts(t, cache, m_engine, m_voice))) / SR
+                    if L2 > slot[i] * 1.1:
+                        over.append({'i': i, 't': t, 'max_chars': int(len(t) * slot[i] * 0.95 / L2), 'tr': next(x.get('tr', '') for x in segs if x['i'] == i)})
+            if over:  # fazla uzayanları hedefe kırp
+                new.update(shorten(lang, over))
+            for i, t in new.items():
+                t = spoken((t or '').strip(), lang)
+                if t and len(t) > len(texts[i]):
+                    L2 = len(decode(tts(t, cache, m_engine, m_voice))) / SR
+                    if L2 <= slot[i] * 1.1:
+                        texts[i] = t; expanded += 1
+                    else:
+                        print(f'  genişletme reddi {i}: {L2:.1f}s > slot {slot[i]:.1f}s')
+                else:
+                    print(f'  genişletme yok {i}: {len(t)} <= {len(texts[i])}')
     raw = subprocess.run([ffmpeg(), '-v', 'error', '-i', video, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout
     orig = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    # 50 ms'lik enerji: Türkçe konuşmanın segment içindeki dağılımı (duraklar dublajda da durak olsun)
+    FR = SR // 20
+    rms = np.sqrt(np.mean(orig[:len(orig) // FR * FR].reshape(-1, FR) ** 2, axis=1))
     track = np.zeros(len(orig) + SR * 60, np.float32)
     cursor, drift, maxdrift, tempos, cues = 0.0, 0, 0.0, [], []
-    for s in segs:
+    for k, s in enumerate(segs):
         t = texts[s['i']]
         if not t or not re.search(r'\w', t):
             continue
-        p = tts(t, cache, engine, voice)
-        a = decode(p)
-        L = len(a) / SR
-        tempo = 1.0
-        if L > slot[s['i']]:
-            tempo = min(MAX_TEMPO, L / slot[s['i']])
-            a = decode(p, tempo)
-        tempos.append(tempo)
-        start = max(s['start'], cursor + 0.08)
-        late = start - s['start']
-        if late > 0.4:
-            drift += 1
-        maxdrift = max(maxdrift, late)
-        i0 = int(start * SR)
-        track[i0:i0 + len(a)] += a
-        end = start + len(a) / SR
-        cues.append({'i': s['i'], 'start': round(start, 3), 'end': round(end, 3), 't': t, 'tempo': round(tempo, 3)})
-        cursor = end
+        seg_end = min(s['end'], s['start'] + slot[s['i']])
+        span = seg_end - s['start']
+        Lm = len(decode(tts(t, cache, m_engine, m_voice))) / SR
+        parts = split_text(t, lang) if (span > 4 and Lm < span * 0.75) else [t]
+        # her parçanın hedef başlangıcı: metindeki karakter oranı -> konuşma enerjisinin aynı oranı
+        f0, f1 = int(s['start'] * 20), max(int(s['start'] * 20) + 1, int(seg_end * 20))
+        w = rms[f0:f1]
+        w = np.clip(w - np.percentile(w, 20), 0, None) + 1e-6
+        cdf = np.cumsum(w) / w.sum()
+        tot, acc, targets = sum(len(p) for p in parts), 0, []
+        for p in parts:
+            targets.append(s['start'] + float(np.searchsorted(cdf, acc / tot)) / 20)
+            acc += len(p)
+        targets.append(s['start'] + slot[s['i']])
+        for j, ptxt in enumerate(parts):
+            p = tts(ptxt, cache, engine, voice)
+            a = decode(p)
+            L = len(a) / SR
+            avail = max(0.6, targets[j + 1] - targets[j] - 0.1)
+            tempo = 1.0
+            if L > avail:
+                tempo = min(MAX_TEMPO, L / avail)
+            elif L < avail * 0.85:
+                tempo = max(MIN_TEMPO, L / avail)  # hafif yavaşlat, boşluk kısalsın
+            if abs(tempo - 1) > 0.005:
+                a = decode(p, tempo)
+            tempos.append(tempo)
+            start = max(targets[j], cursor + 0.08)
+            late = start - targets[j]
+            if late > 0.4:
+                drift += 1
+            maxdrift = max(maxdrift, late)
+            i0 = int(start * SR)
+            track[i0:i0 + len(a)] += a
+            end = start + len(a) / SR
+            cues.append({'i': s['i'], 'start': round(start, 3), 'end': round(end, 3), 't': ptxt, 'tempo': round(tempo, 3)})
+            cursor = end
     n = len(orig)
-    mix = track[:n] + orig * 0.10
+    # Ducking: dublaj konuşurken orijinal %10, dublaj sustuğunda yumuşak geçişle %28
+    act = np.zeros(n, np.float32)
+    for c in cues:
+        act[max(0, int((c['start'] - 0.25) * SR)):int((c['end'] + 0.35) * SR)] = 1
+    win = int(0.3 * SR)
+    act = np.convolve(act, np.ones(win, np.float32) / win, mode='same')
+    gain = DUCK_GAP - (DUCK_GAP - DUCK_UNDER) * np.clip(act, 0, 1)
+    mix = track[:n] + orig * gain
+    # rapor: Türkçe konuşurken dublajın sustuğu toplam süre (1 sn'den uzun boşluklar)
+    covered = np.zeros(int(n / SR * 10) + 1, bool)
+    for c in cues:
+        covered[int(c['start'] * 10):int(c['end'] * 10) + 1] = True
+    speech = np.zeros_like(covered)
+    for s in segs:
+        if texts[s['i']]:
+            speech[int(s['start'] * 10):int(s['end'] * 10)] = True
+    gaps, run = [], 0
+    for v in (speech & ~covered):
+        if v:
+            run += 1
+        else:
+            if run > 10: gaps.append(run / 10)
+            run = 0
     mix = mix / max(1.0, np.abs(mix).max() / 0.95)
     out = os.path.join(outdir, f'dub_{lang}.m4a')
     subprocess.run([ffmpeg(), '-v', 'error', '-y', '-f', 's16le', '-ar', str(SR), '-ac', '1', '-i', '-', '-c:a', 'aac', '-b:a', '160k', out], input=(mix * 32767).astype(np.int16).tobytes(), check=True)
     json.dump(cues, open(os.path.join(outdir, f'final_{lang}.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=0)
     open(os.path.join(outdir, f'sub_{lang}.srt'), 'w', encoding='utf8').write(make_srt(cues, lang))
     tp = np.array(tempos)
-    rep = {'lang': lang, 'segments': len(cues), 'shortened': shortened, 'tempo_max': round(float(tp.max()), 3), 'tempo_over_1.05': int((tp > 1.05).sum()),
-           'late_over_0.4s': drift, 'max_late_s': round(maxdrift, 2)}
+    rep = {'lang': lang, 'segments': len(cues), 'shortened': shortened, 'expanded': expanded, 'tempo_max': round(float(tp.max()), 3), 'tempo_over_1.05': int((tp > 1.05).sum()),
+           'late_over_0.4s': drift, 'max_late_s': round(maxdrift, 2), 'tempo_min': round(float(tp.min()), 3),
+           'silent_while_tr_speaks_s': round(sum(gaps), 1), 'max_gap_s': round(max(gaps or [0]), 1)}
     json.dump(rep, open(os.path.join(outdir, f'report_{lang}.json'), 'w'), indent=1)
     print(json.dumps(rep))
 
