@@ -4,9 +4,18 @@ on:
   schedule:
     - cron: '17,47 * * * *'
   workflow_dispatch: {}
+  # GitHub saatlik cron'u sık atlıyor (1-3 Aralık 41 saat hiç çalışmadı); diğer zamanlanmış işler bitince de dene.
+  # Güvenlik: publish-reels.js tek çalıştırmada en fazla 1 reel, günde 2, arada 4 saat kuralını kendisi uygular.
+  workflow_run:
+    workflows: ["Pinterest pinleri", "Günlük sosyal medya", "Search Console raporu", "Buyume hedefi takibi", "Eski reels'lere yorum", "IndexNow bildirimi", "AI gorunurluk testi"]
+    types: [completed]
 
 permissions:
   contents: write
+
+concurrency:
+  group: reels-publish
+  cancel-in-progress: false
 
 jobs:
   publish:
@@ -29,4 +38,6 @@ jobs:
           git config user.name "gezicorn-bot"
           git config user.email "bot@gezicorn.com"
           git add scripts/reels-queue.json
-          git diff --cached --quiet || (git commit -m "Zamanlanmış reels: yayın durumu güncellendi" && git push)
+          if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
+          git commit -m "Zamanlanmış reels: yayın durumu güncellendi"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
