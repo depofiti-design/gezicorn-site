@@ -181,6 +181,21 @@ def render(d, only=None):
             words = [(a - st, b - st, t) for a, b, t in json.load(open(wj, encoding='utf8')) if a >= st - 0.05 and b <= en + 0.3]
         else:
             words = words_of(wav)
+        fx = {'kambuca': 'Kamboçya', 'kambucu': 'Kamboçya', 'kamboça': 'Kamboçya', 'kambuçya': 'Kamboçya', 'gerel': 'genel', 'yükse': 'yükseğe'}
+        fp = os.path.join(d, 'fixes.json')  # videoya özel ASR düzeltmeleri {yanlış: doğru}
+        if os.path.exists(fp):
+            fx.update({k.lower(): v for k, v in json.load(open(fp, encoding='utf8')).items()})
+        def fix(t):
+            core = re.sub(r'[^\wçğıöşüÇĞİÖŞÜ]', '', t).lower()
+            return t.replace(re.sub(r'[.,!?]+$', '', t), fx[core]) if core in fx else t
+        words = [(a, b, fix(t)) for a, b, t in words]
+        merged = []  # "9" + "'u" ve "200" + "-250" gibi kopuk parçaları birleştir
+        for w in words:
+            if merged and re.match(r"^['’\-]", w[2]):
+                a, b, t = merged[-1]; merged[-1] = (a, w[1], t + w[2])
+            else:
+                merged.append(w)
+        words = merged
         ass = os.path.join(out, f'c_{n}.ass'); make_ass(words, ass, (H + vh) // 2 + 60)
         png = os.path.join(out, f'f_{n}.png'); frame_png(p['hook'], vh, png)
         mp4 = os.path.join(out, f'clip_{n}.mp4')
