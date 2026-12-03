@@ -1,5 +1,5 @@
 // Zamanlanmış sosyal yayın kuyruğu: reels-queue.json'daki vadesi gelmiş, henüz yayınlanmamış girdileri yayınlar.
-// platform: 'reel_both' (IG reel + FB video), 'reel_fb' (sadece FB video, kesitler), 'facebook_link' (YouTube kartı + mesaj).
+// platform: 'reel_both' (IG reel + FB video), 'reel_fb' (sadece FB video, kesitler), 'reel_ig' (sadece IG reel), 'facebook_link' (YouTube kartı + mesaj).
 // KURAL (kullanıcı 4 Kasım 2026, kalıcı): günde en fazla 2 reel, aralarında en az 4 saat. Üst üste (aynı çalıştırmada
 // birden fazla) ASLA yayınlanmaz. Bu yüzden bu script her çalıştırmada en fazla TEK öğe yayınlar ve yayınlamadan önce
 // günlük/aralık sınırını kontrol eder; limit doluysa o çalıştırma hiçbir şey yapmadan çıkar, bir sonraki saatlik
@@ -16,10 +16,12 @@ const now = Date.now();
 
 // 3 Aralık 2026: kesitler sadece Facebook'a gider (platform 'reel_fb'). Limitler platform bazında:
 // Instagram günde en fazla 2 / arada 4 saat (eski kural aynen), Facebook günde en fazla 3 / arada 3 saat.
+// Dağıtım (kullanıcı 3 Ara): IG günde 2 stok reel; FB günde 1 stok (akşam reel_both) + 2 günde 1 kesit (reel_fb);
+// YouTube'a stok Shorts yok, sadece kesitler (yt-upload-short.mjs, düzensiz günler).
 const LIMITS = { ig: { max: 2, gap: 4 * 3600 * 1000 }, fb: { max: 3, gap: 3 * 3600 * 1000 } };
 const TR_OFFSET_MS = 3 * 3600 * 1000; // Türkiye saati UTC+3, takvim günü buna göre hesaplanır
 const trDay = (iso) => new Date(new Date(iso).getTime() + TR_OFFSET_MS).toISOString().slice(0, 10);
-const plats = (x) => x.platform === 'reel_fb' || x.platform === 'facebook_link' ? ['fb'] : ['ig', 'fb'];
+const plats = (x) => x.platform === 'reel_fb' || x.platform === 'facebook_link' ? ['fb'] : x.platform === 'reel_ig' ? ['ig'] : ['ig', 'fb'];
 
 const todayKey = trDay(new Date(now).toISOString());
 const state = {};
@@ -39,6 +41,8 @@ const item = ok[0]; // bu çalıştırmada SADECE tek öğe yayınlanır
 let result;
 if (item.platform === 'facebook_link') {
   result = { facebook: await postFacebookLink({ link: item.link, message: item.message }) };
+} else if (item.platform === 'reel_ig') {
+  result = { instagram: await postInstagramReel({ video_url: item.video_url, caption: item.caption_ig, cover_url: item.cover_url }) };
 } else if (item.platform === 'reel_fb') {
   result = { facebook: await postFacebookVideo({ file_url: item.video_url, title: item.title, description: item.caption_fb }) };
 } else {

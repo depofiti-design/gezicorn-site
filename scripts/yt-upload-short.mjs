@@ -29,6 +29,16 @@ const meta = {
   },
   status: { privacyStatus: 'private', publishAt: new Date(when).toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: true },
 };
+if (item.source_video) {  // uzun videodan kesit (3 Ara 2026): gerçek çekim, açıklamada tam videonun linki
+  const cap = item.caption_fb.replace(/\s*Videonun tamamı:.*$/s, '').trim();
+  meta.snippet.description = `${cap}
+
+▶ Videonun tamamı: https://youtu.be/${item.source_video}
+
+#shorts #kamboçya #phnompenh #yurtdışındayaşam`;
+  meta.snippet.tags = ['gezicorn', 'kamboçya', 'phnom penh', 'kamboçyada yaşam', 'yurt dışında yaşam', 'gurbet', 'cambodia'];
+  meta.status.containsSyntheticMedia = false;
+}
 console.log(dry ? 'DRY' : 'YÜKLE', item.id, Math.round(size / 1e5) / 10, 'MB', '\n', JSON.stringify(meta, null, 1));
 if (dry) process.exit(0);
 
