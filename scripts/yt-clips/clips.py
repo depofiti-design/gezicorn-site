@@ -61,6 +61,11 @@ def pick(d, n=4):
     by = {s['i']: s for s in segs}
     picks = []
     for k, p in enumerate(out, 1):
+        if p.get('start_i') not in by:
+            print('atlandı (geçersiz numara)', k, p.get('start_i')); continue
+        p['end_i'] = min(p.get('end_i', p['start_i']), max(by))
+        while p['end_i'] not in by:
+            p['end_i'] -= 1
         while p['end_i'] > p['start_i'] and by[p['end_i']]['end'] - by[p['start_i']]['start'] > 60:
             p['end_i'] -= 1  # fazla uzunsa sondan kırp (kanca başta kalsın)
         while p['end_i'] + 1 in by and by[p['end_i']]['end'] - by[p['start_i']]['start'] < 25:
@@ -190,8 +195,10 @@ def render(d, only=None):
         if os.path.exists(fp):
             fx.update({k.lower(): v for k, v in json.load(open(fp, encoding='utf8')).items()})
         def fix(t):
-            core = re.sub(r'[^\wçğıöşüÇĞİÖŞÜ]', '', t).lower()
-            return t.replace(re.sub(r'[.,!?]+$', '', t), fx[core]) if core in fx else t
+            for k, v in fx.items():  # kelime başında eşleşir, ek ve noktalama korunur (Duvasya'da -> Doğu Asya'da)
+                if t.lower().startswith(k):
+                    return v + t[len(k):]
+            return t
         words = [(a, b, fix(t)) for a, b, t in words]
         merged = []  # "9" + "'u" ve "200" + "-250" gibi kopuk parçaları birleştir
         for w in words:
