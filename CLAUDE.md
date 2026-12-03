@@ -527,3 +527,8 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - `scripts/reels-v9/`: `specs.json` (say = seslendirme, rakamlar yazıyla), `tts.py` (ElevenLabs, ses g8f0cja80b2A5Qs9FNMI, speed 1.07), `qa.py` (whisper, `WM=medium` ikinci tur), `src/Reel.jsx` (13 sahne tipi: hook, countdown, number, receipt, versus, bars, list, myth, stamp, timeline, scan, rule, cta; süpürme geçişi, SFX, altyazıda sayı sözcükleri rakama çevrilir), `render_all.sh [n..]` (0.75 ölçek, 720x1280, loudnorm -14, kapak kare 26), `enqueue.py n:UTC` (article_slug ile ilk yorumda yazı linki). Concurrency 4 (CPU 4 çekirdek).
 - 101-120 kuyrukta: akşam 17:00Z yılbaşı/zam reelleri (3-14 Ara), öğlen 09:30Z diğerleri (3-10 Ara). Yeni yazı `2027-pasaport-harci-ne-kadar`, çıkış harcı yazısına 2027 + 10 Ocak kuralı.
 - Reels zamanlayıcısı `0 * * * *` iken GitHub günde ~2 kez tetikliyordu, `17,47 * * * *` yapıldı.
+
+### 3 Aralık 2026: reel açıklama kuralı (Meta 2026)
+- IG: ilk satır anahtar kelimeli kanca (aramada indekslenir), kısa maddeler, doğal "birine gönder / kaydet" (paylaşım en güçlü sinyal), **en fazla 5 hashtag** (IG sınırı), konuya özel 3-4 etiket; #gezicorn gibi boş etiket yok.
+- FB: hashtag yok, "yorumlara yaz/paylaş/etiketle" gibi etkileşim yemi yok (FB düşürür), samimi tek soru + yazı linki (`caption_fb`).
+- Günde en fazla 2 reel, slotlar 09:30Z ve 17:00Z. Zamanlayıcı `workflow_run` yedeğiyle çalışıyor (Work and Holiday 3 Ara 08:07Z kendiliğinden çıktı).
