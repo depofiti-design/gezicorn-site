@@ -2257,7 +2257,11 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-1-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-04T12:41:00Z"
+    "yt_at": "2026-12-04T12:41:00Z",
+    "youtube_short": {
+      "id": "FyqpXjc6byA",
+      "publish_at": "2026-12-04T12:41:00.000Z"
+    }
   },
   {
     "id": "reel-clip-7_MNfJlfdyc-10",
@@ -2272,7 +2276,11 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-7_MNfJlfdyc-10-cover.jpg",
     "source_video": "7_MNfJlfdyc",
-    "yt_at": "2026-12-05T12:33:00Z"
+    "yt_at": "2026-12-05T12:33:00Z",
+    "youtube_short": {
+      "id": "f4EPl4Vku8M",
+      "publish_at": "2026-12-05T12:33:00.000Z"
+    }
   },
   {
     "id": "reel-clip-aghN1bSRrMA-3",
@@ -2287,7 +2295,11 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-3-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-06T13:56:00Z"
+    "yt_at": "2026-12-06T13:56:00Z",
+    "youtube_short": {
+      "id": "SYW7_4_1PBc",
+      "publish_at": "2026-12-06T13:56:00.000Z"
+    }
   },
   {
     "id": "reel-clip-7_MNfJlfdyc-4",
@@ -2302,7 +2314,11 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-7_MNfJlfdyc-4-cover.jpg",
     "source_video": "7_MNfJlfdyc",
-    "yt_at": "2026-12-08T15:33:00Z"
+    "yt_at": "2026-12-08T15:33:00Z",
+    "youtube_short": {
+      "id": "2vIJTnNPN_M",
+      "publish_at": "2026-12-08T15:33:00.000Z"
+    }
   },
   {
     "id": "reel-clip-aghN1bSRrMA-2",

@@ -38,6 +38,7 @@ if (item.source_video) {  // uzun videodan kesit (3 Ara 2026): gerçek çekim, a
 #shorts #kamboçya #phnompenh #yurtdışındayaşam`;
   meta.snippet.tags = ['gezicorn', 'kamboçya', 'phnom penh', 'kamboçyada yaşam', 'yurt dışında yaşam', 'gurbet', 'cambodia'];
   meta.status.containsSyntheticMedia = false;
+  if (!/kambo/i.test(item.title)) meta.snippet.title = item.title.slice(0, 70) + ' | Kamboçya #shorts';
 }
 console.log(dry ? 'DRY' : 'YÜKLE', item.id, Math.round(size / 1e5) / 10, 'MB', '\n', JSON.stringify(meta, null, 1));
 if (dry) process.exit(0);
