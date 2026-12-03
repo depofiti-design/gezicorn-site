@@ -48,7 +48,11 @@ def pick(d, n=4):
               "kural/uyarı, 'Türkiye ile karşılaştırma', duygusal ya da komik an. Kesitler birbirini tekrar etmesin. "
               "Her kesit için: start_i ve end_i (dahil, segment numarası), hook (ekranın üstüne yazılacak en fazla 6 kelimelik Türkçe kanca, "
               "videoda gerçekten söylenen bilgiye dayalı, abartısız, tire işareti yok), caption (Instagram açıklaması: ilk satır anahtar kelimeli kanca, "
-              "2-3 kısa cümle, tire işareti yok, hashtag yok). Sadece JSON: [{\"start_i\":0,\"end_i\":3,\"hook\":\"...\",\"caption\":\"...\"}]")
+              "2-3 kısa cümle, tire işareti yok, hashtag yok), sensitive (true/false: ilişki, evlilik, yerel halkın tutumu, din, etnik köken gibi genelleme içeriyorsa true). "
+              "ÖNEMLİ: hook, SADECE start_i..end_i arasındaki cümlelerde söylenen şeyi özetlemeli (başka bölümden bilgi alma). "
+              "sensitive=true ise hook kimseyi küçümsemesin, caption sonuna şu anlamda saygılı bir not ekle: bu kişisel gözlemim, genelleme değil; "
+              "evli ya da ilişkisi olan kimseyi ve yerel halkı zan altında bırakmıyoruz. Hakaret ya da linç riski taşıyan kesiti hiç seçme. "
+              "Sadece JSON: [{\"start_i\":0,\"end_i\":3,\"hook\":\"...\",\"caption\":\"...\",\"sensitive\":false}]")
     with tempfile.NamedTemporaryFile('w', suffix='.txt', delete=False, encoding='utf8') as f:
         f.write(lines); fp = f.name
     r = subprocess.run(['node', GEMINI, prompt, '--file', fp, '--json', '--no-lite'], capture_output=True, text=True, encoding='utf8', timeout=600)

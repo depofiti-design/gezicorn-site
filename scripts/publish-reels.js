@@ -1,5 +1,5 @@
 // Zamanlanmış sosyal yayın kuyruğu: reels-queue.json'daki vadesi gelmiş, henüz yayınlanmamış girdileri yayınlar.
-// platform: 'reel_both' (IG reel + FB video), 'facebook_link' (YouTube kartı + mesaj).
+// platform: 'reel_both' (IG reel + FB video), 'reel_fb' (sadece FB video, kesitler), 'facebook_link' (YouTube kartı + mesaj).
 // KURAL (kullanıcı 4 Kasım 2026, kalıcı): günde en fazla 2 reel, aralarında en az 4 saat. Üst üste (aynı çalıştırmada
 // birden fazla) ASLA yayınlanmaz. Bu yüzden bu script her çalıştırmada en fazla TEK öğe yayınlar ve yayınlamadan önce
 // günlük/aralık sınırını kontrol eder; limit doluysa o çalıştırma hiçbir şey yapmadan çıkar, bir sonraki saatlik
@@ -14,33 +14,33 @@ const QUEUE = path.join(__dirname, 'reels-queue.json');
 const queue = JSON.parse(readFileSync(QUEUE, 'utf-8'));
 const now = Date.now();
 
-const MAX_PER_DAY = 2;
-const MIN_GAP_MS = 4 * 3600 * 1000;
+// 3 Aralık 2026: kesitler sadece Facebook'a gider (platform 'reel_fb'). Limitler platform bazında:
+// Instagram günde en fazla 2 / arada 4 saat (eski kural aynen), Facebook günde en fazla 3 / arada 3 saat.
+const LIMITS = { ig: { max: 2, gap: 4 * 3600 * 1000 }, fb: { max: 3, gap: 3 * 3600 * 1000 } };
 const TR_OFFSET_MS = 3 * 3600 * 1000; // Türkiye saati UTC+3, takvim günü buna göre hesaplanır
 const trDay = (iso) => new Date(new Date(iso).getTime() + TR_OFFSET_MS).toISOString().slice(0, 10);
+const plats = (x) => x.platform === 'reel_fb' || x.platform === 'facebook_link' ? ['fb'] : ['ig', 'fb'];
 
-const published = queue.filter((x) => x.published_at).sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
 const todayKey = trDay(new Date(now).toISOString());
-const publishedToday = published.filter((x) => trDay(x.published_at) === todayKey).length;
-const lastPublishedAt = published.length ? new Date(published[0].published_at).getTime() : 0;
-
-if (publishedToday >= MAX_PER_DAY) {
-  console.log(`Günlük limit doldu (${publishedToday}/${MAX_PER_DAY} bugün), bu çalıştırmada yayın yapılmayacak.`);
-  process.exit(0);
+const state = {};
+for (const k of Object.keys(LIMITS)) {
+  const pub = queue.filter((x) => x.published_at && plats(x).includes(k)).map((x) => new Date(x.published_at).getTime());
+  state[k] = { today: pub.filter((t) => trDay(new Date(t).toISOString()) === todayKey).length, last: pub.length ? Math.max(...pub) : 0 };
 }
-if (now - lastPublishedAt < MIN_GAP_MS) {
-  const waitMin = Math.ceil((MIN_GAP_MS - (now - lastPublishedAt)) / 60000);
-  console.log(`Son yayından bu yana ${((now - lastPublishedAt) / 3600000).toFixed(1)} saat geçmiş (4 saat şart), ${waitMin} dakika sonra tekrar denenecek.`);
-  process.exit(0);
-}
+const why = (x) => plats(x).map((k) => state[k].today >= LIMITS[k].max ? `${k} günlük limit (${state[k].today}/${LIMITS[k].max})`
+  : now - state[k].last < LIMITS[k].gap ? `${k} son yayından ${((now - state[k].last) / 3600000).toFixed(1)} saat geçti` : '').filter(Boolean);
 
 const due = queue.filter((x) => !x.published_id && new Date(x.publish_at).getTime() <= now).sort((a, b) => new Date(a.publish_at) - new Date(b.publish_at));
 if (!due.length) { console.log('Yayınlanacak öğe yok.'); process.exit(0); }
+const ok = due.filter((x) => !why(x).length);
+if (!ok.length) { console.log('Bekletiliyor:', due.map((x) => `${x.id}: ${why(x).join(', ')}`).join(' | ')); process.exit(0); }
 
-const item = due[0]; // bu çalıştırmada SADECE tek öğe yayınlanır
+const item = ok[0]; // bu çalıştırmada SADECE tek öğe yayınlanır
 let result;
 if (item.platform === 'facebook_link') {
   result = { facebook: await postFacebookLink({ link: item.link, message: item.message }) };
+} else if (item.platform === 'reel_fb') {
+  result = { facebook: await postFacebookVideo({ file_url: item.video_url, title: item.title, description: item.caption_fb }) };
 } else {
   const igId = await postInstagramReel({ video_url: item.video_url, caption: item.caption_ig, cover_url: item.cover_url });
   const fbId = await postFacebookVideo({ file_url: item.video_url, title: item.title, description: item.caption_fb });
