@@ -1,7 +1,7 @@
 // Kullanım: node run.mjs <adım.mjs>  -> açık Chrome'a bağlanır, adımı çalıştırır, ekran görüntüsü + görünür metin özeti verir
 import { chromium } from 'playwright-core';
 import { pathToFileURL } from 'node:url';
-const b = await chromium.connectOverCDP('http://127.0.0.1:9333', { timeout: 90000 });
+const b = await chromium.connectOverCDP('http://localhost:9333', { timeout: 90000 });
 const ctx = b.contexts()[0];
 let page = ctx.pages().find((p) => p.url().includes('studio.youtube.com')) || ctx.pages()[0];
 const step = process.argv[2];

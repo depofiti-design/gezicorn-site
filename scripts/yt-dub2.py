@@ -57,7 +57,7 @@ def decode(path, tempo=1.0):
 
 def eleven(text, out, voice):
     key = os.environ.get('ELEVENLABS_API_KEY') or open(os.path.join(HERE, 'elevenlabs-key.local.txt'), encoding='utf8').read().strip()
-    body = json.dumps({'text': text, 'model_id': 'eleven_flash_v2_5', 'voice_settings': {'stability': 0.5, 'similarity_boost': 0.75}}).encode()
+    body = json.dumps({'text': text, 'model_id': 'eleven_flash_v2_5', 'voice_settings': {'stability': 0.55, 'similarity_boost': 0.65, 'use_speaker_boost': False}}).encode()
     req = urllib.request.Request(f'https://api.elevenlabs.io/v1/text-to-speech/{voice}?output_format=mp3_44100_128', data=body, headers={'xi-api-key': key, 'Content-Type': 'application/json'})
     open(out, 'wb').write(urllib.request.urlopen(req, timeout=120).read())
 
@@ -304,6 +304,12 @@ def main():
     win = int(0.3 * SR)
     act = np.convolve(act, np.ones(win, np.float32) / win, mode='same')
     gain = DUCK_GAP - (DUCK_GAP - DUCK_UNDER) * np.clip(act, 0, 1)
+    if '--soften' in sys.argv:  # klon ses: yakın mikrofon boğukluğu, sert tiz, "s" ve cızırtı yumuşatma (3 Ara, kullanıcı geri bildirimi)
+        af = 'highpass=f=85,equalizer=f=180:t=q:w=1:g=-3.5,equalizer=f=3200:t=q:w=1.2:g=-3,equalizer=f=6500:t=q:w=1.5:g=-2.5,deesser=i=0.5,lowpass=f=10500'
+        tb = subprocess.run([ffmpeg(), '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', af, '-f', 'f32le', '-'],
+                            input=track[:n].astype(np.float32).tobytes(), capture_output=True, check=True).stdout
+        track = np.frombuffer(tb, np.float32)
+        track = np.pad(track, (0, max(0, n - len(track))))
     mix = track[:n] + orig * gain
     # rapor: Türkçe konuşurken dublajın sustuğu toplam süre (1 sn'den uzun boşluklar)
     covered = np.zeros(int(n / SR * 10) + 1, bool)

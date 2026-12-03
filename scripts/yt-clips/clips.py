@@ -59,6 +59,8 @@ def pick(d, n=4):
     for k, p in enumerate(out, 1):
         while p['end_i'] > p['start_i'] and by[p['end_i']]['end'] - by[p['start_i']]['start'] > 60:
             p['end_i'] -= 1  # fazla uzunsa sondan kırp (kanca başta kalsın)
+        while p['end_i'] + 1 in by and by[p['end_i']]['end'] - by[p['start_i']]['start'] < 25:
+            p['end_i'] += 1  # çok kısaysa cümle cümle uzat
         a, b = by[p['start_i']], by[p['end_i']]
         dur = b['end'] - a['start']
         if not 15 <= dur <= 75:
