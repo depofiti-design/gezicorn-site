@@ -9,6 +9,7 @@ from slim import slim
 HERE = os.path.dirname(os.path.abspath(__file__))
 MONT = os.path.join(HERE, '..', 'fonts', 'Montserrat-VF.ttf')
 W, H = 1280, 720
+PA = int(os.environ.get('PANEL', 220))  # sol panel opaklığı; AI arka planında ~170
 
 def font(size, w='Black'):
     f = ImageFont.truetype(MONT, size); f.set_variation_by_name(w); return f
@@ -29,7 +30,7 @@ def make(src, out, fcx, fcy, k=0.06, lines=None):
     # sol koyu panel: yumuşak geçişli
     sh_ = Image.new('L', (W, H), 0); d = ImageDraw.Draw(sh_)
     for x in range(W):
-        a = 220 if x < 500 else max(0, int(220 * (1 - (x - 500) / 280)))
+        a = PA if x < 460 else max(0, int(PA * (1 - (x - 460) / 300)))
         d.line([(x, 0), (x, H)], fill=a)
     dark = Image.new('RGBA', (W, H), (12, 14, 20, 255)); dark.putalpha(sh_)
     bg.alpha_composite(dark)
