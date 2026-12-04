@@ -93,5 +93,10 @@
   "pin_id": "284923113922246614",
   "board": "vize",
   "at": "2026-12-04T03:21:48.721Z"
+ },
+ "yurt-disinda-priz-adaptoru-ulkeye-gore-fis-tipi": {
+  "pin_id": "284923113922267614",
+  "board": "rehber",
+  "at": "2026-12-04T14:03:55.214Z"
  }
 }
