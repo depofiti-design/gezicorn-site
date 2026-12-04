@@ -88,5 +88,10 @@
   "pin_id": "284923113922191106",
   "board": "pasaport",
   "at": "2026-12-03T00:43:51.631Z"
+ },
+ "brezilya-vizesi-turkler-icin-gerekli-mi": {
+  "pin_id": "284923113922246614",
+  "board": "vize",
+  "at": "2026-12-04T03:21:48.721Z"
  }
 }
