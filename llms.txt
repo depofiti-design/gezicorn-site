@@ -88,6 +88,8 @@ Tüm içeriğin tek dosyada tam metni (daha derin okuma için): https://www.gezi
 
 ## Seyahat rehberleri
 
+- [Kamboçya'da Yaşam Maliyeti: Phnom Penh'de Ayda Kaç Dolar Yeter?](https://www.gezicorn.com/yazi/kambocyada-yasam-maliyeti-phnom-penh-ayda-kac-dolar/): Phnom Penh'de 6 ayı aşan deneyimle gerçek rakamlar: kira 200-250 dolar, faturalarla 300-350 dolar, rahat bir yaşam için ayda en az 700-800 dolar.
+- [Yurt Dışında Priz ve Adaptör: Ülkeye Göre Fiş Tipi Rehberi](https://www.gezicorn.com/yazi/yurt-disinda-priz-adaptoru-ulkeye-gore-fis-tipi/): Priz tipi ve voltaj ülkeden ülkeye değişir. Hangi ülkede hangi fiş geçerli, evrensel adaptör mü almalısın, voltaj dönüştürücü ne zaman gerekir, hepsini anlatıyoruz.
 - [Soldan Trafik İşleyen Ülkelerde Araç Kullanmak Nasıl Olur?](https://www.gezicorn.com/yazi/soldan-trafik-isleyen-ulkelerde-arac-kullanmak-nasil-olur/): Tayland, Malezya ve Hong Kong gibi soldan trafik işleyen ülkelerde araç veya scooter kullanırken nelere dikkat etmen gerektiğini anlatıyoruz.
 - [Yurt Dışında Türk Hattını Kullanmak: Roaming Nasıl Çalışır?](https://www.gezicorn.com/yazi/yurt-disinda-turk-hattini-kullanmak-roaming-nasil-calisir/): Yurt dışına çıkarken Türk hattını kapatmak gerekmez. Turkcell, Vodafone ve Türk Telekom roaming paketleri nasıl çalışır, nelere dikkat etmeli?
 - [Rusya'da İşe Yarayan Uygulamalar: Taksi, Yemek, Harita](https://www.gezicorn.com/yazi/rusyada-ise-yarayan-uygulamalar-taksi-yemek-harita/): Rusya'da taksi, yemek siparişi ve yol bulmak için turistlerin gerçekte kullandığı uygulamalar: Yandex Go, Yandex Eda ve 2GIS.
