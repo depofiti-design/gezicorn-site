@@ -128,5 +128,10 @@
   "pin_id": "284923113922386555",
   "board": "haber",
   "at": "2026-12-06T14:33:31.821Z"
+ },
+ "taylandda-ise-yarayan-uygulamalar-taksi-yemek-odeme": {
+  "pin_id": "284923113922411971",
+  "board": "rehber",
+  "at": "2026-12-06T23:28:40.831Z"
  }
 }
