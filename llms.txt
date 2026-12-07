@@ -9,6 +9,7 @@ Tüm içeriğin tek dosyada tam metni (daha derin okuma için): https://www.gezi
 
 ## Vize rehberleri
 
+- [Kamboçya'da Uzun Süre Nasıl Kalınır? EB Vizesi ve Uzatma](https://www.gezicorn.com/yazi/kambocyada-uzun-sure-kalmak-eb-vizesi-uzatma/): Kamboçya'da 30 günden uzun kalmanın yolu E (EB) vizesiyle girip ülke içinde uzatmak. 1, 3, 6 ve 12 aylık uzatmanın yaklaşık ücretleri ve dikkat edilecekler.
 - [Schengen 90/180 Gün Kuralı Nasıl Hesaplanır?](https://www.gezicorn.com/yazi/schengen-90-180-gun-kurali-nasil-hesaplanir/): Schengen'de 90/180 gün kuralı takvim ayına değil, her gün geriye dönük bakılan kayan bir pencereye dayanır. Hesaplama mantığı burada.
 - [Brezilya Vizesi Türkler İçin Gerekli mi? 90 Gün Kuralı](https://www.gezicorn.com/yazi/brezilya-vizesi-turkler-icin-gerekli-mi/): Türk vatandaşları Brezilya'ya 180 günde 90 güne kadar vizesiz gidebilir, tüm pasaport türleri için aynı kural geçerli, Şubat 2026 itibarıyla.
 - [Moğolistan Vizesi Türkler İçin: 30 Gün Vizesiz mi?](https://www.gezicorn.com/yazi/mogolistan-vizesi-turkler-icin-30-gun-vizesiz-mi/): Türk vatandaşları Moğolistan'a turistik amaçla 30 güne kadar vizesiz girebiliyor. Süre, pasaport geçerliliği ve uzun kalış şartlarını anlatıyoruz.
@@ -89,6 +90,8 @@ Tüm içeriğin tek dosyada tam metni (daha derin okuma için): https://www.gezi
 
 ## Seyahat rehberleri
 
+- [Yurt Dışında Gözaltına Alınırsan Konsolosluk Ne Yapar?](https://www.gezicorn.com/yazi/yurt-disinda-gozaltina-alinirsan-konsolosluk-ne-yapar/): Yurt dışında gözaltına alınırsan konsolosluk seni ziyaret eder ve aileni arar, ama avukat tutmaz, ceza ödemez, seni çıkaramaz. Dışişleri'nin kendi listesiyle.
+- [Kamboçya'da Maaşlar Ne Kadar? 2027 Asgari Ücret 212 Dolar](https://www.gezicorn.com/yazi/kambocyada-maaslar-asgari-ucret-2027/): Kamboçya'da 2027 asgari ücreti hazır giyim sektörü için 212 dolar. Yerel maaşlarla yaşamak ile dışarıdan gelirle yaşamak neden aynı şey değil, rakamlarla.
 - [Kamboçya'da Yaşam Maliyeti: Phnom Penh'de Ayda Kaç Dolar Yeter?](https://www.gezicorn.com/yazi/kambocyada-yasam-maliyeti-phnom-penh-ayda-kac-dolar/): Phnom Penh'de 6 ayı aşan deneyimle gerçek rakamlar: kira 200-250 dolar, faturalarla 300-350 dolar, rahat bir yaşam için ayda en az 700-800 dolar.
 - [Yurt Dışında Priz ve Adaptör: Ülkeye Göre Fiş Tipi Rehberi](https://www.gezicorn.com/yazi/yurt-disinda-priz-adaptoru-ulkeye-gore-fis-tipi/): Priz tipi ve voltaj ülkeden ülkeye değişir. Hangi ülkede hangi fiş geçerli, evrensel adaptör mü almalısın, voltaj dönüştürücü ne zaman gerekir, hepsini anlatıyoruz.
 - [Soldan Trafik İşleyen Ülkelerde Araç Kullanmak Nasıl Olur?](https://www.gezicorn.com/yazi/soldan-trafik-isleyen-ulkelerde-arac-kullanmak-nasil-olur/): Tayland, Malezya ve Hong Kong gibi soldan trafik işleyen ülkelerde araç veya scooter kullanırken nelere dikkat etmen gerektiğini anlatıyoruz.
