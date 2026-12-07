@@ -4,6 +4,51 @@
 
 ---
 
+# Schengen 90/180 Gün Kuralı Nasıl Hesaplanır?
+
+URL: https://www.gezicorn.com/yazi/schengen-90-180-gun-kurali-nasil-hesaplanir/
+Kategori: Vize rehberleri
+
+> **Kısaca:** Schengen vizesinde 90/180 gün kuralı, sabit bir takvim ayı ya da yılı değil, her gün için geriye dönük bakılan kayan bir 180 günlük pencereyi esas alır. Bu pencere içinde Schengen Bölgesi'nde toplam kalış 90 günü aşamaz.
+
+## 90/180 kuralı tam olarak ne diyor?
+
+Schengen vizesiyle veya vizesiz girişte kısa süreli seyahat eden Türk vatandaşları, herhangi bir 180 günlük dönemde en fazla 90 gün Schengen Bölgesi'nde kalabilir. Bu, Avrupa Komisyonu'nun resmi kısa kalış kuralıdır ve 29 ülkeyi kapsayan tüm Schengen alanı için geçerlidir. Ayrı ayrı 5 ülkeye 18'er gün gidip toplamda 90 günü geçmemek gerekir, çünkü sayım ülke bazında değil Schengen Bölgesi'nin tamamı için ortak yapılır.
+
+## Hesaplama neden takvim ayına göre yapılmıyor?
+
+Burada en çok kafa karıştıran nokta, 90 günü üç ay ya da 180 günü altı ay sayma hatası. Sistem sabit bir takvim yılına ya da aya bakmıyor, her Schengen'de geçirilen gün için o günden geriye dönük son 180 güne bakan kayan bir pencere kullanıyor. Yani 15 Mart'ta Schengen'de olup olmadığını kontrol etmek için 16 Eylül'den 15 Mart'a kadar geçen 180 günde kaç gün Schengen'de kalındığına bakılır. Aylar 28 ile 31 gün arasında değiştiği için takvim ayıyla sayım yapmak yanlış sonuç verir.
+
+## Günler nasıl sayılır, çıkış günü dahil mi?
+
+Schengen Bölgesi'ne girilen gün ve çıkılan gün, ikisi de tam gün olarak sayılır. Yani sabah erken saatte girip gece yarısından sonra çıkılan bir gün bile tam bir gün olarak hesaba yazılır. Bu yüzden art arda birkaç ülkeye geçiş yapan bir rotada (örneğin Almanya'dan Fransa'ya kara yoluyla geçmek gibi) her giriş çıkış günü ayrı ayrı sayılmaz, Schengen içinde geçirilen her gün tek bir ortak sayaca eklenir.
+
+## Günler ne zaman yeniden kullanılabilir?
+
+Schengen dışında geçirilen süre sayımı sıfırlamaz, ama pencereyi kaydırır. Son Schengen çıkışından itibaren 180 gün geçtiğinde, o eski günler artık hesaba dahil edilmez ve 90 günün tamamı yeniden kullanılabilir hale gelir. Pratikte bu, sık Avrupa seyahati planlayanların bir sonraki gidişten önce kalan gün sayısını mutlaka yeniden hesaplaması gerektiği anlamına gelir, geçen seferki kalışa güvenmek yanlış sonuç verebilir.
+
+## Nereden hesaplanır?
+
+Avrupa Komisyonu'nun resmi internet sitesinde ücretsiz bir kısa kalış hesaplama aracı bulunuyor, giriş ve planlanan çıkış tarihlerini girerek kalan gün sayısını görebilirsiniz. [AB Giriş Çıkış Sistemi (EES) tam devreye girdiğinden](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) beri pasaport damgası yerine elektronik kayıt tutuluyor, bu da sayımı daha kesin ama hataya karşı daha az tolerans gösteren bir hale getirdi. [Vize süresi ile kalış süresi arasındaki fark](/yazi/vize-suresi-ile-kalis-suresi-arasindaki-fark/) da bu hesaplamayla doğrudan ilgili, vizenin geçerlilik tarihi bitmemiş olsa bile 90 günlük kalış hakkı dolmuşsa Schengen'de kalınamaz.
+
+## Sık sorulan sorular
+
+### Schengen'de 90 günü 1 gün bile aşarsam ne olur?
+Sınır görevlileri aşımı tespit ederse para cezası, sınırdan geri gönderme ya da belirli bir süre Schengen'e giriş yasağı gibi sonuçlar uygulanabilir, ceza ülkeden ülkeye değişir.
+
+### 90 gün art arda mı kullanılmalı, bölünebilir mi?
+Bölünebilir. Önemli olan tek seferlik kalışın uzunluğu değil, herhangi bir 180 günlük pencerede toplam kalışın 90 günü geçmemesi.
+
+### Bu kural hangi ülkeler için geçerli?
+[Schengen Bölgesi'ni oluşturan 29 ülkenin](/yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/) tamamı için ortak bir kuraldır, ülke ülke ayrı sayım yapılmaz.
+
+### Uzun süreli vize veya ikamet izni olanlar için de aynı kural mı geçerli?
+Hayır, bir Schengen ülkesinden geçerli ulusal vize veya ikamet izni olanlar o ülkedeki kalış için farklı kurallara tabidir, 90/180 kuralı kısa süreli (turistik, aile ziyareti gibi) seyahatler için geçerlidir.
+
+Güncel sınır uygulamaları ve olası değişiklikler için [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sitesini ve ilgili ülke konsolosluğunu kontrol edin.
+
+---
+
 # Apostil Nedir, Hangi Belgeler İçin Gerekir?
 
 URL: https://www.gezicorn.com/yazi/apostil-nedir-hangi-belgeler-icin-gerekir/
