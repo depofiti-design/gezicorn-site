@@ -34,9 +34,10 @@ if (item.source_video) {  // uzun videodan kesit (3 Ara 2026): gerçek çekim, a
   meta.snippet.description = `${cap}
 
 ▶ Videonun tamamı: https://youtu.be/${item.source_video}
+📝 Kira, fatura, aylık bütçe: https://www.gezicorn.com/yazi/${item.article_slug || 'kambocyada-yasam-maliyeti-phnom-penh-ayda-kac-dolar'}/
 
 #shorts #kamboçya #phnompenh #yurtdışındayaşam`;
-  meta.snippet.tags = ['gezicorn', 'kamboçya', 'phnom penh', 'kamboçyada yaşam', 'yurt dışında yaşam', 'gurbet', 'cambodia'];
+  meta.snippet.tags = ['kamboçya', 'kamboçyada yaşam', 'phnom penh', 'kamboçya vlog', 'yurt dışında yaşam', 'yurt dışına taşınmak', 'güneydoğu asya', 'gurbet', 'cambodia', 'living in cambodia', 'gezicorn'];
   meta.status.containsSyntheticMedia = false;
   if (!/kambo/i.test(item.title)) meta.snippet.title = item.title.slice(0, 70) + ' | Kamboçya #shorts';
 }
