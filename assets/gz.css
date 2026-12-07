@@ -188,3 +188,4 @@ a.stamp:hover{transform:rotate(0deg) scale(1.06)}
 .vt-empty a,.vt-note a{border-bottom:2px dashed currentColor}
 .vt-note{margin-top:26px;padding:16px 18px;background:var(--sand);border:3px solid var(--ink);border-radius:18px;font-size:15px;line-height:1.6}
 @media(max-width:720px){.vt-pass{grid-template-columns:1fr}.vt-stats,.vt-stats.c3,.vt-stats.c4{grid-template-columns:repeat(2,1fr)}.vt-list{grid-template-columns:1fr}.pbook{width:54px;height:76px}.pbook::before{top:20px;width:22px;height:22px}.pbook::after{bottom:11px}}
+@media(max-width:560px){.gz-consent{padding:12px 14px;gap:8px;bottom:8px;left:8px;right:8px;border-radius:16px}.gz-consent b{font-size:15px}.gz-consent p{font-size:12.5px;line-height:1.4;margin-top:2px}.gz-consent .cc-btns{grid-template-columns:1fr 1fr 1fr;gap:6px}.gz-consent .cc-btns [data-cc=all]{grid-column:auto}.gz-consent .btn{padding:8px 4px;font-size:12px;border-radius:10px}}
