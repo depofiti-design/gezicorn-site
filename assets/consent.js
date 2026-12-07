@@ -16,12 +16,38 @@
     if (partnersLoaded) return;
     partnersLoaded = true;
     var boxes = document.querySelectorAll('[data-consent-script]');
-    for (var i = 0; i < boxes.length; i++) {
-      var box = boxes[i], s = document.createElement('script');
+    for (var i = 0; i < boxes.length; i++) (function (box) {
+      var fallback = box.innerHTML, s = document.createElement('script');
       s.async = true; s.charset = 'utf-8'; s.src = box.getAttribute('data-consent-script');
+      // Ortak kutu gelmezse ya da boş kalırsa (engelleyici, yavaş ağ) kendi formumuz geri gelir: ziyaretçi hiç boş kutu görmez.
+      // Widget içeriği shadow DOM'da olabiliyor; ölçüt sadece yükseklik (boş kutu ~40px, dolu kutu 150px+).
+      var restore = function () { if (box.getBoundingClientRect().height < 110) { box.innerHTML = fallback; } };
+      s.onerror = function () { box.innerHTML = fallback; };
       box.innerHTML = ''; box.appendChild(s);
-    }
+      setTimeout(restore, 7000);
+    })(boxes[i]);
   }
+  // Kendi uçuş arama formumuz: üçüncü taraf betik ve çerez yok, Aviasales'e ortak kodumuzla (Travelpayouts) yönlendirir.
+  function iata(v) { var m = /\(([A-Z]{3})\)\s*$/.exec(v || '') || /^\s*([A-Za-z]{3})\s*$/.exec(v || ''); return m ? m[1].toUpperCase() : null; }
+  function ddmm(v) { var p = (v || '').split('-'); return p.length === 3 ? p[2] + p[1] : null; }
+  document.addEventListener('submit', function (e) {
+    var f = e.target;
+    if (!f.matches || !f.matches('[data-flight-form]')) return;
+    e.preventDefault();
+    var a = iata(f.from.value), b = iata(f.to.value), d1 = ddmm(f.d1.value), d2 = ddmm(f.d2.value), err = f.querySelector('.gz-fs-err');
+    var msg = !a || !b ? 'Şehri listeden seç ya da 3 harfli havalimanı kodunu yaz (ör. BKK).' : !d1 ? 'Gidiş tarihini seç.' : (f.d2.value && f.d2.value < f.d1.value) ? 'Dönüş, gidişten önce olamaz.' : '';
+    if (msg) { err.textContent = msg; err.hidden = false; return; }
+    err.hidden = true;
+    var u = 'https://www.aviasales.com/search/' + a + d1 + b + (d2 || '') + '1';
+    window.open('https://tp.media/r?marker=746787&trs=546506&p=4114&campaign_id=100&u=' + encodeURIComponent(u), '_blank', 'noopener');
+  });
+  function initFlightForms() {
+    var t = new Date(), iso = new Date(t.getTime() - t.getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
+    var fs = document.querySelectorAll('[data-flight-form] input[type=date]');
+    for (var i = 0; i < fs.length; i++) fs[i].min = iso;
+  }
+  // Tavsiye kodlu ortak linkler: tıklanınca kod panoya kopyalanır, kayıtta yapıştırmak yeter.
+  function copyCode(c) { try { if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(c); } catch (e) {} }
   function apply(v) { if (v && v.partners) loadPartners(); }
   function close() { if (banner) { banner.remove(); banner = null; } }
 
@@ -66,9 +92,12 @@
     if (!el) return;
     if (el.closest('[data-open-consent]')) { e.preventDefault(); open(); }
     else if (el.closest('[data-accept-partners]')) { e.preventDefault(); choose(true); }
+    var cc = el.closest('[data-copy-code]');
+    if (cc) copyCode(cc.getAttribute('data-copy-code'));
   });
 
   window.gzConsent = { open: open, get: read };
+  initFlightForms();
   var saved = read();
   if (saved) apply(saved); else open();
 })();

@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Nunito+Sans:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="/assets/gz.css?v=20261207">
+<link rel="stylesheet" href="/assets/gz.css?v=20261208">
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
 <style>
@@ -195,9 +195,15 @@
   <div class="sec-head"><h2>Uçak bileti <mark>ara</mark></h2><span>fiyatlar canlı</span></div>
   <div id="flightWidget">
     <div class="consent-slot" data-consent-script="https://tpwdgt.com/content?currency=usd&trs=546506&shmarker=746787&locale=tr&default_origin=IST&stops=any&show_hotels=true&powered_by=true&border_radius=12&plain=true&color_button=%23F97316&color_button_text=%230B2B2B&promo_id=3414&campaign_id=111">
-      <p>Uçak bileti arama kutusu Travelpayouts (Aviasales) tarafından sağlanır ve üçüncü taraf çerezi bırakabilir. Görmek için izin vermen gerekiyor.</p>
-      <button type="button" class="btn yl" data-accept-partners>Kutuyu göster</button>
-      <a href="/cerez-politikasi/">Çerez politikası</a>
+      <form class="gz-fs" data-flight-form novalidate>
+        <label>Nereden<input name="from" list="gzCities" value="İstanbul (IST)" autocomplete="off" required></label>
+        <label>Nereye<input name="to" list="gzCities" placeholder="Şehir yaz, listeden seç" autocomplete="off" required></label>
+        <label>Gidiş<input name="d1" type="date" required></label>
+        <label>Dönüş<input name="d2" type="date"></label>
+        <button type="submit" class="btn yl">Uçuş ara →</button>
+        <datalist id="gzCities"><option value="İstanbul (IST)"><option value="İstanbul Sabiha Gökçen (SAW)"><option value="Ankara (ESB)"><option value="İzmir (ADB)"><option value="Antalya (AYT)"><option value="Bangkok (BKK)"><option value="Phuket (HKT)"><option value="Phnom Penh (KTI)"><option value="Siem Reap (SAI)"><option value="Hanoi (HAN)"><option value="Ho Chi Minh (SGN)"><option value="Kuala Lumpur (KUL)"><option value="Singapur (SIN)"><option value="Bali (DPS)"><option value="Tokyo (TYO)"><option value="Seul (SEL)"><option value="Hong Kong (HKG)"><option value="Dubai (DXB)"><option value="Bişkek (FRU)"><option value="Almatı (ALA)"><option value="Taşkent (TAS)"><option value="Bakü (GYD)"><option value="Tiflis (TBS)"><option value="Saraybosna (SJJ)"><option value="Belgrad (BEG)"><option value="Üsküp (SKP)"><option value="Tiran (TIA)"><option value="Kahire (CAI)"><option value="Roma (ROM)"><option value="Paris (PAR)"><option value="Londra (LON)"><option value="Berlin (BER)"><option value="Amsterdam (AMS)"><option value="Barselona (BCN)"><option value="Moskova (MOW)"><option value="New York (NYC)"><option value="Toronto (YTO)"></datalist>
+        <p class="gz-fs-err" hidden></p>
+      </form>
     </div>
   </div>
   <p id="searchHint">Rotanı yukarıdaki kutuya gir ve "Ara"ya bas</p>
@@ -263,7 +269,7 @@
 
 <section class="sec" id="partners" style="padding-top:8px">
   <div class="sec-head"><h2>Önerdiklerimiz</h2><span>ortaklık bağlantıları içerir</span></div>
-  <div class="partners"><!--PARTNERS_START--><a class="partner-card" href="https://klook.tpk.lv/E7wCjYCm" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/3d/ticket.webp" alt="" width="78" height="78" loading="lazy"><div><b>Klook: tur, bilet ve eSIM</b><p>Tapınak ve şehir turları, giriş biletleri, havalimanı transferi ve eSIM için tek yerden rezervasyon.</p><span>Klook&#39;ta bak →</span></div></a><a class="partner-card" href="https://www.airalo.com" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/3d/phone.webp" alt="" width="78" height="78" loading="lazy"><div><b>Airalo: yurt dışı için eSIM</b><p>Gideceğin ülke için veri paketini uygulamadan al, QR kodla kur, inince internete bağlan. Hesap açarken tavsiye kodunu girmeyi unutma.</p><span>Kod: DEPO1112 · Airalo&#39;yu aç →</span></div></a><!--PARTNERS_END--></div>
+  <div class="partners"><!--PARTNERS_START--><a class="partner-card" href="https://klook.tpk.lv/E7wCjYCm" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/3d/ticket.webp" alt="" width="78" height="78" loading="lazy"><div><b>Klook: tur, bilet ve eSIM</b><p>Tapınak ve şehir turları, giriş biletleri, havalimanı transferi ve eSIM için tek yerden rezervasyon.</p><span>Klook&#39;ta bak →</span></div></a><a class="partner-card" href="https://www.airalo.com/tr" data-copy-code="DEPO1112" rel="sponsored nofollow noopener" target="_blank"><img src="/assets/3d/phone.webp" alt="" width="78" height="78" loading="lazy"><div><b>Airalo: yurt dışı için eSIM</b><p>Gideceğin ülke için veri paketini uygulamadan al, QR kodla kur, inince internete bağlan. Tıklayınca tavsiye kodu otomatik kopyalanır, hesap açarken yapıştır.</p><span>Kod: DEPO1112 · Airalo&#39;yu aç →</span></div></a><!--PARTNERS_END--></div>
   <p class="partner-note">Bu bölümdeki bağlantılar ve tavsiye kodları ortaklık kapsamındadır. Fiyatın değişmez, satın alırsan Gezicorn küçük bir komisyon kazanabilir.</p>
 </section>
 
@@ -285,8 +291,8 @@
 <div class="foot-links"><a href="https://www.youtube.com/@gezikorn" rel="noopener">YouTube</a><a href="https://www.instagram.com/gezicorn/" rel="noopener">Instagram</a><a href="https://www.facebook.com/profile.php?id=144062395450039" rel="noopener">Facebook</a><a href="https://www.pinterest.com/gezicorn/" rel="noopener">Pinterest</a></div>
 <div class="foot-links"><a href="/llms.txt" rel="noopener">llms.txt</a></div>
 </div></footer>
-<script src="/assets/consent.js?v=20261207" defer></script>
-<script src="/assets/ig-popup.js?v=20261207" defer></script>
+<script src="/assets/consent.js?v=20261208" defer></script>
+<script src="/assets/ig-popup.js?v=20261208" defer></script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><!--FOOT_END-->
 
 <script>

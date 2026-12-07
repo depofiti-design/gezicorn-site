@@ -333,7 +333,7 @@ function renderPost(p, all) {
     ? `<nav class="toc" aria-label="İçindekiler"><strong>Bu yazıda</strong><ol>${toc.map(t => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></nav>` : '';
   const ytHtml = p.youtube_id ? `<figure class="yt${p.youtube_short ? ' yt-short' : ''}"><div class="yt-frame" data-yt="${esc(p.youtube_id)}"><img src="https://i.ytimg.com/vi/${esc(p.youtube_id)}/${p.youtube_short ? 'oar2' : 'hqdefault'}.jpg" alt="${esc(p.youtube_title || p.title)} videosu" loading="lazy" width="480" height="360"><button class="yt-play" type="button" aria-label="Videoyu oynat"><span>&#9654;</span></button></div><figcaption class="yt-cap">Kanalda bu konuyu anlattık: ${esc(p.youtube_title || '')}. ${esc(p.youtube_note || 'Video eski tarihli olabilir, güncel kurallar için yazıdaki bilgiye bak.')}</figcaption></figure>` : '';
   const affList = String(p.affiliate || '').split(',').map(x => x.trim()).filter(x => AFF[x] && AFF[x].active);
-  const affBox = (aff, single) => `<div class="aff"><div><b>${esc(aff.title)}</b><p>${esc((single && p.affiliate_text) || aff.blurb)}</p>${aff.code ? `<p class="aff-code">Tavsiye kodu: <button type="button" class="code-copy" data-code="${esc(aff.code)}" aria-label="Kodu kopyala">${esc(aff.code)}</button> <span>Hesap açarken "Tavsiye veya kupon kodu" alanına yaz.</span></p>` : ''}</div><a class="btn" href="${aff.url}" rel="sponsored nofollow noopener" target="_blank">${esc(aff.cta)} →</a></div>`;
+  const affBox = (aff, single) => `<div class="aff"><div><b>${esc(aff.title)}</b><p>${esc((single && p.affiliate_text) || aff.blurb)}</p>${aff.code ? `<p class="aff-code">Tavsiye kodu: <button type="button" class="code-copy" data-code="${esc(aff.code)}" aria-label="Kodu kopyala">${esc(aff.code)}</button> <span>Hesap açarken "Tavsiye veya kupon kodu" alanına yaz.</span></p>` : ''}</div><a class="btn" href="${aff.url}"${aff.code ? ` data-copy-code="${esc(aff.code)}"` : ''} rel="sponsored nofollow noopener" target="_blank">${esc(aff.cta)} →</a></div>`;
   const affNote = affList.some(k => AFF[k].code)
     ? 'Bu kutulardaki bağlantı ve tavsiye kodu ortaklık kapsamındadır. Senin ödediğin fiyat değişmez, kullanırsan Gezicorn küçük bir komisyon kazanabilir.'
     : 'Bu kutudaki bağlantı bir ortaklık (affiliate) bağlantısıdır. Senin ödediğin fiyat değişmez, satın alırsan Gezicorn küçük bir komisyon kazanabilir.';
@@ -481,7 +481,7 @@ if (idx.includes('<!--LATEST_START-->')) {
 {
   let cur = readFileSync(idxPath, 'utf-8');
   const cards = Object.values(AFF).filter(a => a.active).map(a =>
-    `<a class="partner-card" href="${a.url}" rel="sponsored nofollow noopener" target="_blank">${a.img ? `<img src="${a.img}" alt="" width="78" height="78" loading="lazy">` : ''}<div><b>${esc(a.title)}</b><p>${esc(a.blurb)}</p><span>${a.code ? `Kod: ${esc(a.code)} · ` : ''}${esc(a.cta)} →</span></div></a>`).join('');
+    `<a class="partner-card" href="${a.url}"${a.code ? ` data-copy-code="${esc(a.code)}"` : ''} rel="sponsored nofollow noopener" target="_blank">${a.img ? `<img src="${a.img}" alt="" width="78" height="78" loading="lazy">` : ''}<div><b>${esc(a.title)}</b><p>${esc(a.blurb)}</p><span>${a.code ? `Kod: ${esc(a.code)} · ` : ''}${esc(a.cta)} →</span></div></a>`).join('');
   if (cur.includes('<!--PARTNERS_START-->')) {
     cur = cur.replace(/<!--PARTNERS_START-->[\s\S]*?<!--PARTNERS_END-->/, `<!--PARTNERS_START-->${cards}<!--PARTNERS_END-->`);
     writeFileSync(idxPath, cur, 'utf-8');

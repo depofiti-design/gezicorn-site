@@ -11,10 +11,10 @@
   "airalo": {
     "active": true,
     "name": "Airalo",
-    "url": "https://www.airalo.com",
+    "url": "https://www.airalo.com/tr",
     "code": "DEPO1112",
     "title": "Airalo: yurt dışı için eSIM",
-    "blurb": "Gideceğin ülke için veri paketini uygulamadan al, QR kodla kur, inince internete bağlan. Hesap açarken tavsiye kodunu girmeyi unutma.",
+    "blurb": "Gideceğin ülke için veri paketini uygulamadan al, QR kodla kur, inince internete bağlan. Tıklayınca tavsiye kodu otomatik kopyalanır, hesap açarken yapıştır.",
     "cta": "Airalo'yu aç",
     "img": "/assets/3d/phone.webp"
   }
