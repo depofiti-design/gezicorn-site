@@ -4,6 +4,81 @@
 
 ---
 
+# Arrival Card Nedir? Dijital Giriş Kartı İsteyen Ülkeler
+
+URL: https://www.gezicorn.com/yazi/arrival-card-nedir-dijital-giris-karti-isteyen-ulkeler/
+Kategori: Vize rehberleri
+
+> **Kısaca:** Arrival card (varış kartı), bir ülkeye girmeden önce **online doldurduğun ücretsiz giriş formu**. Vize değil, vizenin yerine de geçmiyor. Güneydoğu Asya'da Tayland (TDAC), Malezya (MDAC), Singapur (SG Arrival Card) ve Endonezya (All Indonesia) bunu **varıştan en fazla 3 gün önce**, Kamboçya (e-Arrival) **7 gün önce** istiyor. Para isteyen site sahtedir.
+
+Eskiden uçakta dağıtılan kağıt giriş kartları artık büyük ölçüde dijitale geçti. Formu doldurursun, sonunda bir onay ya da QR kod alırsın, pasaport kontrolünde gösterirsin. Kaçırırsan havalimanında uğraşırsın, kuyrukta zaman kaybedersin.
+
+## Arrival card nedir, vize ile farkı ne?
+
+- **Vize ya da e-vize:** Ülkeye girme iznidir. Başvurusu yapılır, onaylanır ya da reddedilir, çoğu zaman ücretlidir.
+- **Arrival card:** Kim olduğunu, nereden geldiğini, nerede kalacağını ve uçuş bilgini bildirdiğin bir formdur. Onay beklenmez, ücreti yoktur.
+
+Yani vizesiz girdiğin bir ülkede bile arrival card zorunlu olabilir. Türk pasaportuyla vizesiz gidilen Tayland ve Malezya buna örnek. Hangi ülkeye vizesiz gidildiğini [vizesiz ülkeler listesinde](/yazi/turk-pasaportuyla-vizesiz-ulkeler-ve-gun-sayilari/) görebilirsin.
+
+## Hangi ülkeler dijital giriş kartı istiyor?
+
+### Tayland: TDAC
+
+1 Mayıs 2025'ten beri tüm yabancılar için zorunlu, kağıt TM6 kartının yerini aldı. **Varıştan en fazla 3 gün (72 saat) önce**, resmi site **tdac.immigration.go.th** üzerinden ücretsiz doldurulur. Tayland Göç İdaresi, Mart 2026'da gelenlerin en az yüzde 10'unun sahte TDAC sitelerini kullandığını açıkladı. Tayland'da kalış kuralları için: [Tayland vize muafiyeti](/yazi/tayland-vize-muafiyeti-kuru-sezon-rehberi/).
+
+### Malezya: MDAC
+
+Malezya Digital Arrival Card, **varıştan en fazla 3 gün önce** doldurulur, daha erken gönderilen form kabul edilmiyor. Ücretsiz. Ayrıntılar: [Malezya'ya kaç gün vizesiz kalınabilir](/yazi/malezyaya-kac-gun-vizesiz-kalinabilir/).
+
+### Singapur: SG Arrival Card
+
+Singapur Göçmenlik İdaresi (ICA) tüm yolculardan, varış günü dahil **son 3 gün içinde** SG Arrival Card ve elektronik sağlık beyanı istiyor. ICA'nın kendi e-Service sayfasından ya da MyICA uygulamasından ücretsiz. Pasaport kontrolüne girmeden aktarma yapanlar muaf.
+
+### Endonezya (Bali): All Indonesia
+
+Göçmenlik ve gümrük formunu birleştiren All Indonesia, **varıştan en fazla 3 gün önce** allindonesia.imigrasi.go.id ya da uygulaması üzerinden doldurulur. Sonunda e-postana QR kod gelir. Vizenin yerine geçmez, e-vize ya da kapıda vize ayrıca gerekir.
+
+### Kamboçya: e-Arrival
+
+Kamboçya e-Arrival Card, **varıştan en fazla 7 gün önce** arrival.gov.kh üzerinden ücretsiz doldurulur. Adım adım anlatım: [Kamboçya e-Arrival Card nasıl doldurulur](/yazi/kambocya-e-arrival-card-nedir-nasil-doldurulur/).
+
+## Sahte sitelere dikkat
+
+Bu formların hepsi resmi sitelerinde **ücretsiz**. Google'da üstte çıkan bazı siteler aynı formu "hizmet bedeli" alarak dolduruyor, bazıları verini de topluyor. Kural basit:
+
+1. Adres ülkenin resmi alan adında mı bak (.go.th, .gov.sg, .go.id, .gov.kh gibi).
+2. Kart bilgisi istendiyse dur, resmi formlar ödeme istemez.
+3. Formu uçuştan 1-2 gün önce doldur, ekran görüntüsünü ve QR kodu telefonuna kaydet.
+
+## Doldururken en sık yapılan hatalar
+
+- **Çok erken doldurmak:** 3 günlük pencereden önce gönderilen form reddediliyor.
+- **Pasaport bilgisini yanlış yazmak:** Ad ve soyad pasaporttaki gibi, büyük harfle ve Türkçe karakter olmadan.
+- **Konaklama adresini boş bırakmak:** Otel adını ve adresini rezervasyondaki gibi yaz.
+- **Aileyi tek kişi gibi doldurmak:** Her yolcunun bilgisi ayrı girilir, çocuklar dahil.
+
+## Sık sorulan sorular
+
+### Arrival card ücretli mi?
+
+Hayır. Tayland, Malezya, Singapur, Endonezya ve Kamboçya'nın resmi formları ücretsiz. Ücret isteyen site aracıdır.
+
+### Arrival card vize yerine geçer mi?
+
+Hayır. Sadece giriş bildirimidir. Vize gereken ülkede vizeni ayrıca almalısın.
+
+### Arrival card ne zaman doldurulur?
+
+Tayland, Malezya, Singapur ve Endonezya'da varıştan en fazla 3 gün önce, Kamboçya'da 7 gün önce.
+
+### Arrival card'ı doldurmayı unuttum, ne olur?
+
+Endonezya'nın formu inişte de doldurulabiliyor. Diğerlerinde de en güvenlisi uçuştan önce doldurmak, havalimanında uğraşmak zaman kaybettirir.
+
+*Bilgiler Tayland Göç İdaresi, Singapur ICA ve ülkelerin resmi portallarına dayanıyor (Aralık 2026). Kurallar değişebilir, yola çıkmadan resmi siteyi kontrol et.*
+
+---
+
 # Pasaportumu Kaybettim, Ne Yapmalıyım? Türkiye'de Adım Adım
 
 URL: https://www.gezicorn.com/yazi/pasaportumu-kaybettim-ne-yapmaliyim-turkiye/
@@ -5875,6 +5950,8 @@ Kategori: Vize rehberleri
 > **Kısaca:** Kamboçya e-Arrival Card, ülkeye girmeden önce resmi siteden (arrival.gov.kh) doldurulan ücretsiz dijital giriş kartıdır. Varıştan en fazla 7 gün önce doldurulur, sonunda çıkan QR kodu yanında bulundurmalısın.
 
 Kamboçya'ya gitmeden önce en çok karıştırılan konulardan biri bu kart. Vize ayrı, e-Arrival Card ayrı bir işlem. Bu yazıda kartın ne olduğunu, nasıl doldurulduğunu ve sahte sitelere nasıl düşmeyeceğini anlatıyoruz. Kamboçya'da yaşayan biri olarak gördüğümüz karışıklıkları da ekledik.
+
+Tayland, Malezya, Singapur ve Endonezya'nın benzer formlarını [arrival card nedir](/yazi/arrival-card-nedir-dijital-giris-karti-isteyen-ulkeler/) yazısında karşılaştırdık.
 
 ## Kamboçya e-Arrival Card nedir?
 
