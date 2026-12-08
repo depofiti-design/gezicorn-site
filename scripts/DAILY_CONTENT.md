@@ -70,6 +70,10 @@ Bu talimat, gezicorn-site için her gün otomatik çalışan içerik ekleme ruti
    node scripts/add-post.js scripts/tmp-post.json
    ```
    Başarılıysa geçici JSON dosyasını sil.
+   **Not (8 Aralık 2026):** veritabanı yazmaya sadece yazar hesabıyla açık. Bulut rutininde şifre yok, bu yüzden
+   script "bekleme kuyruğuna alındı" der ve kaydı `scripts/pending/` altına bırakır. Bu NORMAL, hata değil.
+   6. adımda `scripts/pending` klasörünü de commit'le; GitHub Actions (`apply-pending.yml`) yazıyı ekleyip sayfayı
+   birkaç dakika içinde yayınlar. Bu durumda 5. adımda yeni yazı sayfası henüz üretilmez, sorun değil.
 
 4. Haftada bir (haftanın ilk çalıştırmasında, ya da son 7 günde deals'a hiç ekleme yapılmadıysa)
    **1 yeni type=flight fırsat kartı** ekle. İstanbul çıkışlı, gerçekten uçulabilen bir rota seç
@@ -89,7 +93,7 @@ Bu talimat, gezicorn-site için her gün otomatik çalışan içerik ekleme ruti
 
 6. Değişiklikleri commit'le ve push'la:
    ```
-   git add yazi sitemap.xml index.html img
+   git add yazi sitemap.xml index.html img scripts/pending
    git commit -m "Günlük içerik: <bugünün başlığı>"
    git push
    ```

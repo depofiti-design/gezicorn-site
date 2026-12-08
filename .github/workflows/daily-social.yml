@@ -59,6 +59,8 @@ jobs:
         working-directory: scripts
         env:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          GZ_WRITER_EMAIL: ${{ secrets.GZ_WRITER_EMAIL }}
+          GZ_WRITER_PASSWORD: ${{ secrets.GZ_WRITER_PASSWORD }}
           FORCE_SLUG: ${{ github.event.inputs.force_slug }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
           STORY_SLOT: ${{ env.STORY_SLOT }}

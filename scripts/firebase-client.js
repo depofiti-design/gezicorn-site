@@ -1,7 +1,7 @@
 import { initializeApp } from 'firebase/app';
 import { getFirestore } from 'firebase/firestore';
 import { getAuth, signInWithEmailAndPassword } from 'firebase/auth';
-import { readFileSync, existsSync } from 'fs';
+import { readFileSync, existsSync, mkdirSync, writeFileSync } from 'fs';
 
 // Web anahtarı herkese açık olacak şekilde tasarlanmıştır; güvenlik Firestore kurallarıyla sağlanır.
 const firebaseConfig = {
@@ -31,7 +31,19 @@ function creds() {
   return null;
 }
 const c = creds();
+export let canWrite = false;
 if (c) {
-  try { await signInWithEmailAndPassword(getAuth(app), c.email, c.password); }
+  try { await signInWithEmailAndPassword(getAuth(app), c.email, c.password); canWrite = true; }
   catch (e) { console.error('Firebase yazar girişi başarısız:', e.code || e.message); }
+}
+
+// Yazma yetkisi yoksa (bulut rutini gibi şifresiz ortam) kayıt scripts/pending/ altına bırakılır;
+// GitHub Actions "apply-pending" işi şifreyle Firestore'a ekler, sayfaları üretir, push'lar.
+export function queuePending(kind, name, data) {
+  const dir = new URL('./pending/', import.meta.url);
+  mkdirSync(dir, { recursive: true });
+  const f = new URL(`./${kind}-${String(name).replace(/[^a-z0-9-]/gi, '-').slice(0, 80)}.json`, dir);
+  writeFileSync(f, JSON.stringify(data, null, 2));
+  console.log(`Yazma yetkisi yok: kayıt bekleme kuyruğuna alındı (scripts/pending/${kind}-...json). ` +
+    'Bu dosyayı commit + push et; GitHub Actions ekleyip sayfayı yayınlar.');
 }

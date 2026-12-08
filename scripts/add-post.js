@@ -3,7 +3,7 @@
 // category must be one of: vize | firsat | rehber | haber
 import { readFileSync } from 'fs';
 import { collection, addDoc, getDocs, serverTimestamp } from 'firebase/firestore';
-import { db } from './firebase-client.js';
+import { db, canWrite, queuePending } from './firebase-client.js';
 
 const VALID_CATEGORIES = ['vize', 'firsat', 'rehber', 'haber'];
 
@@ -51,6 +51,8 @@ if (slugTaken) {
   console.error(`Slug "${post.slug}" already exists. Choose a unique slug.`);
   process.exit(1);
 }
+
+if (!canWrite) { queuePending('post', post.slug, post); process.exit(0); }
 
 const docRef = await addDoc(collection(db, 'posts'), {
   title: post.title,

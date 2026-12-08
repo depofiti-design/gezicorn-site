@@ -3,7 +3,7 @@
 // deal.json (type=gear):   { type:"gear", title, old_price?, new_price, discount_label?, affiliate_url }
 import { readFileSync } from 'fs';
 import { collection, addDoc, serverTimestamp } from 'firebase/firestore';
-import { db } from './firebase-client.js';
+import { db, canWrite, queuePending } from './firebase-client.js';
 
 const jsonPath = process.argv[2];
 if (!jsonPath) {
@@ -29,6 +29,8 @@ if (deal.type === 'gear' && !deal.affiliate_url) {
   console.error('type=gear requires a real affiliate_url (no invented links)');
   process.exit(1);
 }
+
+if (!canWrite) { queuePending('deal', deal.title, deal); process.exit(0); }
 
 const docRef = await addDoc(collection(db, 'deals'), {
   type: deal.type,

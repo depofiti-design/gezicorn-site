@@ -1,0 +1,56 @@
+name: Bekleyen içeriği ekle
+
+# Firestore yazmaya sadece "yazar" hesabıyla açık (8 Aralık 2026). Şifresiz ortamlar (Claude bulut rutini)
+# add-post.js / add-deal.js çalıştırınca kayıt scripts/pending/ altına düşer ve push'lanır.
+# Bu iş şifreyle (GitHub secret) Firestore'a ekler, statik sayfaları üretir, commit'ler ve IndexNow'a bildirir.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/pending/**'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apply-pending
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Install dependencies
+        working-directory: scripts
+        run: npm install
+      - name: Ekle, üret, yayınla
+        working-directory: scripts
+        env:
+          GZ_WRITER_EMAIL: ${{ secrets.GZ_WRITER_EMAIL }}
+          GZ_WRITER_PASSWORD: ${{ secrets.GZ_WRITER_PASSWORD }}
+        run: |
+          git config user.name "gezicorn-bot"
+          git config user.email "bot@gezicorn.com"
+          shopt -s nullglob
+          files=(pending/*.json)
+          if [ ${#files[@]} -eq 0 ]; then echo "Bekleyen kayıt yok"; exit 0; fi
+          for f in "${files[@]}"; do
+            case "$(basename "$f")" in
+              post-*) node add-post.js "$f" ;;
+              deal-*) node add-deal.js "$f" ;;
+              *) echo "Bilinmeyen dosya: $f"; continue ;;
+            esac
+            git rm -q "$f"
+          done
+          node build-static.js
+          cd ..
+          git add -A yazi sitemap.xml llms.txt llms-full.txt index.html assets/site-data.json scripts/pending 2>/dev/null || true
+          git commit -m "Bekleyen içerik eklendi ve sayfalar üretildi" || exit 0
+          git pull --rebase -q origin main
+          git push
+          cd scripts && node indexnow-ping.js || true
