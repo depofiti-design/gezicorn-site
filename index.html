@@ -24,8 +24,6 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Nunito+Sans:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="/assets/gz.css?v=20261208b">
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
 <style>
 #bannerStrip{display:none;background:var(--paper);border-bottom:3px solid var(--ink)}
 .banner-item{display:block;padding:8px 20px;text-align:center}
@@ -296,16 +294,8 @@
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><!--FOOT_END-->
 
 <script>
-const firebaseConfig = {
-  apiKey: "AIzaSyBTMRufCWKbfrLBN3WiVDWCjzrpxMhrFmc",
-  authDomain: "gezicorn.firebaseapp.com",
-  projectId: "gezicorn",
-  storageBucket: "gezicorn.firebasestorage.app",
-  messagingSenderId: "542127745680",
-  appId: "1:542127745680:web:c59e7919eb0e78865c0615"
-};
-let db = null;
-try{ firebase.initializeApp(firebaseConfig); db = firebase.firestore(); }catch(e){ console.warn('Firebase yüklenemedi, statik içerikle devam'); }
+// Veriler build sırasında üretilen statik dosyadan okunur; ziyaretçi Firestore'a bağlanmaz (8 Aralık 2026).
+const SD = fetch('/assets/site-data.json', {cache:'no-cache'}).then(r=>r.json()).catch(()=>({}));
 
 const ICONS = {
   telegram: '<i class="fa-brands fa-telegram"></i>', instagram: '<i class="fa-brands fa-instagram"></i>',
@@ -316,8 +306,7 @@ function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&am
 
 async function loadBanners(){
   try{
-    const snap = await db.collection('banners').get();
-    const data = snap.docs.filter(d=>/^banner_[12]$/.test(d.id)).map(d=>d.data()).filter(b=>b.active && b.image_url);
+    const data = (await SD).banners || [];
     if(data.length){
       const el = document.getElementById('bannerStrip'); el.style.display = 'block';
       el.innerHTML = data.map(b=>`<a class="banner-item" href="${esc(b.link_url||'#')}" target="_blank" rel="sponsored noopener"><img src="${esc(b.image_url)}" alt="${esc(b.alt_text||'Reklam')}"></a>`).join('');
@@ -327,8 +316,7 @@ async function loadBanners(){
 
 async function loadSocial(){
   try{
-    const snap = await db.collection('social_links').get();
-    const data = snap.docs.map(d=>({platform:d.id, ...d.data()})).filter(s=>s.active);
+    const data = (await SD).social || [];
     if(!data.length) return;
     document.getElementById('navSocial').innerHTML = data.map(s=>`<a href="${esc(s.url||'#')}" target="_blank" rel="noopener" aria-label="${esc(s.platform)}">${ICONS[s.platform]||''}</a>`).join('');
     document.getElementById('socialGrid').innerHTML = data.map(s=>`
@@ -342,15 +330,14 @@ async function loadSocial(){
 
 async function loadCounts(){
   try{
-    const c = await db.collection('countries').where('visited','==',true).get();
-    if(c.size) document.getElementById('countryCount').textContent = c.size;
+    const c = (await SD).countries || [];
+    if(c.length) document.getElementById('countryCount').textContent = c.length;
   }catch(e){}
 }
 
 async function loadDeals(){
   try{
-    const snap = await db.collection('deals').where('active','==',true).get();
-    const all = snap.docs.map(d=>d.data()).sort((a,b)=>ts(b)-ts(a)).slice(0,4);
+    const all = (await SD).deals || [];
     document.getElementById('gearDeals').innerHTML = all.map(d=>{
       const isFlight = d.type === 'flight';
       const route = isFlight ? (esc(d.route_from)+' → '+esc(d.route_to)) : 'ürün';
@@ -373,14 +360,13 @@ function scrollToFlightSearch(){
 
 async function loadPosts(){
   try{
-    const snap = await db.collection('posts').where('published','==',true).get();
-    const pc = document.getElementById('postCount'); const n = snap.docs.filter(d=>!d.data().noindex).length; if(pc && n > 0) pc.textContent = n;
+    const pc = document.getElementById('postCount'); const n = (await SD).post_count || 0; if(pc && n > 0) pc.textContent = n;
   }catch(e){}
 }
 
 // Rota önerileri: planlayıcı kendi betiğinde çalışır (Firestore'dan bağımsız), burada sadece güncel kayıtları ona iletir.
 async function loadRouteRecs(){
-  try{ window.__routeRecs = (await db.collection('route_recommendations').where('active','==',true).get()).docs.map(d=>d.data()); }catch(e){}
+  try{ const r = (await SD).route_recs; if(r && r.length) window.__routeRecs = r; }catch(e){}
 }
 
 // 3D bavul (Higgsfield görselinden üretilen GLB). Yüklenemezse yedek görsel kalır.

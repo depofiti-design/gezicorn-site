@@ -20,8 +20,6 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Nunito+Sans:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <link rel="stylesheet" href="/assets/gz.css?v=20261208b">
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
 <style>
 .hero{margin:22px clamp(12px,3vw,32px) 0;background:var(--teal);color:#fff;border:3px solid var(--ink);border-radius:32px;box-shadow:8px 8px 0 var(--ink);display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(26px,5vw,56px);position:relative;overflow:hidden;isolation:isolate}
 .hero::after{content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;background:rgba(250,204,21,.25);z-index:-1}
@@ -118,18 +116,14 @@
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><!--FOOT_END-->
 
 <script>
-firebase.initializeApp({
-  apiKey: "AIzaSyBTMRufCWKbfrLBN3WiVDWCjzrpxMhrFmc", authDomain: "gezicorn.firebaseapp.com", projectId: "gezicorn",
-  storageBucket: "gezicorn.firebasestorage.app", messagingSenderId: "542127745680", appId: "1:542127745680:web:c59e7919eb0e78865c0615"
-});
-const db = firebase.firestore();
+// Statik veri (8 Aralık 2026): Firestore'a bağlanılmaz.
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 // Danışmanlık iletişim alanları admin panelden doldurulur. Boşsa Instagram ve YouTube'a yönlendiriyoruz.
 async function loadContact(){
   const ctaEl = document.getElementById('ctaArea'), socialEl = document.getElementById('socialArea');
   let c = {};
-  try{ const doc = await db.collection('settings').doc('consultancy').get(); c = doc.exists ? doc.data() : {}; }catch(e){}
+  try{ c = (await (await fetch('/assets/site-data.json', {cache:'no-cache'})).json()).consultancy || {}; }catch(e){}
   const btns = [];
   if(c.whatsapp_url) btns.push(`<a class="btn" href="${esc(c.whatsapp_url)}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>`);
   if(c.telegram_url) btns.push(`<a class="btn alt" href="${esc(c.telegram_url)}" target="_blank" rel="noopener"><i class="fa-brands fa-telegram"></i> Telegram</a>`);

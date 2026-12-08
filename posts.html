@@ -14,8 +14,6 @@
 <link rel="canonical" href="https://www.gezicorn.com/yazi/">
 <link rel="icon" type="image/png" href="/logo-256.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore-compat.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Nunito+Sans:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="/assets/gz.css?v=20261208b">
@@ -69,21 +67,14 @@
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script><!--FOOT_END-->
 
 <script>
-const firebaseConfig = {
-  apiKey: "AIzaSyBTMRufCWKbfrLBN3WiVDWCjzrpxMhrFmc",
-  authDomain: "gezicorn.firebaseapp.com",
-  projectId: "gezicorn",
-  storageBucket: "gezicorn.firebasestorage.app",
-  messagingSenderId: "542127745680",
-  appId: "1:542127745680:web:c59e7919eb0e78865c0615"
-};
-firebase.initializeApp(firebaseConfig);
-const db = firebase.firestore();
+// Statik veri (8 Aralık 2026): Firestore'a bağlanılmaz.
+const SD = fetch('/assets/site-data.json', {cache:'no-cache'}).then(r=>r.json()).catch(()=>({}));
+const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 const labels = {vize:'vize', firsat:'fırsat', rehber:'rehber', haber:'haber'};
-function ts(d){ return d.created_at && d.created_at.seconds ? d.created_at.seconds : 0; }
+function ts(d){ return d.t || 0; }
 const MONTHS_TR = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
-function fmtDate(d){ if(!d.created_at||!d.created_at.seconds) return ''; const t = new Date(d.created_at.seconds*1000); return `${t.getDate()} ${MONTHS_TR[t.getMonth()]} ${t.getFullYear()}`; }
+function fmtDate(d){ if(!d.t) return ''; const t = new Date(d.t*1000); return `${t.getDate()} ${MONTHS_TR[t.getMonth()]} ${t.getFullYear()}`; }
 
 const params = new URLSearchParams(window.location.search);
 const activeCat = params.get('category') || 'all';
@@ -105,8 +96,7 @@ function mentionsCountry(post, country){
 
 async function loadCountries(){
   try{
-    const snap = await db.collection('countries').where('visited','==',true).get();
-    const names = snap.docs.map(d=>d.data().name).sort();
+    const names = (await SD).countries || [];
     const el = document.getElementById('countryFilters');
     const allHref = activeCat === 'all' ? 'posts.html' : `posts.html?category=${activeCat}`;
     el.innerHTML = `<span class="filter-label">Ülkeye göre:</span>
@@ -114,15 +104,14 @@ async function loadCountries(){
       names.map(name => {
         const href = `posts.html?country=${encodeURIComponent(name)}${activeCat!=='all' ? '&category='+activeCat : ''}`;
         const isActive = activeCountry.toLocaleLowerCase('tr') === name.toLocaleLowerCase('tr');
-        return `<a class="filter-btn country${isActive?' active':''}" href="${href}">${name}</a>`;
+        return `<a class="filter-btn country${isActive?' active':''}" href="${esc(href)}">${esc(name)}</a>`;
       }).join('');
   }catch(e){}
 }
 
 async function loadPosts(){
   try{
-    const snap = await db.collection('posts').where('published','==',true).get();
-    let data = snap.docs.map(d=>d.data()).sort((a,b)=>ts(b)-ts(a));
+    let data = ((await SD).posts || []).slice().sort((a,b)=>ts(b)-ts(a));
     if(activeCat !== 'all'){
       data = data.filter(p => p.category === activeCat);
     }
@@ -132,11 +121,11 @@ async function loadPosts(){
     const el = document.getElementById('postsGrid');
     el.innerHTML = data.map(p=>`
       <a class="tagcard" href="/yazi/${encodeURIComponent(p.slug)}/">
-        <img src="${(p.cover_image||'/img/covers/_default.jpg').replace('https://www.gezicorn.com','')}" alt="${p.title}" loading="lazy">
-        <span class="chip ${p.category}">${labels[p.category]||p.category}</span>
+        <img src="${esc((p.cover_image||'/img/covers/_default.jpg').replace('https://www.gezicorn.com',''))}" alt="${esc(p.title)}" loading="lazy">
+        <span class="chip ${esc(p.category)}">${esc(labels[p.category]||p.category)}</span>
         <time class="card-date">${fmtDate(p)}</time>
-        <h3>${p.title}</h3>
-        <p>${p.excerpt||''}</p>
+        <h3>${esc(p.title)}</h3>
+        <p>${esc(p.excerpt)}</p>
       </a>`).join('') || '<p class="empty">Bu filtrede henüz yazı yok.</p>';
   }catch(e){
     document.getElementById('postsGrid').innerHTML = '<p class="empty">Yazılar şu an yüklenemedi. Sayfayı yenilemeyi dene ya da <a href="/yazi/" style="text-decoration:underline">tüm yazılar sayfasına</a> git.</p>';

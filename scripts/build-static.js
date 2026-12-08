@@ -6,7 +6,7 @@
 //   ../index.html               "Son yazılar" alanına statik HTML enjekte eder (<!--LATEST_START--> ... <!--LATEST_END-->)
 // Yazı içeriği hafif markdown: "## H2", "### H3", "- liste", "1. sıralı liste", "> özet kutusu",
 // **kalın**, [metin](url). "## Sık sorulan sorular" altındaki "### soru" + paragraf yapısı FAQPage JSON-LD olur.
-import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'fs';
+import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'fs';
 import { fileURLToPath } from 'url';
 import path from 'path';
 import { execFileSync } from 'child_process';
@@ -421,6 +421,17 @@ const posts = snap.docs.map(d => {
   return { ...p, created, updated, ts: created.getTime() };
 }).filter(p => p.published && p.slug).sort((a, b) => b.ts - a.ts);
 
+// Emniyet kilidi (8 Aralık 2026): veritabanı boşaltılır ya da toplu yayından kaldırılırsa site silinmesin.
+// Mevcut yazı klasörü sayısının %80'inden az yazı gelirse build durur. Bilerek toplu kaldırma için GZ_ALLOW_SHRINK=1.
+{
+  const prevDir = path.join(ROOT, 'yazi');
+  const prev = existsSync(prevDir) ? readdirSync(prevDir, { withFileTypes: true }).filter(d => d.isDirectory()).length : 0;
+  if (prev > 20 && posts.length < prev * 0.8 && !process.env.GZ_ALLOW_SHRINK) {
+    console.error(`DURDU: Firestore'dan ${posts.length} yazı geldi, sitede ${prev} var. Veri silinmiş/bozulmuş olabilir. Kontrol et; bilerek yapıldıysa GZ_ALLOW_SHRINK=1 ile çalıştır.`);
+    process.exit(1);
+  }
+}
+
 const pub = posts.filter(p => !p.noindex);   // listeler, sitemap, ilgili yazılar ve ana sayfa sadece bunları kullanır
 const outDir = path.join(ROOT, 'yazi');
 if (existsSync(outDir)) rmSync(outDir, { recursive: true, force: true });
@@ -486,6 +497,27 @@ if (idx.includes('<!--LATEST_START-->')) {
     cur = cur.replace(/<!--PARTNERS_START-->[\s\S]*?<!--PARTNERS_END-->/, `<!--PARTNERS_START-->${cards}<!--PARTNERS_END-->`);
     writeFileSync(idxPath, cur, 'utf-8');
   }
+}
+
+// Ziyaretçi tarayıcısı Firestore'a hiç bağlanmasın diye ana sayfa/posts/danışmanlık verisi statik JSON'a yazılır
+// (8 Aralık 2026: okuma kotası saldırısı ve hız). Panelden yapılan değişiklik bir sonraki build'de görünür.
+{
+  const all = async (c) => (await getDocs(collection(db, c))).docs.map(d => ({ _id: d.id, ...d.data() }));
+  const sec = (d) => (d.created_at && d.created_at.seconds) || 0;
+  const pick = (o, keys) => Object.fromEntries(keys.filter(k => o[k] != null).map(k => [k, o[k]]));
+  const [banners, social, countries, deals, recs, settings] = await Promise.all(['banners', 'social_links', 'countries', 'deals', 'route_recommendations', 'settings'].map(all));
+  const siteData = {
+    generated_at: new Date().toISOString(),
+    banners: banners.filter(b => /^banner_[12]$/.test(b._id) && b.active && b.image_url).map(b => pick(b, ['image_url', 'link_url', 'alt_text'])),
+    social: social.filter(x => x.active).map(x => ({ platform: x._id, ...pick(x, ['url', 'follower_label']) })),
+    countries: countries.filter(c => c.visited).map(c => c.name).filter(Boolean).sort((a, b) => a.localeCompare(b, 'tr')),
+    deals: deals.filter(d => d.active).sort((a, b) => sec(b) - sec(a)).slice(0, 4).map(d => pick(d, ['type', 'title', 'route_from', 'route_to', 'old_price', 'new_price', 'discount_label', 'affiliate_url'])),
+    route_recs: recs.filter(r => r.active).map(({ _id, created_at, updated_at, ...r }) => r),
+    consultancy: pick(settings.find(x => x._id === 'consultancy') || {}, ['whatsapp_url', 'telegram_url', 'email', 'instagram_url', 'tiktok_url', 'x_url']),
+    post_count: pub.length,
+    posts: pub.map(p => ({ slug: p.slug, title: p.title, category: p.category, excerpt: p.excerpt || '', cover_image: p.cover_image || null, t: Math.floor(p.ts / 1000) })),
+  };
+  writeFileSync(path.join(ROOT, 'assets', 'site-data.json'), JSON.stringify(siteData), 'utf-8');
 }
 
 // llms.txt (AI arama/yanıt motorları için site özeti) burada da eskimesin diye her build'de tazelenir

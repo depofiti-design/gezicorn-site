@@ -26,3 +26,4 @@ reels-mascot/
 __pycache__/
 scripts/pinterest/out/
 scripts/vercel-token.local.txt
+scripts/firebase-writer.local.json
