@@ -4,6 +4,58 @@
 
 ---
 
+# Yurt Dışında Kartın Bloke Olursa Ne Yapmalı?
+
+URL: https://www.gezicorn.com/yazi/yurt-disinda-kartin-bloke-olursa-ne-yapmali/
+Kategori: Seyahat rehberleri
+
+> **Kısaca:** Kartın yurt dışında bloke olursa önce bankanı ara (uluslararası hat numarası genelde kartın arkasında yazar), sonra WhatsApp veya mobil uygulamadan destek hattına yaz. Asıl çözüm seyahat öncesinde: ikinci bir kart ve biraz nakit yanında olsun.
+
+İlk kez yurt dışına çıkanların çoğu bunu seyahatin ortasında, parasız kaldığı anda öğreniyor. Bankalar bazen hiç haber vermeden, sadece alışılmadık bir lokasyondan işlem geldiği için kartı güvenlik amacıyla durduruyor. Bu normal bir koruma mekanizması, ama hazırlıksız yakalanırsan sinir bozucu olabiliyor.
+
+## Kart neden bloke olur
+
+- **Şüpheli lokasyon:** Bankanın dolandırıcılık sistemi, kartın birden farklı bir ülkede kullanılmasını riskli görüp otomatik durdurabiliyor.
+- **Yurt dışı kullanımı kapalı:** Bazı kartlarda yurt dışı işlem ya da internet üzerinden ödeme varsayılan olarak kapalı geliyor, seyahatten önce açılması gerekiyor.
+- **Üst üste denemeler:** Yanlış şifre veya art arda başarısız işlem de bloke sebebi olabiliyor.
+- **ATM'nin kartı tutması:** Bazı ülkelerde (özellikle Orta Asya ve Güneydoğu Asya'da) yerel ATM'ler yabancı kartları fiziksel olarak da tutabiliyor, bu ayrı bir durum ve ayrı bir çözüm gerektiriyor.
+
+## Anında ne yapmalı
+
+1. **Bankanın uluslararası destek hattını ara.** Numara kartın arkasında ya da bankanın mobil uygulamasında yazar, çoğu banka 7/24 hizmet verir.
+2. **Mobil bankacılık uygulamasından kontrol et.** Çoğu banka uygulamasında kartı anlık kapatıp açma, işlem geçmişini görme ve yurt dışı kullanımı anahtarını açma seçeneği var.
+3. **WhatsApp veya canlı destek hattını dene.** Telefon hattı çekmiyorsa ya da uluslararası arama pahalıysa, bankanın WhatsApp hattı genelde daha hızlı yanıt veriyor.
+4. **Yedek kartına geç.** Bu yüzden tek kartla seyahat etmemek önemli, bir sonraki bölümde bunu anlatıyoruz.
+
+## Seyahat öncesi alınacak tedbirler
+
+- **İkinci bir kart yanında taşı.** Mümkünse farklı bir bankadan, hatta farklı bir kart ağından (biri Visa, biri Mastercard gibi) iki kart bulundurmak en güvenli yöntem.
+- **Bankana seyahat bildirimi yap.** Birçok banka uygulamasında yurt dışı seyahat bildirimi özelliği var, gideceğin ülkeyi ve tarihleri önceden girmek riskli işlem algısını azaltıyor.
+- **Biraz nakit bulundur.** Kartın geçmediği ya da bloke olduğu anlarda cebindeki nakit işini görür. Orta Asya ve Güneydoğu Asya'da küçük pazarlar ve taksilerde kart zaten çoğu zaman geçmiyor.
+- **Acil durum için az miktarda parayı ayrı bir cepte veya çantada tut**, tek bir yerde taşıma.
+
+## Kart ATM'de sıkışırsa
+
+Bloke olmaktan farklı bir durum da kartın ATM'nin içinde fiziksel olarak sıkışması. Bu durumda önce ATM'nin ait olduğu banka şubesine git, yoksa ait olduğu bankanın müşteri hizmetlerini ara. Kartın yurt dışındaki bankanın ATM'sinde kalması, senin kendi bankana hemen haber vermeni gerektirir, çünkü kartı başka biri kullanamasın diye bloke ettirmen gerekebilir.
+
+## Sık sorulan sorular
+
+### Kart bloke olunca komisyonsuz para çekebilir miyim?
+
+Hayır, bloke tamamen ayrı bir konu, kartın kendisi geçici olarak kullanılamaz duruma gelir. Komisyon ve kur konusuyla ilgili [nakit mi kart mı kullanmalı](/yazi/yurt-disinda-nakit-mi-kart-mi-kullanmali/) yazısına bakabilirsin.
+
+### Yurt dışında kartım çalışmazsa param nereden gelir?
+
+Yanında nakit ya da yedek kart yoksa, Türkiye'deki bir yakının senin adına Western Union gibi bir para transfer hizmetiyle nakit gönderebilir, çoğu büyük şehirde bu hizmetin şubesi vardır.
+
+### Hangi ülkelerde kart sorunu daha sık yaşanır?
+
+Rusya gibi yaptırım kapsamındaki ülkelerde yabancı bankaların Visa ve Mastercard kartları hiç çalışmıyor, bu ayrı ve daha köklü bir sorun. Diğer ülkelerde sorun genelde bankanın güvenlik algoritmasından kaynaklanıyor, bkz. [Rusya'da ödeme ve banka hesabı](/yazi/rusyada-odeme-ve-banka-hesabi-turistler-icin-rehber/) yazısı.
+
+Güncel banka politikaları ve komisyon oranları sık değiştiği için seyahat öncesi kendi bankanla konuşman en sağlıklısı. Genel konsolosluk ve seyahat süreçleri için [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sayfalarına da göz atabilirsin.
+
+---
+
 # Arrival Card Nedir? Dijital Giriş Kartı İsteyen Ülkeler
 
 URL: https://www.gezicorn.com/yazi/arrival-card-nedir-dijital-giris-karti-isteyen-ulkeler/
