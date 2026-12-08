@@ -558,3 +558,13 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - **Yan kart yenilendi (aynı akşam):** `assets/ig-popup.js` artık sade "öneri kartı" (`.gz-nudge`, beyaz, ince çerçeve, sağ alt; mobilde alt şerit). Sayfa konusuna göre seçer: eSIM/internet → Airalo (tıklayınca DEPO1112 kopyalanır), tur/bilet/Asya ülkeleri → Klook, diğer sayfalarda sırayla Instagram/Airalo/Klook. Oturumda bir kez, kapatılınca 3 gün susar, çerez bannerı açıkken beklemez. CSS_V `20261208b`.
 - **GSC'den 2 yeni yazı daha:** `pasaportumu-kaybettim-ne-yapmaliyim-turkiye` ("pasaportumu kaybettim" sorguları ~200 gösterim, eski yazı yurt dışı odaklı olduğu için 50-85. sıradaydı; bilgiler nvi.gov.tr/sss-pasaport-hizmetleri, curl ile tarayıcı UA'sıyla açılıyor) ve `arrival-card-nedir-dijital-giris-karti-isteyen-ulkeler` ("arrival card nedir" 9. sıra; TDAC/MDAC/SGAC/All Indonesia 3 gün, Kamboçya 7 gün). Eski yazılardan yenilere link eklendi.
 - **Kapak kuralı hatırlatma:** AI kapakta pasaport/defter tutan figür olmasın. Kamboçya EB kapağı bu yüzden pasaportsuz yeniden üretildi.
+
+## 8 Aralık 2026: güvenlik sıkılaştırması (Firestore kilitlendi)
+- **Firestore kuralları:** herkes okur, yazma sadece yazar hesabı `yazar@gezicorn.com` (UID kuralda, `firestore.rules`). Anonim yazma 403, test edildi. "Test modu / allow write: if true" notları artık GEÇERSİZ.
+- **Yazar bilgisi:** yerelde `scripts/firebase-writer.local.json` (gitignore), GitHub'da `GZ_WRITER_EMAIL` / `GZ_WRITER_PASSWORD` secret'ları. `firebase-client.js` bunlarla otomatik giriş yapar, `canWrite` dışa açık.
+- **Şifresiz ortam (Claude bulut rutini):** `add-post.js`/`add-deal.js` kaydı `scripts/pending/` altına bırakır; `.github/workflows/apply-pending.yml` push'ta tetiklenir, secret'la ekler, build-static çalıştırır, commit'ler, IndexNow'a bildirir. Rutin talimatı ve `DAILY_CONTENT.md` buna göre güncellendi. Şifre bulut rutinine konmadı (bilerek).
+- **Panel:** `admin.html` Firebase Auth e-posta+şifre girişi, eski sabit şifre kaldırıldı (git geçmişinde duran eski şifre artık işe yaramaz). Bilgi `admin/PANEL-GIRIS.txt`.
+- **Ziyaretçi sayfaları Firestore okumaz:** index/posts/danismanlik `assets/site-data.json` (build-static üretir) okur, kota saldırısı imkânsız. Yazı sayfalarındaki banner okuması hâlâ Firestore REST (okuma açık).
+- **build-static silme koruması:** yazı sayısı mevcut klasörlerin %80'inin altına düşerse durur (`GZ_ALLOW_SHRINK=1` ile aşılır).
+- **Vercel Firewall:** özel kural "IP basina istek siniri" (tek IP 60 sn'de 600 istek, aşarsa 5 dk deny). DDoS koruması Vercel'de otomatik; saldırı anında panelden Attack Mode açılabilir (ücretsiz).
+- `seed.html` `.vercelignore`'da, canlıda yok.
