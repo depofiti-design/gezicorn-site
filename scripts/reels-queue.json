@@ -2481,7 +2481,11 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-7_MNfJlfdyc-11-cover.jpg",
     "source_video": "7_MNfJlfdyc",
-    "yt_at": "2026-12-13T12:56:00Z"
+    "yt_at": "2026-12-13T12:56:00Z",
+    "youtube_short": {
+      "id": "LPIjKUVaNj8",
+      "publish_at": "2026-12-12T15:33:00.000Z"
+    }
   },
   {
     "id": "reel-clip-aghN1bSRrMA-5",
@@ -2496,7 +2500,11 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-5-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-14T12:20:00Z"
+    "yt_at": "2026-12-14T12:20:00Z",
+    "youtube_short": {
+      "id": "R_fWUZKwpbE",
+      "publish_at": "2026-12-13T12:56:00.000Z"
+    }
   },
   {
     "id": "reel-clip-7_MNfJlfdyc-9",
