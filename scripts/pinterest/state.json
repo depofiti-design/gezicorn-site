@@ -138,5 +138,10 @@
   "pin_id": "284923113922436243",
   "board": "vize",
   "at": "2026-12-07T11:48:08.853Z"
+ },
+ "arrival-card-nedir-dijital-giris-karti-isteyen-ulkeler": {
+  "pin_id": "284923113922474988",
+  "board": "vize",
+  "at": "2026-12-08T03:41:06.863Z"
  }
 }
