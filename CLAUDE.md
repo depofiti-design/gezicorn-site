@@ -568,3 +568,26 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - **build-static silme koruması:** yazı sayısı mevcut klasörlerin %80'inin altına düşerse durur (`GZ_ALLOW_SHRINK=1` ile aşılır).
 - **Vercel Firewall:** özel kural "IP basina istek siniri" (tek IP 60 sn'de 600 istek, aşarsa 5 dk deny). DDoS koruması Vercel'de otomatik; saldırı anında panelden Attack Mode açılabilir (ücretsiz).
 - `seed.html` `.vercelignore`'da, canlıda yok.
+
+## DEVAM NOTU (9 Aralık 2026, compact öncesi) — yeni oturum buradan devam etsin
+**Bitti bugün:**
+- **Kapak kuralı değişti:** ham video karesi + kutulu rozet YASAK ("amatör, tipsiz"). Yeni yöntem: Higgsfield `gpt_image_2_5` + yüz referansları ile sinematik sahne (kişi sağda, sol boş), yazı `scratchpad/ml/s1.py` mantığı (Montserrat 900, üstte büyük kicker + sarı dikey çizgi, 2 satır beyaz/sarı). WSNdPu9Yuac ("KİMSE SÖYLEMİYOR", yağmurlu Phnom Penh) ve 7_MNfJlfdyc ("KAMBOÇYA'YA GELMEDEN İZLE", Bağımsızlık Anıtı) yüklendi; dosyalar `scripts/youtube-backup/thumbs-manual/*-v3/-v4.jpg`. 7_MN'in 5 dile özel Studio kapakları hâlâ eski tasarım.
+- WSNdPu9Yuac: başlık/açıklama/bölümler, 5 dil yerelleştirme + 5 dil tam altyazı yüklü. Çalışma `scratchpad/ml/WSNdPu9Yuac/` (segs, tr_*.json, loc.json).
+- WSNdPu9Yuac'tan 6 kesit (elle seçildi, Gemini kancaları içerikle uyuşmuyordu): FB reel kuyruğu 11-21 Ara (iki günde bir 13:15Z), YouTube Shorts 14-19 Ara zamanlı. `clips.py` yeni `layout.json` ({"cx","aspect":0.8,"nosubs":true}): kaynakta gömülü altyazı varsa bizim altyazı kapanır, video yüze 4:5 kırpılır. Kesit başı/sonu kelime zamanına göre elle kontrol edildi.
+- Shorts 7_MNfJlfdyc-11 (12 Ara), aghN1bSRrMA-5 (13 Ara) zamanlandı.
+- `scripts/yt-keywords.mjs` (YouTube autocomplete talep + rekabet skoru).
+- **ElevenLabs:** 14.713/30.000 kullanıldı (11.151 Gezicorn PP EN dublaj denemeleri, boşa gitti; 3.562 "Kadir Kayışcı" sesi başka sekme/proje). Kullanıcı: **ElevenLabs ile şimdilik hiçbir şey yapma.**
+- **Chatterbox (ücretsiz, yerel) kuruldu ve onaylandı:** venv `C:\Users\Lenovo\Projeler\_tts\cb`, ses referansı `_tts\ref-gezicorn.wav`, işçi `scripts/tts/cb_worker.py`, `yt-dub2.py --engine cb --voice <ref.wav> --speed-ratio 0.9 --no-expand`. CPU'da ~70x gerçek zaman (ekran kartı yok). Turbo (EN) hızlı ama telaffuz bozuk, kapalı. `--expand` (Gemini uzatma) bozuk metin üretiyor, kullanma.
+- **SSD arşivi D:\Gezicorn** (Extreme SSD, bazen çıkarılıyor): 01-Kaynak-Videolar, 02-Reels-Arsiv (v4-v7 taşındı), 03-YouTube-Kapak-Arsiv (youtube-backup/thumbs taşındı; yt-thumb-build/upload artık oraya bakmalı), 04-Dublaj-Arsiv, BENIOKU.txt. Taşıma hatasıyla 4 videonun src.mp4/words.json'u kayboldu (yeniden indirilebilir); MfN7hpiv0gk tam, WSNdPu9Yuac picks/layout kurtarıldı.
+
+**Çalışıyor (arka plan, bitince kontrol et):**
+- PP (xPEahGagzjw) İngilizce dublaj Chatterbox ile: `scratchpad/ml/xPEahGagzjw/cb/` (log `cb.log`), ~15-17 saat. Bitince `yt-dub-qa.py cb en` 2 tur, PASS ise `yt-captions.mjs` (tam çeviri tr_en.json) değil, dublaj Studio'dan (`yt-studio/audio.mjs`) eski EN dublajın yerine.
+- QSa3ycHbmBw kesit hazırlığı (geçici scratchpad/clips, whisper).
+
+**Sıradaki:**
+1. v10 reelleri **Chatterbox Türkçe** ile (kullanıcı onayı). `reels-v9/tts.py` ElevenLabs with-timestamps kullanıyor: Chatterbox'a geçirmek için ses üret + whisper ile kelime/karakter zamanı çıkar (qa.py zaten whisper). Önce 1 reel deneme, kullanıcıya dinlet. 12 konudan 2'si (2027 asgari ücret, 2027 pasaport harcı) resmi rakam bekliyor; * olanlar resmi kaynakla doğrulanmadan üretilmez.
+2. Eski videolardan kesit: MfN7hpiv0gk (D:\Gezicorn\01-Kaynak-Videolar, hazır: pick), QSa3ycHbmBw, xPEahGagzjw, pc0jL4EdZZg (yeniden indir + prep). Kancaları elle kontrol, layout.json gerekirse.
+3. WSNdPu9Yuac dublajları (en/ru/es/zh/ar) Chatterbox ile, gece gece (CPU yavaş).
+4. 7_MN dile özel kapakları yeni tasarımla.
+5. İşler bitince geçici scratchpad/clips ve scratchpad/ml/xPEahGagzjw SSD'ye.
+- Hatırlat: ~14 Ara retitle Shorts karşılaştırması, Ocak başı "2026" başlıkları 2027, Dec 9 rutin pending akışı kontrolü.
