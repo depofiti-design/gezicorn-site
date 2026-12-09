@@ -148,5 +148,10 @@
   "pin_id": "284923113922504673",
   "board": "rehber",
   "at": "2026-12-08T16:55:33.381Z"
+ },
+ "pasaportumu-kaybettim-ne-yapmaliyim-turkiye": {
+  "pin_id": "284923113922522999",
+  "board": "pasaport",
+  "at": "2026-12-09T02:47:10.087Z"
  }
 }
