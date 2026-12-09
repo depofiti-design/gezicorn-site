@@ -2630,7 +2630,11 @@
     "published_at": null,
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-WSNdPu9Yuac-1-cover.jpg",
-    "source_video": "WSNdPu9Yuac"
+    "source_video": "WSNdPu9Yuac",
+    "youtube_short": {
+      "id": "TQwreyVUq3Q",
+      "publish_at": "2026-12-14T15:33:00.000Z"
+    }
   },
   {
     "id": "reel-clip-WSNdPu9Yuac-2",
@@ -2644,7 +2648,11 @@
     "published_at": null,
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-WSNdPu9Yuac-2-cover.jpg",
-    "source_video": "WSNdPu9Yuac"
+    "source_video": "WSNdPu9Yuac",
+    "youtube_short": {
+      "id": "7TShgqltYw4",
+      "publish_at": "2026-12-15T12:56:00.000Z"
+    }
   },
   {
     "id": "reel-clip-WSNdPu9Yuac-4",
@@ -2658,7 +2666,11 @@
     "published_at": null,
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-WSNdPu9Yuac-4-cover.jpg",
-    "source_video": "WSNdPu9Yuac"
+    "source_video": "WSNdPu9Yuac",
+    "youtube_short": {
+      "id": "YNspRQf14IY",
+      "publish_at": "2026-12-16T15:33:00.000Z"
+    }
   },
   {
     "id": "reel-clip-WSNdPu9Yuac-6",
@@ -2672,7 +2684,11 @@
     "published_at": null,
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-WSNdPu9Yuac-6-cover.jpg",
-    "source_video": "WSNdPu9Yuac"
+    "source_video": "WSNdPu9Yuac",
+    "youtube_short": {
+      "id": "iB8dg822qr0",
+      "publish_at": "2026-12-17T12:56:00.000Z"
+    }
   },
   {
     "id": "reel-clip-WSNdPu9Yuac-3",
@@ -2686,7 +2702,11 @@
     "published_at": null,
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-WSNdPu9Yuac-3-cover.jpg",
-    "source_video": "WSNdPu9Yuac"
+    "source_video": "WSNdPu9Yuac",
+    "youtube_short": {
+      "id": "w4-DjPiRFW8",
+      "publish_at": "2026-12-18T15:33:00.000Z"
+    }
   },
   {
     "id": "reel-clip-WSNdPu9Yuac-5",
@@ -2700,6 +2720,10 @@
     "published_at": null,
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-WSNdPu9Yuac-5-cover.jpg",
-    "source_video": "WSNdPu9Yuac"
+    "source_video": "WSNdPu9Yuac",
+    "youtube_short": {
+      "id": "94US04Phjs8",
+      "publish_at": "2026-12-19T12:56:00.000Z"
+    }
   }
 ]
