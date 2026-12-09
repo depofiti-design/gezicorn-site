@@ -528,7 +528,7 @@ const Brand = ({ total }) => {
   );
 };
 
-export const Reel = ({ n, al }) => {
+export const Reel = ({ n, al, aud }) => {
   useFont();
   const { durationInFrames: total } = useVideoConfig();
   const r = specs.reels.find((x) => x.n === n);
@@ -538,7 +538,7 @@ export const Reel = ({ n, al }) => {
     <AbsoluteFill style={{ fontFamily: F }}>
       <Bg />
       <Audio src={staticFile('sfx/bed.mp3')} volume={0.07} loop />
-      <Audio src={staticFile(`audio/${n}.mp3`)} volume={1} />
+      <Audio src={staticFile(`audio/${aud || n}.mp3`)} volume={1} />
       {r.scenes.map((s, i) => {
         const [a, b] = tm[i];
         const dur = b - a;

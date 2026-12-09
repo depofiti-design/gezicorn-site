@@ -1,8 +1,11 @@
-"""v9 reels seslendirme: ElevenLabs with-timestamps.
-Kullanım: python tts.py [reel_n ...]   (boşsa hepsi; var olan ses dosyası atlanır, --force ile yeniden)
+"""v9/v10 reels seslendirme. Varsayılan motor Chatterbox (ücretsiz, yerel, 9 Ara 2026 kullanıcı kararı).
+ElevenLabs sadece --engine eleven ile ve kullanıcı kredi onayıyla.
+Kullanım: python tts.py [reel_n ...] [--engine cb|eleven] [--prefix cb] [--force]
+  Chatterbox: her sahne ayrı üretilir, sessizlik kırpılır, birleştirilir; kelime zamanları whisper ile çıkar.
+  --prefix: çıktı adı <prefix><n>.mp3 (deneme için; render'da props {"n":101,"aud":"cb101"})
 Çıktı: img/social/manual/reels/v8-src/audio/<n>.mp3 + <n>.json (sahne aralıkları + karakter zamanları)
 """
-import base64, json, os, sys, urllib.request
+import base64, difflib, json, os, re, subprocess, sys, tempfile, urllib.request
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'public', 'audio')
@@ -30,17 +33,158 @@ def tts(text):
         return json.load(r)
 
 
+CB_PY = r'C:\Users\Lenovo\Projeler\_tts\cb\Scripts\python.exe'
+CB_WORKER = os.path.join(ROOT, 'scripts', 'tts', 'cb_worker.py')
+CB_REF = os.environ.get('CB_REF', r'C:\Users\Lenovo\Projeler\_tts\ref-gezicorn.wav')
+CB_TEMPO = float(os.environ.get('CB_TEMPO', '1.05'))
+GAP = 0.22
+CB = {}
+WM = {}
+
+
+def cb_say(text, out):
+    if 'p' not in CB:
+        CB['p'] = subprocess.Popen([CB_PY, CB_WORKER], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+                                   text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
+        while not CB['p'].stdout.readline().startswith('ready'):
+            pass
+    CB['p'].stdin.write(json.dumps({'text': text, 'lang': 'tr', 'ref': CB_REF, 'out': out}, ensure_ascii=False) + '\n')
+    CB['p'].stdin.flush()
+    while not (ln := CB['p'].stdout.readline()).startswith('ok'):
+        if not ln:
+            raise RuntimeError('chatterbox işçisi kapandı')
+
+
+def pcm(path):
+    import numpy as np
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 's16le', '-ac', '1', '-ar', '44100', '-'], capture_output=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+
+def trim(a, sr=44100, thr=0.012):
+    import numpy as np
+    idx = np.where(np.abs(a) > thr)[0]
+    if not len(idx):
+        return a
+    return a[max(0, idx[0] - int(0.04 * sr)): idx[-1] + int(0.08 * sr)]
+
+
+def norm_w(w):
+    return re.sub(r'[^\wçğıöşü]', '', w.lower().replace('i̇', 'i'))
+
+
+def word_times(a, text, sr=44100):
+    """whisper kelime zamanlarını senaryo kelimelerine eşler; eşleşmeyenler araya doğrusal yayılır."""
+    import numpy as np
+    if 'm' not in WM:
+        from faster_whisper import WhisperModel
+        WM['m'] = WhisperModel(os.environ.get('WM', 'small'), device='cpu', compute_type='int8')
+    a16 = a[::1][np.round(np.arange(0, len(a), sr / 16000)).astype(int).clip(0, len(a) - 1)]
+    segs, _ = WM['m'].transcribe(a16, language='tr', word_timestamps=True, vad_filter=False, initial_prompt=text)
+    hw = [w for s in segs for w in s.words]
+    sw = text.split()
+    tm = [None] * len(sw)
+    sm = difflib.SequenceMatcher(None, [norm_w(w) for w in sw], [norm_w(w.word) for w in hw], autojunk=False)
+    for blk in sm.get_matching_blocks():
+        for k in range(blk.size):
+            h = hw[blk.b + k]; tm[blk.a + k] = [h.start, h.end]
+    dur = len(a) / sr
+    tm[0] = tm[0] or [0.0, None]
+    tm[-1] = tm[-1] or [None, dur]
+    # boşlukları doldur: bilinen komşular arasında karakter sayısına göre böl
+    i = 0
+    while i < len(sw):
+        if tm[i] and tm[i][0] is not None and tm[i][1] is not None:
+            i += 1; continue
+        j = i
+        while j < len(sw) and not (tm[j] and tm[j][0] is not None and tm[j][1] is not None):
+            j += 1
+        t0 = tm[i - 1][1] if i > 0 else (tm[i][0] or 0.0)
+        t1 = tm[j][0] if j < len(sw) else dur
+        if tm[i] and tm[i][0] is not None:
+            t0 = tm[i][0]
+        if j - 1 >= 0 and tm[j - 1] and tm[j - 1][1] is not None:
+            t1 = tm[j - 1][1]
+        tot = sum(len(w) for w in sw[i:j]) or 1
+        c = t0
+        for k in range(i, j):
+            d = (t1 - t0) * len(sw[k]) / tot
+            tm[k] = [c, c + d]; c += d
+        i = j
+    return sw, tm
+
+
+def cb_reel(r, mp3, js):
+    import numpy as np
+    sr = 44100
+    parts, text, ranges, chars, st, en = [], '', [], [], [], []
+    t = 0.0
+    with tempfile.TemporaryDirectory() as td:
+        for k, s in enumerate(r['scenes']):
+            w = os.path.join(td, f'{k}.wav')
+            cb_say(s['say'], w)
+            a = trim(pcm(w), sr)
+            if CB_TEMPO != 1.0:
+                aw = os.path.join(td, f'{k}t.wav')
+                import wave
+                with wave.open(aw, 'wb') as f:
+                    f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr)
+                    f.writeframes((a * 32767).clip(-32768, 32767).astype(np.int16).tobytes())
+                a = pcm_filter(aw, f'atempo={CB_TEMPO}')
+            sw, tm = word_times(a, s['say'], sr)
+            if text:
+                text += ' '; chars.append(' '); st.append(t - GAP); en.append(t)
+            a0 = len(text)
+            for wi, (word, (w0, w1)) in enumerate(zip(sw, tm)):
+                if wi:
+                    text += ' '; chars.append(' '); st.append(t + tm[wi - 1][1]); en.append(t + w0)
+                n = len(word)
+                for ci, ch in enumerate(word):
+                    text += ch; chars.append(ch)
+                    st.append(t + w0 + (w1 - w0) * ci / n); en.append(t + w0 + (w1 - w0) * (ci + 1) / n)
+            ranges.append([a0, len(text)])
+            parts.append(a); parts.append(np.zeros(int(GAP * sr), np.float32))
+            t += len(a) / sr + GAP
+            print(f"  sahne {k + 1}/{len(r['scenes'])} {len(a) / sr:.1f} sn", flush=True)
+    a = np.concatenate(parts[:-1])
+    wav = mp3[:-4] + '.wav'
+    import wave
+    with wave.open(wav, 'wb') as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr)
+        f.writeframes((a * 32767).clip(-32768, 32767).astype(np.int16).tobytes())
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5', '-ar', '44100', '-b:a', '128k', mp3], check=True)
+    os.remove(wav)
+    assert text == ' '.join(s['say'] for s in r['scenes']), 'metin hizası bozuk'
+    json.dump({'text': text, 'ranges': ranges, 'chars': chars, 'start': [round(x, 3) for x in st], 'end': [round(x, 3) for x in en]},
+              open(js, 'w', encoding='utf8'), ensure_ascii=False)
+    return len(text), en[-1]
+
+
+def pcm_filter(path, af):
+    import numpy as np
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-af', af, '-f', 's16le', '-ac', '1', '-ar', '44100', '-'], capture_output=True).stdout
+    return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+
+
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    force = '--force' in sys.argv
+    av = sys.argv[1:]
+    opt = lambda k, d: av[av.index(k) + 1] if k in av else d
+    engine, prefix = opt('--engine', 'cb'), opt('--prefix', '')
+    args = [a for i, a in enumerate(av) if not a.startswith('--') and (i == 0 or av[i - 1] not in ('--engine', '--prefix'))]
+    force = '--force' in av
     specs = json.load(open(os.path.join(os.path.dirname(__file__), 'specs.json'), encoding='utf8'))['reels']
     os.makedirs(OUT, exist_ok=True)
     for r in specs:
         if args and str(r['n']) not in args:
             continue
-        mp3 = os.path.join(OUT, f"{r['n']}.mp3")
+        mp3 = os.path.join(OUT, f"{prefix}{r['n']}.mp3")
         if os.path.exists(mp3) and not force:
             print('var', r['n']); continue
+        if engine == 'cb':
+            nc, dur = cb_reel(r, mp3, mp3[:-4] + '.json')
+            print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', flush=True); continue
+        if engine != 'eleven':
+            sys.exit('motor: cb ya da eleven')
         text, ranges = '', []
         for s in r['scenes']:
             if text:
@@ -51,7 +195,7 @@ def main():
         al = d['alignment']
         json.dump({'text': text, 'ranges': ranges, 'chars': al['characters'],
                    'start': al['character_start_times_seconds'], 'end': al['character_end_times_seconds']},
-                  open(os.path.join(OUT, f"{r['n']}.json"), 'w', encoding='utf8'), ensure_ascii=False)
+                  open(mp3[:-4] + '.json', 'w', encoding='utf8'), ensure_ascii=False)
         print('ok', r['n'], len(text), 'karakter', round(al['character_end_times_seconds'][-1], 1), 'sn')
 
 

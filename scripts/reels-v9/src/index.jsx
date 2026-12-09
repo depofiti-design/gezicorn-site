@@ -4,7 +4,7 @@ import { Reel, FPS } from './Reel';
 import specs from '../specs.json';
 
 const calc = async ({ props }) => {
-  const al = await fetch(staticFile(`audio/${props.n}.json`)).then((r) => r.json());
+  const al = await fetch(staticFile(`audio/${props.aud || props.n}.json`)).then((r) => r.json());
   const end = al.end[al.end.length - 1];
   return { durationInFrames: Math.ceil((end + 1.3) * FPS), props: { ...props, al } };
 };
