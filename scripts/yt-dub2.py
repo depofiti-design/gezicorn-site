@@ -1,5 +1,5 @@
 """Kaliteli dublaj v2 (28 Kasım 2026, kullanıcı: "kayma, yutma, anlamsız hızlanma olmasın").
-Kullanım: python yt-dub2.py <video.mp4> <segs.json> <tr_LANG.json> <lang> <çıktı_klasörü> [--engine edge|eleven] [--voice ID]
+Kullanım: python yt-dub2.py <video.mp4> <segs.json> <tr_LANG.json> <lang> <çıktı_klasörü> [--engine edge|eleven|cb] [--voice ID|referans.wav]
 Akış:
   1) Her segment doğal hızda seslendirilir (baş/son sessizlik kırpılır).
   2) Kendi zaman aralığına (bir sonraki segmentin başlangıcına kadar) sığmayanlar Gemini'ye
@@ -16,6 +16,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SR = 44100
 MAX_TEMPO = 1.12
 RATIO = 1.0
+LANG = 'en'
 MIN_TEMPO = float(sys.argv[sys.argv.index('--min-tempo') + 1]) if '--min-tempo' in sys.argv else 0.92
 DUCK_UNDER, DUCK_GAP = 0.10, 0.28
 
@@ -74,12 +75,32 @@ async def edge(text, out, voice):
             await asyncio.sleep(3 * (k + 1))
 
 
+CB_PY = r'C:\Users\Lenovo\Projeler\_tts\cb\Scripts\python.exe'
+CB = {}
+
+
+def chatterbox(text, out, ref, lang):
+    """Ücretsiz yerel Chatterbox (9 Ara 2026, kullanıcı: yabancı dil dublajı bununla). voice = referans ses dosyası."""
+    if 'p' not in CB:
+        CB['p'] = subprocess.Popen([CB_PY, os.path.join(HERE, 'tts', 'cb_worker.py')], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                   stderr=subprocess.DEVNULL, text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
+        while not CB['p'].stdout.readline().startswith('ready'):
+            pass
+    CB['p'].stdin.write(json.dumps({'text': text, 'lang': lang, 'ref': os.path.abspath(ref), 'out': os.path.abspath(out)}, ensure_ascii=False) + '\n')
+    CB['p'].stdin.flush()
+    while not (ln := CB['p'].stdout.readline()).startswith('ok'):
+        if not ln:
+            raise RuntimeError('chatterbox işçisi kapandı')
+
+
 def tts(text, cache, engine, voice):
     h = hashlib.md5((engine + voice + text).encode()).hexdigest()[:16]
-    p = os.path.join(cache, h + '.mp3')
+    p = os.path.join(cache, h + ('.wav' if engine == 'cb' else '.mp3'))
     if not os.path.exists(p) or os.path.getsize(p) < 500:
         if engine == 'eleven':
             eleven(text, p, voice)
+        elif engine == 'cb':
+            chatterbox(text, p, voice, LANG)
         else:
             asyncio.run(edge(text, p, voice))
     return p
@@ -181,6 +202,8 @@ def make_srt(cues, lang):
 
 def main():
     video, segp, trp, lang, outdir = sys.argv[1:6]
+    global LANG
+    LANG = lang
     engine = sys.argv[sys.argv.index('--engine') + 1] if '--engine' in sys.argv else 'edge'
     voice = sys.argv[sys.argv.index('--voice') + 1] if '--voice' in sys.argv else (EDGE_VOICES[lang] if engine == 'edge' else 'CwhRBWXzGAHq8TQ4Fs17')
     os.makedirs(outdir, exist_ok=True)
@@ -200,7 +223,7 @@ def main():
             prev.setdefault(c['i'], []).append(c['t'])
         texts = {i: spoken(' '.join(v), lang) for i, v in prev.items()} | {s['i']: '' for s in segs if s['i'] not in prev}
     # Ölçüm turları ücretsiz edge sesiyle (ElevenLabs kredisi sadece son kayıtta harcanır)
-    m_engine, m_voice = ('edge', EDGE_VOICES[lang]) if engine == 'eleven' else (engine, voice)
+    m_engine, m_voice = ('edge', EDGE_VOICES[lang]) if engine in ('eleven', 'cb') else (engine, voice)
     # son sesin edge'e göre süre oranı (klon ses 3 Ara ölçümü: 0.77); ölçümler buna göre düzeltilir
     global RATIO
     RATIO = float(sys.argv[sys.argv.index('--speed-ratio') + 1]) if '--speed-ratio' in sys.argv else 1.0

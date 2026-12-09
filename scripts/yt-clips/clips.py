@@ -111,14 +111,20 @@ def frame_png(hook, vh, path):
     top = (H - vh) // 2
     g.rectangle([0, top, W, top + vh], fill=(0, 0, 0, 0))
     logo = Image.open(LOGO).convert('RGBA').resize((64, 64))
-    im.alpha_composite(logo, (70, 70))
-    g.text((148, 78), 'gezicorn', font=font(FONT_B, 40), fill=CREAM)
+    tight = top < 400  # kırpılmış (büyük) video: üst bant dar, logo alta iner
+    if tight:
+        lw = 64 + 14 + g.textlength('gezicorn', font=font(FONT_B, 40))
+        im.alpha_composite(logo, (int((W - lw) / 2), H - 130))
+        g.text((int((W - lw) / 2) + 78, H - 122), 'gezicorn', font=font(FONT_B, 40), fill=CREAM)
+    else:
+        im.alpha_composite(logo, (70, 70))
+        g.text((148, 78), 'gezicorn', font=font(FONT_B, 40), fill=CREAM)
     f = font(FONT_B, 84)
     lines = wrap(g, tr_upper(hook), f, W - 140)
     while len(lines) > 3:
         f = font(FONT_B, f.size - 8); lines = wrap(g, tr_upper(hook), f, W - 140)
     lh = int(f.size * 1.12)
-    y = top - 50 - lh * len(lines)
+    y = (top - lh * len(lines)) // 2 if tight else top - 50 - lh * len(lines)
     for ln in lines:
         tw = g.textlength(ln, font=f)
         x = (W - tw) / 2
@@ -178,6 +184,15 @@ def render(d, only=None):
     src = os.path.join(d, 'src.mp4')
     sw, sh = map(int, subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout.strip().split(','))
     vh = int(W * sh / sw) // 2 * 2
+    # layout.json (isteğe bağlı): {"cx": 0.48, "aspect": 0.8, "nosubs": true} -> kaynak yüz etrafında 4:5 kırpılır (yüz büyür),
+    # kaynakta gömülü altyazı varsa bizim altyazı kapatılır (çift altyazı olmasın, 9 Ara 2026)
+    lay = json.load(open(os.path.join(d, 'layout.json'), encoding='utf8')) if os.path.exists(os.path.join(d, 'layout.json')) else {}
+    crop = ''
+    if lay.get('aspect'):
+        cw = int(sh * lay['aspect']) // 2 * 2
+        cx0 = max(0, min(sw - cw, int(sw * lay.get('cx', 0.5) - cw / 2)))
+        crop = f'crop={cw}:{sh}:{cx0}:0,'
+        vh = int(W * sh / cw) // 2 * 2
     fontsdir = os.path.join(ROOT, 'scripts', 'fonts').replace('\\', '/')
     for p in picks:
         if only and str(p['no']) not in only:
@@ -212,8 +227,9 @@ def render(d, only=None):
         mp4 = os.path.join(out, f'clip_{n}.mp4')
         ass_ff = ass.replace('\\', '/').replace(':', '\\:')
         fd = fontsdir.replace(':', '\\:')
-        fc = (f"color=c=0x101B30:s={W}x{H}:r=30[bg];[0:v]scale={W}:{vh},setsar=1[v];[bg][v]overlay=0:{(H - vh) // 2}:shortest=1[b];"
-              f"[b][1:v]overlay=0:0[o];[o]subtitles='{ass_ff}':fontsdir='{fd}',scale=720:1280,format=yuv420p[vo];"
+        fc = (f"color=c=0x101B30:s={W}x{H}:r=30[bg];[0:v]{crop}scale={W}:{vh},setsar=1[v];[bg][v]overlay=0:{(H - vh) // 2}:shortest=1[b];" +
+              (f"[b][1:v]overlay=0:0[o];[o]scale=720:1280,format=yuv420p[vo];" if lay.get('nosubs') else
+                 f"[b][1:v]overlay=0:0[o];[o]subtitles='{ass_ff}':fontsdir='{fd}',scale=720:1280,format=yuv420p[vo];") +
               "[0:a]loudnorm=I=-14:TP=-1.5:LRA=11[ao]")
         subprocess.run([ff(), '-v', 'error', '-y', '-ss', str(st), '-to', str(en), '-i', src, '-loop', '1', '-i', png,
                         '-filter_complex', fc, '-map', '[vo]', '-map', '[ao]', '-c:v', 'libx264', '-preset', 'medium', '-crf', '21',
