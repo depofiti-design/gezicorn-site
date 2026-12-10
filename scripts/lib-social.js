@@ -33,7 +33,7 @@ async function callMcp(toolCallParams) {
   return parsed.data;
 }
 
-async function multiExecute(tools, retries = 3) {
+export async function multiExecute(tools, retries = 3) {
   for (let attempt = 1; attempt <= retries; attempt++) {
     const data = await callMcp({
       name: 'COMPOSIO_MULTI_EXECUTE_TOOL',
