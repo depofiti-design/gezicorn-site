@@ -591,3 +591,13 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 4. 7_MN dile özel kapakları yeni tasarımla.
 5. İşler bitince geçici scratchpad/clips ve scratchpad/ml/xPEahGagzjw SSD'ye.
 - Hatırlat: ~14 Ara retitle Shorts karşılaştırması, Ocak başı "2026" başlıkları 2027, Dec 9 rutin pending akışı kontrolü.
+
+## DEVAM NOTU (10 Aralık 2026) — ağır işler bekliyor
+**Bitti:** canlı yayın `_fy3Pkuz6lM` kapak (s1 stili, `thumbs-manual/_fy3Pkuz6lM-v1.jpg`), 18 etiket, açıklama (site linkleri, TikTok linki kaldırıldı: hesabımız doğrulanmadı), "KAMBOÇYA CANLI" listesi. 14 yorum yanıtı (IG 6, FB 2, YT 4). Çıkış harcı 10 Ocak kuralı GİB rehberiyle doğrulandı. FB yorum okuma/yanıtta `page_id` şart (`FACEBOOK_GET_COMMENTS`/`FACEBOOK_CREATE_COMMENT` + `page_id: FB_PAGE_ID`), `lib-social.js` `multiExecute` artık export. Reels zamanlayıcı çalışıyor ama GitHub cron ~2,5 saatte bir tetikliyor (1-3 saat gecikme); çözüm önerisi cron-job.org ile workflow_dispatch (kullanıcı kararı bekliyor).
+**Reels Chatterbox:** `reels-v9/tts.py` varsayılan motor cb (sahne sahne üretir, whisper ile kelime zamanı). Deneme sesi `public/audio/cb101.mp3` + Remotion `aud` prop'u (`{"n":101,"aud":"cb101"}`). Kullanıcı masaüstünde `Gezicorn-Ses-Karsilastirma` ile ElevenLabs/Chatterbox karşılaştırıyor; onay gelirse v10 specs yazılır.
+**Ağır işler (sonra):**
+1. Canlı yayın bölüm zaman damgaları: YouTube işlemesi bitince ASR altyazı (`yt-ml-prep.mjs`) ile.
+2. PP (xPEahGagzjw) EN Chatterbox dublajı: 117 parçadan 50'si `scratchpad/ml/xPEahGagzjw/cb/tts_cache` içinde, aynı komut kaldığı yerden devam eder (src: session scratchpad `clips/xPEahGagzjw/src.mp4`).
+3. QSa3ycHbmBw 4 kesit: picks/words düzeltildi (whisper medium + elle), `clips.py render <klasör>` (klasör session scratchpad `clips/QSa3ycHbmBw`, yedek picks `D:\Gezicorn\01-Kaynak-Videolar\QSa3ycHbmBw`). Gömülü altyazı yok.
+4. MfN7hpiv0gk 4 kesit: `D:\...\MfN7hpiv0gk\picks.json` yazıldı (cümle zamanlı); render öncesi bu aralıkları whisper medium ile yeniden dök (small döküm bozuk), sınırları kelimeye oturt. 3 numara hassas (not açıklamada).
+5. Cb101 reel render (kullanıcı sesi onaylarsa), WSNdPu9Yuac dublajları, 7_MN dil kapakları, pc0jL4EdZZg yeniden indir.
