@@ -601,3 +601,9 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 3. QSa3ycHbmBw 4 kesit: picks/words düzeltildi (whisper medium + elle), `clips.py render <klasör>` (klasör session scratchpad `clips/QSa3ycHbmBw`, yedek picks `D:\Gezicorn\01-Kaynak-Videolar\QSa3ycHbmBw`). Gömülü altyazı yok.
 4. MfN7hpiv0gk 4 kesit: `D:\...\MfN7hpiv0gk\picks.json` yazıldı (cümle zamanlı); render öncesi bu aralıkları whisper medium ile yeniden dök (small döküm bozuk), sınırları kelimeye oturt. 3 numara hassas (not açıklamada).
 5. Cb101 reel render (kullanıcı sesi onaylarsa), WSNdPu9Yuac dublajları, 7_MN dil kapakları, pc0jL4EdZZg yeniden indir.
+
+### 11 Aralık 2026: yorumlar + SEO turu
+- Yorumlar: YT 3, FB 7 ("yabancıya para gözüyle" reeli, hassas genelleme onaylanmadan), IG 1 yanıt. Küfürlü/siyasi ("haraç", "kaz gibi soyuyorlar") cevapsız. Tarama betiği `scripts/tmp-check-all.mjs` (YT kanal yorumları 4 gün, FB reel yorumları 21 gün, IG son 10 medya; `multiExecute` sonucu doğrudan `.data`).
+- GSC fırsatları: `ucakta-bagaj-...` başlık "Yurt Dışı Bagaj Hakkı Kaç Kg?", THY/Pegasus 2026 hakları, sırt çantası, Montreal 1.519 SDR (28 Ara 2024) eklendi; `yurt-disinda-para-transferi-...` Western Union ücretlendirmesi, yurt dışından para alma, SWIFT OUR/SHA/BEN eklendi.
+- Yeni yazı `kambocyaya-ne-zaman-gidilir-aylara-gore-hava` (canlı yayın `_fy3Pkuz6lM` gömülü, canlı yayın açıklamasına da linklendi). Otomasyonun 4 kapaksız yazısına kapak eklendi.
+- `build-static.js` işi bitirip (sitemap/llms yazıldıktan sonra) süreçten çıkmıyor: `timeout 280 node build-static.js` ile çalıştır, log'da "build-static: ... üretildi" satırı varsa başarılı.
