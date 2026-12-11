@@ -163,5 +163,10 @@
   "pin_id": "284923113922567302",
   "board": "vize",
   "at": "2026-12-10T08:56:12.374Z"
+ },
+ "yurt-disinda-gozaltina-alinirsan-konsolosluk-ne-yapar": {
+  "pin_id": "284923113922595919",
+  "board": "rehber",
+  "at": "2026-12-11T04:32:16.159Z"
  }
 }
