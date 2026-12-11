@@ -182,6 +182,7 @@ Tüm içeriğin tek dosyada tam metni (daha derin okuma için): https://www.gezi
 
 ## Güncel haberler
 
+- [AB Dijital Seyahat Uygulaması Türkleri İlgilendiriyor mu?](https://www.gezicorn.com/yazi/ab-dijital-seyahat-uygulamasi-turkleri-ilgilendiriyor-mu/): AB, dijital seyahat uygulamasında anlaştı: pasaport bilgisi sınırdan 36 saat önce iletilebilecek. Bu, Türkleri nasıl etkiliyor, ne zaman başlıyor?
 - [Büyükelçilik ile Konsolosluk Arasındaki Fark Nedir?](https://www.gezicorn.com/yazi/buyukelcilik-konsolosluk-arasindaki-fark-nedir/): Büyükelçilik ile konsolosluk aynı şey değil. Vatandaşlık işlemleri için hangisine gidilmesi gerektiğini ve aradaki pratik farkı anlatıyoruz.
 - [Apostil Nedir, Hangi Belgeler İçin Gerekir?](https://www.gezicorn.com/yazi/apostil-nedir-hangi-belgeler-icin-gerekir/): Apostil, Türk belgelerinin yurt dışında resmi geçerlilik kazanması için gereken onay şerhidir. Nereden alınır, kaça çıkar, kimler için şart, burada anlatıyoruz.
 - [2027 Pasaport Harcı Ne Kadar? 6 Aylıktan 10 Yıllığa Ücretler](https://www.gezicorn.com/yazi/2027-pasaport-harci-ne-kadar/): 2027 yeniden değerleme oranı %27,83 oldu. 10 yıllık pasaport harcı yaklaşık 17.142 TL, defterle 18.868 TL. Tüm süreler, 2026 farkı ve zamdan önce ne yapmalı.

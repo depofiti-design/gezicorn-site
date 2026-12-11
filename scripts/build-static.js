@@ -10,9 +10,45 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync
 import { fileURLToPath } from 'url';
 import path from 'path';
 import { execFileSync } from 'child_process';
-import { collection, getDocs } from 'firebase/firestore';
-import { db } from './firebase-client.js';
 import { FOOT_HTML, CSS_V } from './site-parts.js';
+
+// Okuma, Firebase JS SDK'sının grpc-web/WebChannel katmanı yerine düz Firestore REST API ile yapılır.
+// Sebep (11 Aralık 2026): bu script GitHub Actions'ta SDK'nın getDocs çağrısında (long polling açık olsa da)
+// hiç çıktı vermeden saatlerce asılı kalıyordu, düz HTTPS GET ile aynı sorun yaşanmıyor. Firestore kuralları
+// zaten herkese açık okumaya izin veriyor, bu yüzden kimlik doğrulama gerekmiyor.
+const FS_BASE = 'https://firestore.googleapis.com/v1/projects/gezicorn/databases/(default)/documents';
+function fsDecodeValue(v) {
+  if (!v) return null;
+  if ('stringValue' in v) return v.stringValue;
+  if ('booleanValue' in v) return v.booleanValue;
+  if ('integerValue' in v) return parseInt(v.integerValue, 10);
+  if ('doubleValue' in v) return v.doubleValue;
+  if ('nullValue' in v) return null;
+  if ('timestampValue' in v) return { seconds: Math.floor(new Date(v.timestampValue).getTime() / 1000) };
+  if (v.mapValue) return fsDecodeFields(v.mapValue.fields || {});
+  if (v.arrayValue) return (v.arrayValue.values || []).map(fsDecodeValue);
+  return null;
+}
+function fsDecodeFields(fields) {
+  const out = {};
+  for (const [k, val] of Object.entries(fields || {})) out[k] = fsDecodeValue(val);
+  return out;
+}
+async function fsGetCollection(name) {
+  const out = [];
+  let pageToken;
+  do {
+    const url = `${FS_BASE}/${name}?pageSize=300${pageToken ? `&pageToken=${encodeURIComponent(pageToken)}` : ''}`;
+    const res = await fetch(url, { signal: AbortSignal.timeout(30000) });
+    if (!res.ok) throw new Error(`Firestore REST "${name}" okunamadı: HTTP ${res.status}`);
+    const data = await res.json();
+    for (const doc of (data.documents || [])) {
+      out.push({ _id: doc.name.split('/').pop(), ...fsDecodeFields(doc.fields) });
+    }
+    pageToken = data.nextPageToken;
+  } while (pageToken);
+  return out;
+}
 
 const BASE = 'https://www.gezicorn.com';
 const AFF = JSON.parse(readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), 'affiliates.json'), 'utf-8'));
@@ -413,9 +449,10 @@ ${FOOTER}
 }
 
 // ---- çalıştır ----
-const snap = await getDocs(collection(db, 'posts'));
-const posts = snap.docs.map(d => {
-  const p = d.data();
+console.log('Firestore\'dan yazılar okunuyor (REST)...');
+const postsRaw = await fsGetCollection('posts');
+console.log(`${postsRaw.length} doküman okundu.`);
+const posts = postsRaw.map(p => {
   const created = p.created_at?.seconds ? new Date(p.created_at.seconds * 1000) : new Date('2026-08-01');
   const updated = p.updated_at?.seconds ? new Date(p.updated_at.seconds * 1000) : created;
   return { ...p, created, updated, ts: created.getTime() };
@@ -502,7 +539,7 @@ if (idx.includes('<!--LATEST_START-->')) {
 // Ziyaretçi tarayıcısı Firestore'a hiç bağlanmasın diye ana sayfa/posts/danışmanlık verisi statik JSON'a yazılır
 // (8 Aralık 2026: okuma kotası saldırısı ve hız). Panelden yapılan değişiklik bir sonraki build'de görünür.
 {
-  const all = async (c) => (await getDocs(collection(db, c))).docs.map(d => ({ _id: d.id, ...d.data() }));
+  const all = fsGetCollection;
   const sec = (d) => (d.created_at && d.created_at.seconds) || 0;
   const pick = (o, keys) => Object.fromEntries(keys.filter(k => o[k] != null).map(k => [k, o[k]]));
   const [banners, social, countries, deals, recs, settings] = await Promise.all(['banners', 'social_links', 'countries', 'deals', 'route_recommendations', 'settings'].map(all));
