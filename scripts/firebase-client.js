@@ -1,5 +1,5 @@
 import { initializeApp } from 'firebase/app';
-import { getFirestore } from 'firebase/firestore';
+import { initializeFirestore } from 'firebase/firestore';
 import { getAuth, signInWithEmailAndPassword } from 'firebase/auth';
 import { readFileSync, existsSync, mkdirSync, writeFileSync } from 'fs';
 
@@ -14,7 +14,10 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
-export const db = getFirestore(app);
+// GitHub Actions runner'larında varsayılan WebChannel akışı bazen hiç bağlanmadan asılı kalıyor
+// (11 Aralık 2026: apply-pending.yml iki gün üst üste 6 saat sonra iptal edildi, build-static.js
+// getDocs çağrısından sonra hiç çıktı vermedi). Long polling'e otomatik geçiş bunu engelliyor.
+export const db = initializeFirestore(app, { experimentalAutoDetectLongPolling: true });
 
 // Yazma yetkisi (8 Aralık 2026): Firestore kuralları yazmayı sadece "yazar" hesabına açıyor.
 // Kimlik bilgisi sırasıyla: ortam değişkenleri (GitHub Actions / bulut rutini) ya da yerel gitignore'lu dosya.
