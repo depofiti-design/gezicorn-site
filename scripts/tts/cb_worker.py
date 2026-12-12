@@ -1,8 +1,13 @@
 """Chatterbox kalıcı işçi (9 Aralık 2026). Model bir kez yüklenir, stdin'den JSON satırları okur:
 {"text","lang","ref","out"} -> wav yazar, stdout'a "ok <sn>" basar. Venv: C:/Users/Lenovo/Projeler/_tts/cb
 İngilizce Turbo hızlı ama telaffuzu bozuk (9 Ara testi), varsayılan kapalı (CB_TURBO=1 ile aç), diğer diller Multilingual."""
-import json, os, sys, time, torch, torchaudio as ta
+import gc, json, os, sys, time, torch, torchaudio as ta
 torch.set_num_threads(os.cpu_count() or 4)
+# Yüklenen ağırlıklar kopyalanmaz, doğrudan kullanılır: bellek 8,8 GB yerine ~5 GB (laptop 7,8 GB RAM)
+_load = torch.nn.Module.load_state_dict
+def _assign(self, sd, strict=True, assign=False):
+    r = _load(self, sd, strict=strict, assign=True); gc.collect(); return r
+torch.nn.Module.load_state_dict = _assign
 M = {}
 def model(lang):
     key = 'turbo' if lang == 'en' and os.environ.get('CB_TURBO', '0') == '1' else 'mtl'

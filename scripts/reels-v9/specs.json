@@ -1090,9 +1090,11 @@
      "type": "myth",
      "wrong": "Ret çıkarsa ücret geri yatar",
      "right": "Ret çıksa da ücret iade EDİLMEZ",
-     "say": "Gelmez. Avrupa Birliği'nin kuralı açık: ücret, başvurun incelensin diye alınıyor. Başvurun reddedilse de iade yok.",
+     "say": "Gelmez. Avrupa Birliği'nin kuralı açık: ücret, başvurun incelensin diye alınıyor. Sonuç olumsuz olsa da iade yok.",
      "must": [
-      "reddedilse"
+      "gelmez",
+      "olumsuz",
+      "iade"
      ]
     },
     {

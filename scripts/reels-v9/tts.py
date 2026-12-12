@@ -44,7 +44,7 @@ WM = {}
 
 def cb_say(text, out):
     if 'p' not in CB:
-        CB['p'] = subprocess.Popen([CB_PY, CB_WORKER], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+        CB['p'] = subprocess.Popen([CB_PY, CB_WORKER], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cb_worker.log'), 'w', encoding='utf8'),
                                    text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
         while not CB['p'].stdout.readline().startswith('ready'):
             pass
@@ -140,35 +140,73 @@ def hear(a, text, sr=44100):
     return difflib.SequenceMatcher(None, key(text), key(heard), autojunk=False).ratio(), heard
 
 
-def best_take(text, td, sr, must=()):
-    """Sahneyi en fazla TAKES kez üretir, en net okunanı seçer. Kayıtlar audio-cache altında kalır (metin değişmezse yeniden üretilmez).
-    must: mutlaka doğru duyulması gereken kelimeler; biri duyulmazsa o deneme geçer sayılmaz."""
+def takes(text):
     import glob, hashlib
     os.makedirs(CACHE, exist_ok=True)
-    h = hashlib.md5(text.encode()).hexdigest()[:12]
-    best = None
-    files = sorted(glob.glob(os.path.join(CACHE, f'{h}-*.wav')))
-    n = 0
-    while True:
-        if n < len(files):
-            a = pcm(files[n])
-        elif n < TAKES:
-            w = os.path.join(td, 'x.wav'); cb_say(text, w)
-            t = os.path.join(td, 'xt.wav'); write_wav(t, trim(pcm(w), sr), sr)
-            a = pcm_filter(t, f'atempo={CB_TEMPO}') if CB_TEMPO != 1.0 else pcm(t)
-            write_wav(os.path.join(CACHE, f'{h}-{n}.wav'), a, sr)
-        else:
-            break
-        sc, heard = hear(a, text, sr); n += 1
-        low = heard.replace('İ', 'i').replace('I', 'ı').lower()
-        miss = [m for m in must if m not in low]
-        sc -= 0.2 * len(miss)
-        print(f'    deneme {n}: {sc:.2f} {heard}' + (f'  EKSİK: {miss}' if miss else ''), flush=True)
-        if best is None or sc > best[0]:
-            best = (sc, a)
-        if sc >= PASS:
-            break
-    return best[1]
+    h = os.path.join(CACHE, hashlib.md5(text.encode()).hexdigest()[:12])
+    return h, sorted(glob.glob(h + '-*.wav'))
+
+
+def new_take(text, td, sr):
+    h, files = takes(text)
+    w = os.path.join(td, 'x.wav'); cb_say(text, w)
+    t = os.path.join(td, 'xt.wav'); write_wav(t, trim(pcm(w), sr), sr)
+    a = pcm_filter(t, f'atempo={CB_TEMPO}') if CB_TEMPO != 1.0 else pcm(t)
+    write_wav(f'{h}-{len(files)}.wav', a, sr)
+
+
+def score(path, text, sr, must=()):
+    """Denemenin puanı; dinleme sonucu .txt olarak saklanır, ikinci kez dinlenmez."""
+    js = path[:-4] + '.txt'
+    if os.path.exists(js):
+        sc, heard = json.load(open(js, encoding='utf8'))
+    else:
+        sc, heard = hear(pcm(path), text, sr)
+        json.dump([sc, heard], open(js, 'w', encoding='utf8'), ensure_ascii=False)
+    low = heard.replace('İ', 'i').replace('I', 'ı').lower()
+    miss = [m for m in must if m not in low]
+    return sc - 0.2 * len(miss), heard, miss
+
+
+def cb_close():
+    if 'p' in CB:
+        p = CB.pop('p'); p.stdin.close(); p.wait(60)
+
+
+def prepare(reels, sr=44100):
+    """Ses modeli ve dinleme modeli aynı anda belleğe sığmıyor (7,8 GB RAM): önce tüm sahneler üretilir, model kapanır,
+    sonra dinlenir. Geçemeyen sahneler için TAKES dolana kadar yeni tur açılır. Yarıda kalırsa kaldığı yerden sürer."""
+    import gc
+    sc = [s for r in reels for s in r['scenes']]
+    step = 2
+    with tempfile.TemporaryDirectory() as td:
+        while True:
+            for s in sc:
+                for f in takes(s['say'])[1]:
+                    if not os.path.exists(f[:-4] + '.txt'):
+                        v, heard, miss = score(f, s['say'], sr, s.get('must', ()))
+                        print(f'    {os.path.basename(f)} {v:.2f} {heard}' + (f'  EKSİK: {miss}' if miss else ''), flush=True)
+            todo = []
+            for s in sc:
+                fs = takes(s['say'])[1]
+                if len(fs) < TAKES and not any(score(f, s['say'], sr, s.get('must', ()))[0] >= PASS for f in fs):
+                    todo.append((s, min(step, TAKES - len(fs))))
+            if not todo:
+                return
+            WM.clear(); gc.collect()
+            print(f'  tur: {len(todo)} sahne üretilecek', flush=True)
+            for s, k in todo:
+                for _ in range(k):
+                    new_take(s['say'], td, sr)
+                print('    üretildi:', s['say'][:50], flush=True)
+            cb_close()
+
+
+def best_take(text, td, sr, must=()):
+    """Hazır denemelerden en net okunanı (must: mutlaka doğru duyulması gereken kelimeler)."""
+    v, f = max((score(f, text, sr, must)[0], f) for f in takes(text)[1])
+    print(f'    seçilen {os.path.basename(f)} {v:.2f}' + ('' if v >= PASS else '  DİKKAT: eşik altı'), flush=True)
+    return pcm(f)
 
 
 def cb_reel(r, mp3, js):
@@ -230,6 +268,8 @@ def main():
     force = '--force' in av
     specs = json.load(open(os.path.join(os.path.dirname(__file__), 'specs.json'), encoding='utf8'))['reels']
     os.makedirs(OUT, exist_ok=True)
+    if engine == 'cb':
+        prepare([r for r in specs if (not args or str(r['n']) in args) and (force or not os.path.exists(os.path.join(OUT, f"{prefix}{r['n']}.mp3")))])
     for r in specs:
         if args and str(r['n']) not in args:
             continue
