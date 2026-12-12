@@ -51,3 +51,4 @@ const fullOut = `# Gezicorn — tam içerik dökümü
   .join('\n');
 writeFileSync('../llms-full.txt', fullOut, 'utf-8');
 console.log('llms-full.txt yazıldı:', Math.round(fullOut.length / 1024), 'KB,', posts.length, 'yazının tam metni');
+process.exit(0); // Firebase bağlantısı süreci açık tutuyor, build-static.js'i kilitliyordu (12 Aralık 2026)

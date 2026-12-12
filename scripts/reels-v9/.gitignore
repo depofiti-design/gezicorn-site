@@ -1,3 +1,5 @@
 node_modules/
 public/audio/
 out/
+
+audio-cache/

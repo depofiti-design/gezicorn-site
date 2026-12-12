@@ -1047,7 +1047,7 @@
       "v": "1.000 $ +"
      },
      "diff": "LÜKS DEĞİL, DÜZGÜN",
-     "say": "Yedi yüz dolarla düzgün yaşarsın ama lüks yok. Rahat etmek istiyorsan bin dolar ve üstü lazım."
+     "say": "Yedi yüz dolarla düzgün yaşarsın, ama lüks olmaz. Rahat etmek için bin dolar ve üstü lazım."
     },
     {
      "type": "number",
@@ -1057,7 +1057,7 @@
      "unit": "$",
      "badge": "KENARDA DURSUN",
      "note": "Önerim: 2.000-3.000 $",
-     "say": "Bir de kenarda iki, üç bin dolar kötü gün paran olsun. Acil dönüş bileti ucuz değil."
+     "say": "Ayrıca kenarda iki, üç bin dolar kötü gün paran olsun. Acil dönüş bileti pahalıya gelir."
     },
     {
      "type": "cta",
@@ -1089,16 +1089,16 @@
      "type": "myth",
      "wrong": "Ret çıkarsa ücret geri yatar",
      "right": "Ret çıksa da ücret iade EDİLMEZ",
-     "say": "Gelmez. Avrupa Birliği Vize Kodu açık: ücret, başvurunun incelenmesi için alınıyor. Sonuç ret olsa da iade yok."
+     "say": "Gelmez. Avrupa Birliği'nin kuralı açık: ücret, başvurun incelensin diye alınıyor. Sonuç ret olsa da iade yok."
     },
     {
      "type": "list",
-     "title": "SADECE 2 İSTİSNA",
+     "title": "SADECE 2 DURUMDA İADE",
      "items": [
       "Yanlış ülkeye başvurduysan",
       "Dosyan hiç işleme alınmadıysa"
      ],
-     "say": "Sadece iki istisna var. Yanlış ülkeye başvurduysan, ya da dosyan hiç işleme alınmadıysa."
+     "say": "Sadece iki durumda iade var. Yanlış ülkeye başvurduysan, ya da dosyan hiç işleme alınmadıysa."
     },
     {
      "type": "list",
@@ -1108,7 +1108,7 @@
       "İtiraz yolu aynı formda yazar",
       "Eksiği kapatmadan tekrar başvurma"
      ],
-     "say": "Ret gelirse önce formdaki gerekçeyi oku. İtiraz hakkın var, yolu aynı formda yazıyor. Eksiği kapatmadan tekrar başvurma, çünkü ücreti yeniden ödersin."
+     "say": "Ret gelirse önce formdaki gerekçeyi oku. İtiraz hakkın var, yolu aynı formda yazıyor. Eksiği kapatmadan tekrar başvurma, ücreti bir daha ödersin."
     },
     {
      "type": "cta",
@@ -1134,7 +1134,7 @@
       "20 € YENİ İZİN",
       "TÜRKLERE DE Mİ?"
      ],
-     "say": "Avrupa'ya girişte yirmi avroluk yeni bir izin geliyor. Peki Türkler de ödeyecek mi?"
+     "say": "Avrupa'ya giriş için yeni bir izin geliyor, ücreti yirmi avro. Peki Türkler de ödeyecek mi?"
     },
     {
      "type": "myth",
@@ -1150,13 +1150,13 @@
       "Yeşil ve gri: vizesiz giriş devam",
       "İkisinde de ETIAS yok"
      ],
-     "say": "Bordo pasaportun varsa yine Schengen vizesi alacaksın. Yeşil ya da gri pasaportun varsa vizesiz giriş devam ediyor."
+     "say": "Bordo pasaportla yine Schengen vizesi alacaksın. Yeşil ya da gri pasaportla vizesiz giriş devam ediyor."
     },
     {
      "type": "number",
      "label": "NE ZAMAN BAŞLIYOR?",
      "text": "TARİH YOK, BAŞVURU DA YOK",
-     "say": "Üstelik sistem henüz açılmadı, başvuru da alınmıyor. Sana bugün bu izni satan siteye para verme."
+     "say": "Zaten sistem daha açılmadı, başvuru da alınmıyor. Bugün sana bu izni satan siteye para verme."
     },
     {
      "type": "cta",
@@ -1210,7 +1210,7 @@
       "Biraz nakit, ayrı cepte",
       "Yurt dışı kullanımını aç"
      ],
-     "say": "Asıl çözüm gitmeden önce. Farklı bankadan ikinci bir kart al, biraz nakdi ayrı cepte taşı."
+     "say": "Asıl çözüm gitmeden önce. Farklı bankadan ikinci bir kart al, yanında biraz da nakit para taşı."
     },
     {
      "type": "cta",

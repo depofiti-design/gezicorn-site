@@ -114,6 +114,59 @@ def word_times(a, text, sr=44100):
     return sw, tm
 
 
+CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'audio-cache')
+TAKES = int(os.environ.get('CB_TAKES', '4'))
+PASS = float(os.environ.get('CB_PASS', '0.95'))
+NUMW = set('bir iki üç dört beş altı yedi sekiz dokuz on yirmi otuz kırk elli altmış yetmiş seksen doksan yüz bin milyon yüzde'.split())
+
+
+def write_wav(path, a, sr):
+    import wave
+    import numpy as np
+    with wave.open(path, 'wb') as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr)
+        f.writeframes((a * 32767).clip(-32768, 32767).astype(np.int16).tobytes())
+
+
+def hear(a, text, sr=44100):
+    """Senaryoyu bilmeyen whisper medium ile dinler: (benzerlik 0-1, duyulan). Sayılar ve boşluk farkı sayılmaz."""
+    import numpy as np
+    if 'q' not in WM:
+        from faster_whisper import WhisperModel
+        WM['q'] = WhisperModel('medium', device='cpu', compute_type='int8')
+    a16 = a[np.round(np.arange(0, len(a), sr / 16000)).astype(int).clip(0, len(a) - 1)]
+    heard = ' '.join(x.text for x in WM['q'].transcribe(a16, language='tr', vad_filter=False)[0]).strip()
+    key = lambda t: ''.join(w for w in (norm_w(x) for x in t.replace('avro', 'euro').replace('Avro', 'euro').split()) if w and w not in NUMW and not w[0].isdigit())
+    return difflib.SequenceMatcher(None, key(text), key(heard), autojunk=False).ratio(), heard
+
+
+def best_take(text, td, sr):
+    """Sahneyi en fazla TAKES kez üretir, en net okunanı seçer. Kayıtlar audio-cache altında kalır (metin değişmezse yeniden üretilmez)."""
+    import glob, hashlib
+    os.makedirs(CACHE, exist_ok=True)
+    h = hashlib.md5(text.encode()).hexdigest()[:12]
+    best = None
+    files = sorted(glob.glob(os.path.join(CACHE, f'{h}-*.wav')))
+    n = 0
+    while True:
+        if n < len(files):
+            a = pcm(files[n])
+        elif n < TAKES:
+            w = os.path.join(td, 'x.wav'); cb_say(text, w)
+            t = os.path.join(td, 'xt.wav'); write_wav(t, trim(pcm(w), sr), sr)
+            a = pcm_filter(t, f'atempo={CB_TEMPO}') if CB_TEMPO != 1.0 else pcm(t)
+            write_wav(os.path.join(CACHE, f'{h}-{n}.wav'), a, sr)
+        else:
+            break
+        sc, heard = hear(a, text, sr); n += 1
+        print(f'    deneme {n}: {sc:.2f} {heard}', flush=True)
+        if best is None or sc > best[0]:
+            best = (sc, a)
+        if sc >= PASS:
+            break
+    return best[1]
+
+
 def cb_reel(r, mp3, js):
     import numpy as np
     sr = 44100
@@ -121,16 +174,7 @@ def cb_reel(r, mp3, js):
     t = 0.0
     with tempfile.TemporaryDirectory() as td:
         for k, s in enumerate(r['scenes']):
-            w = os.path.join(td, f'{k}.wav')
-            cb_say(s['say'], w)
-            a = trim(pcm(w), sr)
-            if CB_TEMPO != 1.0:
-                aw = os.path.join(td, f'{k}t.wav')
-                import wave
-                with wave.open(aw, 'wb') as f:
-                    f.setnchannels(1); f.setsampwidth(2); f.setframerate(sr)
-                    f.writeframes((a * 32767).clip(-32768, 32767).astype(np.int16).tobytes())
-                a = pcm_filter(aw, f'atempo={CB_TEMPO}')
+            a = best_take(s['say'], td, sr)
             sw, tm = word_times(a, s['say'], sr)
             if text:
                 text += ' '; chars.append(' '); st.append(t - GAP); en.append(t)
@@ -166,8 +210,16 @@ def pcm_filter(path, af):
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
 
 
+def keep_awake():
+    """Üretim sürerken laptop uykuya geçmesin (sadece bu süreç boyunca, sistem ayarı değişmez)."""
+    if os.name == 'nt':
+        import ctypes
+        ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | 0x00000001)
+
+
 def main():
     av = sys.argv[1:]
+    keep_awake()
     opt = lambda k, d: av[av.index(k) + 1] if k in av else d
     engine, prefix = opt('--engine', 'cb'), opt('--prefix', '')
     args = [a for i, a in enumerate(av) if not a.startswith('--') and (i == 0 or av[i - 1] not in ('--engine', '--prefix'))]

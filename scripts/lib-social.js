@@ -143,7 +143,7 @@ export async function postFacebookVideo({ file_url, title, description }) {
 export async function postFacebookComment({ object_id, message }) {
   const result = await multiExecute([{
     tool_slug: 'FACEBOOK_CREATE_COMMENT',
-    arguments: { object_id, message },
+    arguments: { page_id: FB_PAGE_ID, object_id, message }, // page_id şart: bağlantı birden çok sayfa yönetiyor
     account: FB_ACCOUNT
   }]);
   return result.id;
