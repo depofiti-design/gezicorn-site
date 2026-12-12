@@ -4,6 +4,47 @@
 
 ---
 
+# İlk Kez Pasaport Nasıl Çıkarılır? Randevu ve Belgeler
+
+URL: https://www.gezicorn.com/yazi/ilk-kez-pasaport-nasil-cikarilir-randevu-belgeler/
+Kategori: Güncel haberler
+
+> **Kısaca:** İlk kez pasaport çıkarmak için önce randevu.nvi.gov.tr veya e-Devlet üzerinden nüfus müdürlüğünden randevu alınır, başvuru sırasında kimlik, harç dekontu ve (erkeklerde) askerlik belgesiyle biyometrik veri alınır, pasaport genelde birkaç iş günü içinde PTT ile adrese teslim edilir.
+
+## Nereye ve nasıl başvurulur
+İlk pasaport başvurusu, ikamet ettiğin ilin veya ilçenin nüfus müdürlüğüne yapılır. Randevu almak için randevu.nvi.gov.tr adresini kullanabilir, ya da e-Devlet üzerinden Nüfus ve Vatandaşlık İşleri hizmetlerinden ilerleyebilirsin. Randevu almadan gişeye gidip işlem yaptırmak çoğu nüfus müdürlüğünde artık mümkün değil, bu yüzden önce randevu şart. Yurt dışında yaşıyorsan bulunduğun ülkedeki T.C. büyükelçiliği veya konsolosluğundan randevu alman gerekiyor.
+
+## Gerekli belgeler
+- Türkiye Cumhuriyeti kimlik kartı.
+- Pasaport harcının yatırıldığını gösteren dekont, bazı müdürlüklerde işlem sırasında da ödenebiliyor.
+- Erkekler için askerlik durumunu gösteren belge, askerlik şubesinden ya da e-Devlet'ten alınabilir.
+- Varsa eski pasaport, ilk başvuruda zorunlu değil ama varsa götürmen süreci hızlandırıyor.
+- 18 yaşından küçükler için veli ya da vasinin kimliği ve başvuruya refakati gerekiyor.
+
+## Biyometrik veri ve fotoğraf nasıl alınıyor
+Türkiye'de pasaportlar artık ikinci nesil biyometrik formatında basılıyor. Bu yüzden ayrıca fotoğraf stüdyosuna gitmene gerek kalmıyor, parmak izin ve yüz görüntün başvuru sırasında gişede dijital olarak kaydediliyor. Bazı nüfus müdürlükleri hâlâ biyometrik standartlara uygun bir vesikalık da isteyebiliyor, bu yüzden yanında birkaç adet taze çekilmiş fotoğraf bulundurmak zarar vermez.
+
+## Pasaport ne zaman ve nasıl teslim ediliyor
+Başvurudan sonra pasaport merkezi bir basım tesisinde üretiliyor, bu yüzden gişede elden teslim edilmiyor. Genelde birkaç iş günü içinde PTT Kargo aracılığıyla verdiğin adrese gönderiliyor, bazı durumlarda nüfus müdürlüğünden elden de alınabiliyor. Teslimat süresi şehre ve o dönemki iş yüküne göre değişebilir, kesin süre için randevu aldığın müdürlükten bilgi almak en sağlıklısı.
+
+## Harç ne kadar, hangi süreyi seçmeliyim
+Pasaport harcı, seçtiğin geçerlilik süresine göre (6 ay, 1, 2, 3, 5 ya da 10 yıl) değişiyor, güncel rakamları [2027 Pasaport Harcı Ne Kadar?](/yazi/2027-pasaport-harci-ne-kadar/) yazımızda bulabilirsin. Sık seyahat etmeyi planlıyorsan uzun süreli pasaport başta biraz daha pahalı gelse de yeniden başvuru derdinden kurtarıyor.
+
+## Sık sorulan sorular
+
+### Pasaport başvurusu için fotoğraf getirmem gerekiyor mu?
+Hayır, gerekmiyor, yüz görüntün başvuru sırasında gişede biyometrik olarak çekiliyor. Ama bazı müdürlükler yine de yedek bir vesikalık istiyor, [ICAO standartlarına uygun](/yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/) bir fotoğraf bulundurman iyi olur.
+
+### Çocuğumun pasaportu için ayrıca randevu mu almalıyım?
+Evet, her yaştan kişi için (bebekler dahil) ayrı randevu ve ayrı başvuru gerekiyor, süreç benzer ama bazı ek belgeler isteniyor, detayları [bebek pasaportu nasıl çıkarılır](/yazi/bebek-pasaportu-nasil-cikarilir-gerekli-belgeler/) yazımızda var.
+
+### Pasaportum biyometrik mi, nasıl anlarım?
+2010'lardan sonra çıkarılan tüm Türk pasaportları biyometrik formatında, kapağındaki çip simgesiyle ayırt edebilirsin, farkını [biyometrik pasaport nedir](/yazi/biyometrik-pasaport-e-pasaport-nedir-farki-ne/) yazımızda anlattık.
+
+Güncel randevu ve belge şartlarını başvurudan önce [Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü](https://www.nvi.gov.tr) sitesinden teyit etmen en sağlıklısı.
+
+---
+
 # Kamboçya'ya Ne Zaman Gidilir? Aylara Göre Hava ve Sıcaklık
 
 URL: https://www.gezicorn.com/yazi/kambocyaya-ne-zaman-gidilir-aylara-gore-hava/
