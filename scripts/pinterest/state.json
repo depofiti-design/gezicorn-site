@@ -173,5 +173,10 @@
   "pin_id": "284923113922621773",
   "board": "rehber",
   "at": "2026-12-11T22:08:48.039Z"
+ },
+ "ilk-kez-pasaport-nasil-cikarilir-randevu-belgeler": {
+  "pin_id": "284923113922639236",
+  "board": "pasaport",
+  "at": "2026-12-12T12:24:03.404Z"
  }
 }
