@@ -3,7 +3,7 @@ import { chromium } from 'playwright-core';
 import { pathToFileURL } from 'node:url';
 const b = await chromium.connectOverCDP('http://localhost:9333', { timeout: 90000 });
 const ctx = b.contexts()[0];
-let page = ctx.pages().find((p) => p.url().includes('studio.youtube.com')) || ctx.pages()[0];
+let page = ctx.pages().find((p) => p.url().includes('studio.youtube.com')) || ctx.pages()[0] || await ctx.newPage();
 const step = process.argv[2];
 if (step) { const m = await import(pathToFileURL(step).href); const r = await m.default(page, ctx); if (r) page = r; }
 await page.waitForTimeout(1500);

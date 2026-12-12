@@ -1080,9 +1080,9 @@
       "REDDEDİLDİ",
       "90 € GİTTİ"
      ],
-     "say": "Schengen vize başvurun reddedildi. Peki ödediğin doksan avro geri gelir mi?",
+     "say": "Avrupa vizen reddedildi. Peki ödediğin doksan avro geri gelir mi?",
      "must": [
-      "vize",
+      "vizen",
       "reddedildi"
      ]
     },
@@ -1122,8 +1122,8 @@
     {
      "type": "cta",
      "big": "KAYDET",
-     "small": "Schengen'e başvuracak birine gönder",
-     "say": "Schengen vizesine başvuracak birine gönder.",
+     "small": "Avrupa vizesine başvuracak birine",
+     "say": "Avrupa vizesine başvuracak birine gönder.",
      "must": [
       "vize"
      ]

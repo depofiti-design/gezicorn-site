@@ -625,3 +625,10 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - **12 Ara akşam, yeni video cm4zcvLTY_Y (Kamboçya vizesi):** başlık/açıklama (19 bölüm)/17 etiket/kapak ("YANLIŞ VİZE ALDIM!") yapıldı, `kambocyada-uzun-sure-kalmak-eb-vizesi-uzatma` yazısına gömüldü. Kalan: yabancı dil başlık/altyazı/dublaj (kullanıcı "sonra").
 - **7_MNfJlfdyc kapağı yenilendi** (v4: gündüz pazar, "700 DOLAR YETER Mİ?"). Düşüş 3-4 Aralık'ta başladı, trafiğin ~%90'ı abone akışı; önceki kapak 9 Aralık'ta gelmişti. Günlük: 2590, 2565, 970, 235, 484, 583, 195, 75, 44. 15-16 Aralık'ta karşılaştır. Geri dönüş: `thumbs-manual/7_MNfJlfdyc-v3.jpg`. Dile özel 5 Studio kapağı hâlâ eski tasarım.
 - Kapak betiği artık tek dosya: `yt-thumbs/thumb_s1.py bg.png out.jpg "ÜST" "SATIR1" "SATIR2" yüz_x yüz_y incelt` (scratchpad'e bağlı değil).
+
+## 13 Aralık 2026: yabancı dil paketi (cm4zcvLTY_Y) + 7_MN kapakları
+- **cm4zcvLTY_Y:** 5 dilde başlık/açıklama, Studio'da 5 dile özel kapak, tam altyazı (en, ru, es, zh, ar). Dublaj: YouTube'un otomatik en-US sesi yayında, bizim Chatterbox dublajı sırada.
+- **7_MNfJlfdyc:** 5 dile özel kapak yeni tasarımla değişti (`yt-studio/thumb-replace.mjs`: eskiyi siler, yenisini yükler; her dilden önce `nav.mjs` ile sayfayı tazele).
+- **Altyazı çevirisi kuralı:** kaynak metin YouTube API'den DEĞİL yt-dlp `tr-orig` json3'ten alınır (API'deki ASR bozuktu, çeviride anlam tersine dönüyordu). Çeviri `yt-ml/agy_tr.py <klasör> <diller>` (agy, 45'lik parça, klasörde `context.txt` ile konu bilgisi), kontrol `yt-ml/chk.py`. Gemini flash çevirisi yetersiz çıktı.
+- **Dil kapakları:** `yt-thumbs/thumb_s1.py` son parametre dil kodu (ru/zh/ar/en/es), metinler `yt-thumbs/langs-1212.json`.
+- **RAM sınırı:** laptop 7,8 GB. Chatterbox, Studio Chrome ve Remotion aynı anda ÇALIŞTIRILMAZ (Chatterbox işçisi bellekten ölüyor, CDP zaman aşımı veriyor). Sıra: Studio, sonra ses, sonra render.
