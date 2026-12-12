@@ -595,6 +595,12 @@ Kamboçya'ya iki tür kısa vizeyle girilebiliyor: **T (turist) vizesi** ve **E 
 
 Yani planın birkaç aydan fazla kalmaksa, sınırda ya da e-vize başvurusunda **E vizesini** seç. Turist vizesiyle girip sonradan uzun kalışa geçmek çoğu zaman mümkün olmuyor, ülkeden çıkıp yeniden girmen gerekebiliyor. Varışta ve e-vize sürecini [Kamboçya vizesi rehberinde](/yazi/kambocya-vizesi-turkler-icin-e-vize-sureci/) anlattık.
 
+## Bizim tecrübemiz: kapıda iş vizesi vermediler
+
+Phnom Penh havalimanında kapıda iş (E) vizesi istedik, görevli sadece turist vizesi verebileceğini söyledi. Ülke içindeyken turist vizesini E vizesine çeviremedik. Online E vizesine başvurduk, onay gelince Vietnam'a çıkıp sınırdan yeniden girdik. Hem zaman hem de ikinci bir vize parası gitti.
+
+Bu yüzden önerimiz: uzun kalacaksan **gelmeden önce online E vizesine başvur**. Başvurunun kabulü garanti değil ve kapıdaki uygulama görevliye göre değişebiliyor.
+
 ## EB uzatması kaç dolar?
 
 Resmi bir ücret tablosu yayımlanmıyor ve çoğu kişi uzatmayı acente aracılığıyla yapıyor. 2026'da expat kaynaklarında ve acentelerde görülen yaklaşık aralıklar:
@@ -608,7 +614,9 @@ Acenteler resmi ücretin üstüne genelde 5-30 dolar hizmet bedeli ekliyor. Pasa
 
 ## Çalışacaksan çalışma izni şart
 
-EB uzatması **ticari vize** gibi görünse de kendi başına çalışma hakkı vermiyor. Kamboçya'da bir işte çalışacaksan Çalışma Bakanlığı'ndan **çalışma izni (work permit)** alman gerekiyor. 6 ve 12 aylık EB uzatmalarında çalışma izni ya da işveren yazısı istenebiliyor. Kaynaklara göre çalışma izni devlet ücreti yaklaşık 130 dolar, acenteyle 200 dolar civarı.
+EB uzatması **ticari vize** gibi görünse de kendi başına çalışma hakkı vermiyor. Kamboçya'da bir işte çalışacaksan Çalışma Bakanlığı'ndan **çalışma izni (work permit)** alman gerekiyor. 6 ve 12 aylık EB uzatmalarında çalışma izni ya da işveren yazısı istenebiliyor. Kaynaklara göre çalışma izni devlet ücreti yaklaşık 130 dolar, acenteyle 200 dolar civarı. Bizden Aralık 2026'da yenileme için 360 dolar istendi, yani tek yerden fiyat alma.
+
+Çalışma izni aldığın tarihten bir yıl sonra değil, **o yılın Aralık ayının sonunda** bitiyor. Aralık başında alırsan ocakta yenilemen gerekebilir. Vize uzatması ise kendi tarihinden itibaren sayılıyor, ikisini ayrı takip et.
 
 Uzaktan çalışıp geliri yurt dışından gelenler ile Kamboçya'da yerel bir işte çalışanlar aynı kategoride değil. Durumunu acenteye açıkça anlat, yanlış kategoride uzatma ileride sorun çıkarır.
 
@@ -618,7 +626,7 @@ Kamboçya'da vize süresini aşmanın (overstay) günlük cezası var ve çıkı
 
 ## Uzun kalış için pratik adımlar
 
-1. Girişte ya da e-vize başvurusunda **E vizesini** seç (turist değil).
+1. Gelmeden önce online başvuruda **E vizesini** seç (turist değil), kapıda verilmeyebiliyor.
 2. İlk 30 gün dolmadan güvenilir bir acente bul, birden fazla fiyat al.
 3. Pasaportunun en az 6 ay geçerli ve boş sayfası olduğundan emin ol.
 4. Çalışacaksan çalışma izni sürecini EB ile birlikte başlat.
