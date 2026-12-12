@@ -2320,7 +2320,11 @@
     },
     "published_at": "2026-12-11T23:55:05.436Z",
     "article_slug": null,
-    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/imei-kayit-2027-cover.jpg"
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/imei-kayit-2027-cover.jpg",
+    "commented_at": "2026-12-12T08:49:33.282Z",
+    "comment_result": {
+      "instagram": "18391456306239330"
+    }
   },
   {
     "id": "reel-116-reel-v9-116-defter-bedeli-zam-ogrenci-yesil",
@@ -2675,7 +2679,9 @@
     "youtube_short": {
       "id": "TQwreyVUq3Q",
       "publish_at": "2026-12-14T15:33:00.000Z"
-    }
+    },
+    "commented_at": "2026-12-12T08:51:05.696Z",
+    "comment_result": {}
   },
   {
     "id": "reel-clip-WSNdPu9Yuac-2",
