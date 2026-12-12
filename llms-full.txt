@@ -5513,7 +5513,7 @@ E-vizede online ödeme sistemi üzerinden, kapıda vizede ise havalimanındaki v
 
 ---
 
-# ETIAS Nedir, Türkleri de İlgilendiriyor mu?
+# ETIAS Nedir, Ne Zaman Başlıyor? Türkler 20 Euro Ödeyecek mi?
 
 URL: https://www.gezicorn.com/yazi/etias-nedir-turkleri-ilgilendiriyor-mu/
 Kategori: Güncel haberler
@@ -5526,7 +5526,7 @@ ETIAS, açılımıyla Avrupa Seyahat Bilgi ve Yetkilendirme Sistemi, Schengen b�
 
 ## Türk pasaportu ETIAS kapsamında mı?
 
-Hayır. ETIAS sadece Schengen bölgesine vizesiz giren ülkelerin, örneğin Amerika Birleşik Devletleri, Birleşik Krallık ya da Japonya gibi ülkelerin vatandaşları için geçerli. Türkiye bu listede yer almıyor, Türk pasaportu hâlâ Schengen bölgesine girmek için klasik vize gerektiriyor. Avrupa Birliği'nin Türkiye temsilciliği bu konuda ayrı bir açıklama yaparak Türk vatandaşlarının ETIAS'a başvurmayacağını netleştirdi. Tek istisna, zaten vizesiz seyahat hakkı olan hususi (yeşil) pasaport sahipleri, onlar da ETIAS yerine mevcut vizesiz haklarını kullanmaya devam edecek. [Pasaport türleri arasındaki farkı](/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/) bilmiyorsan önce ona göz atmanı öneririz.
+Hayır. ETIAS sadece Schengen bölgesine vizesiz giren ülkelerin, örneğin Amerika Birleşik Devletleri, Birleşik Krallık ya da Japonya gibi ülkelerin vatandaşları için geçerli. Türkiye bu listede yer almıyor, Türk pasaportu hâlâ Schengen bölgesine girmek için klasik vize gerektiriyor. [AB Türkiye Delegasyonu](https://www.eeas.europa.eu/delegations/turkiye/clarification-regarding-european-travel-information-and-authorisation-system-etias_tr) bu konuda açıklama yaparak Türk vatandaşlarının ETIAS'a başvurmayacağını netleştirdi. Zaten vizesiz seyahat hakkı olan diplomatik, hizmet (gri) ve hususi (yeşil) pasaport sahipleri de ETIAS almadan, mevcut vizesiz haklarıyla seyahat etmeye devam edecek. [Pasaport türleri arasındaki farkı](/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/) bilmiyorsan önce ona göz atmanı öneririz.
 
 ## ETIAS, EES ile karıştırılmasın
 
@@ -5545,7 +5545,10 @@ Hayır, vize değil. Sadece vizeden muaf ülke vatandaşları için geçerli, se
 Hayır. Türk pasaportu sahipleri Schengen bölgesine girmek için klasik Schengen vizesi almaya devam edecek, ETIAS bu grubu kapsamıyor.
 
 ### ETIAS ne zaman başlıyor?
-Avrupa Birliği şu an için 2026'nın son çeyreğini işaret ediyor ama bu tarih daha önce birkaç kez değişti. Güncel durumu seyahatten önce resmi kaynaktan, Avrupa Birliği ya da [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr), teyit etmekte fayda var.
+Açıklanmış bir başlangıç tarihi yok. Daha önce 2026'nın son çeyreği konuşuluyordu, 12 Aralık 2026 itibarıyla [resmi ETIAS sitesinde](https://travel-europe.europa.eu/en/etias) bu hedef yer almıyor: sistemin çalışmadığı, başvuru alınmadığı ve kesin tarihin başlangıçtan birkaç ay önce duyurulacağı yazıyor. Bugün ETIAS başvurusu aldığını söyleyen sitelere ödeme yapma.
+
+### ETIAS ücreti ne kadar olacak?
+Resmi sitede ücret 20 Euro olarak yazıyor. Bu ücret ETIAS kapsamındaki ülkelerin vatandaşları için, Türk vatandaşlarını ilgilendirmiyor.
 
 ---
 
@@ -7540,7 +7543,7 @@ Red mektubunda genelde bir ya da birkaç madde işaretlenir: seyahat amacının 
 
 ## 2. İtiraz yolu
 
-Bazı ülkeler, özellikle bazı Schengen konsoloslukları, resmi itiraz hakkı tanır. Genelde red tarihinden itibaren belirli bir süre içinde yazılı yapılır. İtirazda çoğu zaman yeni belge eklemek yerine, dosyanın yanlış değerlendirildiğini düşündüğün noktayı açıklarsın. Red gerekçesi bir yanlış anlamadan kaynaklanıyorsa mantıklı.
+Schengen vizesinde itiraz hakkı AB Vize Kodu madde 32 ile her başvurana tanınır. İtiraz, kararı veren ülkeye ve o ülkenin kendi hukukuna göre yapılır, bu yüzden süre ve yöntem ülkeden ülkeye değişir. Nasıl yapılacağı sana verilen ret formunda yazar. Schengen dışındaki ülkelerde itiraz yolu her zaman yoktur. İtirazda çoğu zaman yeni belge eklemek yerine, dosyanın yanlış değerlendirildiğini düşündüğün noktayı açıklarsın. Red gerekçesi bir yanlış anlamadan kaynaklanıyorsa mantıklı.
 
 ## 3. Yeniden başvuru yolu
 
@@ -7557,7 +7560,7 @@ Dosyan birden fazla kez reddedildiyse ya da gerekçe karmaşıksa destek almak z
 ## Sık sorulan sorular
 
 ### Vize reddedilince ücret iade edilir mi?
-Genelde hayır.
+Hayır. Schengen vizesinde kural [AB Vize Kodu](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R0810-20240628) madde 16'da yazıyor: ücret iade edilmez. İki istisna var: başvurduğun ülke dosyana bakmaya yetkili değilse (madde 18) ya da başvurun kabul edilebilir bulunmayıp hiç işleme alınmazsa (madde 19). Yeniden başvuruda ücret tekrar ödenir.
 
 ### Hemen tekrar başvurabilir miyim?
 Ülkeye göre değişir. Eksiği kapatmadan tekrar başvurmak genelde işe yaramaz.

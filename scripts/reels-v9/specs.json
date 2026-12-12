@@ -996,6 +996,229 @@
      "say": "Şimdi pasaportunun bitiş tarihine bak."
     }
    ]
+  },
+  {
+   "n": 121,
+   "slug": "kambocya-ayda-700-dolar",
+   "title": "Kamboçya'da ayda 700 dolarla yaşanır mı?",
+   "deadline": false,
+   "article": "kambocyada-yasam-maliyeti-phnom-penh-ayda-kac-dolar",
+   "caption": "Kamboçya'da ayda 700 dolarla yaşanır mı? Yaşanır, ama lüks yok.\n\n• Kira: 200-250 $\n• Elektrik, su, internet: yaklaşık 100 $\n• Yemek, tuk-tuk, günlük harcama: 400-450 $\n• Ayrıca kenarda 2-3 bin $ kötü gün parası\n\nRakamlar Phnom Penh'de 6 aylık kendi yaşamımdan, tek kişi ve alkolsüz bütçe.\n\nYurt dışına taşınmayı düşünen birine gönder.\n\n#kamboçya #phnompenh #yurtdışındayaşam #yaşammaliyeti",
+   "caption_fb": "Kamboçya'da ayda 700 dolarla yaşanır mı? Yaşanır, ama lüks yok.\n\nKira 200-250 dolar, faturalar yaklaşık 100 dolar, gerisi yemek ve ulaşım. Rakamlar Phnom Penh'de 6 aylık kendi yaşamımdan, tek kişi için.\n\nSen bu bütçeyle yaşar mıydın?",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "AYDA 700 $",
+      "KAMBOÇYA'DA",
+      "YETER Mİ?"
+     ],
+     "say": "Kamboçya'da ayda yedi yüz dolarla yaşanır mı? Altı aydır burada yaşıyorum, hesabı açıyorum."
+    },
+    {
+     "type": "receipt",
+     "head": "PHNOM PENH • 1 KİŞİ • 1 AY",
+     "rows": [
+      [
+       "Ev kirası",
+       "200-250 $"
+      ],
+      [
+       "Elektrik, su, internet",
+       "~100 $"
+      ],
+      [
+       "Yemek, ulaşım, günlük",
+       "400-450 $"
+      ]
+     ],
+     "total": "700-800 $",
+     "stamp": "LÜKS YOK",
+     "say": "Tek kişilik evin kirası iki yüz, iki yüz elli dolar. Faturalar yüz dolar civarı. Gerisi yemek, ulaşım ve günlük harcama."
+    },
+    {
+     "type": "versus",
+     "left": {
+      "k": "İDARE",
+      "v": "700 $"
+     },
+     "right": {
+      "k": "RAHAT",
+      "v": "1.000 $ +"
+     },
+     "diff": "LÜKS DEĞİL, DÜZGÜN",
+     "say": "Yedi yüz dolarla düzgün yaşarsın ama lüks yok. Rahat etmek istiyorsan bin dolar ve üstü lazım."
+    },
+    {
+     "type": "number",
+     "label": "KÖTÜ GÜN PARASI",
+     "from": 0,
+     "to": 3000,
+     "unit": "$",
+     "badge": "KENARDA DURSUN",
+     "note": "Önerim: 2.000-3.000 $",
+     "say": "Bir de kenarda iki, üç bin dolar kötü gün paran olsun. Acil dönüş bileti ucuz değil."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Yurt dışına taşınmak isteyene",
+     "say": "Yurt dışına taşınmayı düşünen birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 122,
+   "slug": "vize-reddi-ucret-iade-yok",
+   "title": "Vizen reddedilirse 90 € geri gelmez",
+   "deadline": false,
+   "article": "vize-reddi-sonrasi-itiraz-yeniden-basvuru-sureci",
+   "caption": "Schengen vizen reddedilirse 90 € ücret geri gelmez.\n\n• Kural AB Vize Kodu'nda yazıyor (madde 16)\n• İade sadece iki durumda: başvurduğun ülke dosyana bakmaya yetkili değilse ya da başvurun kabul edilebilir bulunmayıp işleme alınmazsa\n• Ret gelirse itiraz hakkın var, yolu ret formunda yazar\n\nVize başvurusu yapacak birine gönder.\n\n#schengen #vize #vizereddi #seyahat",
+   "caption_fb": "Schengen vizesi reddedilince 90 € ücret geri gelmiyor. Kural AB Vize Kodu'nda yazıyor. İade sadece iki istisnada var: yanlış ülkeye başvurduysan ya da dosyan hiç işleme alınmadıysa.\n\nRet gelirse itiraz hakkın var, yolu ret formunda yazıyor. Senin başına geldi mi?",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "VİZEN",
+      "REDDEDİLDİ",
+      "90 € GİTTİ"
+     ],
+     "say": "Schengen vizen reddedildi. Peki ödediğin doksan avro geri gelir mi?"
+    },
+    {
+     "type": "myth",
+     "wrong": "Ret çıkarsa ücret geri yatar",
+     "right": "Ret çıksa da ücret iade EDİLMEZ",
+     "say": "Gelmez. Avrupa Birliği Vize Kodu açık: ücret, başvurunun incelenmesi için alınıyor. Sonuç ret olsa da iade yok."
+    },
+    {
+     "type": "list",
+     "title": "SADECE 2 İSTİSNA",
+     "items": [
+      "Yanlış ülkeye başvurduysan",
+      "Dosyan hiç işleme alınmadıysa"
+     ],
+     "say": "Sadece iki istisna var. Yanlış ülkeye başvurduysan, ya da dosyan hiç işleme alınmadıysa."
+    },
+    {
+     "type": "list",
+     "title": "RET GELİRSE NE YAP?",
+     "items": [
+      "Ret formundaki gerekçeyi oku",
+      "İtiraz yolu aynı formda yazar",
+      "Eksiği kapatmadan tekrar başvurma"
+     ],
+     "say": "Ret gelirse önce formdaki gerekçeyi oku. İtiraz hakkın var, yolu aynı formda yazıyor. Eksiği kapatmadan tekrar başvurma, çünkü ücreti yeniden ödersin."
+    },
+    {
+     "type": "cta",
+     "big": "KAYDET",
+     "small": "Vize başvurusu yapacak birine gönder",
+     "say": "Vize başvurusu yapacak birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 123,
+   "slug": "etias-turkler-odeyecek-mi",
+   "title": "ETIAS: Türkler 20 € ödeyecek mi?",
+   "deadline": false,
+   "article": "etias-nedir-turkleri-ilgilendiriyor-mu",
+   "caption": "ETIAS geliyor: Türkler 20 € ödeyecek mi? Hayır.\n\n• Bordo pasaport: ETIAS yok, Schengen vizesi devam\n• Yeşil ve gri pasaport: vizesiz giriş sürüyor, ETIAS istenmiyor (AB Türkiye Delegasyonu açıklaması)\n• Sistem henüz açılmadı, başvuru alınmıyor\n• Bugün sana ETIAS satan siteye para verme\n\nAvrupa'ya gidecek birine gönder.\n\n#etias #schengen #vize #yeşilpasaport",
+   "caption_fb": "ETIAS haberleri dolaşıyor, Türkler 20 € ödeyecek sanılıyor. Hayır. Bordo pasaportla Schengen vizesi devam ediyor, yeşil ve gri pasaportla vizesiz giriş sürüyor, ETIAS istenmiyor. Sistem zaten henüz açılmadı ve başvuru alınmıyor.\n\nSana da ETIAS satmaya çalışan bir site çıktı mı?",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "AVRUPA'YA",
+      "20 € YENİ İZİN",
+      "TÜRKLERE DE Mİ?"
+     ],
+     "say": "Avrupa'ya girişte yirmi avroluk yeni bir izin geliyor. Peki Türkler de ödeyecek mi?"
+    },
+    {
+     "type": "myth",
+     "wrong": "Türkler de ETIAS alacak",
+     "right": "Hayır. ETIAS Türkleri kapsamıyor",
+     "say": "Hayır. Bu izin, Avrupa'ya vizesiz giren ülkelerin vatandaşları için. Türkiye kapsamda değil."
+    },
+    {
+     "type": "list",
+     "title": "PASAPORTUNA GÖRE",
+     "items": [
+      "Bordo: Schengen vizesi devam",
+      "Yeşil ve gri: vizesiz giriş devam",
+      "İkisinde de ETIAS yok"
+     ],
+     "say": "Bordo pasaportun varsa yine Schengen vizesi alacaksın. Yeşil ya da gri pasaportun varsa vizesiz giriş devam ediyor."
+    },
+    {
+     "type": "number",
+     "label": "NE ZAMAN BAŞLIYOR?",
+     "text": "TARİH YOK, BAŞVURU DA YOK",
+     "say": "Üstelik sistem henüz açılmadı, başvuru da alınmıyor. Sana bugün bu izni satan siteye para verme."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Avrupa'ya gidecek birine",
+     "say": "Avrupa'ya gidecek birine gönder."
+    }
+   ]
+  },
+  {
+   "n": 124,
+   "slug": "yurt-disinda-kart-bloke-3-adim",
+   "title": "Yurt dışında kartın bloke oldu: 3 adım",
+   "deadline": false,
+   "article": "yurt-disinda-kartin-bloke-olursa-ne-yapmali",
+   "caption": "Yurt dışında kartın bloke oldu. Panik yok, 3 adım:\n\n1. Banka uygulamasını aç, yurt dışı kullanımı açık mı bak\n2. Kartın arkasındaki numarayı ara ya da uygulamadan canlı desteğe yaz\n3. Yedek karta geç\n\nGitmeden önce: farklı bankadan ikinci kart ve biraz nakit.\n\nBavulunu hazırlayan birine gönder.\n\n#yurtdışı #seyahat #bankakartı #seyahatipuçları",
+   "caption_fb": "Yurt dışında kartın bloke olursa önce banka uygulamasından yurt dışı kullanımı açık mı bak, sonra kartın arkasındaki numarayı ara ya da canlı desteğe yaz, o sırada yedek karta geç.\n\nEn iyisi gitmeden önce farklı bankadan ikinci bir kart ve biraz nakit almak. Senin kartın yurt dışında hiç kapandı mı?",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "KARTIN",
+      "YURT DIŞINDA",
+      "BLOKE OLDU"
+     ],
+     "say": "Yurt dışındasın, hesabı ödeyeceksin ve kartın bloke oldu. Panik yok, üç adım var."
+    },
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "UYGULAMA",
+       "Yurt dışı kullanımı açık mı?"
+      ],
+      [
+       "BANKANI ARA",
+       "Numara kartın arkasında"
+      ],
+      [
+       "YEDEK KART",
+       "Farklı bankadan olsun"
+      ]
+     ],
+     "say": "Bir: banka uygulamasını aç, yurt dışı kullanımı açık mı bak. İki: kartın arkasındaki numarayı ara, ya da canlı desteğe yaz. Üç: yedek kartına geç."
+    },
+    {
+     "type": "list",
+     "title": "GİTMEDEN ÖNCE",
+     "items": [
+      "Farklı bankadan ikinci kart",
+      "Biraz nakit, ayrı cepte",
+      "Yurt dışı kullanımını aç"
+     ],
+     "say": "Asıl çözüm gitmeden önce. Farklı bankadan ikinci bir kart al, biraz nakdi ayrı cepte taşı."
+    },
+    {
+     "type": "cta",
+     "big": "KAYDET",
+     "small": "Yola çıkmadan önce",
+     "say": "Bu videoyu kaydet, yola çıkmadan önce lazım olacak."
+    }
+   ]
   }
  ]
 }

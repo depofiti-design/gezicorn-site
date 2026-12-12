@@ -24,8 +24,8 @@ for arg in sys.argv[1:]:
         'id': rid, 'platform': 'reel_both', 'publish_at': when + ':00.000Z',
         'video_url': f'https://www.gezicorn.com/img/social/reels-web/{name}.mp4',
         'title': r['title'], 'caption_ig': r['caption'],
-        'caption_fb': r['caption'] + '\n\nDaha fazla rehber için: https://www.gezicorn.com',
-        'published_id': None, 'published_at': None, 'article_slug': ART.get(r['n']),
+        'caption_fb': r.get('caption_fb', r['caption']) + '\n\nDetaylar: https://www.gezicorn.com/' + (f"yazi/{r['article']}/" if r.get('article') else ''),
+        'published_id': None, 'published_at': None, 'article_slug': r.get('article') or ART.get(r['n']),
         'cover_url': f"https://www.gezicorn.com/img/social/reels-web/covers/{r['slug']}-cover.jpg",
     })
     print('eklendi', rid, when)
