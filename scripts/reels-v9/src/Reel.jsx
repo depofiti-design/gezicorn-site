@@ -192,6 +192,7 @@ const NumberSc = ({ s, dur }) => {
         <Card style={{ padding: '60px 50px', transform: `scale(${p}) rotate(2deg)` }}>
           <div style={{ fontWeight: 800, fontSize: 96, textAlign: 'center', lineHeight: 1.05 }}>{s.text}</div>
         </Card>
+        {s.badge && <div style={{ marginTop: 50, transform: `scale(${p})` }}><Pill bg={C.red} fg="#fff" size={58} rot={-3}>{s.badge}</Pill></div>}
       </Stage>
     );
   }
@@ -261,7 +262,7 @@ const Versus = ({ s, dur }) => {
   const box = (x, hl, p, from) => (
     <Card style={{ width: 430, padding: '44px 20px', textAlign: 'center', background: hl ? C.or : C.paper, color: hl ? '#fff' : C.ink, transform: `translateX(${(1 - p) * from}px) rotate(${hl ? 2 : -2}deg)` }}>
       <div style={{ fontWeight: 800, fontSize: x.k.length > 8 ? 40 : 60, opacity: 0.9 }}>{x.k}</div>
-      <div style={{ fontWeight: 800, fontSize: x.v.length > 9 ? 64 : 84, marginTop: 14 }}>{x.v}</div>
+      <div style={{ fontWeight: 800, fontSize: x.v.length > 7 ? 64 : 84, marginTop: 14 }}>{x.v}</div>
     </Card>
   );
   return (

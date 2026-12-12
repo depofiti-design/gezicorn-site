@@ -1044,7 +1044,7 @@
      },
      "right": {
       "k": "RAHAT",
-      "v": "1.000 $ +"
+      "v": "1.000 $+"
      },
      "diff": "LÜKS DEĞİL, DÜZGÜN",
      "say": "Yedi yüz dolarla düzgün yaşarsın, ama lüks olmaz. Rahat etmek için bin dolar ve üstü lazım."
@@ -1052,12 +1052,9 @@
     {
      "type": "number",
      "label": "KÖTÜ GÜN PARASI",
-     "from": 0,
-     "to": 3000,
-     "unit": "$",
      "badge": "KENARDA DURSUN",
-     "note": "Önerim: 2.000-3.000 $",
-     "say": "Ayrıca kenarda iki, üç bin dolar kötü gün paran olsun. Acil dönüş bileti pahalıya gelir."
+     "say": "Ayrıca kenarda iki, üç bin dolar kötü gün paran olsun. Acil dönüş bileti pahalıya gelir.",
+     "text": "2.000-3.000 $"
     },
     {
      "type": "cta",
@@ -1083,13 +1080,20 @@
       "REDDEDİLDİ",
       "90 € GİTTİ"
      ],
-     "say": "Schengen vizen reddedildi. Peki ödediğin doksan avro geri gelir mi?"
+     "say": "Schengen vize başvurun reddedildi. Peki ödediğin doksan avro geri gelir mi?",
+     "must": [
+      "vize",
+      "reddedildi"
+     ]
     },
     {
      "type": "myth",
      "wrong": "Ret çıkarsa ücret geri yatar",
      "right": "Ret çıksa da ücret iade EDİLMEZ",
-     "say": "Gelmez. Avrupa Birliği'nin kuralı açık: ücret, başvurun incelensin diye alınıyor. Sonuç ret olsa da iade yok."
+     "say": "Gelmez. Avrupa Birliği'nin kuralı açık: ücret, başvurun incelensin diye alınıyor. Başvurun reddedilse de iade yok.",
+     "must": [
+      "reddedilse"
+     ]
     },
     {
      "type": "list",
@@ -1108,13 +1112,21 @@
       "İtiraz yolu aynı formda yazar",
       "Eksiği kapatmadan tekrar başvurma"
      ],
-     "say": "Ret gelirse önce formdaki gerekçeyi oku. İtiraz hakkın var, yolu aynı formda yazıyor. Eksiği kapatmadan tekrar başvurma, ücreti bir daha ödersin."
+     "say": "Reddedilirsen önce formdaki gerekçeyi oku. İtiraz hakkın var, yolu aynı formda yazıyor. Eksiği kapatmadan tekrar başvurma, ücreti bir daha ödersin.",
+     "must": [
+      "reddedil",
+      "formda",
+      "ödersin"
+     ]
     },
     {
      "type": "cta",
      "big": "KAYDET",
-     "small": "Vize başvurusu yapacak birine gönder",
-     "say": "Vize başvurusu yapacak birine gönder."
+     "small": "Schengen'e başvuracak birine gönder",
+     "say": "Schengen vizesine başvuracak birine gönder.",
+     "must": [
+      "vize"
+     ]
     }
    ]
   },
@@ -1140,7 +1152,10 @@
      "type": "myth",
      "wrong": "Türkler de ETIAS alacak",
      "right": "Hayır. ETIAS Türkleri kapsamıyor",
-     "say": "Hayır. Bu izin, Avrupa'ya vizesiz giren ülkelerin vatandaşları için. Türkiye kapsamda değil."
+     "say": "Hayır. Bu izin, Avrupa'ya vize almadan giren ülkelerin vatandaşları için. Türkiye kapsamda değil.",
+     "must": [
+      "vize almadan"
+     ]
     },
     {
      "type": "list",
@@ -1156,7 +1171,10 @@
      "type": "number",
      "label": "NE ZAMAN BAŞLIYOR?",
      "text": "TARİH YOK, BAŞVURU DA YOK",
-     "say": "Zaten sistem daha açılmadı, başvuru da alınmıyor. Bugün sana bu izni satan siteye para verme."
+     "say": "Zaten sistem daha açılmadı, başvuru da alınmıyor. Bugün sana bu izni satan siteye para verme.",
+     "must": [
+      "verme"
+     ]
     },
     {
      "type": "cta",

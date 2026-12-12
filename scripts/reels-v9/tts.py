@@ -140,8 +140,9 @@ def hear(a, text, sr=44100):
     return difflib.SequenceMatcher(None, key(text), key(heard), autojunk=False).ratio(), heard
 
 
-def best_take(text, td, sr):
-    """Sahneyi en fazla TAKES kez üretir, en net okunanı seçer. Kayıtlar audio-cache altında kalır (metin değişmezse yeniden üretilmez)."""
+def best_take(text, td, sr, must=()):
+    """Sahneyi en fazla TAKES kez üretir, en net okunanı seçer. Kayıtlar audio-cache altında kalır (metin değişmezse yeniden üretilmez).
+    must: mutlaka doğru duyulması gereken kelimeler; biri duyulmazsa o deneme geçer sayılmaz."""
     import glob, hashlib
     os.makedirs(CACHE, exist_ok=True)
     h = hashlib.md5(text.encode()).hexdigest()[:12]
@@ -159,7 +160,10 @@ def best_take(text, td, sr):
         else:
             break
         sc, heard = hear(a, text, sr); n += 1
-        print(f'    deneme {n}: {sc:.2f} {heard}', flush=True)
+        low = heard.replace('İ', 'i').replace('I', 'ı').lower()
+        miss = [m for m in must if m not in low]
+        sc -= 0.2 * len(miss)
+        print(f'    deneme {n}: {sc:.2f} {heard}' + (f'  EKSİK: {miss}' if miss else ''), flush=True)
         if best is None or sc > best[0]:
             best = (sc, a)
         if sc >= PASS:
@@ -174,7 +178,7 @@ def cb_reel(r, mp3, js):
     t = 0.0
     with tempfile.TemporaryDirectory() as td:
         for k, s in enumerate(r['scenes']):
-            a = best_take(s['say'], td, sr)
+            a = best_take(s['say'], td, sr, s.get('must', ()))
             sw, tm = word_times(a, s['say'], sr)
             if text:
                 text += ' '; chars.append(' '); st.append(t - GAP); en.append(t)
