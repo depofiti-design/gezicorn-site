@@ -1,60 +1,60 @@
 # Gezicorn Search Console raporu
-Dönem: 2026-12-02 → 2026-12-08 (önceki: 2026-11-25 → 2026-12-01)
+Dönem: 2026-12-03 → 2026-12-09 (önceki: 2026-11-26 → 2026-12-02)
 
-**Toplam:** 7 tık, 801 gösterim (önceki dönem: 5 tık, 780 gösterim)
+**Toplam:** 6 tık, 764 gösterim (önceki dönem: 6 tık, 804 gösterim)
 
 ## Ön plandaki sayfalar (gösterime göre)
 | Sayfa | Gösterim | Tık | Ort. sıra | Önceki gösterim |
 |---|---|---|---|---|
-| /yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/ | 43 | 0 | 22.5 | 52 |
-| /yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/ | 37 | 0 | 72.6 | 27 |
-| /yazi/yurt-disinda-para-transferi-en-ucuz-yontemler/ | 37 | 0 | 41.9 | 21 |
-| /yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/ | 36 | 0 | 65.0 | 81 |
-| /yazi/pasaportta-bos-vize-sayfasi-sarti-kac-sayfa-gerekir/ | 28 | 1 | 9.4 | 30 |
-| /yazi/dunya-pasaportlari-neden-farkli-renklerde/ | 28 | 0 | 35.6 | 38 |
-| /yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/ | 24 | 0 | 60.1 | 17 |
-| /yazi/soyadi-degisince-pasaport-nasil-guncellenir/ | 24 | 0 | 25.9 | 48 |
-| /yazi/cift-vatandas-hangi-pasaportla-seyahat-etmeli/ | 23 | 1 | 6.5 | 21 |
-| /yazi/kirgizistanda-ise-yarayan-uygulamalar-taksi-yemek-harita/ | 21 | 0 | 8.0 | 17 |
-| /yazi/e-kapilar-e-gates-nedir-pasaport-kontrolu/ | 19 | 0 | 17.5 | 13 |
-| /yazi/sinirda-donus-bileti-neden-soruluyor-yeterlilik-ispati/ | 19 | 0 | 11.7 | 9 |
-| /yazi/ucakta-bagaj-agirlik-boyut-siniri-ekstra-ucretten-kacinma/ | 19 | 0 | 30.2 | 14 |
-| /yazi/sari-kart-uluslararasi-asi-sertifikasi-nedir/ | 18 | 0 | 7.8 | 10 |
-| /yazi/biyometrik-pasaport-e-pasaport-nedir-farki-ne/ | 17 | 0 | 32.9 | 12 |
+| /yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/ | 39 | 0 | 26.3 | 54 |
+| /yazi/yurt-disinda-para-transferi-en-ucuz-yontemler/ | 36 | 0 | 41.4 | 24 |
+| /yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/ | 33 | 0 | 65.6 | 85 |
+| /yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/ | 32 | 0 | 70.5 | 25 |
+| /yazi/dunya-pasaportlari-neden-farkli-renklerde/ | 27 | 0 | 36.1 | 33 |
+| /yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/ | 26 | 0 | 58.1 | 18 |
+| /yazi/soyadi-degisince-pasaport-nasil-guncellenir/ | 22 | 0 | 33.4 | 46 |
+| /yazi/ | 21 | 0 | 68.4 | 5 |
+| /yazi/kirgizistanda-ise-yarayan-uygulamalar-taksi-yemek-harita/ | 21 | 0 | 8.0 | 16 |
+| /yazi/cift-vatandas-hangi-pasaportla-seyahat-etmeli/ | 20 | 1 | 6.3 | 23 |
+| /yazi/ucakta-bagaj-agirlik-boyut-siniri-ekstra-ucretten-kacinma/ | 20 | 0 | 30.6 | 15 |
+| /yazi/pasaportta-bos-vize-sayfasi-sarti-kac-sayfa-gerekir/ | 19 | 1 | 9.8 | 37 |
+| /yazi/biyometrik-pasaport-e-pasaport-nedir-farki-ne/ | 19 | 0 | 31.7 | 13 |
+| /yazi/e-kapilar-e-gates-nedir-pasaport-kontrolu/ | 18 | 0 | 18.0 | 11 |
+| /yazi/dubai-vizesi-turkler-icin-bordo-yesil-pasaport/ | 16 | 0 | 86.0 | 18 |
 
 ## Yükselenler (gösterim artışı)
 | Sayfa | Şimdi | Önceki |
 |---|---|---|
-| /yazi/yurt-disinda-para-transferi-en-ucuz-yontemler/ | 37 | 21 |
-| /yazi/kazakistana-vizesiz-girmek-mumkun-mu/ | 14 | 2 |
-| /yazi/ | 14 | 4 |
-| /yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/ | 37 | 27 |
-| /yazi/sinirda-donus-bileti-neden-soruluyor-yeterlilik-ispati/ | 19 | 9 |
-| /yazi/fas-vizesi-turkler-icin-gerekli-mi/ | 17 | 8 |
-| /yazi/sari-kart-uluslararasi-asi-sertifikasi-nedir/ | 18 | 10 |
-| /yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/ | 24 | 17 |
+| /yazi/ | 21 | 5 |
+| /yazi/yurt-disinda-para-transferi-en-ucuz-yontemler/ | 36 | 24 |
+| /yazi/kazakistana-vizesiz-girmek-mumkun-mu/ | 12 | 3 |
+| /yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/ | 26 | 18 |
+| /yazi/e-kapilar-e-gates-nedir-pasaport-kontrolu/ | 18 | 11 |
+| /yazi/fas-vizesi-turkler-icin-gerekli-mi/ | 15 | 8 |
+| /yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/ | 32 | 25 |
+| /yazi/vize-basvurusunda-parmak-izi-neden-alinir/ | 10 | 3 |
 
 ## Düşenler
 | Sayfa | Şimdi | Önceki |
 |---|---|---|
-| /yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/ | 36 | 81 |
-| /yazi/soyadi-degisince-pasaport-nasil-guncellenir/ | 24 | 48 |
-| /yazi/dunya-pasaportlari-neden-farkli-renklerde/ | 28 | 38 |
-| /yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/ | 43 | 52 |
-| /yazi/kambocya-e-arrival-card-nedir-nasil-doldurulur/ | 13 | 19 |
-| /yazi/vietnam-vizesi-turkler-icin-e-vize-sureci/ | 0 | 5 |
-| /yazi/guney-kore-vize-surecinde-dikkat-edilmesi-gerekenler/ | 2 | 6 |
-| /yazi/rusya-e-vize-basvurusu-nasil-yapilir/ | 2 | 6 |
+| /yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/ | 33 | 85 |
+| /yazi/soyadi-degisince-pasaport-nasil-guncellenir/ | 22 | 46 |
+| /yazi/pasaportta-bos-vize-sayfasi-sarti-kac-sayfa-gerekir/ | 19 | 37 |
+| /yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/ | 39 | 54 |
+| /yazi/kambocya-e-arrival-card-nedir-nasil-doldurulur/ | 9 | 20 |
+| /yazi/dunya-pasaportlari-neden-farkli-renklerde/ | 27 | 33 |
+| /yazi/pasaport-yenileme-sureci-nasil-isliyor/ | 1 | 7 |
+| /yazi/yurt-disinda-acil-durumda-konsoloslukla-nasil-iletisime-gecilir/ | 5 | 11 |
 
 ## Fırsat: 8-20. sıradaki sorgular (küçük iyileştirmeyle 1. sayfaya çıkabilir)
 | Sorgu | Sayfa | Gösterim | Sıra |
 |---|---|---|---|
-| arrival card nedir | /yazi/kambocya-e-arrival-card-nedir-nasil-doldurulur/ | 5 | 8.2 |
-| pasaport fotoğrafı | /yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/ | 5 | 19.2 |
 | yurtdışı bagaj hakkı kaç kg | /yazi/ucakta-bagaj-agirlik-boyut-siniri-ekstra-ucretten-kacinma/ | 5 | 9.4 |
 | western union ücretlendirme | /yazi/yurt-disinda-para-transferi-en-ucuz-yontemler/ | 5 | 19.2 |
-| pasaport fotoğrafı nasıl olmalı | /yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/ | 2 | 16.5 |
-| ürdün kapıda vize ücreti | /yazi/urdun-vizesi-turkler-icin-on-kapida-vize/ | 2 | 11.0 |
+| ıcao fotoğraf nedir | /yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/ | 4 | 11.0 |
+| pasaport fotoğrafı nasıl olmalı | /yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/ | 3 | 11.3 |
+| ürdün kapıda vize ücreti | /yazi/urdun-vizesi-turkler-icin-on-kapida-vize/ | 3 | 11.0 |
+| arrival card nedir | /yazi/kambocya-e-arrival-card-nedir-nasil-doldurulur/ | 2 | 8.5 |
 
 ## 1-5. sırada ama tık yok (başlık/açıklama zayıf olabilir)
 | Sorgu | Sayfa | Gösterim | Sıra |
@@ -66,16 +66,16 @@ Dönem: 2026-12-02 → 2026-12-08 (önceki: 2026-11-25 → 2026-12-01)
 |---|---|---|---|
 | bordo pasaport 6 ay kuralı | 9 | 0 | 75.4 |
 | pasaportumu kaybettim yenisini nasıl çıkarırım | 7 | 0 | 51.9 |
-| schengen ülkeleri | 7 | 0 | 80.6 |
-| geçici pasaport | 6 | 0 | 43.8 |
-| arrival card nedir | 5 | 0 | 8.2 |
-| kazakistan vize | 5 | 0 | 84.0 |
-| mavi pasaport | 5 | 0 | 46.0 |
-| pasaport fotoğrafı | 5 | 0 | 19.2 |
+| e pasaport nedir | 5 | 0 | 47.4 |
+| geçici pasaport | 5 | 0 | 49.6 |
 | pasaport geçerlilik tarihi nerede yazar | 5 | 0 | 59.6 |
 | pasaportta soyadı değişikliği için gerekli belgeler | 5 | 0 | 49.2 |
+| schengen ülkeleri | 5 | 0 | 82.2 |
 | western union ücretlendirme | 5 | 0 | 19.2 |
 | yurtdışı bagaj hakkı kaç kg | 5 | 0 | 9.4 |
 | decathlon alternatifi | 4 | 0 | 5.5 |
-| e pasaport nedir | 4 | 0 | 53.0 |
 | fas pasaport fotoğraf ölçüsü | 4 | 0 | 57.8 |
+| kazakistan vize | 4 | 0 | 84.3 |
+| pasaport fotoğrafı | 4 | 0 | 20.8 |
+| pasaport kaybolursa ne olur | 4 | 0 | 83.0 |
+| pasaport resmi | 4 | 0 | 28.5 |
