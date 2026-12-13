@@ -178,5 +178,10 @@
   "pin_id": "284923113922639236",
   "board": "pasaport",
   "at": "2026-12-12T12:24:03.404Z"
+ },
+ "ab-dijital-seyahat-uygulamasi-turkleri-ilgilendiriyor-mu": {
+  "pin_id": "284923113922666972",
+  "board": "haber",
+  "at": "2026-12-13T05:41:16.828Z"
  }
 }
