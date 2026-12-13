@@ -29,7 +29,7 @@ jobs:
       - name: Install dependencies
         working-directory: scripts
         run: npm install
-      # 14 Aralık 2026: tetiklenince sıradaki reel 4 saat içindeyse saatine kadar bekler, tam vaktinde yayınlar.
+      # 14 Aralık 2026: tetiklenince sıradaki reel 5 saat içindeyse saatine kadar bekler, tam vaktinde yayınlar.
       - name: Saatini bekle, yayınla, kaydet
         env:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}

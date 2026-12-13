@@ -3,7 +3,7 @@
 // Sınırlar publish-reels.js ile aynı (asıl denetim orada, burası sadece ne kadar bekleneceğini hesaplar).
 import { readFileSync } from 'fs';
 const queue = JSON.parse(readFileSync(new URL('./reels-queue.json', import.meta.url), 'utf-8'));
-const H = 3600 * 1000, TR = 3 * H, MAX = Number(process.env.MAX_WAIT || 4) * H;
+const H = 3600 * 1000, TR = 3 * H, MAX = Number(process.env.MAX_WAIT || 5) * H;
 const now = process.env.NOW ? Date.parse(process.env.NOW) : Date.now();
 const LIMITS = { ig: { max: 2, gap: 4 * H }, fb: { max: 3, gap: 3 * H } };
 const plats = (x) => x.platform === 'reel_fb' || x.platform === 'facebook_link' ? ['fb'] : x.platform === 'reel_ig' ? ['ig'] : ['ig', 'fb'];
