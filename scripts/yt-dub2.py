@@ -39,6 +39,7 @@ def split_text(t, lang):
     return [x for x in out if x]
 EDGE_VOICES = {'en': 'en-US-AndrewNeural', 'ru': 'ru-RU-DmitryNeural', 'es': 'es-MX-JorgeNeural', 'zh': 'zh-CN-YunxiNeural', 'ar': 'ar-SA-HamedNeural'}
 LANG_NAMES = {'en': 'English', 'ru': 'Russian', 'es': 'Spanish (neutral Latin American)', 'zh': 'Simplified Chinese', 'ar': 'Modern Standard Arabic'}
+AGY = os.path.expandvars(r'%LOCALAPPDATA%\agy\bin\agy.exe')
 GEMINI = os.path.join(os.path.expanduser('~'), '.claude', 'tools', 'gemini-ask.mjs')
 
 
@@ -84,6 +85,8 @@ def chatterbox(text, out, ref, lang):
     if 'p' not in CB:
         CB['p'] = subprocess.Popen([CB_PY, os.path.join(HERE, 'tts', 'cb_worker.py')], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                                    stderr=subprocess.DEVNULL, text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
+        if os.name == 'nt':  # üretim sürerken uyku yok
+            import ctypes; ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
         while not CB['p'].stdout.readline().startswith('ready'):
             pass
     CB['p'].stdin.write(json.dumps({'text': text, 'lang': lang, 'ref': os.path.abspath(ref), 'out': os.path.abspath(out)}, ensure_ascii=False) + '\n')
@@ -153,8 +156,14 @@ def shorten(lang, items, prompt=None):
         with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf8') as f:
             json.dump(part, f, ensure_ascii=False)
             fp = f.name
-        for attempt in range(3):
-            if attempt < 2:
+        for attempt in range(4):
+            if attempt == 0:  # agy anlamı Gemini flash'tan iyi koruyor (13 Ara)
+                try:
+                    txt = subprocess.run([AGY, '-p', prompt + ' No tools, no files, no commentary.\n\nINPUT:\n' + json.dumps(part, ensure_ascii=False), '--print-timeout', '300s'],
+                                         capture_output=True, text=True, encoding='utf8', timeout=400).stdout
+                except Exception as e:
+                    txt = str(e)
+            elif attempt < 3:
                 r = subprocess.run(['node', GEMINI, prompt, '--file', fp, '--json'], capture_output=True, text=True, encoding='utf8', timeout=600)
                 txt = r.stdout or r.stderr
             else:
@@ -271,6 +280,10 @@ def main():
                         print(f'  genişletme reddi {i}: {L2:.1f}s > slot {slot[i]:.1f}s')
                 else:
                     print(f'  genişletme yok {i}: {len(t)} <= {len(texts[i])}')
+    if '--plan' in sys.argv:  # sadece metni hazırla: plan_LANG.json okunup onaylanır, sonra --reuse ile seslendirilir
+        json.dump([{'i': s['i'], 'kisa': texts[s['i']] != spoken((tr.get(s['i']) or '').strip(), lang), 't': texts[s['i']]} for s in segs],
+                  open(os.path.join(outdir, f'plan_{lang}.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+        print('plan yazıldı, kısaltılan', shortened); return
     raw = subprocess.run([ffmpeg(), '-v', 'error', '-i', video, '-f', 's16le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout
     orig = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
     # 50 ms'lik enerji: Türkçe konuşmanın segment içindeki dağılımı (duraklar dublajda da durak olsun)

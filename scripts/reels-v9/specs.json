@@ -1173,9 +1173,10 @@
      "type": "number",
      "label": "NE ZAMAN BAŞLIYOR?",
      "text": "TARİH YOK, BAŞVURU DA YOK",
-     "say": "Zaten sistem daha açılmadı, başvuru da alınmıyor. Bugün sana bu izni satan siteye para verme.",
+     "say": "Zaten sistem daha açılmadı, başvuru da alınmıyor. Bugün bu izni satan sitelere para kaptırma.",
      "must": [
-      "verme"
+      "kaptırma",
+      "açılmadı"
      ]
     },
     {

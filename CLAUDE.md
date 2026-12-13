@@ -644,3 +644,8 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - **Reel saati çözüldü, cron-job.org VAZGEÇİLDİ (14 Ara, kullanıcı "çok uzun" dedi, tekrar önerme):** `reels-schedule.yml` herhangi bir tetiklemede `scripts/reels-next.js` ile sıradaki yayına kalan süreyi bulur, 9 saatten azsa bekleyip tam saatinde yayınlar (5 saati aşarsa kendi devamını workflow_dispatch ile başlatır) (tek çalıştırmada en fazla 3 tur). 00:00-09:00 TR arası yayın yok. 13 Ara'da 14:45 reeli 23:04'te çıkmıştı. İlk günlerde saatleri kontrol et.
 - **apply-pending hatası (14 Ara düzeltildi):** 13 Ara yazısı (İsviçre/Norveç) Firestore'a eklenmiş ama sayfalar commit edilmemişti: boşalan `scripts/pending` yolu yüzünden `git add` hepsini reddediyordu. Yollar artık tek tek ekleniyor, tek kaydın hatası diğerlerini durdurmuyor, zaten ekli slug temizleniyor.
 - **Shorts başlık değişikliği sonucu (7 Ara'da 5 Short):** etkisi yok, hepsi günde 0-5 izlenmede kaldı. Eski Short'ların başlığını yenilemeye vakit harcama.
+
+### 14 Aralık 2026 (gece): durum
+- 121-124 reelleri kuyrukta (15, 16, 17, 18 Ara 11:45Z), kopyalar masaüstü `Gezicorn-Yeni-Reeller`. 123'ün "para kaptırma" cümlesi yenileniyor: render bitince web mp4'ü push'la + masaüstü kopyasını yenile (17 Ara'dan önce).
+- **cm4zcvLTY_Y EN dublaj sürüyor:** metin baştan sona okundu ve onaylandı (`scratchpad/ml/cm4zcvLTY_Y/cb/plan_en.json`). Kuyruk betiği `scratchpad/kuyruk-1412.sh`; yarıda kalırsa aynı betikteki yt-dub2 satırı `--reuse cb/plan_en.json` ile kaldığı yerden sürer (tts_cache). Bitince `yt-dub-qa.py cb en`, sonra Studio'da `audio.mjs`.
+- `yt-dub2.py --plan`: seslendirmeden önce kısaltılmış metni yazar, oku/düzelt, sonra `--reuse`. Kısaltma önce agy ile denenir.
