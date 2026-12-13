@@ -40,18 +40,27 @@ jobs:
           shopt -s nullglob
           files=(pending/*.json)
           if [ ${#files[@]} -eq 0 ]; then echo "Bekleyen kayıt yok"; exit 0; fi
+          # Bir kayıt hata verirse diğerlerini durdurmaz. Zaten eklenmişse (slug var) dosya temizlenir.
+          HATA=0
           for f in "${files[@]}"; do
             case "$(basename "$f")" in
-              post-*) node add-post.js "$f" ;;
-              deal-*) node add-deal.js "$f" ;;
+              post-*) S=add-post.js ;;
+              deal-*) S=add-deal.js ;;
               *) echo "Bilinmeyen dosya: $f"; continue ;;
             esac
-            git rm -q "$f"
+            if OUT=$(node $S "$f" 2>&1); then echo "$OUT"; git rm -q "$f"
+            elif grep -q "already exists" <<< "$OUT"; then echo "Zaten ekli: $f"; git rm -q "$f"
+            else echo "$OUT"; echo "::error::Eklenemedi: $f"; HATA=1; fi
           done
-          timeout 280 node build-static.js || true
+          timeout 280 node build-static.js
           cd ..
-          git add -A yazi sitemap.xml llms.txt llms-full.txt index.html assets/site-data.json scripts/pending 2>/dev/null || true
-          git commit -m "Bekleyen içerik eklendi ve sayfalar üretildi" || exit 0
-          git pull --rebase -q origin main
-          git push
-          cd scripts && node indexnow-ping.js || true
+          # Yollar tek tek eklenir: biri yoksa (boşalan scripts/pending gibi) git add hepsini reddediyordu (13 Aralık hatası).
+          for p in yazi sitemap.xml llms.txt llms-full.txt index.html assets/site-data.json; do
+            if [ -e "$p" ]; then git add -A "$p"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Bekleyen içerik eklendi ve sayfalar üretildi"
+            for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q && break; sleep 5; done
+          fi
+          (cd scripts && node indexnow-ping.js) || true
+          exit $HATA

@@ -338,14 +338,14 @@ const Myth = ({ s, dur }) => {
   const b = spring({ frame: f - mid, fps: FPS, config: { damping: 10 } });
   return (
     <Stage>
-      <Card style={{ width: '100%', padding: '40px 40px 50px', transform: `scale(${a}) rotate(-2deg)`, opacity: 1 - b * 0.35 }}>
+      <Card style={{ width: '100%', padding: '40px 40px 50px', transform: `scale(${a}) rotate(-2deg)`, opacity: 1 - b * 0.35, display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
         <Pill bg={C.red} fg="#fff" size={44} rot={-3}>YANLIŞ</Pill>
         <div style={{ position: 'relative', marginTop: 30, fontWeight: 700, fontSize: 60, lineHeight: 1.15 }}>
           “{s.wrong}”
           <div style={{ position: 'absolute', left: 0, top: '50%', height: 12, width: `${strike * 100}%`, background: C.red, borderRadius: 6, transform: 'rotate(-3deg)' }} />
         </div>
       </Card>
-      <Card style={{ width: '100%', marginTop: 44, padding: '40px 40px 50px', background: C.green, color: '#fff', transform: `translateY(${(1 - b) * 900}px) rotate(1.5deg)` }}>
+      <Card style={{ width: '100%', marginTop: 44, padding: '40px 40px 50px', background: C.green, color: '#fff', transform: `translateY(${(1 - b) * 900}px) rotate(1.5deg)`, opacity: f < mid ? 0 : 1, display: 'flex', flexDirection: 'column', alignItems: 'flex-start' }}>
         <Pill bg={C.yl} size={44} rot={2}>DOĞRUSU</Pill>
         <div style={{ marginTop: 30, fontWeight: 800, fontSize: 66, lineHeight: 1.12 }}>{s.right}</div>
       </Card>
