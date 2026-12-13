@@ -183,5 +183,10 @@
   "pin_id": "284923113922666972",
   "board": "haber",
   "at": "2026-12-13T05:41:16.828Z"
+ },
+ "isvicre-norvec-schengen-vizesine-dahil-mi": {
+  "pin_id": "284923113922693880",
+  "board": "vize",
+  "at": "2026-12-13T23:56:31.596Z"
  }
 }
