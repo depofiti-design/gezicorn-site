@@ -20,6 +20,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,16 +29,24 @@ jobs:
       - name: Install dependencies
         working-directory: scripts
         run: npm install
-      - name: Yayınla
-        working-directory: scripts
+      # 14 Aralık 2026: tetiklenince sıradaki reel 4 saat içindeyse saatine kadar bekler, tam vaktinde yayınlar.
+      - name: Saatini bekle, yayınla, kaydet
         env:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
-        run: node publish-reels.js
-      - name: Durumu kaydet
         run: |
           git config user.name "gezicorn-bot"
           git config user.email "bot@gezicorn.com"
-          git add scripts/reels-queue.json
-          if git diff --cached --quiet; then echo "değişiklik yok"; exit 0; fi
-          git commit -m "Zamanlanmış reels: yayın durumu güncellendi"
-          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
+          for tur in 1 2 3; do
+            git pull -q --rebase origin main
+            W=$(node scripts/reels-next.js)
+            echo "tur $tur: bekleme $W sn"
+            if [ "$W" -lt 0 ]; then break; fi
+            if [ $((SECONDS + W)) -gt 19800 ]; then echo "süre sınırı, sonraki tetiklemeye"; break; fi
+            sleep "$W"
+            git pull -q --rebase origin main
+            (cd scripts && node publish-reels.js)
+            git add scripts/reels-queue.json
+            if git diff --cached --quiet; then echo "değişiklik yok"; break; fi
+            git commit -q -m "Zamanlanmış reels: yayın durumu güncellendi"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q && break; sleep 5; done
+          done

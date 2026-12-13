@@ -1,0 +1,22 @@
+// Sıradaki yayına kaç saniye kaldığını yazar (yoksa ya da MAX_WAIT saatten uzaksa -1). Yayın yapmaz.
+// GitHub cron'u öğleden sonra saatlerce tetiklemiyor; reels-schedule.yml bu süre kadar bekleyip tam saatinde yayınlar.
+// Sınırlar publish-reels.js ile aynı (asıl denetim orada, burası sadece ne kadar bekleneceğini hesaplar).
+import { readFileSync } from 'fs';
+const queue = JSON.parse(readFileSync(new URL('./reels-queue.json', import.meta.url), 'utf-8'));
+const H = 3600 * 1000, TR = 3 * H, MAX = Number(process.env.MAX_WAIT || 4) * H;
+const now = process.env.NOW ? Date.parse(process.env.NOW) : Date.now();
+const LIMITS = { ig: { max: 2, gap: 4 * H }, fb: { max: 3, gap: 3 * H } };
+const plats = (x) => x.platform === 'reel_fb' || x.platform === 'facebook_link' ? ['fb'] : x.platform === 'reel_ig' ? ['ig'] : ['ig', 'fb'];
+const day = (t) => Math.floor((t + TR) / (24 * H));
+const free = {};
+for (const [k, l] of Object.entries(LIMITS)) {
+  const pub = queue.filter((x) => x.published_at && plats(x).includes(k)).map((x) => Date.parse(x.published_at));
+  const full = pub.filter((t) => day(t) === day(now)).length >= l.max;
+  free[k] = Math.max(pub.length ? Math.max(...pub) + l.gap : 0, full ? (day(now) + 1) * 24 * H - TR : 0);
+}
+let next = Math.min(...queue.filter((x) => !x.published_id).map((x) => Math.max(Date.parse(x.publish_at), ...plats(x).map((k) => free[k]))));
+// Gece yayını yok: 00:00-09:00 (TR) arasına düşen yayın 09:00'a kayar.
+const at = Math.max(next, now), hour = ((at + TR) % (24 * H)) / H;
+if (Number.isFinite(next) && hour < 9) next = at + (9 - hour) * H;
+const wait = Math.max(0, next - now);
+console.log(Number.isFinite(next) && wait <= MAX ? Math.ceil(wait / 1000) + (wait ? 5 : 0) : -1);

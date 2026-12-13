@@ -640,4 +640,5 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 3. PP (xPEahGagzjw) EN dublaj 50/117, `scratchpad/ml/xPEahGagzjw/cb/tts_cache`, aynı komut sürdürür.
 4. Kesitler: QSa3ycHbmBw (oturum scratchpad `clips/` + `D:\Gezicorn`), MfN7hpiv0gk (`D:\Gezicorn`), WSNdPu9Yuac dublajları, pc0jL4EdZZg.
 5. Takip: 14 Ara Shorts başlık karşılaştırması, 15-16 Ara 7_MN kapak karşılaştırması, `_fy3Pkuz6lM` bölümleri.
-- **Kullanıcıya her cevapta hatırlat:** (a) yeni videoya sabit yorum "Kamboçya'ya gezmeye mi, yaşamaya mı, emekliliğe mi gelmek istiyorsun? Yaz, hangi vize uygun söyleyeyim 👇", (b) yeni videonun bitiş ekranına "Kamboçya'ya Gelmeden İzle", (c) Windows Update etkin saatleri 08:00-02:00, (d) cron-job.org için "kuralım".
+- **Hatırlatma listesi (14 Ara): sabit yorum ve bitiş ekranı YAPILDI, Windows Update saatlerine gerek yok (kullanıcı), cron-job.org kuruluyor.**
+- **Reel saati çözüldü, cron-job.org VAZGEÇİLDİ (14 Ara, kullanıcı "çok uzun" dedi, tekrar önerme):** `reels-schedule.yml` herhangi bir tetiklemede `scripts/reels-next.js` ile sıradaki yayına kalan süreyi bulur, 4 saatten azsa bekleyip tam saatinde yayınlar (tek çalıştırmada en fazla 3 tur). 00:00-09:00 TR arası yayın yok. 13 Ara'da 14:45 reeli 23:04'te çıkmıştı. İlk günlerde saatleri kontrol et.
