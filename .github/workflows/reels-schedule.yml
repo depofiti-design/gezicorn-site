@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: reels-publish
@@ -29,10 +30,12 @@ jobs:
       - name: Install dependencies
         working-directory: scripts
         run: npm install
-      # 14 Aralık 2026: tetiklenince sıradaki reel 5 saat içindeyse saatine kadar bekler, tam vaktinde yayınlar.
+      # 14 Aralık 2026: tetiklenince sıradaki reel 9 saat içindeyse saatine kadar bekler, tam vaktinde yayınlar.
+      # Bir iş en fazla 6 saat sürebildiği için 5 saati aşan beklemede kendi devamını başlatır.
       - name: Saatini bekle, yayınla, kaydet
         env:
           COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "gezicorn-bot"
           git config user.email "bot@gezicorn.com"
@@ -41,7 +44,12 @@ jobs:
             W=$(node scripts/reels-next.js)
             echo "tur $tur: bekleme $W sn"
             if [ "$W" -lt 0 ]; then break; fi
-            if [ $((SECONDS + W)) -gt 19800 ]; then echo "süre sınırı, sonraki tetiklemeye"; break; fi
+            if [ $((SECONDS + W)) -gt 18000 ]; then
+              K=$((18000 - SECONDS)); if [ "$K" -gt 0 ]; then sleep "$K"; fi
+              echo "bekleme sürüyor, devam işi başlatılıyor"
+              gh workflow run reels-schedule.yml --ref main
+              break
+            fi
             sleep "$W"
             git pull -q --rebase origin main
             (cd scripts && node publish-reels.js)
