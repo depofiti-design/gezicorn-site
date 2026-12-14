@@ -3,7 +3,7 @@
 > Bu dosya her mesajda bağlama yüklenir, KISA TUT (en fazla ~12 KB). Eski günlüklerin tamamı `scripts/notlar/GECMIS.md` içinde: baştan sona okuma, ihtiyaç olunca Grep ile ara. Yeni ayrıntılı günlük notunu GECMIS.md'nin sonuna yaz, buraya sadece kalıcı kural ve güncel durum girsin.
 
 ## Proje
-Gezicorn: YouTube @gezikorn, Instagram @gezicorn, Facebook sayfası ve https://www.gezicorn.com (vize, pasaport, gezi rehberi, affiliate). Düz HTML/CSS/JS, Firestore, Vercel (`git push` = deploy), GitHub `depofiti-design/gezicorn-site` (PUBLIC repo).
+Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da 56 açıklamada düzeltildi), Instagram @gezicorn, Facebook sayfası ve https://www.gezicorn.com (vize, pasaport, gezi rehberi, affiliate). Düz HTML/CSS/JS, Firestore, Vercel (`git push` = deploy), GitHub `depofiti-design/gezicorn-site` (PUBLIC repo).
 
 ## Kalıcı kurallar (kullanıcı)
 - Türkçe, kısa, net cevap. Onay sorma, yap sonra bildir. Metinde uzun tire yok. Marka adı "Gezicorn", kişi adı yazma.
@@ -50,4 +50,4 @@ Gezicorn: YouTube @gezikorn, Instagram @gezicorn, Facebook sayfası ve https://w
 2. **Yayın saati (14 Ara doğrulandı):** reel 120 14:49'da çıktı (plan 14:45). Sabahki FB kesiti Facebook'un geçici hatası yüzünden 09:00 yerine 11:48'de çıktı; `publish-reels.js` artık FB geçici hatasını 4 kez dener, olmazsa sadece FB ayağını `<id>-fb` olarak kuyruğa geri koyar (IG'ye çift gönderim olmaz), iş akışı hatada ölmez. 15 Ara'da bir kez daha bak.
 3. Reeller 121-124 hazır ve takvimde: 15, 16, 17, 18 Aralık 14:45 TR. Yapılacak bir şey yok.
 4. Sonra sırayla: PP (xPEahGagzjw) EN dublaj SÜRÜYOR (15 Ara): metin kaynakla düzeltildi (`tr_en.json`, eskisi `tr_en.v1.json`), plan onaylı `cb/plan_en.json`; `scratchpad/ml/xPEahGagzjw` içinde `python -u ../../../scripts/yt-dub2.py audio.m4a segs.json tr_en.json en cb --engine cb --voice "C:/Users/Lenovo/Projeler/_tts/ref-gezicorn.wav" --speed-ratio 0.9 --no-expand --reuse cb/plan_en.json` kaldığı yerden sürer; bitince 2 tur kontrol (medium), Studio'da yayındaki eski EN sesin yerine; QSa3ycHbmBw 4 kesit render; MfN7hpiv0gk kesitleri (`D:\Gezicorn\01-Kaynak-Videolar`, önce whisper medium); WSNdPu9Yuac dublajları; pc0jL4EdZZg yeniden indirme. Ayrıntı GECMIS.md.
-5. 15-16 Ara: 7_MNfJlfdyc kapak etkisi (günlük 11 Ara'ya kadar 75, 44, 37, 25). `_fy3Pkuz6lM` bölüm damgaları. 2027 asgari ücret ve pasaport harcı reelleri resmi rakamı bekliyor. Ocak başı "2026" başlıkları 2027 olacak.
+5. 15-16 Ara: 7_MNfJlfdyc kapak etkisi (günlük 11 Ara'ya kadar 75, 44, 37, 25). 2027 asgari ücret ve pasaport harcı reelleri resmi rakamı bekliyor. Ocak başı "2026" başlıkları 2027 olacak.
