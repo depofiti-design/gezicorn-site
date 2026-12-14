@@ -37,6 +37,20 @@ if (!due.length) { console.log('Yayınlanacak öğe yok.'); process.exit(0); }
 const ok = due.filter((x) => !why(x).length);
 if (!ok.length) { console.log('Bekletiliyor:', due.map((x) => `${x.id}: ${why(x).join(', ')}`).join(' | ')); process.exit(0); }
 
+// 14 Aralık 2026: Facebook ara sıra "Service temporarily unavailable" veriyor. Aynı anda birkaç kez, beklemeli denenir.
+const RETRY_WAIT = Number(process.env.FB_RETRY_WAIT || 120) * 1000;
+async function fbVideo(x) {
+  for (let n = 1; ; n++) {
+    try { return await postFacebookVideo({ file_url: x.video_url, title: x.title, description: x.caption_fb }); }
+    catch (e) {
+      const msg = e.message || String(e);
+      if (n >= 4 || !/temporarily unavailable|try again|timeout|timed out|fetch failed|\b50[0-4]\b/i.test(msg)) throw e;
+      console.log(`Facebook geçici hata (deneme ${n}/4), ${(RETRY_WAIT * n) / 1000} sn bekleniyor`);
+      await new Promise((r) => setTimeout(r, RETRY_WAIT * n));
+    }
+  }
+}
+
 const item = ok[0]; // bu çalıştırmada SADECE tek öğe yayınlanır
 let result;
 if (item.platform === 'facebook_link') {
@@ -44,11 +58,19 @@ if (item.platform === 'facebook_link') {
 } else if (item.platform === 'reel_ig') {
   result = { instagram: await postInstagramReel({ video_url: item.video_url, caption: item.caption_ig, cover_url: item.cover_url }) };
 } else if (item.platform === 'reel_fb') {
-  result = { facebook: await postFacebookVideo({ file_url: item.video_url, title: item.title, description: item.caption_fb }) };
+  result = { facebook: await fbVideo(item) };
 } else {
   const igId = await postInstagramReel({ video_url: item.video_url, caption: item.caption_ig, cover_url: item.cover_url });
-  const fbId = await postFacebookVideo({ file_url: item.video_url, title: item.title, description: item.caption_fb });
-  result = { instagram: igId, facebook: fbId };
+  result = { instagram: igId };
+  try { result.facebook = await fbVideo(item); }
+  catch (e) {
+    // Instagram'a çıktı, Facebook olmadı: kayıt tutulmazsa sonraki çalıştırma Instagram'a İKİNCİ kez atar.
+    // Bu yüzden öğe IG için bitmiş sayılır, sadece Facebook ayağı bir saat sonrasına ayrı öğe olarak eklenir.
+    console.error('[FB] yayınlanamadı, kuyruğa ayrı eklendi:', e.message || e);
+    const { cover_url, caption_ig, ...rest } = item;
+    queue.push({ ...rest, id: `${item.id}-fb`, platform: 'reel_fb', publish_at: new Date(Date.now() + 3600 * 1000).toISOString() });
+    item.platform = 'reel_ig';
+  }
 }
 item.published_id = result;
 item.published_at = new Date().toISOString();

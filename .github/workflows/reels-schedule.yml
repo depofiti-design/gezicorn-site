@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "gezicorn-bot"
           git config user.email "bot@gezicorn.com"
-          for tur in 1 2 3; do
+          for tur in 1 2 3 4 5; do
             git pull -q --rebase origin main
             W=$(node scripts/reels-next.js)
             echo "tur $tur: bekleme $W sn"
@@ -52,7 +52,8 @@ jobs:
             fi
             sleep "$W"
             git pull -q --rebase origin main
-            (cd scripts && node publish-reels.js)
+            # Hata olursa iş ölmesin: 10 dk sonra aynı öğeyi yeniden dener.
+            if ! (cd scripts && node publish-reels.js); then echo "yayın hatası, 10 dk sonra tekrar"; git checkout -q -- scripts/reels-queue.json; sleep 600; continue; fi
             git add scripts/reels-queue.json
             if git diff --cached --quiet; then echo "değişiklik yok"; break; fi
             git commit -q -m "Zamanlanmış reels: yayın durumu güncellendi"
