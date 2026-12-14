@@ -188,5 +188,10 @@
   "pin_id": "284923113922693880",
   "board": "vize",
   "at": "2026-12-13T23:56:31.596Z"
+ },
+ "gurcistanda-ise-yarayan-uygulamalar-taksi-yemek-odeme": {
+  "pin_id": "284923113922719557",
+  "board": "rehber",
+  "at": "2026-12-14T17:43:44.906Z"
  }
 }
