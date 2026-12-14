@@ -1,5 +1,5 @@
 // ENV: LANG_TR (tablodaki dil adı), AUDIO (dosya ya da boş), THUMB (dosya ya da boş)
-const D = process.env.DIR || 'C:/Users/Lenovo/Desktop/Gezicorn-Dublaj-PhnomPenh-6-Ay/';
+const D = process.env.DIR || 'D:/Gezicorn/04-Dublaj-Arsiv/Gezicorn-Dublaj-PhnomPenh-6-Ay/';
 const jsClick = (loc) => loc.evaluate((e) => e.click());
 async function openLang(page, name) {
   const open = page.locator('tp-yt-paper-dialog').filter({ hasText: 'Medya' }).filter({ hasText: name }).last();

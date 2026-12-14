@@ -46,8 +46,7 @@ Gezicorn: YouTube @gezikorn, Instagram @gezicorn, Facebook sayfası ve https://w
 - Uzun işleri arka planda başlat, arada yoklama yapma. Konu bitince yeni sohbet öner.
 
 ## DEVAM NOTU (15 Aralık 2026) "devam" deyince buradan
-1. **cm4zcvLTY_Y İngilizce dublaj yüklendi** (15 Ara, Studio'da işleme %95'teydi; "İngilizce" satırında ses "Yayınlandı" oldu mu bak). YouTube'un otomatik en-US dublajı da yayında duruyor, dokunulmadı, karar verilmedi.
-   Canlı yayın `WYn4iCh_c1o`: kapaklar (TR+EN), metin, etiket, liste tamam; dublaj istenmedi. Kalan: otomatik altyazı çıkınca açıklamayı konuşmayla karşılaştır ("sorularınızı cevapladım" doğrulanmadı), bölüm damgası ekle.
+1. **Bitti (15 Ara):** cm4zcvLTY_Y İngilizce dublaj yayında (YouTube'un otomatik en-US dublajı da duruyor, kaldırma kararı kullanıcıda); canlı yayın `WYn4iCh_c1o` tamam (bölüm damgası gereksiz). Biten dosyalar SSD'ye taşındı: `D:\Gezicorn\04-Dublaj-Arsiv` (cm4zcvLTY_Y, masaüstü dublaj klasörleri), `02-Reels-Arsiv\v9` (reel 101-120).
 2. **Yayın saati (14 Ara doğrulandı):** reel 120 14:49'da çıktı (plan 14:45). Sabahki FB kesiti Facebook'un geçici hatası yüzünden 09:00 yerine 11:48'de çıktı; `publish-reels.js` artık FB geçici hatasını 4 kez dener, olmazsa sadece FB ayağını `<id>-fb` olarak kuyruğa geri koyar (IG'ye çift gönderim olmaz), iş akışı hatada ölmez. 15 Ara'da bir kez daha bak.
 3. Reeller 121-124 hazır ve takvimde: 15, 16, 17, 18 Aralık 14:45 TR. Yapılacak bir şey yok.
 4. Sonra sırayla: PP (xPEahGagzjw) EN dublaj 50/117 (`scratchpad/ml/xPEahGagzjw/cb/tts_cache`); QSa3ycHbmBw 4 kesit render; MfN7hpiv0gk kesitleri (`D:\Gezicorn\01-Kaynak-Videolar`, önce whisper medium); WSNdPu9Yuac dublajları; pc0jL4EdZZg yeniden indirme. Ayrıntı GECMIS.md.
