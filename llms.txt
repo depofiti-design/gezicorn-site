@@ -93,6 +93,7 @@ Tüm içeriğin tek dosyada tam metni (daha derin okuma için): https://www.gezi
 
 ## Seyahat rehberleri
 
+- [Gürcistan'da İşe Yarayan Uygulamalar: Taksi, Yemek, Ödeme](https://www.gezicorn.com/yazi/gurcistanda-ise-yarayan-uygulamalar-taksi-yemek-odeme/): Gürcistan'a giderken hangi uygulamalar işe yarar? Taksi için Bolt, yemek siparişinde Wolt, ödemede kart kullanımı ve pratik ipuçları bu yazıda.
 - [Kamboçya'ya Ne Zaman Gidilir? Aylara Göre Hava ve Sıcaklık](https://www.gezicorn.com/yazi/kambocyaya-ne-zaman-gidilir-aylara-gore-hava/): Kamboçya'ya en rahat dönem Kasım-Şubat arası kuru ve görece serin sezon. Mart-Nisan'da sıcaklık 40 dereceye yaklaşır, Mayıs-Ekim yağmur sezonu.
 - [Yurt Dışında Kartın Bloke Olursa Ne Yapmalı?](https://www.gezicorn.com/yazi/yurt-disinda-kartin-bloke-olursa-ne-yapmali/): Yurt dışında banka kartın aniden bloke olursa panik yapmadan atacağın adımlar: bankayı arama, yedek kart, nakit planı ve önceden alınacak tedbirler.
 - [Pasaportumu Kaybettim, Ne Yapmalıyım? Türkiye'de Adım Adım](https://www.gezicorn.com/yazi/pasaportumu-kaybettim-ne-yapmaliyim-turkiye/): Pasaportun Türkiye'de kaybolduysa önce nüfus müdürlüğüne kayıp bildirimi yap, sonra harcı ödeyip randevu al. Bulunursa ne olur, vize ne olur, NVİ'ye göre.
