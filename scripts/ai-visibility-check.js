@@ -23,8 +23,22 @@ const PORTFOLIO = [
 // Tek model: 'gemini-flash-latest' bazen yogunluktan surekli hata veriyor, 10 cagri zaten
 // gunluk 20 cagri kotasinin icinde kaliyor, rotasyona gerek yok.
 const MODELS = ['gemini-2.5-flash'];
+// 429/404'te sirayla denenecek yedekler (2.5-flash-lite yeni kullaniciya kapandi, 3.5-flash-lite onerildi)
+const FALLBACK = ['gemini-3.5-flash-lite', 'gemini-3.5-flash'];
 
 async function ask(prompt, model) {
+  let last = null;
+  for (const m of [model, ...FALLBACK]) {
+    const r = await askOne(prompt, m);
+    if (!r.error) return { ...r, model: m };
+    last = r;
+    if (!/quota|yoğunluk|not found|no longer/i.test(r.error)) break;
+  }
+  return last;
+}
+
+async function askOne(prompt, model) {
+  let lastErr = '';
   for (let i = 0; i < 3; i++) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
       method: 'POST',
@@ -33,7 +47,9 @@ async function ask(prompt, model) {
     });
     const j = await r.json();
     if (j.error) {
-      if ([429, 500, 503].includes(j.error.code)) { await new Promise((s) => setTimeout(s, 2000 * (i + 1))); continue; }
+      if (j.error.code === 429 && /quota/i.test(j.error.message || '')) return { error: 'kota doldu (429 quota)' };
+      if ([404].includes(j.error.code)) return { error: 'model not found: ' + model };
+      if ([429, 500, 503].includes(j.error.code)) { lastErr = j.error.message; await new Promise((s) => setTimeout(s, 2000 * (i + 1))); continue; }
       return { error: j.error.message || String(j.error) };
     }
     const cand = j.candidates?.[0];
@@ -51,13 +67,14 @@ for (let i = 0; i < PORTFOLIO.length; i++) {
   const model = MODELS[i % MODELS.length];
   const res = await ask(prompt, model);
   if (res.error) { rows.push({ prompt, model, error: res.error }); continue; }
+  const usedModel = res.model;
   const cited = res.sources.some((s) => /gezicorn/i.test(s)) || /gezicorn/i.test(res.text);
-  rows.push({ prompt, model, cited, sources: res.sources, textSnippet: res.text.slice(0, 180) });
+  rows.push({ prompt, model: usedModel, cited, sources: res.sources, textSnippet: res.text.slice(0, 180) });
 }
 
 const citedCount = rows.filter((r) => r.cited).length;
 const date = new Date().toISOString().slice(0, 10);
-let md = `# Gezicorn AI gorunurluk testi\nOlusturulma: ${date}\n\nYontem: Gemini (google_search grounding) uzerinden sabit 10 soruluk alici-niyetli portfoy, her soru 1 kez calistirildi. Bu SADECE Gemini'yi olcer, ChatGPT/Perplexity ayri API anahtari gerektirir (henuz yok), onlar icin bu rapor temsili degil.\n\n**Sonuc: ${citedCount}/10 soruda gezicorn.com kaynak olarak gecti.**\n\n| Soru | Model | Gezicorn gecti mi | Gercek kaynaklar |\n|---|---|---|---|\n`;
+let md = `# Gezicorn AI gorunurluk testi\nOlusturulma: ${date}\n\nYontem: Gemini (google_search grounding) uzerinden sabit 10 soruluk alici-niyetli portfoy, her soru 1 kez calistirildi. Bu SADECE Gemini'yi olcer, ChatGPT/Perplexity ayri API anahtari gerektirir (henuz yok), onlar icin bu rapor temsili degil.\n\n${rows.every((r) => r.error) ? '**Sonuc: OLCULEMEDI, tum sorular hata verdi (' + rows[0].error + '). Bu 0/10 degildir.**' : `**Sonuc: ${citedCount}/${rows.filter((r) => !r.error).length} basarili soruda gezicorn.com kaynak olarak gecti.**`}\n\n| Soru | Model | Gezicorn gecti mi | Gercek kaynaklar |\n|---|---|---|---|\n`;
 for (const r of rows) {
   if (r.error) { md += `| ${r.prompt} | ${r.model} | HATA: ${r.error} | - |\n`; continue; }
   md += `| ${r.prompt} | ${r.model} | ${r.cited ? '✅' : '❌'} | ${(r.sources || []).slice(0, 3).join(', ') || '(kaynak yok)'} |\n`;
