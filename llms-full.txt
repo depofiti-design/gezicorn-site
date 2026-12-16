@@ -2503,7 +2503,7 @@ Kaynaklara göre program şu şartları içeriyor: belirlenmiş giriş kapısın
 
 ## Ne yapmalı?
 
-Çin üzerinden transit planlıyorsan, bu programa güvenmeden önce iki şeyi netleştir: Türkiye'nin kapsamda olup olmadığını ve kullanacağın havalimanının listede yer alıp almadığını. Bunun için en güvenilir yol [Çin Büyükelçiliği'nin Ankara](https://www.mfa.gov.tr) sayfası ya da uçuşunu yaptığın havayolunun transit kurallarıdır, sadece bir blog yazısına güvenip vizesiz planlamak riskli olabilir. Genel transit vize mantığı için [transit vizesi nedir](/yazi/transit-vizesi-nedir-hangi-durumlarda-gerekir/) yazısına da bakabilirsin.
+Çin üzerinden transit planlıyorsan, bu programa güvenmeden önce iki şeyi netleştir: Türkiye'nin kapsamda olup olmadığını ve kullanacağın havalimanının listede yer alıp almadığını. Bunun için en güvenilir yol [Çin Büyükelçiliği'nin Ankara](https://www.mfa.gov.tr) sayfası ya da uçuşunu yaptığın havayolunun transit kurallarıdır, sadece bir blog yazısına güvenip vizesiz planlamak riskli olabilir. Transit yerine Çin'de kalacaksan normal vize gerekir, ücret ve belgeler [Çin vizesi nasıl alınır](/yazi/cin-vizesi-turkler-icin-nasil-alinir/) rehberinde. Genel transit vize mantığı için [transit vizesi nedir](/yazi/transit-vizesi-nedir-hangi-durumlarda-gerekir/) yazısına da bakabilirsin.
 
 ## Sık sorulan sorular
 
@@ -6592,6 +6592,8 @@ Balkan rotası genelde kısa uçuş mesafesi ve düşük bütçeyle bir araya ge
 - **Fas:** 90 güne kadar vizesiz. Bkz. [Fas vizesi](/yazi/fas-vizesi-turkler-icin-gerekli-mi/).
 - **Tunus:** 90 güne kadar vizesiz.
 
+Dubai (BAE) bu listede yok: bordo pasaportla vize gerekiyor, hususi, hizmet ve diplomatik pasaport muaf. Ayrıntı için [Dubai vizesi bordo ve yeşil pasaport](/yazi/dubai-vizesi-turkler-icin-bordo-yesil-pasaport/) rehberine bak.
+
 ## Vize gereken ama sık sorulan rota: Rusya
 
 Rusya vizesiz listede değil, e-vize ya da konsolosluk vizesi gerekiyor. Bkz. [Rusya vizesi](/yazi/rusya-e-vize-basvurusu-nasil-yapilir/).
@@ -6609,7 +6611,7 @@ Gürcistan, kimlikle 1 yıla kadar kalış hakkı tanıyor, listedeki en uzun s�
 Kaynağa ve vizesiz, varışta vize, e-vize ayrımına göre farklı sayılar veriliyor. Kesin ve güncel sayı için [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sitesine bakmak en doğrusu, biz burada en çok sorulan ve popüler rotaları topladık.
 
 ### Avrupa'ya (İngiltere dahil) bu listeyle vizesiz gidilir mi?
-Hayır, bu liste Schengen dışı rotalar için. İngiltere ve İrlanda zaten Schengen'e dahil değil ve Türk vatandaşları için ayrı, kendi vize sistemleri işliyor. Detay için [İngiltere vizesi Schengen'den farklı mı](/yazi/ingiltere-vizesi-schengenden-farkli-mi/) yazısına bak.
+Hayır, bu liste Schengen dışı rotalar için. Vize gereken 29 ülkenin listesi [Schengen ülkeleri 2026](/yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/) rehberinde. İngiltere ve İrlanda zaten Schengen'e dahil değil ve Türk vatandaşları için ayrı, kendi vize sistemleri işliyor. Detay için [İngiltere vizesi Schengen'den farklı mı](/yazi/ingiltere-vizesi-schengenden-farkli-mi/) yazısına bak.
 
 ### Vizesiz girişte pasaportun geçerlilik süresi önemli mi?
 Evet. Çoğu ülke kalış süresinin bitiminden sonra da en az birkaç ay geçerlilik ister. Bkz. [pasaport geçerlilik süresi](/yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/).
@@ -7302,7 +7304,7 @@ Vizesiz girilen bazı ülkelerde artık sadece pasaportla gitmek yetmiyor. Örne
 
 ## ETA ile EES arasındaki fark
 
-ETA, uçağa binmeden önce alınan bir ön izin, EES ise sınırda giriş çıkışı biyometrik olarak kaydeden ayrı bir sistem. AB'nin kendi ETA benzeri sistemi (ETIAS) henüz devreye girmedi ama EES 10 Nisan 2026'dan itibaren Schengen bölgesinde zaten tam çalışıyor. Yani sınıra vardığında ETA'nın olup olmaması ayrı, biyometrik kaydın alınması ayrı bir konu. Detaylar için [EES sistemi yazımıza](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) bakabilirsin.
+ETA, uçağa binmeden önce alınan bir ön izin, EES ise sınırda giriş çıkışı biyometrik olarak kaydeden ayrı bir sistem. AB'nin kendi ETA benzeri sistemi (ETIAS) henüz devreye girmedi ama EES 10 Nisan 2026'dan itibaren Schengen bölgesinde zaten tam çalışıyor. Yani sınıra vardığında ETA'nın olup olmaması ayrı, biyometrik kaydın alınması ayrı bir konu. Detaylar için [EES sistemi yazımıza](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) bakabilirsin. Kapsamdaki ülkeler için [Schengen ülkeleri listesine](/yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/) bak.
 
 ## Dikkat edilecekler
 
@@ -7447,7 +7449,7 @@ Biyometrik pasaportunu okuyucuya okutursun, kamera yüzünü çeker ve pasaportt
 
 ## E-kapı ile EES farkı
 
-E-kapı, havalimanı içinde pasaport kontrolünü hızlandıran bir donanım. EES (Giriş Çıkış Sistemi) ise 10 Nisan 2026'dan itibaren Schengen bölgesinde tam devrede olan, giriş çıkışları merkezi olarak kaydeden ayrı bir sistem. İkisi birbirini tamamlıyor: EES'in gerektirdiği biyometrik kaydı bazı sınır kapılarında e-kapı benzeri kiosklar üzerinden alıyor. Detaylar için [EES sistemi yazımıza](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) bakabilirsin.
+E-kapı, havalimanı içinde pasaport kontrolünü hızlandıran bir donanım. EES (Giriş Çıkış Sistemi) ise 10 Nisan 2026'dan itibaren Schengen bölgesinde tam devrede olan, giriş çıkışları merkezi olarak kaydeden ayrı bir sistem. İkisi birbirini tamamlıyor: EES'in gerektirdiği biyometrik kaydı bazı sınır kapılarında e-kapı benzeri kiosklar üzerinden alıyor. Detaylar için [EES sistemi yazımıza](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) bakabilirsin. Hangi ülkelerin bu sistemde olduğu [Schengen ülkeleri listesinde](/yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/).
 
 ## Neden yaygınlaşıyor?
 
@@ -7809,11 +7811,11 @@ Vize merkezinde alınan parmak izi ve fotoğraf ayrı bir süreç. Pasaportun i�
 
 ## Sınırda da biyometrik dönem başladı
 
-10 Nisan 2026'dan itibaren Schengen bölgesinde tam devrede olan Giriş Çıkış Sistemi (EES) ile artık sınır kapısında da parmak izi ve yüz görüntüsü kaydediliyor, pasaporta damga basılmıyor. Yani hem pasaportun içindeki çip hem sınırdaki EES kaydı, aynı yönde ilerleyen iki ayrı biyometrik katman. Detaylar için [EES sistemi yazımıza](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) bakabilirsin.
+10 Nisan 2026'dan itibaren Schengen bölgesinde tam devrede olan Giriş Çıkış Sistemi (EES) ile artık sınır kapısında da parmak izi ve yüz görüntüsü kaydediliyor, pasaporta damga basılmıyor. Yani hem pasaportun içindeki çip hem sınırdaki EES kaydı, aynı yönde ilerleyen iki ayrı biyometrik katman. Detaylar için [EES sistemi yazımıza](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) bakabilirsin. EES'in uygulandığı ülkelerin tam listesi [Schengen ülkeleri 2026](/yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/) rehberinde.
 
 ## Yenilerken ne değişiyor?
 
-Pasaport başvurusunda fotoğraf ve parmak izi alınması standart. Adımlar için [pasaport yenileme süreci](/yazi/pasaport-yenileme-sureci-nasil-isliyor/) yazısına bak.
+Pasaport başvurusunda fotoğraf ve parmak izi alınması standart. Adımlar için [pasaport yenileme süreci](/yazi/pasaport-yenileme-sureci-nasil-isliyor/) yazısına bak. Çipli pasaportun yurt dışında kaybolursa ya da çalınırsa izleyeceğin yol için [pasaport kaybolursa ne yapmalı](/yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/) rehberine bak.
 
 ## Sık sorulan sorular
 
