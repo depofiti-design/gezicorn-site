@@ -494,77 +494,6 @@ Endonezya'nın formu inişte de doldurulabiliyor. Diğerlerinde de en güvenlisi
 
 ---
 
-# Pasaportumu Kaybettim, Ne Yapmalıyım? Türkiye'de Adım Adım
-
-URL: https://www.gezicorn.com/yazi/pasaportumu-kaybettim-ne-yapmaliyim-turkiye/
-Kategori: Seyahat rehberleri
-
-> **Kısaca:** Pasaportun Türkiye'de kaybolduysa **il ya da ilçe nüfus müdürlüğüne kayıp bildirimi** yaparsın. Yeni pasaport için normal başvurudaki gibi **harç ve defter bedelini** önceden ödeyip randevu alırsın. Kaybolan pasaport sonradan bulunursa yine nüfus müdürlüğüne gidip kaydını güncelletmen gerekir. Yurt dışındaysan bildirim Türk konsolosluğuna yapılır.
-
-Arama verilerimizde en çok sorulan şey şu: "Pasaportumu kaybettim, ne yapmalıyım?" Panik yapma, süreç birkaç adım. Aşağıdaki bilgiler Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü'nün (NVİ) pasaport sıkça sorulan sorular sayfasına dayanıyor.
-
-## Pasaportum kayboldu, ilk ne yapmalıyım?
-
-1. **Gerçekten kayıp mı, emin ol.** Çanta, araç, son kaldığın yer. Bildirim yaptıktan sonra pasaport bulunsa bile kullanmadan önce kaydını güncelletmen gerekiyor.
-2. **Nüfus müdürlüğüne kayıp bildirimi yap.** NVİ'ye göre yurt içinde kayıp bildirimi **il veya ilçe nüfus müdürlüklerine** yapılıyor. Kimlik kartını yanına al.
-3. **Çalındıysa polise de bildir.** Hırsızlık şüphesi varsa karakoldan alacağın tutanak sigorta başvurusunda ve ileride vize başvurularında açıklama yaparken işine yarar.
-4. **Yeni pasaport için harcı öde ve randevu al.** Ayrıntılar aşağıda.
-
-## Kayıp pasaport yerine yenisi nasıl alınır?
-
-Kayıptan sonra yeni pasaport, normal bir pasaport başvurusu gibi işliyor:
-
-- **Randevu:** NVİ randevu sisteminden (randevu.nvi.gov.tr).
-- **Belgeler:** T.C. kimlik kartı ve son 6 ayda çekilmiş bir biyometrik fotoğraf. Fotoğraf kuralları için [pasaport fotoğrafı nasıl olmalı](/yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/) yazısına bak.
-- **Ödeme:** Harç ve defter bedeli başvurudan önce ödenir. NVİ'ye göre vergi dairelerine, PTT şubelerine, anlaşmalı bankalara ya da ivd.gib.gov.tr üzerinden ödenebiliyor. Ödeme sistemden görüldüğü için dekont istenmiyor.
-- **Teslim:** Pasaport adrese gönderiliyor. Adreste teslim edilemezse 10 gün PTT şubesinde bekliyor.
-
-NVİ'nin SSS'sinde kayba özel ek bir ceza ya da ücret geçmiyor. Ödediğin tutar, normal pasaport harcı ve defter bedeli.
-
-## Yeni pasaport kaç para?
-
-2026'da 10 yıllık pasaportun harç ve defter bedeli toplamı 14.761 TL. **1 Ocak 2027'de harçlar artıyor** ve aynı pasaport yaklaşık 18.868 TL olacak. Pasaportunu Aralık ayında kaybettiysen harcı yıl bitmeden ödemek ciddi fark yaratır. Ayrıntılı tablo: [2027 pasaport harcı ne kadar](/yazi/2027-pasaport-harci-ne-kadar/).
-
-Güncel resmi tutarlar NVİ'nin randevu sitesindeki ücretler sayfasında yayımlanıyor, ödemeden önce oradan kontrol et.
-
-## Kaybolan pasaport sonradan bulunursa ne olur?
-
-NVİ'ye göre kayıp olarak bildirilen bir pasaport bulunursa **il veya ilçe nüfus müdürlüğüne başvurup güncelleme yaptırman** gerekiyor. Kayıp kaydı duran bir pasaportla sınırda sorun yaşayabilirsin, o yüzden "buldum, kullanırım" deme. Başkasının pasaportunu bulduysan onu da nüfus müdürlüğüne teslim edebilirsin.
-
-## Kayıp pasaporttaki vize ne olur?
-
-Pasaportla birlikte içindeki vize de gider. Vize, pasaportun numarasına bağlı. Geçerli bir Schengen ya da ABD vizen varsa vizeyi veren ülkenin konsolosluğuna kaybı bildirmen ve çoğu durumda yeniden başvurman gerekir. Bu konuyu [pasaport kaybolursa ne yapmalı](/yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/) yazısında ayrıca anlattık.
-
-## Yurt dışında kaybettiysen
-
-Yurt dışındaysan bildirim nüfus müdürlüğüne değil, **Türk büyükelçiliği ya da başkonsolosluğuna** yapılır. Dönüş için tek kullanımlık **geçici pasaport** alabilirsin. Adım adım süreç: [yurt dışında pasaport kaybolursa](/yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/).
-
-## Sık sorulan sorular
-
-### Pasaport kayıp bildirimi nereye yapılır?
-
-Türkiye'de il veya ilçe nüfus müdürlüğüne, yurt dışında Türk dış temsilciliğine.
-
-### Pasaportu kaybetmenin cezası var mı?
-
-NVİ'nin SSS'sinde ayrı bir ceza geçmiyor. Yeni pasaport için normal harç ve defter bedelini ödersin.
-
-### Kayıp pasaport bulunursa kullanılabilir mi?
-
-Önce nüfus müdürlüğüne gidip kaydını güncelletmen gerekir. Kayıp kaydıyla seyahat etmeye çalışma.
-
-### Süresi geçmiş pasaportumu kaybettim, bildirmem gerekir mi?
-
-Yeni başvuruda NVİ iptal edilmemiş eski pasaportun getirilmesini istiyor. Elinde yoksa durumu nüfus müdürlüğünde anlat, kayıp kaydı yaptır.
-
-### Harcı ödedim ama başvurmaktan vazgeçtim, geri alabilir miyim?
-
-Evet. NVİ'ye göre başvuru yapılmadıysa ödenen harç ve defter bedeli vergi dairesinden iade alınabiliyor.
-
-*Bilgiler NVİ pasaport sıkça sorulan sorular sayfasından (Aralık 2026) alındı. Ücretler 1 Ocak 2027'de değişiyor.*
-
----
-
 # Yurt Dışında Gözaltına Alınırsan Konsolosluk Ne Yapar?
 
 URL: https://www.gezicorn.com/yazi/yurt-disinda-gozaltina-alinirsan-konsolosluk-ne-yapar/
@@ -2672,7 +2601,7 @@ Vizesiz giriş kuralları ülkeye ve pasaport türüne göre değişebiliyor, za
 URL: https://www.gezicorn.com/yazi/bae-altin-vize-nedir-turk-vatandaslari-nasil-basvurur/
 Kategori: Seyahat rehberleri
 
-> **Kısaca:** BAE Altın Vize, gayrimenkul yatırımı, şirket kuruluşu, belirli meslek gruplarında çalışma gibi yollarla alınabilen, 5 ya da 10 yıl geçerli bir uzun süreli oturma iznidir. Türk vatandaşlığı vermez, ama Emirlikler içinde çalışma ve ikamet özgürlüğü sağlar. Türk vatandaşları zaten 90 güne kadar vizesiz giriş hakkına sahip, Altın Vize bundan tamamen ayrı bir uzun vadeli ikamet konusu.
+> **Kısaca:** BAE Altın Vize, gayrimenkul yatırımı, şirket kuruluşu, belirli meslek gruplarında çalışma gibi yollarla alınabilen, 5 ya da 10 yıl geçerli bir uzun süreli oturma iznidir. Türk vatandaşlığı vermez, ama Emirlikler içinde çalışma ve ikamet özgürlüğü sağlar. Kısa ziyaretler için bordo pasaportla turistik vize gerekiyor, Altın Vize bundan tamamen ayrı bir uzun vadeli ikamet konusu.
 
 Son dönemde sosyal medyada Altın Vize ile ilgili çok sayıda abartılı ya da güncel olmayan iddia dolaşıyor. Burada genel çerçeveyi, resmi kaynaklarla teyit edilmesi gereken noktaları işaretleyerek anlatıyoruz.
 
@@ -2693,7 +2622,7 @@ Hayır. Altın Vize bir oturum izni statüsüdür, doğrudan BAE vatandaşlığ�
 
 ## Türk vatandaşları için normal giriş kuralı ne?
 
-Altın Vize'den bağımsız olarak, Türk vatandaşları 2017'den beri BAE'ye turistik ya da iş amaçlı 90 güne kadar vizesiz girebiliyor, pasaportun en az 6 ay geçerli olması isteniyor. Yani kısa bir tatil için Altın Vize'ye hiç gerek yok, bu sadece uzun süreli yerleşmek isteyenler için bir seçenek.
+Altın Vize'den bağımsız olarak, T.C. Dışişleri Bakanlığı'na göre bordo (umuma mahsus) pasaport sahipleri BAE'ye girişte vizeye tabi, hususi, hizmet ve diplomatik pasaport sahipleri ise 90 güne kadar vizeden muaf. Kısa bir tatil için Altın Vize'ye gerek yok, turistik vize yeterli. Ayrıntılar: [Dubai vize istiyor mu](/yazi/dubai-vizesi-turkler-icin-bordo-yesil-pasaport/). Altın Vize sadece uzun süreli yerleşmek isteyenler için bir seçenek.
 
 ## Başvuru nereden yapılır?
 
@@ -2705,7 +2634,7 @@ Başvurular BAE'nin resmi göç otoriteleri (ICP ya da emirlik bazlı GDRFA, ör
 Hayır, bu bir oturum izni statüsü, vatandaşlık vermiyor.
 
 ### Altın Vize almadan BAE'ye tatile gidebilir miyim?
-Evet, Türk vatandaşları zaten 90 güne kadar vizesiz turistik giriş hakkına sahip, Altın Vize uzun süreli yerleşim isteyenler için ayrı bir konu.
+Evet. Bordo pasaportla turistik vize alman yeterli, yeşil, gri ve siyah pasaportla 90 güne kadar vize gerekmiyor. Altın Vize uzun süreli yerleşim isteyenler için ayrı bir konu.
 
 ### En düşük maliyetli yol hangisi?
 Genellikle gayrimenkul yatırımı ya da meslek bazlı kategoriler öne çıkıyor, ama kesin rakam ve şartlar kategoriye ve zamana göre değişiyor.
@@ -4847,56 +4776,141 @@ Bu haber, kararın alındığı dönemde çıkan kaynaklara dayanıyor. 1 Kasım
 
 ---
 
-# Çin Vizesi Türkler İçin Nasıl Alınır? Gerekli Belgeler
+# Çin Vizesi Nasıl Alınır? Yeni Ücretler, Belgeler, Başvuru
 
 URL: https://www.gezicorn.com/yazi/cin-vizesi-turkler-icin-nasil-alinir/
 Kategori: Vize rehberleri
 
-> **Kısaca:** Türk vatandaşları Çin anakarasına turistik ya da iş amaçlı girişte vize almak zorunda, Hong Kong ve Makao bu kuralın dışında tutuluyor.
+> **Kısaca:** Bordo pasaportla Çin anakarasına girmek için **önceden vize şart**. Başvuru İstanbul'da Maslak'taki Çin Vize Başvuru Merkezi'ne, Ankara'da Çin Büyükelçiliği'ne yapılıyor. **18 Aralık 2026'dan itibaren** tek girişli vize 1.500 TL, normal işlem süresi 4 iş günü. 180 güne kadar kısa süreli vizelerde parmak izi 31 Aralık 2027'ye kadar alınmıyor.
 
-## Çin'e vizesiz girilir mi?
+Çin vizesinde en çok karıştırılan üç konu var: başvurunun nereye yapılacağı, ücretin ne kadar olduğu ve "transit ya da Hong Kong üzerinden vizesiz girebilir miyim" sorusu. Aşağıdaki bilgiler Çin'in Türkiye Büyükelçiliği, Çin Vize Başvuru Merkezi (visaforchina.cn) ve Çin Ulusal Göç İdaresi'nin (NIA) Aralık 2026 tarihli resmi sayfalarından derlendi.
 
-Hayır. Türk pasaportu (umuma mahsus/bordo) ile Çin anakarasına seyahat eden herkes önceden vize almak zorunda. Bu kural uzun süredir değişmiyor, Orta Asya ya da Güneydoğu Asya ülkelerinin çoğunun aksine Çin, Türk vatandaşlarına tek taraflı vizesiz giriş hakkı tanımıyor. Hong Kong ve Makao özel yönetim bölgeleri ayrı bir uygulamaya sahip, Türk vatandaşları buraya vizesiz girebiliyor, ama bu bölgelerden Çin anakarasına geçişte yine vize isteniyor.
+## Türkler Çin'e vizesiz girebilir mi?
+
+Hayır. Umuma mahsus (bordo) pasaport taşıyan Türk vatandaşları Çin anakarasına turistik, ticari ya da aile ziyareti amacıyla gitmeden önce vize almak zorunda. Çin'in tek taraflı vizesiz giriş uyguladığı 49 ülkelik liste (31 Aralık 2028'e uzatıldı) Avrupa ülkelerinin çoğunu kapsıyor ama **Türkiye bu listede yok**. NIA'nın ifadesiyle bu şartları taşımayanlar "girişten önce vizelerini tamamlamak" zorunda.
+
+Hong Kong ve Makao ise ayrı özel yönetim bölgeleri ve kendi giriş kurallarını uyguluyor. Türk vatandaşları Hong Kong'a vizesiz girebiliyor, ayrıntılar [Hong Kong'a girişte vize gerekiyor mu](/yazi/hong-konga-giriste-vize-gerekiyor-mu/) yazısında. Ama Hong Kong'dan Shenzhen ya da Guangzhou gibi anakara şehirlerine geçmek için yine Çin vizesi gerekiyor.
+
+## Çin vizesi türleri: hangisi sana uygun?
+
+| Vize | Kim için |
+|---|---|
+| L | Turistik gezi, aile ve arkadaş ziyareti |
+| M | Ticari faaliyet, fuar, iş görüşmesi |
+| F | Bilimsel, kültürel ya da teknik değişim, davetli ziyaret |
+| Q1 / Q2 | Çin vatandaşı ya da Çin'de oturan yabancının aile üyeleri (Q1 uzun, Q2 kısa süre) |
+| S1 / S2 | Çin'de çalışan ya da okuyan yabancının aile üyeleri |
+| X1 / X2 | Öğrenci (X1 180 günden uzun, X2 kısa süreli eğitim) |
+| Z | Çalışma |
+| G | Transit (Çin üzerinden üçüncü ülkeye geçiş) |
+| C | Uçak, gemi ve tren mürettebatı |
+| J1 / J2 | Gazeteci |
+
+Tatil için başvuracak çoğu kişinin ihtiyacı **L (turist) vizesi**. Fuar ya da tedarikçi ziyareti için gidiyorsan M vizesi gerekir ve Çin'deki şirketten davet mektubu istenir.
+
+## Çin vizesi ücreti 2026 (18 Aralık'tan itibaren)
+
+Çin Büyükelçiliği 11 Aralık 2026'da yeni ücret tablosunu yayımladı. Tablo **18 Aralık 2026'dan itibaren** geçerli ve Türk vatandaşları için uygulanan indirimli tarife 31 Aralık 2027'ye kadar uzatıldı.
+
+| Vize türü | Ücret (Türk vatandaşları) |
+|---|---|
+| Tek girişli | 1.500 TL |
+| Çift girişli | 2.260 TL |
+| 6 ay çok girişli | 3.010 TL |
+| 1 yıl çok girişli | 5.060 TL |
+| Grup L vizesi (kişi başı) | 1.190 TL |
+| Acil işlem ek ücreti | 1.270 TL |
+| Çok acil işlem ek ücreti | 1.870 TL |
+
+Bu tutarlar büyükelçiliğin vize harcı. İstanbul'daki vize merkezine başvurursan **ayrıca hizmet bedeli** ödüyorsun, merkez "başvuru sırasında vize ücreti ve hizmet bedeli birlikte ödenir" diyor. Ödeme TL olarak nakit, banka kartı, kredi kartı ya da havale ile yapılabiliyor. 18 Aralık'tan önce yapılan başvurularda eski tarife uygulanabilir, bu yüzden tarih sınırındaysan merkeze sor.
 
 ## Başvuru nereye yapılır?
 
-Çin vizesi başvurusu, ikamet ettiğin bölgeye göre yetkili Çin Büyükelçiliği ya da Başkonsolosluğuna bağlı Vize Başvuru Merkezi üzerinden yapılıyor. İstanbul'da bu işlemler Altunizade'deki vize merkezinde yürütülüyor. Randevu ve belge teslim mantığını anlamak için [vize başvuru merkezlerinin genel işleyişine](/yazi/vize-basvuru-merkezi-vfs-tlscontact-ne-is-yapar/) bakabilirsin, Çin vizesinde de benzer bir randevu ve evrak teslim süreci var.
+Türkiye'de iki resmi başvuru noktası var:
 
-## Hangi belgeler isteniyor?
+| Yer | Adres | Başvuru saatleri |
+|---|---|---|
+| Çin Vize Başvuru Merkezi, İstanbul | Maslak Mah. Meydan Sok. No:5, Spring Giz Plaza Kat:14, Sarıyer | Hafta içi 09.00-12.00 ve 13.00-15.00 |
+| Çin Büyükelçiliği Konsolosluk Salonu, Ankara | Oran, Ferit Recai Ertuğrul Cad. No:18, Çankaya | Hafta içi 09.30-12.00 |
 
-Çin konsoloslukları zaman zaman ek evrak isteyebiliyor, ama genel çerçevede başvuruda şunlar hazır olmalı:
+Çin vize merkezinin Türkiye sayfasında yalnızca İstanbul merkezi listeleniyor, Ankara'da ayrı bir vize merkezi yok, başvurular doğrudan büyükelçiliğe yapılıyor. Merkezin genel işleyişini merak ediyorsan [vize başvuru merkezleri ne iş yapar](/yazi/vize-basvuru-merkezi-vfs-tlscontact-ne-is-yapar/) yazısına bakabilirsin.
 
-- Seyahat dönüşünden sonra en az 6 ay geçerli pasaport, en az 2 boş vize sayfası
-- Son 6 ayda çekilmiş, beyaz fonlu biyometrik fotoğraf
-- Çin'in online vize başvuru sistemi üzerinden doldurulmuş, çıktısı alınıp imzalanmış form
-- Kimlik fotokopisi, varsa önceki Çin vizelerinin fotokopisi
-- Uçak bileti rezervasyonu, otel rezervasyonu ve yeterli bütçeyi gösteren banka dökümü gibi [vize başvurularında sık istenen ortak belgeler](/yazi/vize-basvurusunda-istenen-ortak-belgeler/)
+## Adım adım Çin vizesi başvurusu
 
-Bu liste genel bir çerçeve, senin durumuna (turist, iş, davetli) göre ek belge istenebilir.
+1. **Online formu doldur.** Başvuru formu Çin'in çevrimiçi vize sistemi (consular.mfa.gov.cn/VISA) üzerinden dolduruluyor. Elektronik fotoğrafı ve belgeleri sisteme yüklüyorsun.
+2. **Formu yazdır ve imzala.** Sistemin ürettiği formun çıktısı başvuruda imzalı olarak isteniyor.
+3. **Belgeleri hazırla.** Aşağıdaki listeye göre asıl ve fotokopileri topla.
+4. **Merkeze ya da büyükelçiliğe git.** İstanbul merkezi Türk vatandaşlarının başvurusunu şahsen kabul ettiğini belirtiyor. Daha önce şahsen başvurmuş olanlar için yetkili acente aracılığıyla teslim mümkün olabiliyor.
+5. **Ücreti öde ve pasaportu teslim et.** Normal işlem süresi büyükelçiliğe göre **4 iş günü**.
+6. **Pasaportunu al.** Vize etiketindeki giriş sayısını, kalış süresini ve son giriş tarihini kontrol et. Bu alanları okumayı bilmiyorsan [vize süresi ile kalış süresi farkı](/yazi/vize-suresi-ile-kalis-suresi-arasindaki-fark/) yazısı işine yarar.
+
+## Çin turist vizesi (L) için gerekli belgeler
+
+İstanbul vize merkezinin L vizesi listesine göre:
+
+- **Pasaport:** en az 6 ay geçerli, en az 2 boş vize sayfası olan pasaport ve veri sayfasının fotokopisi. Boş sayfa şartı için bkz. [pasaportta boş vize sayfası şartı](/yazi/pasaportta-bos-vize-sayfasi-sarti-kac-sayfa-gerekir/).
+- **Başvuru formu:** online doldurulmuş, fotoğraf yüklenmiş, çıktısı alınıp imzalanmış form.
+- **Seyahat belgesi:** gidiş-dönüş uçak bileti rezervasyonu ve otel rezervasyonu, **ya da** Çin'deki bir kurum veya kişiden davet mektubu.
+- **Adli sicil kaydı:** büyükelçilik e-Devlet'ten alınan karekodlu belgeyi istiyor.
+- **Nüfus kayıt örneği:** büyükelçilik e-Devlet'ten alınan karekodlu aile kayıt belgesini istiyor.
+- **Banka belgesi:** vize merkezi en az 10.000 TL bakiye gösteren banka belgesi istiyor.
+- **Önceki Çin vizeleri:** daha önce Çin vizen olduysa fotokopisi.
+
+18 yaşından küçükler için ek olarak anne ve baba adlarının yazdığı doğum belgesi (nüfus kayıt örneği), ebeveynlerin pasaport ya da kimlik fotokopisi ve noter onaylı muvafakatname isteniyor. Diğer vize başvurularında da işine yarayacak genel liste için [vize başvurusunda istenen ortak belgeler](/yazi/vize-basvurusunda-istenen-ortak-belgeler/) yazısına bak.
+
+> **Dikkat:** Büyükelçilik, eksik bilgi ya da belge olan başvuruların reddedildiğini ve tekrar başvurunun yeni başvuru sayıldığını belirtiyor. Yani eksik evrakla gidip "sonra getiririm" demek ücreti yeniden ödemek anlamına gelebilir.
+
+## Parmak izi veriliyor mu?
+
+Büyükelçiliğin 11 Aralık 2026 duyurusuna göre **31 Aralık 2027'ye kadar**, 180 güne kadar kalış öngören kısa süreli vize başvurularında parmak izi alınmıyor ve yerinde fotoğraf çekilmiyor. Turist (L) ve ticari (M) vizesi başvurularının çoğu bu kapsama giriyor. Çin'e girdikten sonra oturma izni alacak olanlar (D, J1, Q1, S1, X1 ve Z vizeleri) için parmak izi ve fotoğraf işlemi devam ediyor.
 
 ## Bireysel mi, grup mu başvurmalı?
 
-Burada kaynaklar birbiriyle tam örtüşmüyor. Bazı duyurular turistik amaçlı bireysel başvurunun kısıtlı olduğunu, grup ya da tur operatörü üzerinden başvurunun daha garanti bir yol olduğunu söylüyor. Yalnız seyahat edecekler için en sağlıklısı, başvuru öncesi yetkili vize merkezine ya da bölgene bağlı Çin Başkonsolosluğuna doğrudan sorup güncel uygulamayı teyit etmek.
+İkisi de mümkün. İstanbul vize merkezi bireysel L vizesi için uçak ve otel rezervasyonu ya da davet mektubunu yeterli belge olarak sayıyor. Grup L vizesi ise yetkili bir Çin seyahat acentesinin davetiyle, en az 5 kişilik gruplara veriliyor ve kişi başı ücreti daha düşük (1.190 TL). Turla gidiyorsan acenten genelde grup vizesini kendisi organize ediyor.
 
-## Ne kadar sürer?
+## Çin'de vizesiz transit: 24 saat ve 240 saat kuralı
 
-Değerlendirme genelde birkaç iş günü sürüyor ama yoğun dönemlerde uzayabiliyor. Ücret ve işlem süresi zamanla değişebildiği için başvuru öncesi güncel rakamı konsolosluktan ya da vize merkezinden öğrenmek en sağlıklısı.
+Çin'in vizesiz transit politikası Türk yolcular için en çok yanlış anlaşılan konu.
+
+- **24 saat kuralı herkes için geçerli.** NIA'ya göre Çin'in uluslararası trafiğe açık tüm kapılarında, üçüncü ülkeye devam bileti olan ve 24 saatten fazla kalmayan yolcular vizesiz transit yapabiliyor. Ancak havalimanı ya da sınır kapısı bölgesinden çıkmamak gerekiyor.
+- **240 saat (10 gün) vizesiz transit Türk vatandaşlarına açık değil.** Bu hak ABD, Rusya, İngiltere ve çoğu Avrupa ülkesi dahil 57 ülkeye tanınıyor, Türkiye listede yok. Ayrıntılı açıklama: [Çin'de 240 saatlik vizesiz transit, Türkiye listede mi](/yazi/cinde-240-saatlik-vizesiz-transit-turkiye-listede-mi/).
+
+Çin aktarmalı bir uçuşta havalimanından çıkıp şehri gezmek istiyorsan Çin vizesi alman gerekiyor. Transit kurallarının genel mantığı için [transit vizesi nedir](/yazi/transit-vizesi-nedir-hangi-durumlarda-gerekir/) yazısına bakabilirsin.
+
+## Çin vizesi başvurusunda sık yapılan hatalar
+
+- **Pasaport süresini dönüş tarihinden saymamak.** 6 aylık geçerlilik başvuru gününe göre değil, seyahat planına göre yeterli olmalı. Bkz. [pasaport geçerlilik süresi neden 6 ay](/yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/).
+- **Online formdaki bilgilerle belgelerin uyuşmaması.** Formdaki otel adı, tarih ve adresler rezervasyonla aynı olmalı.
+- **Hong Kong vizesizliğini anakara için de geçerli sanmak.** Anakaraya geçiş için ayrı vize şart.
+- **Eski ücret bilgisine güvenmek.** Ücretler 18 Aralık 2026'da değişti, internetteki eski tablolar yanıltıcı olabilir.
 
 ## Sık sorulan sorular
 
-### Çin'e gitmek için vize şart mı?
+### Çin vizesi ne kadar 2026?
+18 Aralık 2026'dan itibaren Türk vatandaşları için tek girişli Çin vizesi 1.500 TL, çift girişli 2.260 TL, 6 ay çok girişli 3.010 TL, 1 yıl çok girişli 5.060 TL. İstanbul vize merkezine başvuruda ayrıca hizmet bedeli ödeniyor.
 
-Evet, Türk vatandaşları Çin anakarasına girişte vize almak zorunda, bu kuralın bir istisnası yok.
+### Çin vizesi kaç günde çıkar?
+Büyükelçiliğe göre normal işlem süresi 4 iş günü. Ek belge istenirse ya da mülakat gerekirse süre uzayabiliyor. Acil işlem ancak büyükelçilik onaylarsa ek ücretle yapılıyor.
+
+### Çin vizesi başvurusu nereye yapılır?
+İstanbul'da Maslak'taki Çin Vize Başvuru Merkezi'ne (Spring Giz Plaza, Kat 14), Ankara'da Çin Büyükelçiliği Konsolosluk Salonu'na.
+
+### Çin vizesi için banka hesabında ne kadar para olmalı?
+İstanbul vize merkezinin turist vizesi listesinde en az 10.000 TL bakiye gösteren banka belgesi isteniyor.
+
+### Çin vizesi için parmak izi gerekiyor mu?
+180 güne kadar kalış öngören kısa süreli vizelerde 31 Aralık 2027'ye kadar parmak izi alınmıyor. Oturma izni alınacak vize türlerinde parmak izi devam ediyor.
 
 ### Hong Kong'a vize gerekiyor mu?
+Hayır, Türk vatandaşları Hong Kong'a vizesiz girebiliyor. Ancak bu vizesiz giriş Çin anakarasını kapsamıyor.
 
-Hong Kong ve Makao ayrı özel yönetim bölgeleri, Türk vatandaşları buraya vizesiz girebiliyor ama bu vizesiz giriş Çin anakarasını kapsamıyor.
+### Çin'de aktarmada havalimanından çıkabilir miyim?
+Vizesiz olarak yalnızca 24 saatlik transit hakkın var ve havalimanı bölgesinden çıkamıyorsun. 240 saatlik vizesiz transit Türk vatandaşlarına uygulanmıyor.
 
-### Çin vizesi ne kadar sürede çıkar?
+### Tek başıma turist vizesi alabilir miyim?
+Evet. Bireysel L vizesi için uçak ve otel rezervasyonu ya da Çin'den davet mektubu yeterli seyahat belgesi sayılıyor. Grup vizesi zorunlu değil.
 
-Standart değerlendirme süresi genelde birkaç iş günü, ama yoğunluğa göre uzayabiliyor, başvuru öncesi güncel süreyi konsolosluktan sorman gerekiyor.
-
-Güncel ücret, belge ve randevu kuralları için [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sayfasını ya da ilgili Çin Büyükelçiliği/Başkonsolosluğunun duyurularını kontrol et.
+*Kaynaklar: Çin Halk Cumhuriyeti Türkiye Büyükelçiliği vize duyuruları ve ücret tablosu (11 Aralık 2026), Çin Vize Başvuru Merkezi İstanbul sayfaları, Çin Ulusal Göç İdaresi transit ve vizesiz giriş duyuruları. Kurallar değişebilir, başvurudan önce [Çin Büyükelçiliği](https://tr.china-embassy.gov.cn) ve [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sayfalarını kontrol et.*
 
 ---
 
@@ -6316,50 +6330,97 @@ Kurallar değişebilir. [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr/
 URL: https://www.gezicorn.com/yazi/dubai-vizesi-turkler-icin-bordo-yesil-pasaport/
 Kategori: Vize rehberleri
 
-> **Kısaca:** Bordo (umuma mahsus) pasaportla Dubai ve diğer Birleşik Arap Emirlikleri'ne gitmek için vize gerekiyor. Hususi (yeşil), hizmet (gri) ve diplomatik pasaport sahipleri 90 güne kadar vizeden muaf. Vize başvurusu resmi kanallardan yapılmalı.
+> **Kısaca:** Bordo (umuma mahsus) pasaportla Dubai'ye ve Birleşik Arap Emirlikleri'nin tamamına gitmek için **vize gerekiyor**. Hususi (yeşil), hizmet (gri) ve diplomatik pasaport sahipleri **90 güne kadar vizeden muaf**. BAE'ye kimlikle girilmiyor, pasaport şart. Vize uçuştan önce havayolu, otel ya da turizm acentesi üzerinden alınıyor.
 
-"Dubai vize istiyor mu?" sorusunun cevabı pasaportunun türüne göre değişiyor. Bu yüzden konu, özellikle yeşil ve bordo pasaport arasındaki farkla birlikte sık soruluyor. Aşağıda T.C. Dışişleri Bakanlığı'nın Birleşik Arap Emirlikleri sayfasına dayanan güncel tabloyu bulabilirsin.
+"Dubai vize istiyor mu?" sorusunun cevabı pasaportunun türüne göre değişiyor. T.C. Dışişleri Bakanlığı'nın vize uygulamaları listesinde BAE satırı şöyle: "Umuma Mahsus Pasaport hamilleri vizeye tabidir. Hususi, Hizmet ve Diplomatik Pasaport hamilleri 90 güne kadar seyahatlerinde vizeden muaftır." Aşağıdaki rehber bu resmi tabloya dayanıyor.
 
-## Dubai vizesi: pasaport türüne göre durum
+## Dubai vizesi: pasaport türüne göre tablo
 
-- **Bordo (umuma mahsus) pasaport:** vize gerekiyor. Dubai, Abu Dabi, Şarika ve diğer emirliklerin hepsi için geçerli bir vizen olmalı.
-- **Hususi (yeşil), hizmet (gri) ve diplomatik pasaport:** vizeden muaf. Bu pasaportlarla 90 güne kadar kalınabiliyor.
+| Pasaport | Dubai / BAE için durum |
+|---|---|
+| Bordo (umuma mahsus) | Vize gerekli |
+| Yeşil (hususi) | 90 güne kadar vizesiz |
+| Gri (hizmet) | 90 güne kadar vizesiz |
+| Siyah (diplomatik) | 90 güne kadar vizesiz |
+| T.C. kimlik kartı | Geçerli değil, pasaport gerekli |
 
-Pasaport renklerinin ne anlama geldiğini merak ediyorsan [yeşil ve bordo pasaport farkı](/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/) yazımıza bak.
+Pasaport renklerinin ne anlama geldiğini ve kimlerin yeşil pasaport alabildiğini [yeşil ve bordo pasaport farkı](/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/) yazısında anlattık.
 
-## Bordo pasaportla vize nereden alınır?
+## Bordo pasaportla Dubai vizesi nereden alınır?
 
-Dışişleri Bakanlığı'na göre vize; Ankara'daki BAE Büyükelçiliği, İstanbul'daki BAE Başkonsolosluğu, turizm acenteleri ve havayolları üzerinden alınabiliyor. Bu kanallar arasındaki ücret ve süre farkları zamanla değişiyor, bu yüzden başvurudan önce güncel şartları ilgili kurumdan öğren. Vize aracılık eden sitelerin çoğu ek hizmet bedeli alıyor, resmi ya da yetkili kanalları tercih et.
+Bordo pasaportla BAE vizesi genelde şu kanallardan alınıyor:
 
-## Başvuru öncesi hazırlık
+1. **Havayolları:** BAE'ye uçan havayollarının bir kısmı, bilet alan yolcular için BAE vizesi başvurusu alıyor. En pratik yol genelde bu, bileti aldığın havayolunun sitesinde "vize" ya da "e-vize" bölümüne bak.
+2. **Turizm acenteleri:** Paket turlarda vize genelde acente tarafından ayarlanıyor.
+3. **Oteller:** Bazı BAE otelleri konaklayan misafirleri için vize sponsorluğu yapabiliyor.
+4. **BAE Büyükelçiliği (Ankara) ve Başkonsolosluğu (İstanbul):** Başvuru yöntemi ve güncel şartlar için temsilciliklerle doğrudan iletişime geçebilirsin. BAE'de yaşayan bir yakının da sponsor olarak başvuru yapabilir.
 
-- Pasaportunun seyahat tarihinden sonra yeterli süre geçerli olması gerekir. Bkz. [pasaport geçerlilik süresi](/yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/).
-- Uçak bileti ve konaklama rezervasyonunu hazırla, çoğu başvuruda isteniyor.
-- Başvuruda istenen belgeleri baştan topla: [vize başvurusunda istenen ortak belgeler](/yazi/vize-basvurusunda-istenen-ortak-belgeler/) yazısındaki liste işine yarar.
-- Aktarmalı uçuşlarda transit koşullarını kontrol et: [transit vizesi nedir](/yazi/transit-vizesi-nedir-hangi-durumlarda-gerekir/).
+BAE vizesi tek ülke vizesi: **Dubai, Abu Dabi, Şarika, Acman, Ras El Hayme, Füceyre ve Ümmülkayveyn için ayrı başvuru gerekmiyor.**
 
-## Rota planlarken
+> **Dikkat:** İnternette "Dubai vizesi" satan sitelerin çoğu resmi kurum değil, aracı. Ödeme yapmadan önce sitenin bir havayolu, kayıtlı acente ya da resmi kurum olup olmadığını kontrol et. Ücretler ve süreler kanaldan kanala değişiyor, bu yüzden burada sabit bir rakam vermiyoruz.
 
-BAE, kısa süreli şehir tatili için pratik bir ülke ama vizesiz rotalara göre başvuru maliyeti ve zaman gerektiriyor. Aynı bütçeyle vizesiz seçenekleri karşılaştırmak istersen [Türk pasaportuyla vizesiz ülkeler ve gün sayıları](/yazi/turk-pasaportuyla-vizesiz-ulkeler-ve-gun-sayilari/) rehberimize bakabilirsin.
+## Dubai vizesi başvurusu adım adım
+
+1. **Pasaport süreni kontrol et.** BAE'ye uçan havayolları yolcudan genelde en az 6 ay geçerli pasaport istiyor. Neden 6 ay arandığını [pasaport geçerlilik süresi](/yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/) yazısında anlattık.
+2. **Kanalı seç.** Uçuşunu aldığın havayolu vize veriyorsa en kolay yol bu. Paket turdaysan acente halleder.
+3. **Vize türünü seç.** Tek girişli mi çok girişli mi, kaç günlük kalış gerektiğini seyahat planına göre belirle. Bu alanların farkını [çoklu giriş vizesi nedir](/yazi/coklu-giris-vizesi-nedir-tek-giristen-farki/) yazısında anlattık.
+4. **Belgeleri yükle.** Genelde pasaport veri sayfası, biyometrik fotoğraf ve uçak bileti isteniyor, kanala göre otel rezervasyonu da istenebiliyor. Fotoğraf kuralları için [pasaport fotoğrafı nasıl olmalı](/yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/).
+5. **Vize onayını uçuştan önce al ve çıktısını yanında taşı.** Check-in'de havayolu vizeni kontrol ediyor, onay yoksa uçağa alınmayabilirsin.
+
+## Dubai'de kapıda vize var mı?
+
+Dışişleri Bakanlığı listesinde bordo pasaport için kapıda (varışta) vize hakkı yazmıyor, sadece "vizeye tabidir" deniyor. Bazı ticari sitelerde geçen "ABD ya da İngiltere vizen varsa kapıda vize" iddiaları resmi bir Türkiye kaynağıyla doğrulanmıyor. **Kapıda vizeye güvenip yola çıkma**, vizeni uçuştan önce al.
+
+## Aktarma ve transit
+
+Dubai ya da Abu Dabi üzerinden başka ülkeye aktarmalı uçuyorsan ve havalimanının transit alanından çıkmayacaksan genelde vize gerekmiyor. Havalimanından çıkıp şehri görmek istiyorsan BAE vizesi gerekiyor. Uzun aktarmalarda bileti aldığın havayolunun transit kurallarına bak. Genel mantık için [transit vizesi nedir](/yazi/transit-vizesi-nedir-hangi-durumlarda-gerekir/).
+
+## Başvuru öncesi kontrol listesi
+
+- Pasaport seyahat sonrası en az 6 ay geçerli mi?
+- Uçak bileti ve konaklama rezervasyonu hazır mı?
+- Vize onayındaki ad ve pasaport numarası pasaportla birebir aynı mı?
+- Seyahat sağlık sigortan var mı? BAE'de özel hastane masrafları yüksek olabiliyor, bkz. [seyahat sigortası nasıl seçilir](/yazi/seyahat-sigortasi-neden-sart-nasil-secilir/).
+- Ortak belgeler için [vize başvurusunda istenen ortak belgeler](/yazi/vize-basvurusunda-istenen-ortak-belgeler/) listesine göz at.
+
+## BAE'ye uzun süreli gitmek isteyenler
+
+Turistik vize kısa ziyaretler için. Çalışma, yatırım ya da uzun süreli yaşam planlıyorsan BAE'nin 5 ve 10 yıllık oturum izni sistemi ayrı bir konu: [BAE Altın Vize nedir](/yazi/bae-altin-vize-nedir-turk-vatandaslari-nasil-basvurur/).
+
+## Körfez'de vizesiz alternatifler
+
+Bütçe ve zaman açısından vizesiz bir Körfez rotası arıyorsan: [Katar vizesi](/yazi/katar-vizesi-turkler-icin-90-gun-vizesiz-mi/), [Umman vizesi](/yazi/umman-vizesi-turkler-icin-nasil-alinir/), [Kuveyt vizesi](/yazi/kuveyt-vizesi-turkler-icin-nasil-alinir/) ve [Suudi Arabistan vizesi](/yazi/suudi-arabistan-vizesi-turkler-icin-nasil-alinir/) yazılarına bak. Tüm vizesiz ülkeler için: [Türk pasaportuyla vizesiz ülkeler ve gün sayıları](/yazi/turk-pasaportuyla-vizesiz-ulkeler-ve-gun-sayilari/).
 
 ## Sık sorulan sorular
 
 ### Dubai vize istiyor mu?
-Bordo pasaportla evet, vize gerekiyor.
+Bordo (umuma mahsus) pasaportla evet, vize gerekiyor. Yeşil, gri ve siyah pasaportla 90 güne kadar vize gerekmiyor.
+
+### Dubai vize gerekiyor mu, Türkler için?
+Evet, bordo pasaportlu Türk vatandaşları için vize gerekli. Dışişleri Bakanlığı "Umuma Mahsus Pasaport hamilleri vizeye tabidir" diyor.
 
 ### Yeşil pasaportla Dubai'ye vizesiz gidilir mi?
-Evet. Hususi (yeşil), hizmet ve diplomatik pasaport sahipleri 90 güne kadar vizeden muaf.
+Evet. Hususi (yeşil), hizmet (gri) ve diplomatik pasaport sahipleri 90 güne kadar vizeden muaf.
+
+### Dubai pasaport istiyor mu, kimlikle gidilir mi?
+Pasaport şart. BAE, T.C. kimlik kartıyla girilebilen ülkeler arasında değil. Kimlikle gidilebilen ülkeler için: [kimlikle girilebilen ülkeler](/yazi/tc-kimlik-kartiyla-pasaportsuz-girilebilen-ulkeler/).
 
 ### Dubai vizesi nereden alınır?
-Dışişleri Bakanlığı; BAE Büyükelçiliği, İstanbul Başkonsolosluğu, turizm acenteleri ve havayollarını kaynak olarak gösteriyor.
+Havayolları, turizm acenteleri, bazı oteller ve BAE'nin Ankara Büyükelçiliği ile İstanbul Başkonsolosluğu. En pratik yol genelde bileti aldığın havayolu.
 
-### Dubai vizesi ne kadar sürede çıkar?
-Süre ve ücret kanala göre değişiyor. Güncel bilgiyi başvuru yapacağın kurumdan almalısın.
+### Dubai'de kapıda vize var mı?
+Bordo pasaport için resmi kaynakta kapıda vize hakkı yok. Vizeyi uçuştan önce al.
 
 ### Abu Dabi için ayrı vize gerekir mi?
-Hayır. Birleşik Arap Emirlikleri vizesi ülke genelinde geçerli, Dubai ve Abu Dabi için ayrı başvuru gerekmiyor.
+Hayır. BAE vizesi yedi emirliğin tamamında geçerli.
 
-Kurallar değişebilir. [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr/birlesik-arap-emirlikleri-seyahat-edecek-turk-vatandaslarinin-dikkatine.tr.mfa) sitesinden güncel durumu doğrula.
+### Dubai vizesi ne kadar sürede çıkar?
+Süre ve ücret başvurduğun kanala göre değişiyor. Uçuşundan en az birkaç hafta önce başvurmak güvenli.
+
+### Dubai aktarmasında vize gerekir mi?
+Transit alanından çıkmayacaksan genelde gerekmiyor. Havalimanından çıkacaksan BAE vizesi gerekiyor.
+
+*Kaynak: T.C. Dışişleri Bakanlığı, Türk vatandaşlarının tabi olduğu vize uygulamaları (Aralık 2026). Kurallar değişebilir, yola çıkmadan önce [Dışişleri Bakanlığı](https://www.mfa.gov.tr) sayfasını ve havayolunun vize koşullarını kontrol et.*
 
 ---
 
@@ -7563,13 +7624,27 @@ Kategori: Seyahat rehberleri
 
 ## Türkiye'de pasaportum kayboldu, ne yapmalıyım?
 
-Türkiye içindeysen konsolosluk ya da geçici pasaport süreci seni ilgilendirmiyor. Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü'nün (NVİ) resmi açıklamasına göre yurt içinde kaybolan pasaport **il veya ilçe nüfus müdürlüğüne** bildiriliyor. Ücretler, bulunan pasaport ve vize dahil ayrıntılı rehber: [Pasaportumu kaybettim, Türkiye'de ne yapmalıyım](/yazi/pasaportumu-kaybettim-ne-yapmaliyim-turkiye/). Kısa özet:
+Türkiye içindeysen konsolosluk ya da geçici pasaport süreci seni ilgilendirmiyor. Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü'nün (NVİ) resmi açıklamasına göre yurt içinde kaybolan pasaport **il veya ilçe nüfus müdürlüğüne** bildiriliyor. Adım adım:
 
 1. **Kayıp bildirimini yap.** En yakın il ya da ilçe nüfus müdürlüğüne kayıp ya da çalıntı beyanında bulun. Pasaportun süresi dolmuş olsa da bildirimi yapmak en güvenlisi, çünkü sistemde hâlâ senin adına kayıtlı bir belge.
 2. **Yeni pasaport için randevu al.** Randevuyu e-Devlet'teki [Pasaport Başvuru Randevusu](https://www.turkiye.gov.tr/nvi-pasaport-basvuru-randevusu) hizmetinden alabilirsin.
 3. **Harç ve defter bedelini öde.** Kaybolan pasaportun defteri geri gelmediği için defter bedeli yeniden ödenir. 2026 tarifesinde 10 yıllık bordo pasaport toplam **14.761,40 TL** (13.410,40 TL harç + 1.351 TL defter). 25 yaşını doldurmamış öğrenciler harçsız pasaport alabildiği için sadece defter bedelini öder.
 4. **Başvuruya git.** Yanında T.C. kimlik kartın ve son altı ayda çekilmiş bir biyometrik fotoğraf olsun. Ödeme sistemde göründüğü için ayrıca dekont istenmiyor.
 5. **Eski pasaport bulunursa** onunla seyahate kalkma. NVİ'ye göre kayıp bildirilen pasaport bulunduğunda nüfus müdürlüğüne başvurup kaydını güncelletmen gerekiyor.
+
+**Çalındıysa** karakola da bildir. Polis tutanağı sigorta başvurusunda ve ileride vize başvurularında açıklama yaparken işine yarar.
+
+### Yeni pasaport kaç para? 2026 ve 2027
+
+NVİ'nin SSS'sinde kayba özel ek bir ceza ya da ücret geçmiyor, ödediğin tutar normal pasaport harcı ve defter bedeli. 2026'da 10 yıllık pasaport toplam 14.761,40 TL. **1 Ocak 2027'de harçlar artıyor** ve aynı pasaport yaklaşık 18.868 TL olacak. Pasaportunu Aralık ayında kaybettiysen harcı yıl bitmeden ödemek ciddi fark yaratır. Ayrıntılı tablo: [2027 pasaport harcı ne kadar](/yazi/2027-pasaport-harci-ne-kadar/). Harç vergi dairelerine, PTT şubelerine, anlaşmalı bankalara ya da ivd.gib.gov.tr üzerinden ödenebiliyor.
+
+### Yeni pasaport ne zaman elime geçer?
+
+Pasaport adresine gönderiliyor. Adreste teslim edilemezse 10 gün PTT şubesinde bekliyor. Fotoğrafın kurallara uymazsa başvuru uzar, bkz. [pasaport fotoğrafı nasıl olmalı](/yazi/pasaport-fotografi-nasil-olmali-icao-standartlari/). İlk kez başvuranlar için süreç: [ilk kez pasaport nasıl çıkarılır](/yazi/ilk-kez-pasaport-nasil-cikarilir-randevu-belgeler/).
+
+### Türkiye'de kaybolan pasaporttaki vize ne olur?
+
+Vize pasaportun numarasına bağlı, pasaportla birlikte gider. Geçerli bir Schengen ya da ABD vizen varsa vizeyi veren ülkenin konsolosluğuna kaybı bildirmen ve çoğu durumda yeniden başvurman gerekir.
 
 Kaynak: [NVİ Pasaport Hizmetleri SSS](https://www.nvi.gov.tr/sss-pasaport-hizmetleri). Ücretler yılbaşında değişir, başvurmadan önce güncel tarifeye bak.
 
@@ -7631,7 +7706,7 @@ Kısaca: nerede olduğun fark eder. Yurt dışındaysan yerel polise bildirip T�
 Süresinin dolmuş olması süreci değiştirmiyor, kayıp/çalıntı olarak işlem görüyor. Yurt dışındaysan yine geçici pasaport için temsilciliğe, Türkiye'deysen nüfus müdürlüğüne kayıp beyanıyla başvurup direkt yeni (süreli) pasaport çıkartırsın, süresi geçmiş eski pasaportun ayrıca bir ek işlem gerektirmez.
 
 ### Pasaport kaybolursa ne olur, Türkiye'deysem de aynı mı?
-Hayır, farklı. Bu yazı yurt dışındaki süreci anlatıyor (konsolosluk, geçici pasaport). Türkiye içindeysen konsolosluğa değil, en yakın nüfus müdürlüğü pasaport birimine gidip kayıp/çalıntı beyanıyla doğrudan yeni pasaport başvurusu yaparsın, geçici pasaporta gerek kalmaz.
+Hayır, farklı. Yurt dışında konsolosluk ve geçici pasaport süreci işler. Türkiye içindeysen konsolosluğa değil, en yakın nüfus müdürlüğü pasaport birimine gidip kayıp/çalıntı beyanıyla doğrudan yeni pasaport başvurusu yaparsın, geçici pasaporta gerek kalmaz.
 
 ### Geçici pasaport nedir?
 Yurt dışındaki Türk vatandaşlarına pasaport kaybı, süre bitimi, sınır dışı ya da acil durumlarda dış temsilcilikler tarafından düzenlenen kısa süreli seyahat belgesidir.
@@ -7647,6 +7722,18 @@ Kimliğini kanıtlayacak fotoğraflı bir belge (sürücü belgesi, aile cüzdan
 
 ### Geçici pasaportla başka ülkeye geçebilir miyim?
 Geçici pasaport genelde seyahat güzergahına göre düzenlenir. Başka ülkeye geçmek ya da aktarma yapmak istiyorsan güzergahını temsilciliğe söyle ve o ülkenin giriş kuralını kontrol et.
+
+### Pasaport kayıp bildirimi nereye yapılır?
+Türkiye'de il veya ilçe nüfus müdürlüğüne, yurt dışında Türk büyükelçiliği ya da başkonsolosluğuna.
+
+### Pasaportu kaybetmenin cezası var mı?
+NVİ'nin SSS'sinde ayrı bir ceza geçmiyor. Yeni pasaport için normal harç ve defter bedelini ödersin.
+
+### Kayıp pasaport bulunursa kullanılabilir mi?
+Önce nüfus müdürlüğüne gidip kaydını güncelletmen gerekir. Kayıp kaydı duran pasaportla seyahat etmeye çalışma.
+
+### Harcı ödedim ama başvurmaktan vazgeçtim, geri alabilir miyim?
+Evet. NVİ'ye göre başvuru yapılmadıysa ödenen harç ve defter bedeli vergi dairesinden iade alınabiliyor.
 
 ### Yurt dışında konsolosluğa nasıl ulaşırım?
 Bulunduğun ülkedeki büyükelçilik ya da başkonsolosluğun sayfasından ya da Konsolosluk Çağrı Merkezi'nden (+90 312 292 29 29, 7/24) ulaşabilirsin.
@@ -8737,60 +8824,137 @@ Kurallar değişebilir. [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr)
 
 ---
 
-# Schengen Bölgesi Hangi Ülkeleri Kapsıyor? 29 Ülke Listesi
+# Schengen Ülkeleri 2026: Hangi Ülkeler Var? 29 Ülke Listesi
 
 URL: https://www.gezicorn.com/yazi/schengen-bolgesi-hangi-ulkeleri-kapsiyor/
 Kategori: Vize rehberleri
 
-> **Kısaca:** Schengen bölgesi 29 Avrupa ülkesini kapsıyor. Tek bir Schengen vizesiyle hepsine girilebilir ve toplam kalış süresi bölge geneli için ortaktır: her 180 günde 90 gün.
+> **Kısaca:** Schengen bölgesi **29 ülkeden** oluşuyor: 25 AB üyesi ve AB dışından İzlanda, Norveç, İsviçre ve Lihtenştayn. Tek bir Schengen vizesiyle hepsine girebilirsin, kalış hakkın bölgenin tamamı için ortak: **herhangi bir 180 günde en fazla 90 gün**. Kıbrıs ve İrlanda AB üyesi olsa da Schengen dışında.
 
-Schengen, üye ülkeler arasında iç sınır kontrolünü kaldıran bir bölge. Bir kez giriş yaptıktan sonra diğer üye ülkelere pasaport kontrolüne takılmadan geçebiliyorsun.
+Schengen, üye ülkeler arasında iç sınır kontrolünü kaldıran bir bölge. Bölgeye bir ülkeden giriş yaptıktan sonra diğer üye ülkelere pasaport kontrolü olmadan geçebiliyorsun. Avrupa Komisyonu'nun ifadesiyle "29 Schengen ülkesinin hepsi aynı vize kurallarını uyguluyor". Aşağıdaki bilgiler Avrupa Komisyonu İçişleri (home-affairs.ec.europa.eu) sayfalarından derlendi.
 
-## Schengen ülkeleri listesi
+## Schengen ülkeleri listesi (2026)
 
-Almanya, Avusturya, Belçika, Bulgaristan, Çekya, Danimarka, Estonya, Finlandiya, Fransa, Hırvatistan, Hollanda, İspanya, İsveç, İsviçre, İtalya, İzlanda, Letonya, Lihtenştayn, Litvanya, Lüksemburg, Macaristan, Malta, Norveç, Polonya, Portekiz, Romanya, Slovakya, Slovenya ve Yunanistan.
+| Ülke | Schengen'e katılış | Not |
+|---|---|---|
+| Almanya | 1995 | Kurucu |
+| Belçika | 1995 | Kurucu |
+| Fransa | 1995 | Kurucu |
+| Hollanda | 1995 | Kurucu |
+| İspanya | 1995 | Kurucu |
+| Lüksemburg | 1995 | Kurucu |
+| Portekiz | 1995 | Kurucu |
+| İtalya | 1997 | |
+| Avusturya | 1997 | |
+| Yunanistan | 2000 | Ege adalarına ekspres vize uygulaması var |
+| Danimarka | 2001 | Grönland ve Faroe Adaları hariç |
+| Finlandiya | 2001 | |
+| İsveç | 2001 | |
+| İzlanda | 2001 | AB üyesi değil |
+| Norveç | 2001 | AB üyesi değil, Svalbard hariç |
+| Çekya | 2007 | |
+| Estonya | 2007 | |
+| Letonya | 2007 | |
+| Litvanya | 2007 | |
+| Macaristan | 2007 | |
+| Malta | 2007 | |
+| Polonya | 2007 | |
+| Slovakya | 2007 | |
+| Slovenya | 2007 | |
+| İsviçre | 2008 | AB üyesi değil |
+| Lihtenştayn | 2011 | AB üyesi değil |
+| Hırvatistan | 2023 | |
+| Bulgaristan | 2024 / 2025 | Hava ve deniz 31 Mart 2024, kara sınırı 1 Ocak 2025 |
+| Romanya | 2024 / 2025 | Hava ve deniz 31 Mart 2024, kara sınırı 1 Ocak 2025 |
 
-Bulgaristan ve Romanya, AB Konseyi'nin 12 Aralık 2024 kararıyla önce hava ve deniz sınırlarında, ardından **1 Ocak 2025'te kara sınırlarında da tam üye** oldu. Hırvatistan 2023'te girdi. Üyelik listesi zaman zaman değişebildiği için başvuru öncesinde resmi kaynaktan doğrula.
+Bulgaristan ve Romanya, AB Konseyi'nin 12 Aralık 2024 kararıyla **1 Ocak 2025'te kara sınırlarında da tam üye** oldu ve Komisyon'a göre bölgeye katılan son ülkeler bunlar. Bu yüzden Edirne'den Bulgaristan'a, Yunanistan'dan Bulgaristan'a geçerken artık iç sınır kontrolü yapılmıyor, ama Türkiye'den Bulgaristan ya da Yunanistan'a girişte Schengen dış sınır kontrolü ve vize şartı geçerli.
+
+İsviçre ve Norveç'in AB üyesi olmadan nasıl Schengen'de olduğunu merak ediyorsan [İsviçre ve Norveç Schengen vizesine dahil mi](/yazi/isvicre-norvec-schengen-vizesine-dahil-mi/) yazısına bak.
 
 ## Schengen'e dahil olmayan Avrupa ülkeleri
 
-Birleşik Krallık, İrlanda ve Kıbrıs'ın Rum kesimi Avrupa'da olmasına rağmen Schengen dışında. Balkanlardaki bazı ülkeler de bölgeye dahil değil. İngiltere için ayrı vize sistemi var, ayrıntı için [İngiltere vizesi Schengen'den farklı mı](/yazi/ingiltere-vizesi-schengenden-farkli-mi/) yazısına bak.
+### AB üyesi ama Schengen dışında
+
+- **Kıbrıs:** Komisyon'a göre Kıbrıs Schengen işbirliğine katılıyor ama "iç sınır kontrolleri Konsey tarafından henüz kaldırılmadı", entegrasyon süreci devam ediyor. Kıbrıs'a Schengen vizesiyle girişte ülkenin kendi kurallarına bakman gerekiyor.
+- **İrlanda:** Schengen Protokolü'yle kurallardan muaf tutuluyor ("opt out"), kendi vize sistemini uyguluyor.
+
+### AB üyesi olmayan, Schengen dışındaki ülkeler
+
+Birleşik Krallık, Sırbistan, Bosna-Hersek, Karadağ, Kuzey Makedonya, Arnavutluk, Kosova, Moldova, Ukrayna, Belarus ve Rusya. Bu ülkelerin bir kısmına Türk vatandaşları vizesiz girebiliyor, liste için [Balkanlara vizesiz gidilir mi](/yazi/balkanlara-vizesiz-gidilir-mi-turkler-icin/) yazısına bak. İngiltere'nin ayrı vize sistemi için: [İngiltere ve Londra Schengen mi](/yazi/ingiltere-vizesi-schengenden-farkli-mi/).
+
+### Küçük devletler
+
+Monako, San Marino, Vatikan ve Andorra Schengen'in resmi üyesi değil. Bu ülkelere yalnızca Schengen ülkeleri üzerinden ulaşıldığı için giriş kurallarını yola çıkmadan ilgili ülkenin resmi kaynağından kontrol et.
+
+## Schengen vizesi kaç ülkede geçerli?
+
+Herhangi bir Schengen ülkesinin verdiği kısa süreli (C tipi) vize, kural olarak 29 ülkenin tamamında geçerli. Fransa'dan aldığın vizeyle Almanya'ya, İtalya'ya ya da İsviçre'ye ayrıca başvuru yapmadan gidebilirsin. İstisna, vize etiketinde "geçerlilik bölgesi" kısmında belirli ülke adları yazan sınırlı bölge geçerli vizeler (LTV). Etiketinde "Schengen Devletleri" yazıyorsa bütün bölgede geçerli.
 
 ## 90/180 gün kuralı nasıl işler?
 
-Herhangi bir 180 günlük dönem içinde toplam 90 gün kalabilirsin. Bu süre tek bir ülke için değil, bütün bölge için toplam hesaplanır. Yani Almanya'da 30, İtalya'da 40 gün kaldıysan kalan hakkın 20 gün.
+Komisyon'un tanımıyla Schengen vizesi, "herhangi bir 180 günlük dönemde 90 güne kadar" kısa süreli ziyaret izni. Bu süre her ülke için ayrı değil, **bölgenin tamamı için toplam** hesaplanıyor.
 
-## Sınırda artık damga yok: EES
+Örnek: Son 180 gün içinde Almanya'da 30, İtalya'da 40 gün kaldıysan kalan hakkın 20 gün. 180 günlük pencere her gün bir gün kayıyor, yani hesap takvim yılına ya da vizenin başlangıç tarihine göre değil, bugünden geriye doğru yapılıyor. Hesabı adım adım öğrenmek için [Schengen 90/180 gün kuralı nasıl hesaplanır](/yazi/schengen-90-180-gun-kurali-nasil-hesaplanir/) yazısına bak.
 
-10 Nisan 2026'dan itibaren Schengen sınır kapılarında pasaporta damga vurma uygulaması tamamen kalktı, yerine biyometrik kayıt sistemi (EES) geldi. Bu, 90 günlük hakkının artık otomatik ve çok daha sıkı takip edildiği anlamına geliyor. Detaylar için [EES sistemi tam devrede yazımıza](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) bakabilirsin.
+90 günden uzun kalışlar (öğrenci, çalışma, aile birleşimi) Schengen vizesine değil, her ülkenin kendi ulusal (D tipi) vize prosedürüne tabi.
 
-## Hangi konsolosluğa başvurulur?
+## Schengen vizesi ücreti ve başvuru süresi
 
-Genel kural: en çok gün geçireceğin ülkenin konsolosluğu. Eşit gün geçireceksen ilk gireceğin ülkeye başvurulur. Rota planını başvurudan önce netleştir.
+| Konu | Resmi kural |
+|---|---|
+| Yetişkin vize ücreti | 90 Euro |
+| 6-12 yaş çocuk | 45 Euro |
+| Vize merkezi hizmet bedeli | Ayrıca ödenebilir |
+| Normal değerlendirme süresi | 15 gün (45 güne kadar uzayabilir) |
+| En erken başvuru | Seyahatten 6 ay önce |
+| En geç önerilen başvuru | Seyahatten en az 15 gün önce |
 
-İlgili yazılar: [Almanya vizesi](/yazi/almanya-vizesi-nasil-alinir/) ve [Schengen vizesi neden reddedilir](/yazi/schengen-vizesi-neden-reddedilir/).
+Komisyon, vize merkezi üzerinden başvuruda "ek ücret uygulanabileceğini" belirtiyor. Toplam maliyetin dökümü için [Schengen vizesi ücreti 2026](/yazi/schengen-vizesi-ucreti-2026-ne-kadar/) yazısına bak. Randevu bulmakta zorlanıyorsan [Schengen vize randevusu neden zor bulunuyor](/yazi/schengen-vize-randevusu-neden-zor-bulunuyor-ne-zaman-basvurmali/) rehberi işine yarar.
+
+## Hangi Schengen ülkesine başvurulur?
+
+Genel kural: **en uzun kalacağın ülkenin** konsolosluğuna başvurursun. Her ülkede eşit gün kalacaksan, **ilk gireceğin ülkeye** başvurursun. "Kolay vize veren ülkeye başvurup başka ülkede tatil yapmak" sınırda sorun çıkarabilir ve sonraki başvurularda red gerekçesi olabilir. Ayrıntılar: [Schengen vizesinde hangi ülkeye başvurulmalı](/yazi/schengen-vizesinde-hangi-ulkeye-basvurulmali/).
+
+Başvuruda zorunlu belgelerden biri en az 30.000 Euro teminatlı seyahat sağlık sigortası, nedenini [Schengen vizesi seyahat sigortası neden zorunlu](/yazi/schengen-vizesi-seyahat-sigortasi-neden-zorunlu/) yazısında anlattık.
+
+## Sınırda damga yok: EES devrede
+
+Komisyon'a göre Giriş/Çıkış Sistemi (EES) 12 Ekim 2025'te kademeli olarak başladı ve **10 Nisan 2026'da tam olarak devreye girdi**. Bu tarihten itibaren pasaporta damga basılmıyor, giriş ve çıkışlar parmak izi ve yüz görüntüsüyle kaydediliyor. Sonuç: 90 günlük hakkın artık otomatik ve gün gün takip ediliyor, süre aşımını gizlemek mümkün değil. Detaylar: [EES sistemi tam devrede](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/).
+
+## ETIAS Türkleri ilgilendiriyor mu?
+
+ETIAS, Schengen'e **vizesiz** girebilen ülkelerin vatandaşları için çevrimiçi seyahat izni. Komisyon'un sayfasına göre sistem henüz çalışmıyor ve başlangıç tarihi aylar öncesinden duyurulacak, ücreti 20 Euro olarak belirlendi. Bordo pasaportlu Türk vatandaşları Schengen vizesine tabi olduğu için ETIAS'a değil vizeye başvuruyor. Ayrıntılar: [ETIAS nedir, Türkleri ilgilendiriyor mu](/yazi/etias-nedir-turkleri-ilgilendiriyor-mu/).
 
 ## Sık sorulan sorular
 
+### Schengen ülkeleri hangileri?
+Almanya, Avusturya, Belçika, Bulgaristan, Çekya, Danimarka, Estonya, Finlandiya, Fransa, Hırvatistan, Hollanda, İspanya, İsveç, İsviçre, İtalya, İzlanda, Letonya, Lihtenştayn, Litvanya, Lüksemburg, Macaristan, Malta, Norveç, Polonya, Portekiz, Romanya, Slovakya, Slovenya ve Yunanistan.
+
 ### Schengen bölgesinde kaç ülke var?
-29 ülke.
+29 ülke: 25 AB üyesi ve AB dışından 4 ülke (İzlanda, Norveç, İsviçre, Lihtenştayn).
 
 ### Schengen vizesi hangi ülkeleri kapsıyor?
-Tek bir Schengen ülkesinden alınan vize, tüm Schengen bölgesinde (29 ülke) geçerli. Yani Fransa'dan aldığın vizeyle Almanya, İtalya ya da Yunanistan'a da girebilirsin, tek tek her ülkeden ayrı vize almana gerek yok.
+Etiketinde "Schengen Devletleri" yazan bir vize 29 ülkenin tamamında geçerli. Tek tek her ülkeden ayrı vize almana gerek yok.
 
-### Tek vizeyle hepsine girilir mi?
-Evet, Schengen vizesi tüm üye ülkelerde geçerli.
+### Bulgaristan ve Romanya Schengen'e dahil mi?
+Evet. Hava ve deniz sınırlarında 31 Mart 2024'ten, kara sınırlarında 1 Ocak 2025'ten beri tam üye.
+
+### Kıbrıs Schengen'de mi?
+Hayır. Kıbrıs AB üyesi ama Schengen'e tam olarak katılmadı, iç sınır kontrolleri henüz kaldırılmadı.
 
 ### İngiltere Schengen'e dahil mi?
-Hayır. İngiltere kendi vize sistemini yürütüyor.
+Hayır. İngiltere AB'den de ayrıldı ve kendi vize sistemini uyguluyor, Schengen vizesiyle girilmiyor.
 
-### 90 gün kuralı nedir?
-Her 180 günlük dönemde toplam 90 gün kalış hakkı.
+### Schengen vizesi kaç gün kalma hakkı verir?
+Herhangi bir 180 günlük dönemde toplam en fazla 90 gün. Vizen 1 yıllık olsa bile bu sınır geçerli.
+
+### Schengen vizesi ne kadar?
+Yetişkinler için 90 Euro, 6-12 yaş arası çocuklar için 45 Euro. Vize merkezi hizmet bedeli ayrıca ödenebilir.
 
 ### Pasaportuma artık damga basılmıyor mu?
-Hayır, 10 Nisan 2026'dan itibaren EES sistemiyle giriş çıkışlar biyometrik olarak kaydediliyor, kağıda damga basılmıyor.
+Hayır. 10 Nisan 2026'dan itibaren EES ile giriş ve çıkışlar biyometrik olarak kaydediliyor.
 
-Kurallar değişebilir. [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sitesinden güncel durumu doğrula.
+*Kaynak: Avrupa Komisyonu İçişleri Genel Müdürlüğü, Schengen bölgesi, Schengen vizesi başvurusu, EES ve ETIAS sayfaları (Aralık 2026). Kurallar değişebilir, başvurudan önce başvuracağın ülkenin konsolosluğunu ve [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sayfasını kontrol et.*
 
 ---
 
