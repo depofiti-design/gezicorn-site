@@ -2543,8 +2543,10 @@
     "title": "Yeni bir yere alışmak",
     "caption_ig": "Yeni bir ülkeye taşındığınızda her şeyi sıfırdan öğrenmeniz gerekir. Farklı diller, kültürler ve alışkanlıklar karşısında bebek gibi baştan başlarsınız.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#kamboçya #phnompenh #yurtdışındayaşam #gurbet",
     "caption_fb": "Yeni bir ülkeye taşındığınızda her şeyi sıfırdan öğrenmeniz gerekir. Farklı diller, kültürler ve alışkanlıklar karşısında bebek gibi baştan başlarsınız.\n\nVideonun tamamı: https://youtu.be/aghN1bSRrMA",
-    "published_id": null,
-    "published_at": null,
+    "published_id": {
+      "facebook": "1739618004355615"
+    },
+    "published_at": "2026-12-16T14:45:57.767Z",
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-4-cover.jpg",
     "source_video": "aghN1bSRrMA",
