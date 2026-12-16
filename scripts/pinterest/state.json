@@ -203,5 +203,10 @@
   "pin_id": "284923113922771038",
   "board": "rehber",
   "at": "2026-12-16T08:07:56.147Z"
+ },
+ "kambocyada-uzun-sure-kalmak-eb-vizesi-uzatma": {
+  "pin_id": "284923113922786588",
+  "board": "vize",
+  "at": "2026-12-16T19:01:28.734Z"
  }
 }
