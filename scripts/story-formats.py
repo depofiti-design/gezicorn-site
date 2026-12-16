@@ -28,8 +28,13 @@ def base(center_header=True):
     return im, ImageDraw.Draw(im)
 
 
-def footer_cta(d, text='Yazının tamamı profildeki linkte'):
-    d.text((W // 2, H - 90), text, font=font(42, 800, 24), fill=SAND, anchor='mm')
+def footer_cta(d, text='Yazının tamamı: ', site='gezicorn.com'):
+    # Kullanici 17 Aralik 2026: site adresi hikayede yazi olarak gorunsun (link sticker degil, API zaten ekleyemiyor).
+    f = font(42, 800, 24)
+    w1, w2 = d.textlength(text, font=f), d.textlength(site, font=f)
+    x = (W - w1 - w2) / 2
+    d.text((x, H - 90), text, font=f, fill=SAND, anchor='lm')
+    d.text((x + w1, H - 90), site, font=f, fill=ORANGE, anchor='lm')
 
 
 # ---------- Format 1: "Kısaca" editoryal - başlık + kapak/3D nesne + kısa cevap. Günlük otomasyonun varsayılanı. ----------

@@ -1,7 +1,7 @@
 // Günlük sosyal medya rutini (GitHub Actions cron ile çalışır, scripts/DAILY_SOCIAL.md'nin koda dökülmüş hali: LLM kullanmaz).
 // KURAL (kullanıcı 4 Kasım 2026, kalıcı): normal feed gönderisi (Instagram/Facebook fotoğraf postu) YOK, sadece hikaye.
 // Günde 2 hikaye atar: (A) günün yeni yazısından "kısaca" formatı, (B) scripts/story-evergreen.json havuzundan
-// güne göre dönen (gün-of-year % havuz uzunluğu) ikinci bir format (büyük sayı / mit kırma / liste / karşılaştırma).
+// hafızalı (aynı kayıt 21 günde bir) ikinci bir format (büyük sayı / mit kırma / liste / karşılaştırma).
 // Formatlar scripts/story-formats.py'de (5 farklı tasarım, kullanıcı 4 Kasım'da hepsini onayladı). 3. hikaye (özel
 // durum: düzeltme, haber vb.) otomasyonun dışında, elle eklenir.
 // KURAL (kullanıcı 14 Kasım 2026): A ve B hikayesi ARD ARDA atılmasın, aralarında en az 4 saat olsun.
@@ -90,15 +90,32 @@ async function storyA() {
   return storyId;
 }
 
+// KURAL (kullanıcı 17 Aralık 2026): aynı evergreen hikaye sık tekrar etmesin. Eskiden gün % havuz ile dönüyordu,
+// hafızası yoktu (8 kayıt = her biri 8 günde bir). Artık settings/social_automation.evergreen_last'ta her kaydın son
+// paylaşım zamanı tutulur, EVERGREEN_GAP_DAYS dolmadan aynı kayıt atılmaz; uygun kayıt yoksa B o gün atlanır.
+// Haber niteliğindeki kayıt evergreen değildir; zorunluysa "until": "YYYY-MM-DD" ile süre verilir, sonra hiç atılmaz.
+const EVERGREEN_GAP_DAYS = 21;
+const egKey = (e) => (e.data.title || e.data.myth || JSON.stringify(e.data)).toLowerCase().normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
+
 async function storyB() {
   const pool = JSON.parse(readFileSync(path.join(HERE, 'story-evergreen.json'), 'utf-8'));
-  const dayOfYear = Math.floor((Date.now() - Date.UTC(new Date().getUTCFullYear(), 0, 0)) / 864e5);
-  const entry = pool[dayOfYear % pool.length];
-  const tag = `evergreen-${entry.format}-${dayOfYear % pool.length}`;
-  const url = await buildStory(tag, entry.format, entry.data);
-  if (process.env.DRY_RUN) { console.log('[B] DRY_RUN, paylaşılmadı:', url); return null; }
+  const stateRef = doc(db, 'settings', 'social_automation');
+  const stateSnap = await getDoc(stateRef);
+  const last = (stateSnap.exists() && stateSnap.data().evergreen_last) || {};
+  const today = new Date().toISOString().slice(0, 10);
+  const now = Date.now();
+  const ok = pool.filter((e) => !(e.until && e.until < today))
+    .filter((e) => !last[egKey(e)] || now - last[egKey(e)] > EVERGREEN_GAP_DAYS * 864e5)
+    .sort((x, y) => (last[egKey(x)] || 0) - (last[egKey(y)] || 0));
+  if (!ok.length) { console.log(`[B] Son ${EVERGREEN_GAP_DAYS} günde atılmamış evergreen kayıt yok, atlanıyor.`); return null; }
+  const entry = ok[0];
+  const key = egKey(entry);
+  const url = await buildStory(`evergreen-${key}`, entry.format, entry.data);
+  if (process.env.DRY_RUN) { console.log('[B] DRY_RUN, paylaşılmadı:', key, url); return null; }
   const storyId = await postInstagramStory({ image_url: url });
-  console.log('[B] Instagram hikaye:', storyId, entry.format);
+  console.log('[B] Instagram hikaye:', storyId, key);
+  await setDoc(stateRef, { evergreen_last: { ...last, [key]: now } }, { merge: true });
   return storyId;
 }
 

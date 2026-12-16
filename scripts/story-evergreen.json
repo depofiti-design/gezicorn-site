@@ -13,6 +13,5 @@
     { "obj": "camera", "text": "Güncel biyometrik fotoğraf (son 6 ay)" },
     { "obj": "ticket", "text": "Uçak rezervasyonu ve konaklama belgesi" }
   ] } },
-  { "format": "f5_karsilastir", "data": { "kicker": "TAYLAND KURAL DEĞİŞİKLİĞİ", "title": "Vizesiz kalış süresi değişti", "left": { "label": "ESKİ", "obj": "passport", "big": "60 gün", "sub": "15 Eylül 2026'dan önce geçerliydi" }, "right": { "label": "YENİ", "obj": "stampobj", "big": "30 gün", "sub": "TDAC varış kartı zorunlu, resmi sistemden doldurulur" } } },
   { "format": "f5_karsilastir", "data": { "kicker": "PASAPORT TÜRÜ FARKI", "title": "Bordo ve yeşil pasaportta vize farkı", "left": { "label": "BORDO", "obj": "passport", "big": "Vize şart", "sub": "Dubai gibi çoğu ülkede önceden vize/e-vize gerekir" }, "right": { "label": "YEŞİL", "obj": "stampobj", "big": "90 gün muaf", "sub": "Hususi pasaportta birçok ülkede vize muafiyeti var" } } }
 ]
