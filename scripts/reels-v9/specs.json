@@ -1240,6 +1240,77 @@
      "say": "Bu videoyu kaydet, yola çıkmadan önce lazım olacak."
     }
    ]
+  },
+  {
+   "n": 125,
+   "slug": "tayland-giris-ucreti-450-baht",
+   "title": "Tayland'a giriş ücretli oluyor: 450 baht",
+   "deadline": false,
+   "article": "tayland-giris-ucreti-450-baht",
+   "caption": "Tayland'a giriş ücretli oluyor 🇹🇭\n\nKabine 15 Aralık'ta onayladı: yabancı ziyaretçiye kişi başı 450 baht, yaklaşık 679 TL.\n\nAma henüz alınmıyor. Resmi Gazete'de yayımlandıktan 180 gün sonra, önce havalimanlarında başlıyor. En erken 2027 ortası.\n\nVizesiz giden Türkler de ödeyecek. 2 yaş altı çocuklar, transit yolcular ve çalışma izni olanlar muaf.\n\nTayland planı yapan birine gönder. Ayrıntılar gezicorn.com'da.\n\n#tayland #thailand #bangkok #phuket #seyahat",
+   "caption_fb": "Tayland kabinesi 15 Aralık'ta yabancılara kişi başı 450 baht (yaklaşık 679 TL) giriş ücretini onayladı. Ücret henüz alınmıyor: Resmi Gazete'de yayımlandıktan 180 gün sonra önce havalimanlarında başlayacak, yani en erken 2027 ortası. Vizesiz giden Türkler de ödeyecek.\n\nBu ücret senin Tayland planını değiştirir mi?\n\nTüm ayrıntılar: https://www.gezicorn.com/yazi/tayland-giris-ucreti-450-baht/",
+   "scenes": [
+    {
+     "type": "hook",
+     "lines": [
+      "TAYLAND'A",
+      "GİRİŞ",
+      "ÜCRETLİ OLUYOR"
+     ],
+     "say": "Tayland'a giriş ücretli oluyor. Ama sosyal medyada yanlış anlatılıyor, doğrusu şu."
+    },
+    {
+     "type": "stamp",
+     "stamp": "KABİNE ONAYI",
+     "date": "15 ARALIK 2026",
+     "say": "Tayland kabinesi on beş Aralık'ta yabancı ziyaretçilerden giriş ücreti alınmasını onayladı."
+    },
+    {
+     "type": "number",
+     "label": "Kişi başı giriş ücreti",
+     "from": 0,
+     "to": 450,
+     "unit": "BAHT",
+     "badge": "~679 TL",
+     "note": "Hava, kara, deniz: tek fiyat",
+     "say": "Ücret kişi başı dört yüz elli baht. Bugünün kuruyla yaklaşık altı yüz yetmiş dokuz lira."
+    },
+    {
+     "type": "timeline",
+     "items": [
+      [
+       "RESMİ GAZETE",
+       "Tarih henüz belli değil"
+      ],
+      [
+       "+180 GÜN",
+       "Havalimanlarında başlar"
+      ],
+      [
+       "~1 YIL SONRA",
+       "Kara ve deniz kapıları"
+      ]
+     ],
+     "say": "Ama şu an alınmıyor. Resmi Gazete'de yayımlandıktan yüz seksen gün sonra önce havalimanlarında başlayacak. Yani en erken iki bin yirmi yedi ortası."
+    },
+    {
+     "type": "list",
+     "title": "KİMLER MUAF?",
+     "items": [
+      "2 yaş ve altı çocuklar",
+      "Transit yolcular",
+      "Çalışma izni olanlar",
+      "Diplomatik pasaport"
+     ],
+     "say": "Vizesiz giden Türkler de ödeyecek. İki yaş altı çocuklar, transit yolcular ve çalışma izni olanlar muaf."
+    },
+    {
+     "type": "cta",
+     "big": "GÖNDER",
+     "small": "Tayland planı yapan birine",
+     "say": "Tayland planı yapan birine gönder. Ayrıntılar gezicorn nokta kom'da."
+    }
+   ]
   }
  ]
 }

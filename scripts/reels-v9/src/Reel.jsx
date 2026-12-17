@@ -77,7 +77,10 @@ const numify = (ws) => {
     const nextWord = j < ws.length ? ws[j].w : '';
     const unit = /^(yıl|ay|gün|hafta|saat|kişi|dakika|ülke)/i.test(nextWord);
     const ok = run.length > 1 || (single && ![1, 2, 5, 100].includes(run[0].v)) || (single && run[0].v !== 100 && !last0(run).suf && (MONTHS.test(nextWord) || unit));
-    if (!run.length || !ok) { out.push(ws[i]); continue; }
+    // "iki yaş altı", "sıfırın altı": burada "altı" sayı değil, "aşağısı" anlamında
+    const prevWord = i > 0 ? ws[i - 1].w.toLocaleLowerCase('tr-TR') : '';
+    const altiBelow = single && run[0].v === 6 && /^altı/.test(ws[i].w.toLocaleLowerCase('tr-TR')) && /^(yaş|yaşın|ay|ayın|sıfır|sıfırın|seviye|sınır|limit)/.test(prevWord);
+    if (!run.length || !ok || altiBelow) { out.push(ws[i]); continue; }
     let total = 0, cur = 0;
     for (const p of run) {
       if (p.v === 100) cur = (cur || 1) * 100;
