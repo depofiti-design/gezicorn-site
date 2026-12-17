@@ -1,6 +1,6 @@
 """v9/v10 reels seslendirme. Varsayılan motor Chatterbox (ücretsiz, yerel, 9 Ara 2026 kullanıcı kararı).
 ElevenLabs sadece --engine eleven ile ve kullanıcı kredi onayıyla.
-Kullanım: python tts.py [reel_n ...] [--engine cb|eleven] [--prefix cb] [--force]
+Kullanım: python tts.py [reel_n ...] [--engine cb|edge|eleven] [--prefix cb] [--force]
   Chatterbox: her sahne ayrı üretilir, sessizlik kırpılır, birleştirilir; kelime zamanları whisper ile çıkar.
   --prefix: çıktı adı <prefix><n>.mp3 (deneme için; render'da props {"n":101,"aud":"cb101"})
 Çıktı: img/social/manual/reels/v8-src/audio/<n>.mp3 + <n>.json (sahne aralıkları + karakter zamanları)
@@ -209,14 +209,28 @@ def best_take(text, td, sr, must=()):
     return pcm(f)
 
 
-def cb_reel(r, mp3, js):
+EDGE_VOICE = os.environ.get('EDGE_VOICE', 'tr-TR-EmelNeural')
+EDGE_RATE = os.environ.get('EDGE_RATE', '+8%')
+
+
+def edge_take(text, td, sr=44100):
+    """Ücretsiz Microsoft sesi (edge-tts). Kullanıcının kendi sesi yerine istenen reellerde."""
+    f = os.path.join(td, 'edge.mp3')
+    for _ in range(4):
+        r = subprocess.run([sys.executable, '-m', 'edge_tts', '--voice', EDGE_VOICE, f'--rate={EDGE_RATE}', '--text', text, '--write-media', f], capture_output=True)
+        if r.returncode == 0 and os.path.exists(f) and os.path.getsize(f) > 1000:
+            return trim(pcm(f), sr)
+    raise RuntimeError('edge-tts: ' + r.stderr.decode('utf8', 'ignore')[-300:])
+
+
+def cb_reel(r, mp3, js, engine='cb'):
     import numpy as np
     sr = 44100
     parts, text, ranges, chars, st, en = [], '', [], [], [], []
     t = 0.0
     with tempfile.TemporaryDirectory() as td:
         for k, s in enumerate(r['scenes']):
-            a = best_take(s['say'], td, sr, s.get('must', ()))
+            a = edge_take(s['say'], td, sr) if engine == 'edge' else best_take(s['say'], td, sr, s.get('must', ()))
             sw, tm = word_times(a, s['say'], sr)
             if text:
                 text += ' '; chars.append(' '); st.append(t - GAP); en.append(t)
@@ -276,8 +290,8 @@ def main():
         mp3 = os.path.join(OUT, f"{prefix}{r['n']}.mp3")
         if os.path.exists(mp3) and not force:
             print('var', r['n']); continue
-        if engine == 'cb':
-            nc, dur = cb_reel(r, mp3, mp3[:-4] + '.json')
+        if engine in ('cb', 'edge'):
+            nc, dur = cb_reel(r, mp3, mp3[:-4] + '.json', engine)
             print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', flush=True); continue
         if engine != 'eleven':
             sys.exit('motor: cb ya da eleven')
