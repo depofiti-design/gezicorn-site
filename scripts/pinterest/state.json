@@ -223,5 +223,10 @@
   "pin_id": "284923113922819515",
   "board": "haber",
   "at": "2026-12-17T17:17:20.916Z"
+ },
+ "vietnamda-ise-yarayan-uygulamalar-taksi-yemek-odeme": {
+  "pin_id": "284923113922826324",
+  "board": "rehber",
+  "at": "2026-12-17T21:22:23.919Z"
  }
 }
