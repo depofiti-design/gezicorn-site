@@ -8234,40 +8234,79 @@ Zaman zaman böyle haberler çıkıyor, ama bunlar esas olarak kurallara uymayan
 URL: https://www.gezicorn.com/yazi/pasaport-gecerlilik-suresi-neden-6-ay-sart/
 Kategori: Güncel haberler
 
-> **Kısaca:** Birçok ülke, seyahat tarihinden itibaren pasaportunun en az 6 ay daha geçerli olmasını istiyor. Kuralın katılığı ülkeye göre değişir, bazı havayolları da check-in'de bunu kontrol eder.
+> **Kısaca:** "6 ay kuralı" tek bir kural değil. Tayland gibi birçok Asya ülkesi pasaportunun **girişten itibaren en az 6 ay** geçerli olmasını ister. Schengen ülkeleri ise **bölgeden çıkış tarihinden sonra en az 3 ay** geçerlilik ve son 10 yıl içinde verilmiş pasaport arar. Bordo, yeşil ya da gri fark etmez, şartı pasaportun rengi değil gideceğin ülke belirler.
 
-Havalimanında check-in yaparken görevlinin pasaportunun süresine baktığını fark etmişsindir. Bu tesadüf değil, uzun süredir uygulanan bir kuraldan geliyor.
+Havalimanında check-in yaparken görevlinin önce pasaportunun son sayfasına, yani bitiş tarihine baktığını fark etmişsindir. Bu tesadüf değil: havayolu, kuralı tutmayan yolcuyu taşırsa geri dönüş masrafını ve cezayı kendisi öder. Bu yüzden kontrolü sınırdan önce, kontuarda yaparlar.
 
 ## Kuralın mantığı
 
-Ülkeler seni sınırlarında bekletmek istemiyor. Dönüş yolculuğun uzarsa ya da bir aksilik olursa pasaportunun süresi dolmasın diye tampon süre bırakıyorlar.
+Ülkeler sınırlarında süresi dolmuş pasaportla kalan yabancı istemez. Dönüşün uzarsa, uçuş iptal olursa ya da hastalanırsan pasaportunun hâlâ geçerli olması için tampon süre bırakırlar. 6 ay en yaygın tampon, ama tek değil.
 
-## Nerede sıkı uygulanır?
+## Ülkeye göre kaç ay gerekir?
 
-Schengen bölgesi ve birçok Asya ülkesi bu şartı sıkı tutuyor. Bazı havayolları yetersiz süreli pasaportla yolcuyu uçağa almayabiliyor. Bazı ülkelerde ise şart daha esnek, sadece kalış süren kadar geçerlilik yeterli olabiliyor.
+| Nereye | İstenen geçerlilik | Nasıl sayılır |
+|---|---|---|
+| Schengen ülkeleri | En az 3 ay | Schengen'den **çıkış** tarihinden sonra, ayrıca pasaport son 10 yılda verilmiş olmalı |
+| Tayland | En az 6 ay | Ülkeye **giriş** tarihinden itibaren, en az 1 boş sayfa |
+| Birçok Asya ve Orta Doğu ülkesi | Genelde 6 ay | Çoğunlukla giriş tarihinden itibaren |
+| Bazı ülkeler | Kalış süresi kadar | Kaldığın süre boyunca geçerli olması yeterli |
+
+Schengen kuralı AB'nin Schengen Sınır Kodu'nun 6. maddesinde yazıyor: pasaport, bölgeden ayrılmayı planladığın tarihten sonra en az 3 ay geçerli olmalı ve son 10 yıl içinde düzenlenmiş olmalı. Yani Schengen için "6 ay" şartı yok, ama havayolları bazen ihtiyatlı davranıp daha uzun süre arayabiliyor.
+
+Tablodaki genel satırlar ülkeden ülkeye değişir. Gideceğin ülkenin güncel şartını o ülkenin resmi sayfasından ya da havayolundan mutlaka teyit et.
+
+## Hesap nasıl yapılır? Örnekle
+
+Diyelim pasaportun **1 Haziran 2027**'de bitiyor.
+
+- **Tayland'a 15 Ocak 2027'de giriyorsun:** girişten itibaren 6 ay, 15 Temmuz 2027'ye denk gelir. Pasaportun ondan önce bitiyor, uçağa alınmama riskin var.
+- **İtalya'ya gidip 20 Şubat 2027'de Schengen'den çıkıyorsun:** çıkıştan sonra 3 ay, 20 Mayıs 2027 eder. Pasaportun 1 Haziran'a kadar geçerli, şart tutuyor.
+
+Kısacası hep şu soruyu sor: "Bu ülke girişten mi sayıyor, çıkıştan mı, kaç ay istiyor?"
+
+## Bordo, yeşil, gri pasaportta 6 ay kuralı değişir mi?
+
+Hayır. Bordo (umuma mahsus), yeşil (hususi) ya da gri (hizmet) pasaport fark etmez. Geçerlilik şartını varış ülkesi koyar ve pasaportun türüne bakmaz. Yeşil pasaportun bazı ülkelere vizesiz girmesi, geçerlilik şartını ortadan kaldırmaz. Türler arasındaki fark için [pasaport türleri](/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/) yazısına bak.
+
+## Pasaportun geçerlilik tarihi nerede yazar?
+
+Fotoğraflı veri sayfasında, **"Son geçerlilik tarihi / Date of expiry"** alanında yazar. Hemen üstünde ya da yanında veriliş tarihi (Date of issue) bulunur. Schengen'in "son 10 yılda verilmiş olma" şartı için bu veriliş tarihine bakılır.
+
+## Pasaport tarihi bitmeden yenilenir mi?
+
+Evet. Süresinin bitmesini beklemen gerekmez, istediğin zaman yeni pasaport başvurusu yapabilirsin. Yeni pasaport verildiğinde eskisi iptal edilir. Ücret için [pasaport harcı](/yazi/2027-pasaport-harci-ne-kadar/), adımlar için [pasaport yenileme süreci](/yazi/pasaport-yenileme-sureci-nasil-isliyor/) yazısına bak.
 
 ## Pasaportum 6 aydan az geçerliyse ne olur?
 
-Sınırda ya da check-in kontrolünde reddedilme riski var, bu şart "öneri" değil çoğu ülkede fiilen uygulanan bir kural. Bilet parası, otel rezervasyonu ve izin günlerinin boşa gitmemesi için süre az kaldıysa seyahatten haftalar önce yenilemeyi bitir, son güne bırakma. Yeni nesil pasaportlar artık polikarbonat veri sayfasıyla veriliyor, ayrıntı için [yeni nesil pasaport yazımıza](/yazi/yeni-nesil-polikarbonat-turk-pasaportu/) bakabilirsin.
+İki yerde takılabilirsin: check-in kontuarında havayolu seni uçağa almayabilir, ya da varışta sınır polisi girişini reddedebilir. İkisinde de bilet, otel ve izin günlerin yanar. Bu şart çoğu ülkede "öneri" değil, fiilen uygulanan bir kural.
 
 ## Pratik sonuç
 
-Pasaportunun süresi dolmaya 8 ya da 10 ay kala bile yeni pasaport çıkarmayı düşün, özellikle sık seyahat ediyorsan. Bilet almadan önce pasaportunun kalan süresine bak. Yenileme adımları için [pasaport yenileme süreci](/yazi/pasaport-yenileme-sureci-nasil-isliyor/) yazısına bak.
+- Bilet almadan önce pasaportunun bitiş tarihine bak.
+- Sık seyahat ediyorsan süre dolmaya 8-10 ay kala yenile.
+- Vize başvurusunda da konsolosluklar kalan süreye bakar, başvuru günü değil seyahat günü hesaba girer.
+- Yeni nesil pasaportlar polikarbonat veri sayfasıyla veriliyor, ayrıntı [yeni nesil pasaport](/yazi/yeni-nesil-polikarbonat-turk-pasaportu/) yazısında.
 
-İlgili yazılar: [pasaport türleri](/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/) ve [biyometrik pasaport](/yazi/biyometrik-pasaport-e-pasaport-nedir-farki-ne/).
+İlgili yazılar: [Türk pasaportuyla vizesiz ülkeler](/yazi/turk-pasaportuyla-vizesiz-ulkeler-ve-gun-sayilari/), [biyometrik pasaport](/yazi/biyometrik-pasaport-e-pasaport-nedir-farki-ne/), [yurt dışı çıkış harcı](/yazi/yurt-disi-cikis-harci-nedir-kimler-muaf/).
 
 ## Sık sorulan sorular
 
 ### Pasaportum 6 aydan az geçerliyse uçağa alınır mıyım?
-Havayoluna ve varış ülkesine bağlı. Riske girme, yenile.
+Gideceğin ülkeye bağlı. Tayland gibi girişten 6 ay isteyen ülkelere büyük ihtimalle alınmazsın. Schengen için çıkış tarihinden sonra 3 ay yeterli. Emin değilsen yenile.
+
+### Schengen için pasaport kaç ay geçerli olmalı?
+Schengen'den çıkış tarihinden sonra en az 3 ay. Pasaportun ayrıca son 10 yıl içinde verilmiş olması gerekir.
+
+### Bordo pasaportta 6 ay kuralı farklı mı?
+Hayır. Kuralı varış ülkesi koyar, bordo, yeşil ve gri pasaportta aynıdır.
 
 ### Pasaport süresi 6 aydan az ise ne yapmalıyım?
-Seyahat tarihine yakınsan hemen yenileme başvurusu yap. Randevu ve belgeler için [pasaport yenileme süreci](/yazi/pasaport-yenileme-sureci-nasil-isliyor/) yazısına bak, işlem genelde birkaç iş günü sürüyor.
+Seyahatine yakınsan hemen yenileme başvurusu yap. Pasaportun süresi bitmeden de yenilenebilir.
 
 ### Vizesiz gidilen ülkelerde de geçerli mi?
-Evet, çoğu vizesiz ülke de geçerlilik şartı arar.
+Evet. Vizesiz girmek geçerlilik şartını kaldırmaz, çoğu vizesiz ülke de kalan süreye bakar.
 
-Şartlar ülkeye göre değişir. Gideceğin ülke için güncel geçerlilik şartını resmi konsolosluk sayfasından ya da havayolundan teyit et. [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) da faydalı bir kaynak.
+**Kaynaklar:** [AB Schengen Sınır Kodu (2016/399) madde 6](https://eur-lex.europa.eu/eli/reg/2016/399/oj), [Your Europe: AB dışı vatandaşlar için seyahat belgeleri](https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm), [GOV.UK: Tayland giriş şartları](https://www.gov.uk/foreign-travel-advice/thailand/entry-requirements), [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr).
 
 ---
 
