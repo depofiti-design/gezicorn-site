@@ -1311,6 +1311,252 @@
      "say": "Tayland planı yapan birine gönder. Ayrıntılar gezicorn nokta kom'da."
     }
    ]
+  },
+  {
+   "n": 126,
+   "slug": "kambocya-gitmeden-once-7-sey",
+   "layout": "guide",
+   "theme": "#0B3D91",
+   "title": "Kamboçya'ya gitmeden önce bilmen gereken 7 şey",
+   "deadline": false,
+   "article": "kambocya-vizesi-turkler-icin-e-vize-sureci",
+   "caption": "Kamboçya'ya gitmeden önce bilmen gereken 7 şey 🇰🇭 Kaydet, yolda lazım olur.\n\n1. Vize şart: resmi siteden e-vize ya da havalimanında varışta vize, 30 gün\n2. e-Arrival Card ücretsiz, varıştan en fazla 7 gün önce doldurulur\n3. Ücretsiz kart için para isteyen site resmi değil\n4. Dolar yaygın geçer, küçük yerlerde nakit ya da QR\n5. Uber yok: PassApp ve Grab\n6. eSIM'i evde kur, SMS doğrulamasına dikkat\n7. E-vize onayının ve QR kodunun çıktısını al\n\nKamboçya'ya gidecek birine gönder. Ayrıntılar gezicorn.com'da.\n\n#kamboçya #cambodia #phnompenh #seyahat #vize",
+   "caption_fb": "Kamboçya'ya gitmeden önce bilmen gereken 7 şey: e-vize 30 gün, ücretsiz e-Arrival Card (para isteyen site resmi değil), dolar yaygın geçiyor, Uber yerine PassApp ve Grab, eSIM'i evde kur, onayların çıktısını al.\n\nSen Kamboçya'da en çok neye şaşırdın?\n\nAyrıntılar: https://www.gezicorn.com/yazi/kambocya-vizesi-turkler-icin-e-vize-sureci/",
+   "scenes": [
+    {
+     "type": "ghook",
+     "country": "KAMBOÇYA'YA",
+     "flag": "kh",
+     "top": "GİTMEDEN ÖNCE BİLMEN GEREKEN",
+     "say": "Kamboçya'ya gitmeden önce bilmen gereken yedi şey. Burada yaşıyorum, kaydet."
+    },
+    {
+     "type": "item",
+     "pill": "E-VİZE · 30 GÜN",
+     "title": "Turist vizesi şart",
+     "sub": "Resmi site ya da varışta vize",
+     "icon": "visa",
+     "say": "Bir. Vize şart. Resmi siteden e-vize alıyorsun ya da havalimanında varışta vize. İkisi de otuz gün."
+    },
+    {
+     "type": "item",
+     "pill": "ÜCRETSİZ",
+     "title": "e-Arrival Card",
+     "sub": "Varıştan en fazla 7 gün önce",
+     "icon": "qr",
+     "say": "İki. Vizeden ayrı bir de varış kartı var. Ücretsiz, varıştan en fazla yedi gün önce doldurulur."
+    },
+    {
+     "type": "item",
+     "pill": "DİKKAT",
+     "title": "Aracı sitelere para verme",
+     "sub": "Ücret isteyen site resmi değil",
+     "icon": "warn",
+     "say": "Üç. Arama sonuçlarındaki aracı siteler bu ücretsiz kart için para istiyor. Ücret isteyen site resmi değil."
+    },
+    {
+     "type": "item",
+     "pill": "DOLAR GEÇER",
+     "title": "Nakit ya da QR",
+     "sub": "Küçük yerlerde kart az",
+     "icon": "cash",
+     "say": "Dört. Ülkede dolar yaygın geçiyor. Küçük yerlerde nakit ya da QR ile ödeme yapılıyor."
+    },
+    {
+     "type": "item",
+     "pill": "UBER YOK",
+     "title": "PassApp ve Grab",
+     "sub": "Fiyatı önceden görürsün",
+     "icon": "taxi",
+     "say": "Beş. Uber yok. Tuk tuk çağırmak için PassApp ya da Grab kullan, fiyatı önceden görürsün."
+    },
+    {
+     "type": "item",
+     "pill": "İNTERNET",
+     "title": "eSIM'i evde kur",
+     "sub": "SMS doğrulamasına dikkat",
+     "icon": "sim",
+     "say": "Altı. Esim planını yola çıkmadan yap. Uygulamalar SMS isteyebilir, yurt dışında mesaj alabildiğinden emin ol."
+    },
+    {
+     "type": "item",
+     "pill": "ÇIKTI AL",
+     "title": "Onaylar kâğıtta dursun",
+     "sub": "E-vize + varış kartı QR",
+     "icon": "print",
+     "say": "Yedi. E-vize onayının ve QR kodunun çıktısını al. Telefonun şarjı bitebilir."
+    },
+    {
+     "type": "gcta",
+     "big": "KAYDET",
+     "small": "Kamboçya'ya gidecek birine gönder",
+     "say": "Kaydet, Kamboçya'ya gidecek birine gönder. Ayrıntılar gezicorn nokta kom'da."
+    }
+   ]
+  },
+  {
+   "n": 127,
+   "slug": "tayland-gitmeden-once-7-sey",
+   "layout": "guide",
+   "theme": "#A51931",
+   "title": "Tayland'a gitmeden önce bilmen gereken 7 şey",
+   "deadline": false,
+   "article": "tayland-vize-muafiyeti-kuru-sezon-rehberi",
+   "caption": "Tayland'a gitmeden önce bilmen gereken 7 şey 🇹🇭 Kaydet.\n\n1. Vizesiz süre 15 Eylül 2026'dan beri 60 değil 30 gün\n2. 450 baht giriş ücreti onaylandı ama henüz alınmıyor (en erken 2027 ortası)\n3. Dijital varış kartı (TDAC) zorunlu, varıştan önceki 3 gün içinde, ücretsiz\n4. PromptPay QR yerel banka hesabı ister: nakit baht + kart taşı\n5. Taksi: Grab ya da Bolt\n6. eSIM ya da yerel hat, havalimanında hazır olsun\n7. Foodpanda 2025'te çekildi: LINE MAN ya da Grab\n\nTayland planı yapan birine gönder. Ayrıntılar gezicorn.com'da.\n\n#tayland #thailand #bangkok #phuket #seyahat",
+   "caption_fb": "Tayland'a gitmeden önce bilmen gereken 7 şey: vizesiz süre artık 30 gün, 450 baht giriş ücreti onaylandı ama henüz alınmıyor, dijital varış kartı (TDAC) zorunlu ve ücretsiz, QR ödeme yerel hesap istiyor, taksi için Grab ya da Bolt, Foodpanda yok.\n\nSıradaki Tayland planın ne zaman?\n\nAyrıntılar: https://www.gezicorn.com/yazi/tayland-vize-muafiyeti-kuru-sezon-rehberi/",
+   "scenes": [
+    {
+     "type": "ghook",
+     "country": "TAYLAND'A",
+     "flag": "th",
+     "top": "GİTMEDEN ÖNCE BİLMEN GEREKEN",
+     "say": "Tayland'a gitmeden önce bilmen gereken yedi şey. İlk ikisi yeni değişti, kaydet."
+    },
+    {
+     "type": "item",
+     "pill": "VİZESİZ · 30 GÜN",
+     "title": "Süre kısaldı",
+     "sub": "15 Eylül 2026'dan beri 60 değil 30",
+     "icon": "clock",
+     "say": "Bir. Türkler vizesiz giriyor ama süre kısaldı. On beş Eylül'den beri altmış değil, otuz gün."
+    },
+    {
+     "type": "item",
+     "pill": "450 BAHT",
+     "title": "Giriş ücreti geliyor",
+     "sub": "Henüz alınmıyor · en erken 2027 ortası",
+     "icon": "cash",
+     "say": "İki. Kişi başı dört yüz elli baht giriş ücreti onaylandı. Ama henüz alınmıyor, en erken iki bin yirmi yedi ortası."
+    },
+    {
+     "type": "item",
+     "pill": "ZORUNLU",
+     "title": "Dijital varış kartı (TDAC)",
+     "sub": "Varıştan önceki 3 gün · ücretsiz",
+     "icon": "qr",
+     "say": "Üç. Dijital varış kartı zorunlu. Varıştan önceki üç gün içinde resmi siteden ücretsiz doldurulur."
+    },
+    {
+     "type": "item",
+     "pill": "NAKİT + KART",
+     "title": "QR ödeme zor",
+     "sub": "PromptPay yerel banka hesabı ister",
+     "icon": "card",
+     "say": "Dört. Oradaki QR ödemesi genelde yerel banka hesabı istiyor. Kısa gezide nakit baht ve kart taşı."
+    },
+    {
+     "type": "item",
+     "pill": "GRAB · BOLT",
+     "title": "Taksi uygulaması",
+     "sub": "Fiyat önceden, pazarlık yok",
+     "icon": "taxi",
+     "say": "Beş. Taksi için Grab ya da Bolt kur. Fiyatı önceden görürsün, pazarlık yok."
+    },
+    {
+     "type": "item",
+     "pill": "İNTERNET",
+     "title": "eSIM ya da yerel hat",
+     "sub": "Havalimanında hazır olsun",
+     "icon": "sim",
+     "say": "Altı. Esim ya da yerel hat ayarla. Havalimanından çıkar çıkmaz internet lazım."
+    },
+    {
+     "type": "item",
+     "pill": "FOODPANDA YOK",
+     "title": "Yemek: LINE MAN, Grab",
+     "sub": "Foodpanda 2025'te çekildi",
+     "icon": "food",
+     "say": "Yedi. Foodpanda artık yok, iki bin yirmi beşte çekildi. Yemek için Layn Men ya da Grab kullan."
+    },
+    {
+     "type": "gcta",
+     "big": "KAYDET",
+     "small": "Tayland planı yapan birine gönder",
+     "say": "Kaydet, Tayland planı yapan birine gönder. Ayrıntılar gezicorn nokta kom'da."
+    }
+   ]
+  },
+  {
+   "n": 128,
+   "slug": "vietnam-gitmeden-once-7-sey",
+   "layout": "guide",
+   "theme": "#C8102E",
+   "title": "Vietnam'a gitmeden önce bilmen gereken 7 şey",
+   "deadline": false,
+   "article": "vietnam-vizesi-turkler-icin-e-vize-sureci",
+   "caption": "Vietnam'a gitmeden önce bilmen gereken 7 şey 🇻🇳 Kaydet.\n\n1. Türkler vizesiz giremiyor: resmi siteden 90 güne kadar e-vize\n2. Resmi ücret tek giriş ~25 $, çoklu ~50 $; benzer görünen ücretli aracı sitelere dikkat\n3. Formda giriş kapısını doğru seç, pasaport bilgisini birebir yaz\n4. MoMo, ZaloPay'e yabancı kart her zaman bağlanmıyor: nakit + Grab içi kart\n5. Ulaşım: Grab, yoğun saatte Be\n6. Çoğu uygulama yerel numara ister: yerinde ucuz SIM\n7. WhatsApp değil Zalo, bir de çevrimdışı Vietnamca çeviri\n\nVietnam'a gidecek birine gönder. Ayrıntılar gezicorn.com'da.\n\n#vietnam #hanoi #hochiminh #seyahat #vize",
+   "caption_fb": "Vietnam'a gitmeden önce bilmen gereken 7 şey: Türkler vizesiz giremiyor (90 güne kadar e-vize, tek giriş yaklaşık 25 dolar), formda giriş kapısını doğru seç, nakit ve Grab işini kolaylaştırır, yerel SIM al, WhatsApp yerine Zalo kullanılıyor.\n\nVietnam listende mi?\n\nAyrıntılar: https://www.gezicorn.com/yazi/vietnam-vizesi-turkler-icin-e-vize-sureci/",
+   "scenes": [
+    {
+     "type": "ghook",
+     "country": "VİETNAM'A",
+     "flag": "vn",
+     "top": "GİTMEDEN ÖNCE BİLMEN GEREKEN",
+     "say": "Vietnam'a gitmeden önce bilmen gereken yedi şey. Vizesiz sanıp havalimanında kalma."
+    },
+    {
+     "type": "item",
+     "pill": "VİZESİZ DEĞİL",
+     "title": "E-vize şart",
+     "sub": "Resmi site · 90 güne kadar",
+     "icon": "visa",
+     "say": "Bir. Türkler Vietnam'a vizesiz giremiyor. Resmi siteden doksan güne kadar e-vize alıyorsun."
+    },
+    {
+     "type": "item",
+     "pill": "~25 $ · ~50 $",
+     "title": "E-vize ücreti",
+     "sub": "Tek giriş ~25 $, çoklu ~50 $",
+     "icon": "cash",
+     "say": "İki. Resmi ücret tek girişte yaklaşık yirmi beş, çoklu girişte elli dolar. Benzer görünen ücretli aracı sitelere dikkat."
+    },
+    {
+     "type": "item",
+     "pill": "KAPI SEÇİMİ",
+     "title": "Giriş kapısı doğru olsun",
+     "sub": "Pasaport bilgisi birebir",
+     "icon": "pin",
+     "say": "Üç. Formda giriş yapacağın kapıyı doğru seç. Pasaport bilgilerini birebir yaz."
+    },
+    {
+     "type": "item",
+     "pill": "NAKİT",
+     "title": "E-cüzdan zor",
+     "sub": "Yabancı kart her zaman bağlanmıyor",
+     "icon": "card",
+     "say": "Dört. MoMo gibi cüzdanlara yabancı kart her zaman bağlanmıyor. Kısa gezide nakit ve Grab içi kart daha rahat."
+    },
+    {
+     "type": "item",
+     "pill": "GRAB · BE",
+     "title": "Ulaşım uygulaması",
+     "sub": "Yoğun saatte Be dene",
+     "icon": "taxi",
+     "say": "Beş. Ulaşımda Grab en yaygını. Yoğun saatte Be uygulaması işe yarıyor."
+    },
+    {
+     "type": "item",
+     "pill": "YEREL SIM",
+     "title": "Uygulamalar numara ister",
+     "sub": "Yerinde ucuz SIM al",
+     "icon": "sim",
+     "say": "Altı. Çoğu uygulama yerel numara istiyor. Yerinde ucuz bir Vietnam hattı al."
+    },
+    {
+     "type": "item",
+     "pill": "ZALO",
+     "title": "WhatsApp değil Zalo",
+     "sub": "+ çevrimdışı çeviri paketi",
+     "icon": "chat",
+     "say": "Yedi. Otel ve rehberler WhatsApp değil Zalo kullanıyor. Bir de çevrimdışı Vietnamca çeviriyi indir."
+    },
+    {
+     "type": "gcta",
+     "big": "KAYDET",
+     "small": "Vietnam'a gidecek birine gönder",
+     "say": "Kaydet, Vietnam'a gidecek birine gönder. Ayrıntılar gezicorn nokta kom'da."
+    }
+   ]
   }
  ]
 }

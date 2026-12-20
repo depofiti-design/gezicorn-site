@@ -7,15 +7,15 @@ import {
 import specs from '../specs.json';
 
 export const FPS = 30;
-const C = { ink: '#0B2B2B', teal: '#0F766E', tealD: '#0B4F4A', or: '#F97316', yl: '#FACC15', paper: '#FFFBF5', red: '#DC2626', green: '#16A34A' };
-const F = 'Brico';
-const up = (s) => String(s).toLocaleUpperCase('tr-TR');
-const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
+export const C = { ink: '#0B2B2B', teal: '#0F766E', tealD: '#0B4F4A', or: '#F97316', yl: '#FACC15', paper: '#FFFBF5', red: '#DC2626', green: '#16A34A' };
+export const F = 'Brico';
+export const up = (s) => String(s).toLocaleUpperCase('tr-TR');
+export const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' };
 const fmt = (n) => Math.round(n).toLocaleString('tr-TR');
 
 // ---------- font ----------
 let fontReady = false;
-const useFont = () => {
+export const useFont = () => {
   const [h] = React.useState(() => (fontReady ? null : delayRender('font')));
   React.useEffect(() => {
     if (fontReady) return;
@@ -25,11 +25,11 @@ const useFont = () => {
 };
 
 // ---------- zamanlama ----------
-const timing = (al, nScenes, total) => {
+export const timing = (al, nScenes, total) => {
   const st = al.ranges.map((r, i) => (i === 0 ? 0 : al.start[r[0]] - 0.12));
   return st.map((s, i) => [Math.round(s * FPS), Math.round((i + 1 < nScenes ? st[i + 1] : total / FPS) * FPS)]);
 };
-const words = (al) => {
+export const words = (al) => {
   const out = []; let cur = null;
   for (let i = 0; i < al.chars.length; i++) {
     const ch = al.chars[i];
@@ -98,7 +98,7 @@ const numify = (ws) => {
   }
   return out;
 };
-const chunks = (ws) => {
+export const chunks = (ws) => {
   const out = []; let cur = [];
   ws.forEach((w, i) => {
     cur.push(w);
