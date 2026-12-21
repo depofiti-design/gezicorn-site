@@ -33,7 +33,7 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 - YouTube API: `scripts/yt-lib.mjs`, günlük 10.000 birim, 07:00 UTC sıfırlanır. Dile özel ses ve kapak sadece Studio'dan: `scripts/yt-studio/README.md`.
 
 ## Video hatları
-- **Reel (v9, Remotion):** `scripts/reels-v9/`: `specs.json` (say, must), `CB_TAKES=6 python -u tts.py <n> --force`, `bash render_all.sh <n>`, `python enqueue.py n:UTC`. Kare, altyazı, ses kontrolü yap, kopya masaüstü `Gezicorn-Yeni-Reeller`.
+- **Reel (v9, Remotion):** `scripts/reels-v9/`: `specs.json` (say, must), `CB_TAKES=6 python -u tts.py <n> --force`, `bash render_all.sh <n>`, `python enqueue.py n:UTC`. Kare, altyazı, ses kontrolü yap, kopya masaüstü `Gezicorn-Yeni-Reeller`. **21 Ara kuralı:** yeni varsayılan tema Guide.jsx; geçişler yönetmen işi olmalı (tek amaçlı kamera hareketi, kademeli giriş, sese oturan kesme), altyazı `say` metninden ve kelime aralıklı, Chatterbox take'lerinde tekrar eden hece/kelime varsa reddet. Mevcut 125-128 olduğu gibi kalır.
 - **Kesit:** `scripts/yt-clips/clips.py prep|pick|render`, kanca ve sınırlar elle kontrol.
 - **Çok dilli paket:** `yt-ml-prep.mjs`, çeviri `yt-ml/agy_tr.py <klasör> <diller>` (kaynak yt-dlp `tr-orig` json3), kontrol `yt-ml/chk.py`, altyazı TAM çeviriden `yt-captions.mjs`, `yt-localize.mjs`, kapak `yt-thumbs/thumb_s1.py`.
 - **Dublaj:** `yt-dub2.py ... --plan` (metni oku, düzelt), sonra `--reuse`, kontrol `yt-dub-qa.py cb en`, Studio `audio.mjs`. Planda rakam ve kısaltmayı (2200, 300 dollar, PNR) yazıyla yaz: Chatterbox yanlış okuyor, varsayılan `small` kontrol yakalamıyor, whisper medium ile bak.

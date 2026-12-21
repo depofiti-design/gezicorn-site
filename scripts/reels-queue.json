@@ -2623,7 +2623,11 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-7_MNfJlfdyc-9-cover.jpg",
     "source_video": "7_MNfJlfdyc",
-    "yt_at": "2026-12-15T11:33:00Z"
+    "yt_at": "2026-12-15T11:33:00Z",
+    "youtube_short": {
+      "id": "BfqdoARYnKg",
+      "publish_at": "2026-12-21T20:26:11.261Z"
+    }
   },
   {
     "id": "reel-clip-aghN1bSRrMA-6",
