@@ -41,6 +41,8 @@ if (item.source_video) {  // uzun videodan kesit (3 Ara 2026): gerçek çekim, a
   meta.status.containsSyntheticMedia = false;
   if (!/kambo/i.test(item.title)) meta.snippet.title = item.title.slice(0, 70) + ' | Kamboçya #shorts';
 }
+if (item.yt) Object.assign(meta.snippet, item.yt);
+if (!/instagram\.com/.test(meta.snippet.description)) meta.snippet.description = meta.snippet.description.replace(/\n\n(#shorts[^\n]*)$/, '\n\n🌐 https://www.gezicorn.com\n📸 https://www.instagram.com/gezicorn\n👍 https://www.facebook.com/profile.php?id=144062395450039\n\n$1');  // öğeye özel başlık/açıklama/etiket (22 Ara: Kamboçya dışı kesitler)
 console.log(dry ? 'DRY' : 'YÜKLE', item.id, Math.round(size / 1e5) / 10, 'MB', '\n', JSON.stringify(meta, null, 1));
 if (dry) process.exit(0);
 

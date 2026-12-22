@@ -109,6 +109,14 @@ const ICONS = {
 };
 
 // ---------- parçalar ----------
+// Higgsfield 3D ikonlar (public/img/hf/ikon). Reelin tüm maddeleri kapsanıyorsa kullanılır, karışık stil olmasın.
+const HF = { bag: 'i01', plane: 'i02', bed: 'i03', card: 'i04', sim: 'i05', cash: 'i06', clock: 'i07', warn: 'i08', pin: 'i10', shield: 'i11', calendar: 'i12', doc: 'doc', print: 'print', chat: 'chat', food: 'food', drop: 'drop', ticket: 'ticket', visa: 'visa', qr: 'qr', taxi: 'taxi', battery: 'battery' };
+const Leak = ({ src }) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [0, 6, 16], [0, 0.9, 0], clamp);
+  return <Img src={staticFile(`img/hf/gecis/${src}.jpg`)} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', mixBlendMode: 'screen', opacity: o, transform: `translateX(${interpolate(f, [0, 16], [-260, 260])}px) scale(1.3)` }} />;
+};
+
 const Bg = ({ theme }) => {
   const f = useCurrentFrame();
   return (
@@ -145,9 +153,12 @@ const Hook = ({ s, r, items }) => {
   const wave = Math.sin(f / 6) * 3;
   return (
     <AbsoluteFill style={{ alignItems: 'center', fontFamily: F }}>
+      {s.photo ? <div style={{ position: 'absolute', top: 170, left: 60, right: 60, height: 400, borderRadius: 36, overflow: 'hidden', border: `6px solid ${P.ink}`, boxShadow: `14px 14px 0 ${P.ink}`, transform: `scale(${0.85 + 0.15 * a})`, opacity: a }}>
+        <Img src={staticFile(`img/hf/kanca/${s.photo}.jpg`)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1.05 + f * 0.0016})` }} />
+      </div> :
       <div style={{ position: 'absolute', top: 260, transform: `scale(${a}) rotate(${-4 + wave * 0.4}deg)` }}>
         {s.flag ? <Img src={staticFile(`img/flags/${s.flag}.png`)} style={{ width: 360, borderRadius: 18, border: `8px solid ${P.ink}`, boxShadow: `14px 14px 0 ${P.ink}`, transform: `skewY(${wave * 0.6}deg)` }} /> : <svg width="330" height="330" viewBox="0 0 200 200">{(ICONS[s.icon] || ICONS.pin)(r.theme || C.teal)}</svg>}
-      </div>
+      </div>}
       <div style={{ position: 'absolute', top: 600, left: 60, right: 60, background: P.ink, borderRadius: 40, padding: '56px 40px 60px', textAlign: 'center', transform: `translateY(${(1 - b) * 120}px)`, opacity: b, boxShadow: '0 30px 60px rgba(20,32,43,.35)' }}>
         <div style={{ color: '#fff', fontWeight: 800, fontSize: s.country.length > 10 ? 104 : 120, lineHeight: 1 }}>{s.country}</div>
         <div style={{ color: '#fff', opacity: 0.85, fontWeight: 700, fontSize: 46, marginTop: 22, lineHeight: 1.15 }}>{s.top}</div>
@@ -157,7 +168,7 @@ const Hook = ({ s, r, items }) => {
   );
 };
 
-const Item = ({ s, k, theme }) => {
+const Item = ({ s, k, theme, hf }) => {
   const f = useCurrentFrame();
   const pill = sp(f, 2, { damping: 10 }), ic = sp(f, 6, { damping: 9, mass: 0.8 }), lt = sp(f, 12), num = sp(f, 10, { damping: 7 });
   const bob = Math.sin(f / 14) * 10;
@@ -166,7 +177,8 @@ const Item = ({ s, k, theme }) => {
     <AbsoluteFill style={{ alignItems: 'center', fontFamily: F }}>
       <div style={{ position: 'absolute', top: 300, transform: `scale(${pill})`, background: theme, color: '#fff', fontWeight: 800, fontSize: 50, padding: '14px 40px', borderRadius: 50, border: `5px solid ${P.ink}`, boxShadow: `6px 6px 0 ${P.ink}`, letterSpacing: 1 }}>{s.pill}</div>
       <div style={{ position: 'absolute', top: 440, width: 600, height: 560, background: P.card, borderRadius: 48, border: `6px solid ${P.ink}`, boxShadow: `16px 16px 0 ${P.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${ic}) rotate(${(1 - ic) * -10}deg)` }}>
-        <svg width="420" height="420" viewBox="0 0 200 200" style={{ transform: `translateY(${bob}px) rotate(${Math.sin(f / 20) * 3}deg)` }}>{Icon(theme)}</svg>
+        {hf ? <Img src={staticFile(`img/hf/ikon/${HF[s.icon]}.png`)} style={{ width: 400, height: 400, objectFit: 'contain', transform: `translateY(${bob}px) rotate(${Math.sin(f / 20) * 3}deg)`, filter: 'drop-shadow(0 18px 22px rgba(20,32,43,.25))' }} />
+          : <svg width="420" height="420" viewBox="0 0 200 200" style={{ transform: `translateY(${bob}px) rotate(${Math.sin(f / 20) * 3}deg)` }}>{Icon(theme)}</svg>}
         <div style={{ position: 'absolute', top: -44, left: -44, width: 120, height: 120, borderRadius: 60, background: P.or, border: `6px solid ${P.ink}`, color: '#fff', fontWeight: 800, fontSize: 70, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${num})` }}>{k}</div>
       </div>
       <div style={{ position: 'absolute', top: 1060, left: 60, right: 60, background: P.ink, borderRadius: 26, padding: '28px 36px 30px 50px', overflow: 'hidden', transform: `translateX(${(1 - lt) * -1100}px)` }}>
@@ -225,6 +237,7 @@ export const Guide = ({ n, al, aud }) => {
   const tm = timing(al, r.scenes.length, total);
   const theme = r.theme || C.teal;
   const nItems = r.scenes.filter((s) => s.type === 'item').length;
+  const hf = r.scenes.every((s) => s.type !== 'item' || HF[s.icon]);
   let k = 0;
   return (
     <AbsoluteFill style={{ fontFamily: F }}>
@@ -240,11 +253,12 @@ export const Guide = ({ n, al, aud }) => {
             <Sequence from={a} durationInFrames={dur}>
               <Out dur={dur}>
                 {s.type === 'ghook' && <Hook s={s} r={r} items={nItems} />}
-                {s.type === 'item' && <Item s={s} k={idx} theme={theme} />}
+                {s.type === 'item' && <Item s={s} k={idx} theme={theme} hf={hf} />}
                 {s.type === 'gcta' && <Cta s={s} theme={theme} />}
               </Out>
             </Sequence>
             {s.type === 'item' && <Sequence from={a} durationInFrames={dur}><Progress k={idx} n={nItems} f0={0} /></Sequence>}
+            {i > 0 && r.leak !== false && <Sequence from={a - 7} durationInFrames={16}><Leak src={i % 2 ? 'g11' : 'g14'} /></Sequence>}
             {i > 0 && <Sequence from={a - 3} durationInFrames={20}><Audio src={staticFile('sfx/whoosh.mp3')} volume={0.25} /></Sequence>}
             {s.type === 'item' && <Sequence from={a + 8} durationInFrames={20}><Audio src={staticFile('sfx/pop.wav')} volume={0.3} /></Sequence>}
           </React.Fragment>

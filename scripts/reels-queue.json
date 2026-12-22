@@ -2632,7 +2632,7 @@
   {
     "id": "reel-clip-aghN1bSRrMA-6",
     "platform": "reel_fb",
-    "publish_at": "2026-12-24T15:15:00.000Z",
+    "publish_at": "2026-12-23T17:00:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-6.mp4",
     "title": "Her şeyi Türkiye ile kıyaslama",
     "caption_ig": "Kıyaslamak insanın doğasında var. Ama yurt dışında yaşarken her şeyi Türkiye ile karşılaştırırsan yeni yere alışmak çok daha zorlaşıyor.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#kamboçya #phnompenh #yurtdışındayaşam #gurbet",
@@ -2642,12 +2642,16 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-6-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-16T12:56:00Z"
+    "yt_at": "2026-12-16T12:56:00Z",
+    "youtube_short": {
+      "id": "V1FWFE23i9Q",
+      "publish_at": "2026-12-25T14:00:00.000Z"
+    }
   },
   {
     "id": "reel-clip-7_MNfJlfdyc-7",
     "platform": "reel_fb",
-    "publish_at": "2026-12-26T15:15:00.000Z",
+    "publish_at": "2026-12-24T17:00:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-7_MNfJlfdyc-7.mp4",
     "title": "Açık buz seni hasta edebilir",
     "caption_ig": "Güneydoğu Asya'da içeceklerde kullanılan açık buzlar oldukça risklidir. Hijyene dikkat etmezseniz çok kolay hastalanabilirsiniz.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#kamboçya #phnompenh #yurtdışındayaşam #gurbet",
@@ -2662,7 +2666,7 @@
   {
     "id": "reel-clip-aghN1bSRrMA-7",
     "platform": "reel_fb",
-    "publish_at": "2026-12-28T15:15:00.000Z",
+    "publish_at": "2026-12-25T17:00:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-7.mp4",
     "title": "Pazarlarda ağır kokular oluyor",
     "caption_ig": "Kamboçya pazarlarında balık ve yöresel gıdalar oldukça yoğun kokuyor. Nemli hava ile birleşen bu kokular bazı insanlar için zorlayıcı olabilir.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#kamboçya #phnompenh #yurtdışındayaşam #gurbet",
@@ -2677,7 +2681,7 @@
   {
     "id": "reel-clip-7_MNfJlfdyc-8",
     "platform": "reel_fb",
-    "publish_at": "2026-12-30T15:15:00.000Z",
+    "publish_at": "2026-12-26T17:00:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-7_MNfJlfdyc-8.mp4",
     "title": "Türkiye'den kıyafet getirmeyi tavsiye etmiyorum",
     "caption_ig": "Sivrisinekler ve iklim koşulları nedeniyle kısa kıyafetler yerine uzun şeyler tercih ediliyor. Bu yüzden Türkiye'den çok fazla kıyafet getirmeye gerek yoktur.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#kamboçya #phnompenh #yurtdışındayaşam #gurbet",
@@ -2692,7 +2696,7 @@
   {
     "id": "reel-clip-aghN1bSRrMA-8",
     "platform": "reel_fb",
-    "publish_at": "2027-01-01T15:15:00.000Z",
+    "publish_at": "2026-12-27T07:00:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-8.mp4",
     "title": "Ezan sesi duyulmuyor",
     "caption_ig": "Kamboçya'da cami sayısı çok az olduğu için ezan sesi duyulmuyor. Türkiye'deki dini atmosferi arayanlar için bu durum büyük bir eksiklik yaratabilir.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#kamboçya #phnompenh #yurtdışındayaşam #gurbet",
@@ -2707,7 +2711,7 @@
   {
     "id": "reel-clip-aghN1bSRrMA-9",
     "platform": "reel_fb",
-    "publish_at": "2027-01-03T15:15:00.000Z",
+    "publish_at": "2026-12-27T17:00:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-9.mp4",
     "title": "Dil bilmeden dükkan dükkan gezdim",
     "caption_ig": "Dil bilmeden yeni bir ülkede en basit iş bile maceraya dönüyor. POS cihazı aradık, dolar bozdurduk, dükkan dükkan gezdik ama sonunda hallettik.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#kamboçya #phnompenh #yurtdışındayaşam #gurbet",
@@ -2901,6 +2905,10 @@
     "comment_result": {
       "facebook": "1516058320642419_1072867019161449",
       "instagram": "17974871601248166"
+    },
+    "youtube_short": {
+      "id": "dJCM96o47IM",
+      "publish_at": "2026-12-24T14:00:00.000Z"
     }
   },
   {
@@ -3047,7 +3055,11 @@
     "published_id": null,
     "published_at": null,
     "article_slug": "2027-pasaport-harci-ne-kadar",
-    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/pasaport-harci-son-10-gun-cover.jpg"
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/pasaport-harci-son-10-gun-cover.jpg",
+    "youtube_short": {
+      "id": "isjxz6hWQlg",
+      "publish_at": "2026-12-22T14:00:00.000Z"
+    }
   },
   {
     "id": "reel-132-reel-v9-132-pasaport-harci-son-10-gun-fb",
@@ -3061,5 +3073,117 @@
     "published_at": null,
     "article_slug": "2027-pasaport-harci-ne-kadar",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/pasaport-harci-son-10-gun-fb-cover.jpg"
+  },
+  {
+    "id": "reel-clip-QSa3ycHbmBw-1",
+    "platform": "reel_fb",
+    "publish_at": "2026-12-24T07:00:00.000Z",
+    "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QSa3ycHbmBw-1.mp4",
+    "title": "Hong Kong'da pasaport kontrolünde hiçbir şey sormadılar",
+    "caption_ig": "Otel rezervasyonu, dönüş bileti PDF'leri hazırdı ama memur hiçbir şey sormadı. Yine de hazırlıklı gidin, stres yapmayın.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#tayland #seyahat #gezicorn",
+    "caption_fb": "Otel rezervasyonu, dönüş bileti PDF'leri hazırdı ama memur hiçbir şey sormadı. Yine de hazırlıklı gidin, stres yapmayın. Sizde pasaport kontrolünde en çok ne soruldu?\n\nVideonun tamamı: https://youtu.be/QSa3ycHbmBw\nRehber: https://www.gezicorn.com/yazi/hong-konga-giriste-vize-gerekiyor-mu/",
+    "published_id": null,
+    "published_at": null,
+    "article_slug": "hong-konga-giriste-vize-gerekiyor-mu",
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-QSa3ycHbmBw-1-cover.jpg",
+    "source_video": "QSa3ycHbmBw",
+    "yt": {
+      "title": "Hong Kong'da pasaport kontrolünde hiçbir şey sormadılar #shorts",
+      "description": "Otel rezervasyonu, dönüş bileti PDF'leri hazırdı ama memur hiçbir şey sormadı. Yine de hazırlıklı gidin, stres yapmayın.\n\n▶ Videonun tamamı: https://youtu.be/QSa3ycHbmBw\n📝 Rehber: https://www.gezicorn.com/yazi/hong-konga-giriste-vize-gerekiyor-mu/\n\n#shorts #seyahat #tayland",
+      "tags": [
+        "hong kong",
+        "hong kong vize",
+        "pasaport kontrolü",
+        "yurt dışı seyahat",
+        "seyahat ipuçları",
+        "gezicorn"
+      ]
+    },
+    "youtube_short": {
+      "id": "PfOfbd-Y100",
+      "publish_at": "2026-12-26T14:00:00.000Z"
+    }
+  },
+  {
+    "id": "reel-clip-QSa3ycHbmBw-2",
+    "platform": "reel_fb",
+    "publish_at": "2026-12-25T07:00:00.000Z",
+    "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QSa3ycHbmBw-2.mp4",
+    "title": "Tayland otobüsünde buna hazırlıklı ol",
+    "caption_ig": "Klimalar çok soğuk. Uzun kollu ve uzun eşofman olmadan binmeyin, ben iki gün boyun ağrısı çektim.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#tayland #seyahat #gezicorn",
+    "caption_fb": "Klimalar çok soğuk. Uzun kollu ve uzun eşofman olmadan binmeyin, ben iki gün boyun ağrısı çektim. Uzun yol otobüsünde yanınıza ilk ne alırsınız?\n\nVideonun tamamı: https://youtu.be/QSa3ycHbmBw\nRehber: https://www.gezicorn.com/yazi/tayland-vize-muafiyeti-kuru-sezon-rehberi/",
+    "published_id": null,
+    "published_at": null,
+    "article_slug": "tayland-vize-muafiyeti-kuru-sezon-rehberi",
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-QSa3ycHbmBw-2-cover.jpg",
+    "source_video": "QSa3ycHbmBw",
+    "yt": {
+      "title": "Tayland otobüsünde buna hazırlıklı ol #shorts",
+      "description": "Klimalar çok soğuk. Uzun kollu ve uzun eşofman olmadan binmeyin, ben iki gün boyun ağrısı çektim.\n\n▶ Videonun tamamı: https://youtu.be/QSa3ycHbmBw\n📝 Rehber: https://www.gezicorn.com/yazi/tayland-vize-muafiyeti-kuru-sezon-rehberi/\n\n#shorts #seyahat #tayland",
+      "tags": [
+        "tayland",
+        "tayland otobüs",
+        "tayland ulaşım",
+        "asya gezisi",
+        "seyahat ipuçları",
+        "gezicorn"
+      ]
+    }
+  },
+  {
+    "id": "reel-clip-QSa3ycHbmBw-3",
+    "platform": "reel_fb",
+    "publish_at": "2026-12-23T07:00:00.000Z",
+    "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QSa3ycHbmBw-3.mp4",
+    "title": "Pattaya'dan Bangkok havalimanına 141 baht",
+    "caption_ig": "Suvarnabhumi için Jomtien Bus Station, Don Mueang için North Pattaya terminali. Bilet 141 baht.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#tayland #seyahat #gezicorn",
+    "caption_fb": "Suvarnabhumi için Jomtien Bus Station, Don Mueang için North Pattaya terminali. Bilet 141 baht. Havalimanına taksi mi otobüs mü, siz hangisini seçiyorsunuz?\n\nVideonun tamamı: https://youtu.be/QSa3ycHbmBw\nRehber: https://www.gezicorn.com/yazi/taylandda-ise-yarayan-uygulamalar-taksi-yemek-odeme/",
+    "published_id": null,
+    "published_at": null,
+    "article_slug": "taylandda-ise-yarayan-uygulamalar-taksi-yemek-odeme",
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-QSa3ycHbmBw-3-cover.jpg",
+    "source_video": "QSa3ycHbmBw",
+    "yt": {
+      "title": "Pattaya'dan Bangkok havalimanına 141 baht #shorts",
+      "description": "Suvarnabhumi için Jomtien Bus Station, Don Mueang için North Pattaya terminali. Bilet 141 baht.\n\n▶ Videonun tamamı: https://youtu.be/QSa3ycHbmBw\n📝 Rehber: https://www.gezicorn.com/yazi/taylandda-ise-yarayan-uygulamalar-taksi-yemek-odeme/\n\n#shorts #seyahat #tayland",
+      "tags": [
+        "pattaya",
+        "bangkok havalimanı",
+        "suvarnabhumi",
+        "don mueang",
+        "tayland ulaşım",
+        "gezicorn"
+      ]
+    },
+    "youtube_short": {
+      "id": "PZOeSj9fmk0",
+      "publish_at": "2026-12-23T14:00:00.000Z"
+    }
+  },
+  {
+    "id": "reel-clip-QSa3ycHbmBw-4",
+    "platform": "reel_fb",
+    "publish_at": "2026-12-26T07:00:00.000Z",
+    "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QSa3ycHbmBw-4.mp4",
+    "title": "Tayland'da tıraş kaç para?",
+    "caption_ig": "150 bahttan 2000 bahta kadar her bütçeye berber var.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#tayland #seyahat #gezicorn",
+    "caption_fb": "150 bahttan 2000 bahta kadar her bütçeye berber var. Yurt dışında berbere gitmeye cesaret ettiniz mi?\n\nVideonun tamamı: https://youtu.be/QSa3ycHbmBw\nRehber: https://www.gezicorn.com/yazi/tayland-vize-muafiyeti-kuru-sezon-rehberi/",
+    "published_id": null,
+    "published_at": null,
+    "article_slug": "tayland-vize-muafiyeti-kuru-sezon-rehberi",
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-QSa3ycHbmBw-4-cover.jpg",
+    "source_video": "QSa3ycHbmBw",
+    "yt": {
+      "title": "Tayland'da tıraş kaç para? #shorts",
+      "description": "150 bahttan 2000 bahta kadar her bütçeye berber var.\n\n▶ Videonun tamamı: https://youtu.be/QSa3ycHbmBw\n📝 Rehber: https://www.gezicorn.com/yazi/tayland-vize-muafiyeti-kuru-sezon-rehberi/\n\n#shorts #seyahat #tayland",
+      "tags": [
+        "tayland",
+        "tayland fiyatlar",
+        "tayland berber",
+        "tayland yaşam",
+        "bangkok",
+        "gezicorn"
+      ]
+    }
   }
 ]
