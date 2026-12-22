@@ -45,6 +45,12 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 - Log'da sadece `tail`, klasörde sayı al (tts_cache gibi klasörleri listeleme). Bu dosyayı ve GECMIS.md'yi tam okuma.
 - Uzun işleri arka planda başlat, arada yoklama yapma. Konu bitince yeni sohbet öner.
 
+## KAPANIŞ NOTU (22 Ara, PC kapandı) "devam" deyince ÖNCE bunlar
+1. **Bitti:** canlı iZqBd4ykGkU (araba fiyatları) TR kapak+başlık+18 bölüm+16 etiket+EN çeviri+liste+link yorumu; kaynak `D:\Gezicorn\05-Kapaklar\iZqBd4ykGkU`. **Kalan:** `kapak-en.jpg` Studio'dan EN kapağa (RAM boşken).
+2. **Short planı** `scripts/yt-shorts-plan.json` (günde 1, 14:00Z): 5 yüklü (131,QSa-3,122,aghN-6,QSa-1). Kalan 9: `node scripts/yt-upload-short.mjs <prefix> <iso>` (kota ~1600/adet, günde 5), sonra reels-queue.json commit. FB kesitleri günde 2 (07:00Z, 17:00Z) kuyrukta.
+3. **Reel zinciri yarıda kesildi** (133 TTS sürüyordu): 133-136 TTS+render+gqa, 129, 128b/130. `scripts/reels-v9/` logları bak, TTS'i --force OLMADAN yeniden başlat (önbellek), bağımsız zincirle. Bitince take/gqa kontrol, commit, limitlere göre kuyruğa (11:45Z boşluğu).
+4. CLAUDE.md 12 KB üstü: eski günlükleri GECMIS.md'ye taşı.
+
 ## ŞİMDİ DEVAM (20 Ara, PC kapandı) önce bunlar
 1. **Bitti (20 Ara):** canlı F3dNdMORf18 başlık 'Kamboçya'da Ayda 1000$ Yeter mi? Sabah 8 Canlı Yayın', 14 bölüm (0-50 dk metinden, sonrası 'Sorular ve sohbet'), 16 etiket, EN çeviri, TR+EN kapak (Studio media.mjs), sosyal yorum, KAMBOÇYA CANLI listesi. Gemini --video yayın sonrası 400 verdi, agy zaman aşımı.
 2. **Rehber reeller 126-128** (Kamboçya/Tayland/Vietnam "gitmeden önce 7 şey", kullanıcı örnek reellerine göre): specs + `src/Guide.jsx` hazır, render denenmedi. TTS yarıda durdu: `CB_TAKES=6 python -u tts.py 125 126 127 128` (--force OLMADAN, önbellek kullanılsın). Sonra render, 2 tur kontrol, masaüstü. 125 Chatterbox sesiyle yeniden render; eski post silinmez, yeni sürüm ayrı yeni paylaşım olarak kuyruğa girer (kullanıcı 21 Ara). Bağımsız zincir `scripts/reels-v9/kalan.sh` çalışıyor (21 Ara), 126 bitti.
