@@ -117,6 +117,8 @@ def word_times(a, text, sr=44100):
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'audio-cache')
 TAKES = int(os.environ.get('CB_TAKES', '4'))
 PASS = float(os.environ.get('CB_PASS', '0.95'))
+# İlk turda tek deneme (22 Ara ölçümü: ilk deneme %69 geçiyor), geçemeyene sonraki turlarda 2'şer
+FIRST = int(os.environ.get('CB_FIRST', '1'))
 NUMW = set('bir iki üç dört beş altı yedi sekiz dokuz on yirmi otuz kırk elli altmış yetmiş seksen doksan yüz bin milyon yüzde'.split())
 
 
@@ -190,7 +192,7 @@ def prepare(reels, sr=44100):
             for s in sc:
                 fs = takes(s['say'])[1]
                 if len(fs) < TAKES and not any(score(f, s['say'], sr, s.get('must', ()))[0] >= PASS for f in fs):
-                    todo.append((s, min(step, TAKES - len(fs))))
+                    todo.append((s, min(step if fs else FIRST, TAKES - len(fs))))
             if not todo:
                 return
             WM.clear(); gc.collect()

@@ -38,6 +38,13 @@ export const words = (al) => {
     cur.w += ch; cur.e = al.end[i];
   }
   if (cur) out.push(cur);
+  // TTS için yazılan "gezicorn nokta kom'da" altyazıda "gezicorn.com'da" görünsün
+  for (let i = out.length - 2; i > 0; i--) {
+    if (/^nokta$/i.test(out[i].w) && /^kom/i.test(out[i + 1].w)) {
+      out[i - 1] = { w: out[i - 1].w + '.' + out[i + 1].w.replace(/^kom/i, 'com'), s: out[i - 1].s, e: out[i + 1].e };
+      out.splice(i, 2);
+    }
+  }
   return numify(out);
 };
 // Altyazıda yazıyla söylenen sayıları rakama çevir ("on üç bin dört yüz liradan" -> "13.400 liradan")

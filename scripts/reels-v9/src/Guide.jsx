@@ -10,6 +10,40 @@ const sp = (f, d = 0, c = { damping: 12, mass: 0.7 }) => spring({ frame: f - d, 
 // ---------- ikonlar (200x200, düz çizim) ----------
 const S = { stroke: P.ink, strokeWidth: 8, strokeLinejoin: 'round', strokeLinecap: 'round' };
 const ICONS = {
+  plane: (t) => (<g>
+    <path d="M100 18c10 0 14 10 14 22v38l66 36v18l-66-18v34l18 14v14l-32-8-32 8v-14l18-14v-34l-66 18v-18l66-36V40c0-12 4-22 14-22z" fill={t} {...S} />
+  </g>),
+  bag: (t) => (<g>
+    <rect x="72" y="18" width="56" height="30" rx="10" fill="none" {...S} />
+    <rect x="40" y="46" width="120" height="124" rx="16" fill={t} {...S} />
+    <path d="M76 46v124M124 46v124" stroke={P.ink} strokeWidth="7" /><circle cx="64" cy="180" r="10" fill={P.ink} /><circle cx="136" cy="180" r="10" fill={P.ink} />
+  </g>),
+  battery: (t) => (<g>
+    <rect x="56" y="30" width="88" height="150" rx="14" fill="#fff" {...S} /><rect x="82" y="16" width="36" height="16" rx="4" fill={P.ink} />
+    <path d="M108 58l-30 54h26l-10 46 34-62h-26z" fill="#FACC15" {...S} strokeWidth="6" />
+    <circle cx="150" cy="150" r="30" fill="#EF4444" {...S} /><path d="M138 138l24 24M162 138l-24 24" stroke="#fff" strokeWidth="9" strokeLinecap="round" />
+  </g>),
+  drop: (t) => (<g>
+    <path d="M100 20C74 64 52 92 52 122a48 48 0 0096 0c0-30-22-58-48-102z" fill={t} {...S} />
+    <rect x="70" y="112" width="60" height="30" rx="8" fill="#fff" stroke={P.ink} strokeWidth="5" />
+    <text x="100" y="134" textAnchor="middle" fontSize="20" fontWeight="800" fill={P.ink}>100ml</text>
+  </g>),
+  bed: (t) => (<g>
+    <rect x="28" y="104" width="144" height="42" rx="8" fill={t} {...S} />
+    <rect x="42" y="78" width="46" height="28" rx="10" fill="#fff" {...S} />
+    <path d="M28 56v116M172 146v26" fill="none" {...S} />
+  </g>),
+  doc: (t) => (<g>
+    <path d="M52 22h70l32 32v124H52z" fill="#fff" {...S} />
+    <path d="M122 22v32h32" fill="none" {...S} />
+    <path d="M72 92h60M72 118h60M72 144h40" fill="none" {...S} />
+    <circle cx="146" cy="160" r="22" fill={t} {...S} />
+  </g>),
+  ticket: (t) => (<g>
+    <path d="M24 56h152v30a14 14 0 000 28v30H24v-30a14 14 0 000-28z" fill={t} {...S} />
+    <path d="M128 60v80" stroke="#fff" strokeWidth="6" strokeDasharray="10 8" />
+    <rect x="44" y="80" width="64" height="10" rx="5" fill="#fff" /><rect x="44" y="104" width="44" height="10" rx="5" fill="#fff" />
+  </g>),
   visa: (t) => (<g>
     <rect x="38" y="22" width="104" height="146" rx="12" fill={t} {...S} />
     <circle cx="90" cy="80" r="26" fill="none" stroke="#fff" strokeWidth="7" />
@@ -112,12 +146,12 @@ const Hook = ({ s, r, items }) => {
   return (
     <AbsoluteFill style={{ alignItems: 'center', fontFamily: F }}>
       <div style={{ position: 'absolute', top: 260, transform: `scale(${a}) rotate(${-4 + wave * 0.4}deg)` }}>
-        <Img src={staticFile(`img/flags/${s.flag}.png`)} style={{ width: 360, borderRadius: 18, border: `8px solid ${P.ink}`, boxShadow: `14px 14px 0 ${P.ink}`, transform: `skewY(${wave * 0.6}deg)` }} />
+        {s.flag ? <Img src={staticFile(`img/flags/${s.flag}.png`)} style={{ width: 360, borderRadius: 18, border: `8px solid ${P.ink}`, boxShadow: `14px 14px 0 ${P.ink}`, transform: `skewY(${wave * 0.6}deg)` }} /> : <svg width="330" height="330" viewBox="0 0 200 200">{(ICONS[s.icon] || ICONS.pin)(r.theme || C.teal)}</svg>}
       </div>
       <div style={{ position: 'absolute', top: 600, left: 60, right: 60, background: P.ink, borderRadius: 40, padding: '56px 40px 60px', textAlign: 'center', transform: `translateY(${(1 - b) * 120}px)`, opacity: b, boxShadow: '0 30px 60px rgba(20,32,43,.35)' }}>
         <div style={{ color: '#fff', fontWeight: 800, fontSize: s.country.length > 10 ? 104 : 120, lineHeight: 1 }}>{s.country}</div>
         <div style={{ color: '#fff', opacity: 0.85, fontWeight: 700, fontSize: 46, marginTop: 22, lineHeight: 1.15 }}>{s.top}</div>
-        <div style={{ color: P.or, fontWeight: 800, fontSize: 190, lineHeight: 1, marginTop: 14, transform: `scale(${c})` }}>{items} ŞEY</div>
+        <div style={{ color: P.or, fontWeight: 800, fontSize: 190, lineHeight: 1, marginTop: 14, transform: `scale(${c})` }}>{s.count || items} {s.unit || 'ŞEY'}</div>
       </div>
     </AbsoluteFill>
   );
@@ -168,10 +202,10 @@ const Captions = ({ al, total }) => {
   const c = cs[i];
   const p = spring({ frame: Math.round((t - c[0].s) * FPS), fps: FPS, config: { damping: 14 } });
   return (
-    <div style={{ position: 'absolute', left: 60, right: 60, top: 1330, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '4px 16px', fontFamily: F, transform: `scale(${0.88 + 0.12 * p})` }}>
+    <div style={{ position: 'absolute', left: 60, right: 60, top: 1330, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '4px 28px', fontFamily: F, transform: `scale(${0.88 + 0.12 * p})` }}>
       {c.map((w, k) => {
         const on = t >= w.s - 0.03, cur = on && t < w.e + 0.05;
-        return <span key={k} style={{ fontWeight: 800, fontSize: 62, color: cur ? P.or : on ? P.ink : 'rgba(20,32,43,.35)', transform: cur ? 'scale(1.08)' : 'none' }}>{w.w}</span>;
+        return <span key={k} style={{ fontWeight: 800, fontSize: 62, color: cur ? P.or : on ? P.ink : 'rgba(20,32,43,.35)', transform: cur ? 'scale(1.04)' : 'none' }}>{w.w}</span>;
       })}
     </div>
   );
