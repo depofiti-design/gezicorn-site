@@ -318,5 +318,10 @@
   "pin_id": "284923113923003185",
   "board": "vize",
   "at": "2026-12-23T00:36:41.578Z"
+ },
+ "balide-ise-yarayan-uygulamalar-taksi-yemek-odeme": {
+  "pin_id": "284923113923013525",
+  "board": "rehber",
+  "at": "2026-12-23T08:56:34.912Z"
  }
 }
