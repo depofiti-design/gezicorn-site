@@ -107,7 +107,7 @@ ${NAV}
 <button type="button" class="st" data-tab="u" aria-pressed="false"><span class="n" data-n="u">0</span><span class="l">Teyit gerekli</span></button>
 </div>
 
-<div class="vt-tools"><label class="vt-search"><span class="sr">Ülke ara</span><input id="vtq" type="search" placeholder="199 ülke içinde ara: Gürcistan, Afrika..." autocomplete="off"></label></div>
+<div class="vt-tools"><label class="vt-search"><span class="sr">Ülke ara</span><input id="vtq" type="search" placeholder="${ROWS.length} ülke içinde ara: Gürcistan, Afrika..." autocomplete="off"></label></div>
 <p class="vt-count" id="vtc" aria-live="polite"></p>
 <h2 class="vt-h" id="vth1">Rehberi olan ülkeler</h2>
 <ul class="vt-list is-b" id="vtl">

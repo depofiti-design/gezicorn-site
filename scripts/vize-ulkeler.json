@@ -1876,7 +1876,7 @@
   "pb": {
    "t": "x",
    "k": "Önceden vize",
-   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+   "n": "Vize başvurusu Türkiye'deki Fransa temsilciliklerine yapılır, Schengen vizesiyle girilir."
   },
   "py": {
    "t": "v",
@@ -2223,6 +2223,20 @@
    "t": "v",
    "k": "90 gün",
    "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "San Marino",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Dışişleri listesinde yok. Giriş İtalya üzerinden olduğu için Schengen vizesi gerekir."
+  },
+  "py": {
+   "t": "u",
+   "k": "Teyit et",
+   "n": "Yeşil pasaport için resmi kaynaktan kontrol et. Bordo kuralı geçerli olmayabilir."
   }
  },
  {
@@ -2739,6 +2753,20 @@
    "t": "v",
    "k": "30 gün",
    "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Vatikan",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Giriş İtalya üzerinden, Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri İtalya maddesi: muafiyet Vatikan için de geçerli."
   }
  },
  {
