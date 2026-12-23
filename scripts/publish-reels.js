@@ -34,7 +34,7 @@ for (const k of Object.keys(LIMITS)) {
 const why = (x) => plats(x).map((k) => state[k].today >= LIMITS[k].max ? `${k} günlük limit (${state[k].today}/${LIMITS[k].max})`
   : now - state[k].last < LIMITS[k].gap ? `${k} son yayından ${((now - state[k].last) / 3600000).toFixed(1)} saat geçti` : '').filter(Boolean);
 
-const due = queue.filter((x) => !x.published_id && new Date(x.publish_at).getTime() <= now).sort((a, b) => new Date(a.publish_at) - new Date(b.publish_at));
+const due = queue.filter((x) => !x.published_id && !x.paused && new Date(x.publish_at).getTime() <= now).sort((a, b) => new Date(a.publish_at) - new Date(b.publish_at));
 if (!due.length) { console.log('Yayınlanacak öğe yok.'); process.exit(0); }
 const ok = due.filter((x) => !why(x).length);
 if (!ok.length) { console.log('Bekletiliyor:', due.map((x) => `${x.id}: ${why(x).join(', ')}`).join(' | ')); process.exit(0); }

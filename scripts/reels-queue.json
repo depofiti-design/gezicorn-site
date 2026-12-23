@@ -2008,7 +2008,8 @@
     "comment_result": {
       "facebook": "1348614247329393_1175823411668978",
       "instagram": "17927154471221722"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:15.674Z"
   },
   {
     "id": "reel-109-reel-v9-109-karadag-vize-bordo-pasaport",
@@ -2048,7 +2049,8 @@
     "comment_result": {
       "facebook": "1830570218067843_1231338139217559",
       "instagram": "18654400135056475"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:22.107Z"
   },
   {
     "id": "reel-112-reel-v9-112-tayland-30-gun-vizesiz",
@@ -2088,7 +2090,8 @@
     "comment_result": {
       "facebook": "2393402138100738_1678904100350053",
       "instagram": "17872747962658868"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:27.469Z"
   },
   {
     "id": "reel-110-reel-v9-110-turkiye-karadag-vize-karsilik",
@@ -2128,7 +2131,8 @@
     "comment_result": {
       "facebook": "1179956031200574_1182478940950028",
       "instagram": "18125236916075336"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:31.920Z"
   },
   {
     "id": "reel-113-reel-v9-113-avrupa-damga-bitti-ees",
@@ -2168,7 +2172,8 @@
     "comment_result": {
       "facebook": "1699145401586703_1442713218070558",
       "instagram": "17936767584421482"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:36.162Z"
   },
   {
     "id": "reel-114-reel-v9-114-schengen-90-gun-asim-ees",
@@ -2207,7 +2212,8 @@
     "commented_at": "2026-12-08T23:38:12.800Z",
     "comment_result": {
       "instagram": "17875974798643761"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:41.313Z"
   },
   {
     "id": "reel-115-reel-v9-115-schengen-vizesi-gercek-maliyet",
@@ -2246,7 +2252,8 @@
     "commented_at": "2026-12-09T23:31:05.141Z",
     "comment_result": {
       "instagram": "18406306660165328"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:47.886Z"
   },
   {
     "id": "reel-117-reel-v9-117-konsoloslugun-yapamadigi-5-sey",
@@ -2285,7 +2292,8 @@
     "commented_at": "2026-12-11T04:36:28.412Z",
     "comment_result": {
       "instagram": "18146017957624168"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:53.555Z"
   },
   {
     "id": "reel-118-reel-v9-118-cikis-harci-bilette-degil",
@@ -2324,7 +2332,8 @@
     "commented_at": "2026-12-12T08:49:33.282Z",
     "comment_result": {
       "instagram": "18391456306239330"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:27:59.974Z"
   },
   {
     "id": "reel-116-reel-v9-116-defter-bedeli-zam-ogrenci-yesil",
@@ -2345,7 +2354,8 @@
     "comment_result": {
       "instagram": "18100853249664509",
       "facebook": "1183265567360679_1841279546995869"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:04.555Z"
   },
   {
     "id": "reel-119-reel-v9-119-pasaport-randevu-ocak-dikkat",
@@ -2366,7 +2376,8 @@
     "comment_result": {
       "facebook": "3030517383980380_1717795086636151",
       "instagram": "18188363152426831"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:09.426Z"
   },
   {
     "id": "reel-120-reel-v9-120-pasaport-6-ay-ucaga-alinmama",
@@ -2387,7 +2398,8 @@
     "comment_result": {
       "facebook": "2789989454749750_1499016005504148",
       "instagram": "18059996798807108"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:14.205Z"
   },
   {
     "id": "reel-clip-aghN1bSRrMA-1",
@@ -2652,7 +2664,8 @@
     "youtube_short": {
       "id": "V1FWFE23i9Q",
       "publish_at": "2026-12-25T14:00:00.000Z"
-    }
+    },
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-7_MNfJlfdyc-7",
@@ -2667,7 +2680,8 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-7_MNfJlfdyc-7-cover.jpg",
     "source_video": "7_MNfJlfdyc",
-    "yt_at": "2026-12-18T12:41:00Z"
+    "yt_at": "2026-12-18T12:41:00Z",
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-aghN1bSRrMA-7",
@@ -2682,7 +2696,8 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-7-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-19T13:41:00Z"
+    "yt_at": "2026-12-19T13:41:00Z",
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-7_MNfJlfdyc-8",
@@ -2697,7 +2712,8 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-7_MNfJlfdyc-8-cover.jpg",
     "source_video": "7_MNfJlfdyc",
-    "yt_at": "2026-12-21T14:48:00Z"
+    "yt_at": "2026-12-21T14:48:00Z",
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-aghN1bSRrMA-8",
@@ -2712,7 +2728,8 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-8-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-22T13:33:00Z"
+    "yt_at": "2026-12-22T13:33:00Z",
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-aghN1bSRrMA-9",
@@ -2727,7 +2744,8 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-9-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-23T13:20:00Z"
+    "yt_at": "2026-12-23T13:20:00Z",
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-WSNdPu9Yuac-1",
@@ -2890,7 +2908,8 @@
     "comment_result": {
       "facebook": "1567540868485498_1152027361059845",
       "instagram": "18057752618815423"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:18.447Z"
   },
   {
     "id": "reel-122-reel-v9-122-vize-reddi-ucret-iade-yok",
@@ -2915,7 +2934,8 @@
     "youtube_short": {
       "id": "dJCM96o47IM",
       "publish_at": "2026-12-24T14:00:00.000Z"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:23.768Z"
   },
   {
     "id": "reel-123-reel-v9-123-etias-turkler-odeyecek-mi",
@@ -2936,7 +2956,8 @@
     "comment_result": {
       "facebook": "29965613533071079_1180565731223063",
       "instagram": "18150611740595067"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:28.180Z"
   },
   {
     "id": "reel-124-reel-v9-124-yurt-disinda-kart-bloke-3-adim",
@@ -2957,7 +2978,8 @@
     "comment_result": {
       "facebook": "1445389010687527_1497058872619282",
       "instagram": "18031613828703110"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:32.096Z"
   },
   {
     "id": "reel-125-reel-v9-125-tayland-giris-ucreti-450-baht",
@@ -2978,7 +3000,8 @@
     "comment_result": {
       "facebook": "1611200091042644_1459443852584343",
       "instagram": "17967418923080238"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:36.188Z"
   },
   {
     "id": "reel-126-reel-v9-126-kambocya-gitmeden-once-7-sey",
@@ -2999,7 +3022,8 @@
     "comment_result": {
       "facebook": "1510663321023877_1852336192475487",
       "instagram": "18107734094645843"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:43.446Z"
   },
   {
     "id": "reel-127-reel-v9-127-tayland-gitmeden-once-7-sey",
@@ -3020,7 +3044,8 @@
     "comment_result": {
       "facebook": "1200640012696015_1848676952921764",
       "instagram": "18043285535848537"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:47.966Z"
   },
   {
     "id": "reel-128-reel-v9-128-vietnam-gitmeden-once-7-sey",
@@ -3041,7 +3066,8 @@
     "comment_result": {
       "facebook": "1171967628893576_1446880530546288",
       "instagram": "18004420205825928"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:52.695Z"
   },
   {
     "id": "reel-125b-reel-v9-125b-tayland-giris-ucreti-450-baht",
@@ -3056,7 +3082,8 @@
     "article_slug": "tayland-giris-ucreti-450-baht",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/tayland-giris-ucreti-450-baht-cover.jpg",
     "commented_at": null,
-    "comment_result": null
+    "comment_result": null,
+    "paused": "23 Ara: kullanıcı v9 şablonunu beğenmedi"
   },
   {
     "id": "reel-131-reel-v9-131-pasaport-harci-son-10-gun",
@@ -3098,7 +3125,8 @@
     "commented_at": "2026-12-22T06:31:16.155Z",
     "comment_result": {
       "facebook": "1811330669949562_1182954207482896"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:28:57.103Z"
   },
   {
     "id": "reel-clip-QSa3ycHbmBw-1",
@@ -3128,7 +3156,8 @@
     "youtube_short": {
       "id": "PfOfbd-Y100",
       "publish_at": "2026-12-26T14:00:00.000Z"
-    }
+    },
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-QSa3ycHbmBw-2",
@@ -3154,7 +3183,8 @@
         "seyahat ipuçları",
         "gezicorn"
       ]
-    }
+    },
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-QSa3ycHbmBw-3",
@@ -3184,7 +3214,8 @@
     "youtube_short": {
       "id": "PZOeSj9fmk0",
       "publish_at": "2026-12-23T14:00:00.000Z"
-    }
+    },
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "reel-clip-QSa3ycHbmBw-4",
@@ -3210,7 +3241,8 @@
         "bangkok",
         "gezicorn"
       ]
-    }
+    },
+    "paused": "23 Ara: kullanici tum planli reelleri iptal etti"
   },
   {
     "id": "hl-kam-1",
@@ -3608,7 +3640,8 @@
     "published_id": null,
     "published_at": null,
     "article_slug": "canli-ucak-bileti-fiyatlari-eklendi",
-    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/ucak-bileti-alirken-7-tuzak-cover.jpg"
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/ucak-bileti-alirken-7-tuzak-cover.jpg",
+    "paused": "23 Ara: kullanıcı v9 şablonunu beğenmedi"
   },
   {
     "id": "c05-cikis-harci-2027",
@@ -3680,6 +3713,7 @@
     "commented_at": "2026-12-23T05:32:00.170Z",
     "comment_result": {
       "facebook": "1993520498022822_4713533882227007"
-    }
+    },
+    "fb_deleted_at": "2026-12-23T09:29:06.181Z"
   }
 ]
