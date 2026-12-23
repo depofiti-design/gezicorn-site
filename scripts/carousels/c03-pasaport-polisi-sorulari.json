@@ -1,0 +1,83 @@
+{
+ "theme": "wine",
+ "caption": "Pasaport kontrolünde en çok sorulan 5 soru ve kısa, net cevaplar. Sorular ülkeye göre değişir ama mantık hep aynı: kısa konuş, belgeni hazır tut.\n\nKaydet, havalimanında açıp bakarsın. İlk kez yurt dışına çıkan bir arkadaşına gönder.\n\nSana pasaport kontrolünde sorulan en garip soru neydi?\n\nDetaylı rehber: gezicorn.com\n\n#pasaport #havalimani #seyahat #vize #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "passport_control",
+   "kicker": "Havalimanında",
+   "title": [
+    {
+     "t": "Pasaport polisi"
+    },
+    {
+     "t": "bunu sorarsa",
+     "hl": true
+    }
+   ],
+   "sub": "Kısa cevap ver, belgeni hazır tut",
+   "badge": "En sık 5 soru"
+  },
+  {
+   "type": "qa",
+   "icon": "airplane",
+   "num": "1",
+   "title": "Ziyaretinizin amacı ne?",
+   "body": "Tek kelimeyle cevap ver: turistik, iş, aile ziyareti. Vizen hangi amaçla verildiyse onu söyle, hikaye anlatma.",
+   "say": "\"Turistik, şehri gezeceğim.\""
+  },
+  {
+   "type": "qa",
+   "icon": "spiral_calendar",
+   "num": "2",
+   "title": "Ne kadar kalacaksınız?",
+   "body": "Net gün sayısı söyle. Dönüş biletin telefonda açık dursun, tarih biletle aynı olsun.",
+   "say": "\"7 gün, dönüşüm 14 Mart.\""
+  },
+  {
+   "type": "qa",
+   "icon": "hotel",
+   "num": "3",
+   "title": "Nerede kalacaksınız?",
+   "body": "Otel adı ve şehri söyle. Rezervasyonun ekran görüntüsü internetsiz de açılsın.",
+   "say": "\"Merkezde X Otel, rezervasyon burada.\""
+  },
+  {
+   "type": "qa",
+   "icon": "money_bag",
+   "num": "4",
+   "title": "Ne kadar paranız var?",
+   "body": "Yaklaşık tutarı dürüstçe söyle, kart ve nakit dahil. İstenirse banka uygulamandan bakiye gösterebilirsin.",
+   "say": "\"Yaklaşık 800 euro, bir de kartım var.\""
+  },
+  {
+   "type": "qa",
+   "icon": "briefcase",
+   "num": "5",
+   "title": "Ne iş yapıyorsunuz?",
+   "body": "Mesleğini kısaca söyle. Çalışıyorsan dönüş sebebin var demektir, polis bunu görmek ister.",
+   "say": "\"Muhasebeciyim, izindeyim.\""
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Dönüş bileti telefonda hazır"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Otel rezervasyonu ekran görüntüsü"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Kısa, net, dürüst cevap"
+    }
+   ],
+   "cta": "İlk kez uçacak birine gönder",
+   "disclaimer": "Genel tavsiyedir, sorular ülkeye ve kişiye göre değişir."
+  }
+ ]
+}

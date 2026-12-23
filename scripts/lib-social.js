@@ -99,6 +99,21 @@ export async function postInstagramStory({ image_url }) {
   return published.id;
 }
 
+// Kaydırmalı post (23 Ara 2026): 2-10 adet herkese açık 4:5 JPEG URL
+export async function postInstagramCarousel({ image_urls, caption }) {
+  const container = await multiExecute([{
+    tool_slug: 'INSTAGRAM_CREATE_CAROUSEL_CONTAINER',
+    arguments: { ig_user_id: IG_USER_ID, child_image_urls: image_urls, caption, graph_api_version: 'v21.0' },
+    account: IG_ACCOUNT
+  }]);
+  const published = await multiExecute([{
+    tool_slug: 'INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH',
+    arguments: { ig_user_id: IG_USER_ID, creation_id: container.id, max_wait_seconds: 120 },
+    account: IG_ACCOUNT
+  }]);
+  return published.id;
+}
+
 export async function postFacebook({ image_url, caption_facebook, caption }) {
   const result = await multiExecute([{
     tool_slug: 'FACEBOOK_CREATE_PHOTO_POST',

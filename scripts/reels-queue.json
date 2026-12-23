@@ -3456,5 +3456,60 @@
     "publish_at": "2026-12-30T18:00:00Z",
     "highlight": "Hazırlık",
     "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-12.jpg"
+  },
+  {
+    "id": "c01-powerbank-2027",
+    "platform": "carousel_ig",
+    "publish_at": "2026-12-24T07:30:00Z",
+    "image_urls": [
+      "https://www.gezicorn.com/img/social/carousel/c01-powerbank-2027/01.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c01-powerbank-2027/02.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c01-powerbank-2027/03.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c01-powerbank-2027/04.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c01-powerbank-2027/05.jpg"
+    ],
+    "caption_ig": "1 Ocak 2027'den itibaren uçakta powerbank kuralı değişiyor. IATA'nın yeni kuralına göre 100 Wh üstü powerbank yolcuya yasak, kişi başı en fazla 2 powerbank taşınabiliyor. Bagaja vermek zaten yasak.\n\nSeninki kaç Wh? mAh × 3,7 ÷ 1000 ile hesapla, 2. ve 3. sayfaya bak.\n\nKaydet, yılbaşı tatilinde lazım olur. Yanında 30.000 mAh powerbank taşıyan bir arkadaşına gönder.\n\nSenin powerbankin kaç mAh?\n\nDetaylı rehber: gezicorn.com\n\n#powerbank #ucak #seyahat #havalimani #iata"
+  },
+  {
+    "id": "c04-nakit-beyan-siniri",
+    "platform": "carousel_ig",
+    "publish_at": "2026-12-24T16:30:00Z",
+    "image_urls": [
+      "https://www.gezicorn.com/img/social/carousel/c04-nakit-beyan-siniri/01.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c04-nakit-beyan-siniri/02.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c04-nakit-beyan-siniri/03.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c04-nakit-beyan-siniri/04.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c04-nakit-beyan-siniri/05.jpg"
+    ],
+    "caption_ig": "Yurt dışına çıkarken yanındaki yabancı paranın toplamı 10.000 euroyu aşıyorsa gümrükte yazılı beyan zorunlu. Dolar, euro ayrı ayrı değil, hepsinin toplamına bakılıyor.\n\nKaydet, tatile çıkmadan bak. Yurt dışına para götürecek birine gönder.\n\nSen yurt dışında nakit mi kart mı kullanıyorsun?\n\nDetaylı rehber: gezicorn.com\n\n#gumruk #seyahat #yurtdisi #havalimani #doviz"
+  },
+  {
+    "id": "c02-ees-parmak-izi",
+    "platform": "carousel_ig",
+    "publish_at": "2026-12-25T07:30:00Z",
+    "image_urls": [
+      "https://www.gezicorn.com/img/social/carousel/c02-ees-parmak-izi/01.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c02-ees-parmak-izi/02.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c02-ees-parmak-izi/03.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c02-ees-parmak-izi/04.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c02-ees-parmak-izi/05.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c02-ees-parmak-izi/06.jpg"
+    ],
+    "caption_ig": "Avrupa'ya giderken pasaporta artık damga basılmıyor. 10 Nisan 2026'dan beri Schengen'in tüm kapılarında EES var: ilk girişte parmak izi ve yüz fotoğrafı alınıyor.\n\nKaydet, Avrupa'ya giderken lazım olur. Yanında ilk kez Avrupa'ya gidecek biri var mı? Gönder.\n\nSen EES kaydını yaptırdın mı, sırada ne kadar bekledin?\n\nDetaylı rehber: gezicorn.com\n\n#schengen #avrupa #vize #pasaport #seyahat"
+  },
+  {
+    "id": "c03-pasaport-polisi-sorulari",
+    "platform": "carousel_ig",
+    "publish_at": "2026-12-25T16:30:00Z",
+    "image_urls": [
+      "https://www.gezicorn.com/img/social/carousel/c03-pasaport-polisi-sorulari/01.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c03-pasaport-polisi-sorulari/02.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c03-pasaport-polisi-sorulari/03.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c03-pasaport-polisi-sorulari/04.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c03-pasaport-polisi-sorulari/05.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c03-pasaport-polisi-sorulari/06.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c03-pasaport-polisi-sorulari/07.jpg"
+    ],
+    "caption_ig": "Pasaport kontrolünde en çok sorulan 5 soru ve kısa, net cevaplar. Sorular ülkeye göre değişir ama mantık hep aynı: kısa konuş, belgeni hazır tut.\n\nKaydet, havalimanında açıp bakarsın. İlk kez yurt dışına çıkan bir arkadaşına gönder.\n\nSana pasaport kontrolünde sorulan en garip soru neydi?\n\nDetaylı rehber: gezicorn.com\n\n#pasaport #havalimani #seyahat #vize #gezi"
   }
 ]

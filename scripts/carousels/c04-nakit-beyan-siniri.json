@@ -1,0 +1,118 @@
+{
+ "theme": "night",
+ "caption": "Yurt dışına çıkarken yanındaki yabancı paranın toplamı 10.000 euroyu aşıyorsa gümrükte yazılı beyan zorunlu. Dolar, euro ayrı ayrı değil, hepsinin toplamına bakılıyor.\n\nKaydet, tatile çıkmadan bak. Yurt dışına para götürecek birine gönder.\n\nSen yurt dışında nakit mi kart mı kullanıyorsun?\n\nDetaylı rehber: gezicorn.com\n\n#gumruk #seyahat #yurtdisi #havalimani #doviz",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "money_bag",
+   "kicker": "Gümrük kuralı",
+   "title": [
+    {
+     "t": "Yurt dışına"
+    },
+    {
+     "t": "ne kadar nakit?",
+     "hl": true
+    }
+   ],
+   "sub": "Beyan etmezsen paraya el konulabilir",
+   "badge": "Gümrükte takılma"
+  },
+  {
+   "type": "rows",
+   "icon": "euro_banknote",
+   "title": "Sınır ne?",
+   "sub": "Toplam yabancı para karşılığı",
+   "rows": [
+    {
+     "icon": "check_mark_button",
+     "tone": "green",
+     "label": "10.000 euroya kadar",
+     "value": "Beyan gerekmez"
+    },
+    {
+     "icon": "warning",
+     "tone": "yellow",
+     "label": "10.000 euro üstü",
+     "value": "Yazılı beyan zorunlu"
+    },
+    {
+     "icon": "cross_mark",
+     "tone": "red",
+     "label": "Beyan etmezsen",
+     "value": "Paraya el konulabilir"
+    }
+   ],
+   "note": "Giriş ve çıkışta aynı kural"
+  },
+  {
+   "type": "rows",
+   "icon": "magnifying_glass_tilted_left",
+   "title": "Toplam nasıl sayılır?",
+   "sub": "Para cinsi fark etmez, hepsi toplanır",
+   "rows": [
+    {
+     "icon": "euro_banknote",
+     "tone": "dark",
+     "label": "6.000 euro",
+     "value": "Tek başına sınır altında"
+    },
+    {
+     "icon": "dollar_banknote",
+     "tone": "dark",
+     "label": "+ 5.000 dolar",
+     "value": "Toplam 10.000 euroyu geçer"
+    },
+    {
+     "icon": "receipt",
+     "tone": "orange",
+     "label": "Sonuç",
+     "value": "Beyan etmen gerekir"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "icon": "light_bulb",
+   "title": "Beyan nasıl yapılır?",
+   "rows": [
+    {
+     "icon": "receipt",
+     "tone": "dark",
+     "value": "Sözlü değil, nakit beyan formu doldurulur"
+    },
+    {
+     "icon": "passport_control",
+     "tone": "dark",
+     "value": "Gümrükte kırmızı hatta görevliye bildir"
+    },
+    {
+     "icon": "credit_card",
+     "tone": "green",
+     "value": "Büyük tutarı kartla taşımak en kolayı"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Sınır 10.000 euro karşılığı"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Tüm dövizler toplanır"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Şüphedeysen kırmızı hat"
+    }
+   ],
+   "cta": "Tatile çıkacak birine gönder",
+   "disclaimer": "Türk lirası sınırı ayrıdır. Çıkmadan önce Ticaret Bakanlığı'ndan teyit et."
+  }
+ ]
+}

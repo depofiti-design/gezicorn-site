@@ -7,7 +7,7 @@
 import { readFileSync, writeFileSync } from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { postInstagramStory, postInstagramReel, postFacebookLink, postFacebookVideo, postFacebookComment, postInstagramComment } from './lib-social.js';
+import { postInstagramStory, postInstagramCarousel, postInstagramReel, postFacebookLink, postFacebookVideo, postFacebookComment, postInstagramComment } from './lib-social.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const QUEUE = path.join(__dirname, 'reels-queue.json');
@@ -22,7 +22,8 @@ const LIMITS = { ig: { max: 2, gap: 4 * 3600 * 1000 }, fb: { max: 3, gap: 3 * 36
 const TR_OFFSET_MS = 3 * 3600 * 1000; // Türkiye saati UTC+3, takvim günü buna göre hesaplanır
 const trDay = (iso) => new Date(new Date(iso).getTime() + TR_OFFSET_MS).toISOString().slice(0, 10);
 // story_ig (23 Ara 2026, öne çıkan serisi): hikaye reel limitine sayılmaz.
-const plats = (x) => x.platform === 'story_ig' ? [] : x.platform === 'reel_fb' || x.platform === 'facebook_link' ? ['fb'] : x.platform === 'reel_ig' ? ['ig'] : ['ig', 'fb'];
+// carousel_ig (23 Ara 2026): kaydırmalı post, günde 2, reel limitine sayılmaz.
+const plats = (x) => x.platform === 'story_ig' || x.platform === 'carousel_ig' ? [] : x.platform === 'reel_fb' || x.platform === 'facebook_link' ? ['fb'] : x.platform === 'reel_ig' ? ['ig'] : ['ig', 'fb'];
 
 const todayKey = trDay(new Date(now).toISOString());
 const state = {};
@@ -56,6 +57,8 @@ const item = ok[0]; // bu çalıştırmada SADECE tek öğe yayınlanır
 let result;
 if (item.platform === 'story_ig') {
   result = { instagram_story: await postInstagramStory({ image_url: item.image_url }) };
+} else if (item.platform === 'carousel_ig') {
+  result = { instagram_carousel: await postInstagramCarousel({ image_urls: item.image_urls, caption: item.caption_ig }) };
 } else if (item.platform === 'facebook_link') {
   result = { facebook: await postFacebookLink({ link: item.link, message: item.message }) };
 } else if (item.platform === 'reel_ig') {

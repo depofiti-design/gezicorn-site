@@ -1,0 +1,132 @@
+{
+ "theme": "teal",
+ "caption": "Avrupa'ya giderken pasaporta artık damga basılmıyor. 10 Nisan 2026'dan beri Schengen'in tüm kapılarında EES var: ilk girişte parmak izi ve yüz fotoğrafı alınıyor.\n\nKaydet, Avrupa'ya giderken lazım olur. Yanında ilk kez Avrupa'ya gidecek biri var mı? Gönder.\n\nSen EES kaydını yaptırdın mı, sırada ne kadar bekledin?\n\nDetaylı rehber: gezicorn.com\n\n#schengen #avrupa #vize #pasaport #seyahat",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "passport_control",
+   "kicker": "Schengen kapılarında",
+   "title": [
+    {
+     "t": "Pasaporta damga"
+    },
+    {
+     "t": "artık basılmıyor",
+     "hl": true
+    }
+   ],
+   "sub": "Yerine parmak izi ve yüz fotoğrafı var",
+   "badge": "EES nedir, ne değişti?"
+  },
+  {
+   "type": "rows",
+   "icon": "globe_showing_europe-africa",
+   "title": "EES ne zaman başladı?",
+   "sub": "AB Giriş Çıkış Sistemi",
+   "rows": [
+    {
+     "icon": "spiral_calendar",
+     "tone": "dark",
+     "label": "12 Ekim 2025",
+     "value": "Kademeli başladı"
+    },
+    {
+     "icon": "check_mark_button",
+     "tone": "green",
+     "label": "10 Nisan 2026",
+     "value": "Tüm kapılarda tam devrede"
+    },
+    {
+     "icon": "prohibited",
+     "tone": "red",
+     "label": "Mürekkep damga",
+     "value": "Artık yok"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "icon": "magnifying_glass_tilted_left",
+   "title": "Sınırda ne oluyor?",
+   "rows": [
+    {
+     "icon": "index_pointing_up",
+     "tone": "yellow",
+     "label": "İlk girişte",
+     "value": "Parmak izi ve yüz fotoğrafı"
+    },
+    {
+     "icon": "repeat_button",
+     "tone": "dark",
+     "label": "Sonraki girişlerde",
+     "value": "Kayıtla kimlik doğrulanır"
+    },
+    {
+     "icon": "lock",
+     "tone": "dark",
+     "label": "Kayıt süresi",
+     "value": "3 yıl saklanır"
+    },
+    {
+     "icon": "hourglass_done",
+     "tone": "orange",
+     "label": "Kalış takibi",
+     "value": "180 günde 90 gün otomatik sayılır"
+    }
+   ],
+   "note": "90 gün hakkı değişmedi, sadece takip değişti"
+  },
+  {
+   "type": "rows",
+   "icon": "light_bulb",
+   "title": "Takılmamak için",
+   "rows": [
+    {
+     "icon": "alarm_clock",
+     "tone": "dark",
+     "value": "İlk kayıt birkaç dakika sürer, yoğun saatte erken git"
+    },
+    {
+     "icon": "warning",
+     "tone": "yellow",
+     "value": "Biyometrik veri vermemek sınırdan geçişi engelleyebilir"
+    },
+    {
+     "icon": "cross_mark",
+     "tone": "red",
+     "value": "90 günü aşan artık çok kolay tespit ediliyor"
+    }
+   ]
+  },
+  {
+   "type": "qa",
+   "icon": "ticket",
+   "num": "?",
+   "title": "EES bir vize mi?",
+   "body": "Hayır. EES sadece giriş çıkış kaydı, vize şartını değiştirmez.",
+   "say_label": "ETIAS İLE KARIŞTIRMA",
+   "say": "ETIAS ayrı izin, henüz zorunlu değil"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Damga yok, parmak izi var"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "İlk girişte biraz bekleme olur"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "90 gün kuralı aynı, takip sıkı"
+    }
+   ],
+   "cta": "Avrupa'ya gidecek birine gönder",
+   "disclaimer": "Kaynak: AB Giriş Çıkış Sistemi (EES). Aralık 2026 itibarıyla."
+  }
+ ]
+}

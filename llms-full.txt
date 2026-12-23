@@ -4675,24 +4675,37 @@ Kurallar ülkeden ülkeye değişebilir. [T.C. Dışişleri Bakanlığı](https:
 
 ---
 
-# Uçakta Powerbank Taşıma Kuralları Nedir?
+# Uçakta Powerbank Kuralı 2027: 100 Wh ve 2 Adet Sınırı
 
 URL: https://www.gezicorn.com/yazi/ucakta-powerbank-tasima-kurallari-nedir/
 Kategori: Seyahat rehberleri
 
-> **Kısaca:** Powerbank ve diğer lityum pilli cihazlar uçakta her zaman kabin bagajında taşınır, check in bagajına asla konulamaz. Genel kural 100 Wh altı serbest, 100 ile 160 Wh arası havayolu onayı gerektiriyor, 160 Wh üzeri yolcu uçaklarında kabul edilmiyor.
+> **Kısaca:** Powerbank ve diğer lityum pilli cihazlar uçakta her zaman kabin bagajında taşınır, check in bagajına asla konulamaz. **1 Ocak 2027'den itibaren** IATA kuralına göre 100 Wh üstü powerbank yolcuya tamamen yasak, kişi başı en fazla 2 powerbank taşınabiliyor. 31 Aralık 2026'ya kadar 100 ile 160 Wh arası havayolu onayıyla taşınabiliyordu.
 
 ## Powerbank neden bagaja konulamaz?
 
 Lityum pil arızalandığında kısa süre içinde aşırı ısınıp yangına dönüşebilir. Kabinde mürettebat bu tür bir arızayı fark edip söndürebilir, ama kargo bölümünde bu mümkün değil. Bu yüzden başta IATA ve ICAO olmak üzere neredeyse tüm havayolları powerbank, telefon, laptop, kamera ve dron gibi lityum pilli her cihazı sadece kabin bagajında kabul ediyor.
 
+## 1 Ocak 2027'de ne değişiyor?
+
+IATA'nın Tehlikeli Madde Kuralları'nın (DGR) 68. baskısı 1 Ocak 2027'de yürürlüğe giriyor ve powerbank için iki önemli değişiklik getiriyor:
+
+| Kural | 31 Aralık 2026'ya kadar | 1 Ocak 2027'den itibaren |
+|---|---|---|
+| 100 Wh üstü powerbank | 160 Wh'ye kadar havayolu onayıyla | Yolcuya ve mürettebata yasak |
+| Kişi başı powerbank | IATA'da adet sınırı yoktu | En fazla 2 powerbank |
+| Yedek pil toplamı | En fazla 20 | En fazla 18 |
+| Bagaja (check in) vermek | Yasak | Yasak |
+
+Havayolu 18'den fazla yedek pile izin verebilir ama 2'den fazla powerbank'e izin veremez. Havayolları bunun da üstünde daha sıkı kural koyabilir, bu yüzden bilet aldığın şirketin sayfasına bakmak yine şart.
+
 ## Wh (watt saat) sınırı nasıl hesaplanır?
 
-Powerbank üzerinde genelde mAh (miliamper saat) yazar, Wh değeri değil. Formül basit: mAh çarpı Volt bölü 1000. Örneğin 10.000 mAh, 3,7 Volt bir powerbank yaklaşık 37 Wh'dir, yani serbest sınırın çok altında. Fotoğrafçıların kullandığı büyük kapasiteli bazı powerbank'ler 100 Wh'yi geçebilir, bu durumda havayolunun onayı gerekir. 160 Wh üzeri modeller ise yolcu uçaklarında kesinlikle yasak.
+Powerbank üzerinde genelde mAh (miliamper saat) yazar, Wh değeri değil. Formül basit: mAh çarpı Volt bölü 1000. Örneğin 10.000 mAh, 3,7 Volt bir powerbank yaklaşık 37 Wh'dir, yani serbest sınırın çok altında. 20.000 mAh bir model yaklaşık 74 Wh, 27.000 mAh bir model yaklaşık 100 Wh eder, yani sınırdadır. 30.000 mAh ve üstü modeller 111 Wh civarındadır ve 1 Ocak 2027'den itibaren yolcu uçağında taşınamaz. Etikette Wh değeri yazıyorsa hesap yerine ona bak.
 
 ## Kaç powerbank taşıyabilirsin?
 
-Temel IATA standardı kişi başına belirli bir adet sınırı koymasa da son dönemde birçok havayolu kendi politikasını sıkılaştırıp yolcu başına 1 veya 2 powerbank ile sınırlıyor. Bu kurallar havayoluna göre değişebiliyor ve zamanla sıkılaşma eğiliminde, bilet aldığın havayolunun güncel kuralını uçuştan önce kontrol etmek en sağlıklısı.
+1 Ocak 2027'den itibaren IATA kuralı kişi başı en fazla 2 powerbank. Bundan önce IATA'da adet sınırı yoktu, ama birçok havayolu zaten yolcu başına 1 veya 2 powerbank ile sınırlıyordu. Havayolu kuralı IATA'dan daha sıkı olabilir, bilet aldığın havayolunun güncel kuralını uçuştan önce kontrol et.
 
 ## Uçuş sırasında dikkat edilmesi gerekenler
 
@@ -4707,6 +4720,10 @@ Evet. Telefon, dizüstü bilgisayar, kamera, dron, elektronik sigara gibi lityum
 
 ## Sık sorulan sorular
 
+### 2027'de 30.000 mAh powerbank uçağa alınır mı?
+
+Genelde hayır. 30.000 mAh ve 3,7 Volt bir powerbank yaklaşık 111 Wh eder ve 1 Ocak 2027'den itibaren 100 Wh üstü powerbank yolcuya yasak. Etiketinde 100 Wh veya altı yazan modeller taşınabilir.
+
 ### Powerbank'imin Wh değerini nasıl öğrenirim?
 
 Çoğu modelde üzerinde doğrudan Wh yazar. Yazmıyorsa mAh değerini Volt ile çarpıp 1000'e bölerek yaklaşık Wh değerini bulabilirsin.
@@ -4719,7 +4736,7 @@ Hayır. Hiçbir havayolu buna izin vermiyor, bagajda tespit edilirse valizin aç
 
 Bu durumda içinde değerli elektronik olmaması daha avantajlı. Bagaj gecikme veya kayıp sürecinde yapman gerekenleri [bu rehberde](/yazi/ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali/) adım adım anlattık.
 
-Kurallar havayolu ve ülkeye göre küçük farklılıklar gösterebiliyor, uçuşundan önce bilet aldığın havayolunun kendi sayfasına ve gerekirse [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) seyahat bilgilerine göz atmanı öneririz.
+Kurallar havayolu ve ülkeye göre küçük farklılıklar gösterebiliyor, uçuşundan önce bilet aldığın havayolunun kendi sayfasına ve gerekirse [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) seyahat bilgilerine göz atmanı öneririz. Kaynak: IATA DGR 68. baskı önemli değişiklikler belgesi.
 
 ---
 

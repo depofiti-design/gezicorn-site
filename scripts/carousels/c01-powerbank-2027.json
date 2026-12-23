@@ -1,0 +1,129 @@
+{
+ "theme": "night",
+ "caption": "1 Ocak 2027'den itibaren uçakta powerbank kuralı değişiyor. IATA'nın yeni kuralına göre 100 Wh üstü powerbank yolcuya yasak, kişi başı en fazla 2 powerbank taşınabiliyor. Bagaja vermek zaten yasak.\n\nSeninki kaç Wh? mAh × 3,7 ÷ 1000 ile hesapla, 2. ve 3. sayfaya bak.\n\nKaydet, yılbaşı tatilinde lazım olur. Yanında 30.000 mAh powerbank taşıyan bir arkadaşına gönder.\n\nSenin powerbankin kaç mAh?\n\nDetaylı rehber: gezicorn.com\n\n#powerbank #ucak #seyahat #havalimani #iata",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "battery",
+   "kicker": "1 Ocak 2027",
+   "title": [
+    {
+     "t": "Uçakta powerbank"
+    },
+    {
+     "t": "kuralı değişiyor",
+     "hl": true
+    }
+   ],
+   "sub": "IATA'nın yeni kuralı yılbaşında başlıyor",
+   "badge": "Bilmen gereken 4 şey"
+  },
+  {
+   "type": "rows",
+   "icon": "airplane",
+   "title": "Neler değişiyor?",
+   "sub": "IATA Tehlikeli Madde Kuralları, 68. baskı",
+   "rows": [
+    {
+     "icon": "prohibited",
+     "tone": "red",
+     "label": "100 Wh üstü powerbank",
+     "value": "Yolcuya yasak"
+    },
+    {
+     "icon": "battery",
+     "tone": "yellow",
+     "label": "Kişi başı",
+     "value": "En fazla 2 powerbank"
+    },
+    {
+     "icon": "luggage",
+     "tone": "dark",
+     "label": "Bagaja vermek",
+     "value": "Asla, sadece kabinde"
+    },
+    {
+     "icon": "repeat_button",
+     "tone": "dark",
+     "label": "Yedek pil sınırı",
+     "value": "20 adetten 18'e indi"
+    }
+   ]
+  },
+  {
+   "type": "rows",
+   "icon": "magnifying_glass_tilted_left",
+   "title": "Benimki kaç Wh?",
+   "sub": "Wh = mAh × 3,7 ÷ 1000",
+   "rows": [
+    {
+     "icon": "check_mark_button",
+     "tone": "green",
+     "label": "10.000 mAh",
+     "value": "37 Wh, sorun yok"
+    },
+    {
+     "icon": "check_mark_button",
+     "tone": "green",
+     "label": "20.000 mAh",
+     "value": "74 Wh, sorun yok"
+    },
+    {
+     "icon": "warning",
+     "tone": "yellow",
+     "label": "27.000 mAh",
+     "value": "Yaklaşık 100 Wh, sınırda"
+    },
+    {
+     "icon": "cross_mark",
+     "tone": "red",
+     "label": "30.000 mAh ve üstü",
+     "value": "111 Wh, yasak"
+    }
+   ],
+   "note": "Etikette Wh yazıyorsa ona bak"
+  },
+  {
+   "type": "rows",
+   "icon": "light_bulb",
+   "title": "Havalimanında takılma",
+   "rows": [
+    {
+     "icon": "receipt",
+     "tone": "dark",
+     "value": "Üzerinde Wh ya da mAh yazmıyorsa sorun çıkabilir"
+    },
+    {
+     "icon": "ticket",
+     "tone": "dark",
+     "value": "Havayolunun kuralı daha sıkı olabilir, biletine bak"
+    },
+    {
+     "icon": "electric_plug",
+     "tone": "dark",
+     "value": "Uçuşta şarj etmek havayoluna göre değişir"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {
+     "icon": "battery",
+     "t": "Powerbank'inin Wh değerine bak"
+    },
+    {
+     "icon": "house",
+     "t": "100 Wh üstüyse evde bırak"
+    },
+    {
+     "icon": "luggage",
+     "t": "En fazla 2 adet, hep kabinde"
+    }
+   ],
+   "disclaimer": "Kaynak: IATA DGR 68. baskı, yürürlük 1 Ocak 2027. Havayolu kuralları daha sıkı olabilir."
+  }
+ ]
+}
