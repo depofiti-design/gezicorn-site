@@ -1,4 +1,4 @@
-"""v9/v10 reels seslendirme. Varsayılan motor Chatterbox (ücretsiz, yerel, 9 Ara 2026 kullanıcı kararı).
+"""v9/v10 reels seslendirme. Varsayılan motor Gemini TTS, Algenib/Fenrir dönüşümlü (23 Ara 2026 kullanıcı kararı). Yedek: --engine cb (Chatterbox).
 ElevenLabs sadece --engine eleven ile ve kullanıcı kredi onayıyla.
 Kullanım: python tts.py [reel_n ...] [--engine cb|edge|eleven] [--prefix cb] [--force]
   Chatterbox: her sahne ayrı üretilir, sessizlik kırpılır, birleştirilir; kelime zamanları whisper ile çıkar.
@@ -269,6 +269,93 @@ def cb_reel(r, mp3, js, engine='cb'):
     return len(text), en[-1]
 
 
+GM_MODELS = ['gemini-3.8-flash-tts', 'gemini-3.1-flash-tts-preview']
+GM_TEMPO = float(os.environ.get('GM_TEMPO', '1.0'))
+
+
+def gm_voice(n):
+    """23 Ara 2026 kullanıcı kararı: Algenib ve Fenrir dönüşümlü (tek numara Algenib, çift Fenrir)."""
+    return os.environ.get('GM_VOICE') or ('Algenib' if int(n) % 2 else 'Fenrir')
+
+
+def gm_say(text, voice, out):
+    """Gemini TTS (ücretsiz kota: günde ~10 istek). Bir reel = tek istek. 24 kHz PCM -> wav."""
+    import time, urllib.error
+    prompt = ("# AUDIO PROFILE\nGenç, samimi, enerjik bir Türk gezi vlogcusu. Doğal İstanbul Türkçesi, aksan yok.\n"
+              "# SCENE\nInstagram reels seslendirmesi, kısa ve akıcı.\n"
+              "# DIRECTOR'S NOTES\nCanlı ama abartısız tempo, cümle sonlarında kısa nefes. Sayıları Türkçe oku.\n"
+              "Speak only the transcript below.\n## TRANSCRIPT:\n" + text)
+    body = json.dumps({'contents': [{'parts': [{'text': prompt}]}], 'generationConfig': {'responseModalities': ['AUDIO'],
+            'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': voice}}}}}).encode()
+    err = ''
+    for m in GM_MODELS:
+        for _ in range(3):
+            req = urllib.request.Request(f'https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent', data=body,
+                                         headers={'x-goog-api-key': os.environ['GEMINI_API_KEY'], 'content-type': 'application/json'})
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r:
+                    d = json.load(r)['candidates'][0]['content']['parts'][0]['inlineData']['data']
+                raw = base64.b64decode(d)
+                import wave
+                with wave.open(out, 'wb') as f:
+                    f.setnchannels(1); f.setsampwidth(2); f.setframerate(24000); f.writeframes(raw)
+                print(f'    gemini {m} {voice} {len(raw) / 48000:.1f} sn', flush=True)
+                return
+            except urllib.error.HTTPError as e:
+                err = f'{m} {e.code}'
+                if e.code == 429:
+                    break  # kota: sonraki model
+                time.sleep(20)
+            except Exception as e:
+                err = f'{m} {e}'; time.sleep(20)
+    raise RuntimeError('gemini tts: ' + err)
+
+
+def gm_reel(r, mp3, js):
+    """Tüm reel tek seferde okunur; sahne aralıkları metinden, harf zamanları whisper kelime eşlemesinden."""
+    import numpy as np
+    sr = 44100
+    full = ' '.join(s['say'] for s in r['scenes'])
+    voice = gm_voice(r['n'])
+    best = None
+    with tempfile.TemporaryDirectory() as td:
+        for k in range(int(os.environ.get('GM_TRIES', '2'))):
+            w = os.path.join(td, f'g{k}.wav'); gm_say(spoken(full), voice, w)
+            a = trim(pcm_filter(w, f'atempo={GM_TEMPO}') if GM_TEMPO != 1.0 else pcm(w), sr)
+            v, heard = hear(a, full, sr)
+            low = heard.replace('İ', 'i').replace('I', 'ı').lower()
+            miss = [m for s in r['scenes'] for m in s.get('must', ()) if m not in low]
+            v -= 0.2 * len(miss)
+            print(f'    deneme {k + 1}: {v:.2f}' + (f'  EKSİK {miss}' if miss else ''), flush=True)
+            if not best or v > best[0]:
+                best = (v, a)
+            if v >= PASS:
+                break
+    v, a = best
+    if v < PASS:
+        print(f'    DİKKAT: eşik altı {v:.2f}', flush=True)
+    WM.pop('q', None)
+    sw, tm = word_times(a, full, sr)
+    text, chars, st, en = '', [], [], []
+    for wi, (word, (w0, w1)) in enumerate(zip(sw, tm)):
+        if wi:
+            text += ' '; chars.append(' '); st.append(tm[wi - 1][1]); en.append(w0)
+        for ci, ch in enumerate(word):
+            text += ch; chars.append(ch)
+            st.append(w0 + (w1 - w0) * ci / len(word)); en.append(w0 + (w1 - w0) * (ci + 1) / len(word))
+    assert text == full, 'metin hizası bozuk'
+    ranges, c = [], 0
+    for s in r['scenes']:
+        ranges.append([c, c + len(s['say'])]); c += len(s['say']) + 1
+    wav = mp3[:-4] + '.wav'
+    write_wav(wav, a, sr)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', wav, '-af', 'loudnorm=I=-16:TP=-1.5', '-ar', '44100', '-b:a', '128k', mp3], check=True)
+    os.remove(wav)
+    json.dump({'text': text, 'ranges': ranges, 'chars': chars, 'start': [round(x, 3) for x in st], 'end': [round(x, 3) for x in en], 'voice': voice},
+              open(js, 'w', encoding='utf8'), ensure_ascii=False)
+    return len(text), en[-1]
+
+
 def pcm_filter(path, af):
     import numpy as np
     raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-af', af, '-f', 's16le', '-ac', '1', '-ar', '44100', '-'], capture_output=True).stdout
@@ -286,7 +373,7 @@ def main():
     av = sys.argv[1:]
     keep_awake()
     opt = lambda k, d: av[av.index(k) + 1] if k in av else d
-    engine, prefix = opt('--engine', 'cb'), opt('--prefix', '')
+    engine, prefix = opt('--engine', os.environ.get('TTS_ENGINE', 'gemini')), opt('--prefix', '')
     args = [a for i, a in enumerate(av) if not a.startswith('--') and (i == 0 or av[i - 1] not in ('--engine', '--prefix'))]
     force = '--force' in av
     specs = json.load(open(os.path.join(os.path.dirname(__file__), 'specs.json'), encoding='utf8'))['reels']
@@ -299,11 +386,14 @@ def main():
         mp3 = os.path.join(OUT, f"{prefix}{r['n']}.mp3")
         if os.path.exists(mp3) and not force:
             print('var', r['n']); continue
+        if engine == 'gemini':
+            nc, dur = gm_reel(r, mp3, mp3[:-4] + '.json')
+            print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', voice := gm_voice(r['n']), flush=True); continue
         if engine in ('cb', 'edge'):
             nc, dur = cb_reel(r, mp3, mp3[:-4] + '.json', engine)
             print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', flush=True); continue
         if engine != 'eleven':
-            sys.exit('motor: cb ya da eleven')
+            sys.exit('motor: gemini, cb ya da eleven')
         text, ranges = '', []
         for s in r['scenes']:
             if text:
