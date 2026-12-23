@@ -1309,7 +1309,7 @@ Yıllık maliyete bölünce en ucuz seçenek açık ara 10 yıllık pasaport: y�
 2. **Randevuyu 31 Aralık'tan önceye al.** İptal edilen randevular boşa düşer, sık kontrol etmek işe yarar.
 3. **Başvuruyu yıl bitmeden tamamla.** Harcı Aralık'ta ödeyip başvuruyu Ocak'ta yapanlardan fark istenip istenmeyeceği konusunda kesin bir resmi açıklama yok. Emin değilsen ALO 199'u ara.
 
-Yenileme adımlarını [pasaport yenileme rehberimizde](/yazi/pasaport-yenileme-sureci-nasil-isliyor/) bulabilirsin. Yurt dışına çıkacaksan [yurt dışı çıkış harcı](/yazi/yurt-disi-cikis-harci-nedir-kimler-muaf/) da 1 Ocak'ta yaklaşık 1.598 TL'ye çıkıyor.
+Yenileme adımlarını [pasaport yenileme rehberimizde](/yazi/pasaport-yenileme-sureci-nasil-isliyor/) bulabilirsin. Yurt dışına çıkacaksan [yurt dışı çıkış harcı](/yazi/yurt-disi-cikis-harci-nedir-kimler-muaf/) da 1 Ocak'ta 1.590 TL'ye çıkıyor.
 
 ## Diğer ülkelerde pasaport kaç lira?
 
@@ -5426,7 +5426,7 @@ Kategori: Güncel haberler
 |---|---|
 | Kimler öder? | Turistik amaçla yurt dışına çıkan T.C. vatandaşları, her çıkışta |
 | Tutar | 1.250 TL (1 Ocak 2026'dan itibaren) |
-| 2027 tutarı | Yaklaşık 1.598 TL (1 Ocak 2027'den itibaren, YDO %27,83) |
+| 2027 tutarı | 1.590 TL (1 Ocak 2027'den itibaren, YDO %27,83) |
 | Yıl sonu kuralı | 31 Aralık'a kadar ödenen harç 10 Ocak'a kadarki çıkışlarda geçerli |
 | 7 yaşından küçük çocuklar | Muaf |
 | Yurt dışında oturma izni olanlar | Muaf (hangi pasaportla çıkarsa çıksın) |
@@ -5442,7 +5442,7 @@ Bu harç bir vize ücreti değildir, gidilecek ülkeyle hiçbir ilgisi yoktur. S
 
 ## Harcı kimler öder, tutar ne kadar?
 
-Harcı, yurt dışına çıkan Türkiye Cumhuriyeti vatandaşları öder. Tutar her yıl yeniden değerleme oranında güncellenir. 1 Ocak 2026'dan itibaren uygulanan tutar 1.250 TL (önceki yıl 1.000 TL'ydi). 2027 için yeniden değerleme oranı Resmî Gazete'de yüzde 27,83 olarak yayımlandı, bu oranla 1 Ocak 2027'den itibaren harcın yaklaşık **1.598 TL** olması bekleniyor (bazı hesaplamalarda kesir yuvarlaması nedeniyle 1.590 TL geçiyor).
+Harcı, yurt dışına çıkan Türkiye Cumhuriyeti vatandaşları öder. Tutar her yıl yeniden değerleme oranında güncellenir. 1 Ocak 2026'dan itibaren uygulanan tutar 1.250 TL (önceki yıl 1.000 TL'ydi). 2027 için yeniden değerleme oranı Resmî Gazete'de yüzde 27,83 olarak yayımlandı, bu oranla 1.250 × 1,2783 = 1.597,88 TL çıkıyor. 5597 sayılı Kanun'un 1. maddesine göre hesaplanan tutarın 10 TL'ye kadarki kesirleri dikkate alınmaz, bu yüzden 1 Ocak 2027'den itibaren harç **1.590 TL** olur (haberlerde geçen 1.598 TL kesir kuralını atlıyor).
 
 ## Yıl sonu kuralı: eski tutarla 10 Ocak'a kadar çık
 
@@ -5479,7 +5479,7 @@ Harç ödenmeden çıkış yapılmaya çalışılırsa pasaport kontrolünde gec
 ## Sık sorulan sorular
 
 ### 2027'de yurt dışı çıkış harcı ne kadar?
-1 Ocak 2027'den itibaren yaklaşık 1.598 TL olması bekleniyor (2026: 1.250 TL). Kesin tutarı ödeme anında GİB'den kontrol et.
+1 Ocak 2027'den itibaren 1.590 TL olması bekleniyor (2026: 1.250 TL). Kesin tutarı ödeme anında GİB'den kontrol et.
 
 ### Aralık'ta ödediğim harçla Ocak'ta çıkabilir miyim?
 Evet, 31 Aralık'a kadar yılın tutarıyla ödenen harç 10 Ocak'a kadarki çıkışlarda geçerli, fark istenmez. 11 Ocak ve sonrasında yeni tutar geçerli.

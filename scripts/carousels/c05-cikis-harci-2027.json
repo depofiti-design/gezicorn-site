@@ -1,0 +1,64 @@
+{
+ "theme": "wine",
+ "caption": "Yurt dışı çıkış harcı 1 Ocak 2027'den itibaren 1.250 TL'den 1.590 TL'ye çıkıyor. Yeniden değerleme oranı yüzde 27,83 (Resmî Gazete, 24 Kasım 2026).\n\nHaberlerde 1.598 TL yazıyor ama kanun 10 TL'ye kadarki kesirleri atıyor, yani tutar 1.590 TL.\n\nOcak başında çıkacaksan 31 Aralık'a kadar eski tutarla öde, 10 Ocak'a kadarki çıkışta fark istenmiyor. 3. sayfaya bak.\n\nKaydet, yılbaşı tatiline çıkan birine gönder.\n\nSen ne zaman çıkıyorsun?\n\nDetaylı rehber: gezicorn.com\n\n#cikisharci #yurtdisi #seyahat #harc #pasaport",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "money_with_wings",
+   "kicker": "1 Ocak 2027",
+   "title": [
+    {"t": "Yurt dışı çıkış harcı"},
+    {"t": "1.590 TL oluyor", "hl": true}
+   ],
+   "sub": "Ocak başı çıkacaksan 340 TL kazanmanın yolu var",
+   "badge": "Bilmen gereken 3 şey"
+  },
+  {
+   "type": "rows",
+   "icon": "chart_increasing",
+   "title": "Ne değişiyor?",
+   "sub": "Yeniden değerleme oranı %27,83",
+   "rows": [
+    {"icon": "calendar", "tone": "dark", "label": "2026 tutarı", "value": "1.250 TL"},
+    {"icon": "money_bag", "tone": "yellow", "label": "1 Ocak 2027'den itibaren", "value": "1.590 TL"},
+    {"icon": "cross_mark", "tone": "red", "label": "Haberlerdeki rakam", "value": "1.598 TL değil"},
+    {"icon": "balance_scale", "tone": "dark", "label": "Neden?", "value": "Kanun 10 TL altı kesri atıyor"}
+   ],
+   "note": "1.250 × 1,2783 = 1.597,88 TL, kesir atılınca 1.590 TL"
+  },
+  {
+   "type": "rows",
+   "icon": "alarm_clock",
+   "title": "Yıl sonu kuralı",
+   "sub": "Ocak başı çıkanlar için",
+   "rows": [
+    {"icon": "receipt", "tone": "green", "label": "31 Aralık'a kadar", "value": "1.250 TL ile öde"},
+    {"icon": "check_mark_button", "tone": "green", "label": "10 Ocak'a kadar çıkışta", "value": "Fark istenmez"},
+    {"icon": "warning", "tone": "yellow", "label": "11 Ocak ve sonrası", "value": "1.590 TL geçerli"}
+   ]
+  },
+  {
+   "type": "rows",
+   "icon": "shield",
+   "title": "Kimler ödemez?",
+   "sub": "5597 sayılı Kanun, madde 1",
+   "rows": [
+    {"icon": "house", "tone": "dark", "value": "Yurt dışında oturma izni olanlar"},
+    {"icon": "baby", "tone": "dark", "value": "7 yaşını doldurmamış çocuklar"},
+    {"icon": "identification_card", "tone": "dark", "value": "KKTC'ye kimlikle çıkanlar"},
+    {"icon": "passport_control", "tone": "dark", "value": "Pasavanla çıkanlar"}
+   ]
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {"icon": "calendar", "t": "Ocak başı çıkıyorsan 31 Aralık'tan önce öde"},
+    {"icon": "money_bag", "t": "2027 tutarı 1.590 TL"},
+    {"icon": "baby", "t": "7 yaş altı ödemez"}
+   ],
+   "disclaimer": "Kaynak: 5597 sayılı Kanun md. 1; VUK Genel Tebliği Sıra No 599, Resmî Gazete 24.11.2026, sayı 33440."
+  }
+ ]
+}

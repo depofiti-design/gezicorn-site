@@ -3600,5 +3600,29 @@
     "published_at": null,
     "article_slug": "canli-ucak-bileti-fiyatlari-eklendi",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/ucak-bileti-alirken-7-tuzak-cover.jpg"
+  },
+  {
+    "id": "c05-cikis-harci-2027",
+    "platform": "carousel_ig",
+    "publish_at": "2026-12-25T07:30:00.000Z",
+    "image_urls": [
+      "https://www.gezicorn.com/img/social/carousel/c05-cikis-harci-2027/01.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c05-cikis-harci-2027/02.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c05-cikis-harci-2027/03.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c05-cikis-harci-2027/04.jpg",
+      "https://www.gezicorn.com/img/social/carousel/c05-cikis-harci-2027/05.jpg"
+    ],
+    "caption_ig": "Yurt dışı çıkış harcı 1 Ocak 2027'den itibaren 1.250 TL'den 1.590 TL'ye çıkıyor. Yeniden değerleme oranı yüzde 27,83 (Resmî Gazete, 24 Kasım 2026).\n\nHaberlerde 1.598 TL yazıyor ama kanun 10 TL'ye kadarki kesirleri atıyor, yani tutar 1.590 TL.\n\nOcak başında çıkacaksan 31 Aralık'a kadar eski tutarla öde, 10 Ocak'a kadarki çıkışta fark istenmiyor. 3. sayfaya bak.\n\nKaydet, yılbaşı tatiline çıkan birine gönder.\n\nSen ne zaman çıkıyorsun?\n\nDetaylı rehber: gezicorn.com\n\n#cikisharci #yurtdisi #seyahat #harc #pasaport"
+  },
+  {
+    "id": "c05-cikis-harci-2027-fb",
+    "platform": "photo_fb",
+    "publish_at": "2026-12-29T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c05-cikis-harci-2027/fb.jpg",
+    "caption_fb": "Yurt dışı çıkış harcı 1 Ocak 2027'de değişiyor.\n\n💳 Şu an: 1.250 TL\n💳 1 Ocak 2027'den itibaren: 1.590 TL\n💳 Haberlerde 1.598 TL yazıyor ama kanun 10 TL'ye kadarki kesirleri atıyor.\n💳 31 Aralık'a kadar eski tutarla ödersen 10 Ocak'a kadarki çıkışta fark istenmiyor.\n\nYurt dışında oturma izni olanlar ve 7 yaşından küçük çocuklar harç ödemiyor.\n\nYılbaşında yurt dışına çıkan var mı?\n\nAyrıntılar ilk yorumda 👇",
+    "article_slug": "yurt-disi-cikis-harci-nedir-kimler-muaf",
+    "comment_fb": "Çıkış harcı, muafiyetler ve ödeme yolları: https://www.gezicorn.com/yazi/yurt-disi-cikis-harci-nedir-kimler-muaf/",
+    "published_id": null,
+    "published_at": null
   }
 ]
