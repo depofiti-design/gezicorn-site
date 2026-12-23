@@ -134,7 +134,7 @@ const html = `<!DOCTYPE html>
 <meta property="og:url" content="${url}"><meta property="og:title" content="${TITLE} | Gezicorn"><meta property="og:description" content="${DESC}">
 <meta property="og:image" content="${BASE}/og-default.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F766E">
-<link rel="icon" type="image/png" href="/logo-256.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/logo-256.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
 ${HEAD_FONTS}
 <script type="application/ld+json">${jsonld}</script>
 </head>

@@ -1,0 +1,13 @@
+{
+  "puan_10": 9,
+  "sorunlar": [
+    {
+      "sn": 2,
+      "tur": "yazim",
+      "aciklama": "Videoda 'kaybettiren7 hata.' şeklinde boşluk hatası mevcut."
+    }
+  ],
+  "en_onemli_3_duzeltme": [
+    "7 hata yazısındaki kelime arası boşluk düzeltilmeli."
+  ]
+}

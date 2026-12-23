@@ -1,0 +1,20 @@
+{
+  "puan_10": 8,
+  "sorunlar": [
+    {
+      "sn": 0,
+      "tur": "yazim",
+      "aciklama": "Video başında ve sonunda altyazılarda 'Vietnam'a' ve 'Vietnam'agidecek' gibi bitişik yazım veya boşluk hataları görülüyor."
+    },
+    {
+      "sn": 1,
+      "tur": "altyazi_ses_uyumsuz",
+      "aciklama": "Altyazı akışı ile seslendirme arasında ufak senkronizasyon kaymaları ve sesin hafif kesik/hızlı geldiği yerler var."
+    }
+  ],
+  "en_onemli_3_duzeltme": [
+    "Altyazılardaki kelime birleştirmelerini ve boşluk hatalarını düzelt.",
+    "Seslendirme ve altyazı zamanlamasını tamamen senkronize et.",
+    "İlk 3 saniyede kancayı (hook) daha vurucu kılmak için ses efektleriyle destekle."
+  ]
+}

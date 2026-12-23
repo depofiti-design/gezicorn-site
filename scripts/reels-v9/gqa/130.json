@@ -1,0 +1,3 @@
+{"puan_10":7,"sorunlar":[{"sn":0,"tur":"altyazi_ses_uyumsuz","aciklama":"Altyazılar sesle senkronize değil ve kelimeler bitişik yazılmış."},{"sn":2,"tur":"kirpik_yazi","aciklama":"Yazılar bazen ekranın alt sınırına çok yakın veya kesiliyor."},{"sn":55,"tur":"gecis_amator","aciklama":"Geçişler ve video akışı bazı noktalarda aceleye gelmiş."}],
+"en_onemli_3_duzeltme":["Altyazıları sesle tam senkronize hale getirin ve kelime boşluklarını düzeltin.","Yazıların ekrandaki konumlarını ortalayarak kesilmeleri önleyin.","Görsel geçişleri daha akıcı ve profesyonel hale getirin."]
+}

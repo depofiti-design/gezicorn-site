@@ -315,7 +315,7 @@ const headCommon = ({ title, desc, canonical, image, type = 'website', extra = '
 <meta name="twitter:image" content="${image}">
 <meta name="theme-color" content="#0F766E">
 <link rel="icon" type="image/png" href="/logo-256.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest">
 ${FONTS}${extra}`;
 
 function pageTitle(t) { const full = `${t} | ${SITE}`; return full.length <= 62 ? full : t; }
