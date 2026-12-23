@@ -1,0 +1,79 @@
+{
+ "theme": "wine",
+ "caption": "Quiz zamanı! Bu eşyalar kabine girer mi? Havalimanında sürpriz yaşamamak için kuralları önceden bilmek şart.\n\nKaydet, uçuş öncesi hızlıca göz atarsın. İlk kez uçacak arkadaşına gönder.\n\nSenin şimdiye kadar bagajda kalan en tuhaf eşya neydi? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#havalimanı #uçuş #bagaj #seyahat #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "luggage",
+   "kicker": "Havalimanı Quiz",
+   "title": [
+    {
+     "t": "Bu eşya"
+    },
+    {
+     "t": "kabine girer mi?",
+     "hl": true
+    }
+   ],
+   "sub": "Güvenlik kontrolü testine başla",
+   "badge": "Doğru mu yanlış mı?"
+  },
+  {
+   "type": "qa",
+   "icon": "pill",
+   "num": "1",
+   "title": "120 ml şampuan şişesi",
+   "body": "Kabine sıvılar en fazla 100 ml kaplarda ve 1 litrelik şeffaf poşette taşınabilir. Sınır 100 ml.",
+   "say": "Kabine almazlar, çöpe gider.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "electric_plug",
+   "num": "2",
+   "title": "Powerbank",
+   "body": "Lityum piller asla kargo bagajına verilemez. Yangın riski nedeniyle mutlaka kabin bagajında taşınmalıdır.",
+   "say": "Kesinlikle kabinde taşınır.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "briefcase",
+   "num": "3",
+   "title": "Tırnak makası ve küçük bıçak",
+   "body": "Kesici ve delici alet kuralları havayoluna ve ülkeye göre değişir. Emniyet için kargo bagajına koymak en güvenlisidir.",
+   "say": "Havayoluna göre değişir.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "droplet",
+   "num": "4",
+   "title": "Duty free'den alınan içecek",
+   "body": "Özel mühürlü poşette ve fişiyle birlikte alınırsa kabine kabul edilir. Poşeti açmamak şarttır.",
+   "say": "Mühürlü poşette geçer.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, uçuşta hayat kurtarır",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Sıvılar en fazla 100 ml olmalı"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Powerbank her zaman kabinde"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Kesicileri bagaja ver"
+    }
+   ],
+   "cta": "Seyahate çıkacak birine gönder",
+   "disclaimer": "Genel güvenlik kurallarıdır, havayoluna göre değişiklik gösterebilir."
+  }
+ ]
+}

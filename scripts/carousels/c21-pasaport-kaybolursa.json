@@ -1,0 +1,70 @@
+{
+ "theme": "wine",
+ "caption": "Yurt dışında pasaportun kaybolursa ne yapman gerekir? Panik yapmadan atman gereken ilk 3 adım.\n\nKaydet, yurt dışına çıkınca hayat kurtarır.\n\nHiç yurt dışında cüzdanını veya pasaportunu kaybettin mi?\n\nDetaylı rehber: gezicorn.com\n\n#pasaport #yurtdisi #seyahat #acil #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "passport_control",
+   "kicker": "Acil Durum",
+   "title": [
+    {
+     "t": "Pasaportun"
+    },
+    {
+     "t": "kaybolursa ne yapılır?",
+     "hl": true
+    }
+   ],
+   "sub": "Panik yok, atman gereken ilk 3 adım",
+   "badge": "Hayat Kurtaran Rehber"
+  },
+  {
+   "type": "qa",
+   "icon": "police_car_light",
+   "num": "1",
+   "title": "Polis karakoluna git",
+   "body": "İlk iş olarak en yakın karakola gidip pasaportunun kaybolduğuna veya çalındığına dair resmi tutanak tuttur.",
+   "say": "Tutanak işini hızlandırır.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "bank",
+   "num": "2",
+   "title": "Türk Konsolosluğuna başvur",
+   "body": "Elindeki tutanak ve fotoğraflarla birlikte o ülkedeki en yakın Türkiye Cumhuriyeti Konsolosluğuna git.",
+   "say": "Konsolosluk en büyük güvencendir.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "airplane_departure",
+   "num": "3",
+   "title": "Geçici seyahat belgesi al",
+   "body": "Konsolosluk kimliğini doğruladıktan sonra ülkeye dönmen için sana geçici seyahat belgesi düzenler.",
+   "say": "Bu belgeyle güvenle dönebilirsin.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, yurt dışında lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Karakoldan tutanak al"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Konsolosluğa git"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Geçici belgeyi çıkart"
+    }
+   ],
+   "cta": "Yurt dışına çıkacak bir arkadaşına gönder",
+   "disclaimer": "Genel konsolosluk prosedürüdür, ülkelere göre değişebilir."
+  }
+ ]
+}

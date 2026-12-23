@@ -1,0 +1,79 @@
+{
+ "theme": "wine",
+ "caption": "Yurt dışında hastalanırsan ne yaparsın? Panik yapmadan adım adım izlemen gereken doğru yol haritası.\n\nKaydet, yurt dışına çıkarken mutlaka dursun.\n\nYurt dışında hiç hastalandın mı? Yorumda anlat.\n\nDetaylı rehber: gezicorn.com\n\n#sağlık #yurtdışı #seyahat #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "hospital",
+   "kicker": "Sağlık rehberi",
+   "title": [
+    {
+     "t": "Yurt dışında"
+    },
+    {
+     "t": "hastalanırsan",
+     "hl": true
+    }
+   ],
+   "sub": "Panik yapma, bu adımları izle",
+   "badge": "Hayat kurtarır"
+  },
+  {
+   "type": "qa",
+   "icon": "shield",
+   "num": "1",
+   "title": "Seyahat sağlık sigortası",
+   "body": "Poliçe numaranı ve sigorta şirketinin acil yardım hattını telefonda hazır tut, ilk arayacağın yer burasıdır.",
+   "say": "Sigorta şirketini ara.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "pill",
+   "num": "2",
+   "title": "Eczane ve ilaç durumu",
+   "body": "Hafif rahatsızlıklarda eczaneye gidip derdini anlatabilirsin ancak reçetesiz her ilaç verilmez, dikkat et.",
+   "say": "Eczaneden destek al.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "credit_card",
+   "num": "3",
+   "title": "Ödeme ve hastane süreci",
+   "body": "Özel hastanelerde önce ödeme yapıp faturayı sigortadan talep etmen gerekebilir, kartında limit bulundur.",
+   "say": "Kartında limit olsun.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "bank",
+   "num": "4",
+   "title": "Konsolosluk desteği",
+   "body": "Ciddi durumlarda ve acil konularda bulunduğun ülkedeki Türk konsolosluğuna veya büyükelçiliğine ulaş.",
+   "say": "Konsolosluğa ulaş.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, acil durumda lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Sigorta poliçeni telefona kaydet"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Acil yardım numarasını unutma"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Kartında acil bütçe bulundur"
+    }
+   ],
+   "cta": "Seyahat eden bir arkadaşına gönder",
+   "disclaimer": "Genel sağlık tavsiyesidir, ülkenin sağlık sistemine göre süreç değişir."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "theme": "wine",
+ "caption": "Uçakta cam kenarı mı, koridor mu yoksa orta koltuk mu? Seçtiğin yer seyahat alışkanlıklarını ele veriyor.\n\nUçak yolculuğunu sevdiğin bir arkadaşına gönder.\n\nSen uçakta nerede oturmayı seversin?\n\nDetaylı rehber: gezicorn.com\n\n#ucak #seyahat #koltuk #ucuslar #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "airplane",
+   "kicker": "Eğlenceli Test",
+   "title": [
+    {
+     "t": "Koltuk seçimin"
+    },
+    {
+     "t": "seni anlatıyor",
+     "hl": true
+    }
+   ],
+   "sub": "Cam mı, koridor mu, orta mı?",
+   "badge": "Karakter Analizi"
+  },
+  {
+   "type": "qa",
+   "icon": "cloud",
+   "num": "1",
+   "title": "Cam Kenarı Tutkunu",
+   "body": "Manzarayı izlemeye bayılır, bulutların üstünde hayal kurar. Yol boyunca kimseyle konuşmak istemez, kendi dünyasındadır.",
+   "say": "Huzur arayan hayalperest.",
+   "say_label": "KARAKTER"
+  },
+  {
+   "type": "qa",
+   "icon": "person_walking",
+   "num": "2",
+   "title": "Koridor Kenarı Sever",
+   "body": "İstediği an ayağa kalkmak, bacaklarını uzatmak ister. Özgürlüğüne düşkündür, uçaktan ilk inenlerdendir.",
+   "say": "Özgürlüğüne düşkün pratik gezgin.",
+   "say_label": "KARAKTER"
+  },
+  {
+   "type": "qa",
+   "icon": "slightly_smiling_face",
+   "num": "3",
+   "title": "Orta Koltuk Sakini",
+   "body": "Genelde son anda bilet alan ya da yer seçmeyen sabırlı kişidir. Hayata uyum sağlar, her durumda idare eder.",
+   "say": "Uyumlu ve sabırlı ruh.",
+   "say_label": "KARAKTER"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Arkadaşına gönder",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Koltuk tercihini bul"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Yorumda paylaş"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Uçuş arkadaşını etiketle"
+    }
+   ],
+   "cta": "Uçuş partnerine gönder",
+   "disclaimer": "Eğlence amaçlıdır, herkesin tercihi kendinedir."
+  }
+ ]
+}

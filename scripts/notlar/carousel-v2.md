@@ -18,3 +18,5 @@ Referans stil (6 örnek IG postu): koyu gradyan, Fluent 3D emoji, renkli satır 
 ## Yapılanlar
 - c01 powerbank 2027 (IATA DGR 68), c04 nakit beyan 10.000 euro, c02 EES, c03 pasaport polisi soruları. 24-25 Ara kuyrukta.
 - Sıradaki aday konular: kabin bagajı THY/AJet/Pegasus (havayolu sitesinden doğrula), THY evcil hayvan (thy.com), e-kapılar, ETIAS, vize ücretleri 2027, yurt dışı çıkış harcı.
+- 23 Ara 2026: c07..c36 (30 etkileşimli: quiz, test, mit, rehber) render edildi, 2 tur QA yapıldı, Masaüstü Gezicorn-Yeni-Reeller/carousel'e kopyalandı. KUYRUĞA ALINMADI, sonra zamanlanacak (07:30Z/16:30Z, platform carousel_ig).
+- Gemini taslak dersleri: slayt sayısı ile başlıktaki sayı uyuşmuyor, ikon adı uyduruyor, Kamboçya rakamlarını transkriptten doğrula (6000 riel kahve, 11,5$ lahmacun, 19 bin $ araba, kira 150-250$).

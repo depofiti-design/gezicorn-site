@@ -1,0 +1,70 @@
+{
+ "theme": "night",
+ "caption": "Yurt dışında kartla ödeme yaparken cihaz sana TL mi yoksa yerel para birimi mi diye sorarsa ne seçmelisin?\n\nKaydet, yurt dışına çıkınca kesin lazım olacak.\n\nBu detayı daha önce biliyor muydun?\n\nDetaylı rehber: gezicorn.com\n\n#yurtdisi #para #seyahat #kredi #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "credit_card",
+   "kicker": "Para Yönetimi",
+   "title": [
+    {
+     "t": "Yurt dışında"
+    },
+    {
+     "t": "kartla öderken dikkat",
+     "hl": true
+    }
+   ],
+   "sub": "Yanlış seçim yaparsan fazladan para ödersin",
+   "badge": "Hayat Kurtaran Taktik"
+  },
+  {
+   "type": "qa",
+   "icon": "bank",
+   "num": "1",
+   "title": "TL mi, yerel para birimi mi?",
+   "body": "Cihaz sana kendi para biriminle mi ödemek istersin diye sorar. Asla TL seçme.",
+   "say": "Her zaman yerel para birimini seç.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "coin",
+   "num": "2",
+   "title": "DCC kur farkı tuzağı nedir?",
+   "body": "TL seçersen ödeme sağlayıcısının belirlediği kur uygulanır, bu kur genelde bankanın kurundan pahalıdır.",
+   "say": "Gizli komisyon ödeme.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "light_bulb",
+   "num": "3",
+   "title": "Nasıl ödeme yapmalısın?",
+   "body": "Kasiyer sana sormadan işlem yaparsa yerel para birimiyle çekmesini nazikçe hatırlat.",
+   "say": "Yerel parayla öde, fark cebinde kalsın.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, yurt dışında lazim olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Cihazda TL seçme"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Yerel para birimine bas"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Kur farkı ödeme"
+    }
+   ],
+   "cta": "Yurt dışına çıkacak arkadaşına gönder",
+   "disclaimer": "Genel tavsiyedir, kartının yurt dışı komisyonu ayrıca olabilir."
+  }
+ ]
+}

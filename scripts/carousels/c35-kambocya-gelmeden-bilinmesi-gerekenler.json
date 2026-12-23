@@ -1,0 +1,79 @@
+{
+ "theme": "night",
+ "caption": "Kamboçya'ya gelmeden önce bilmen gereken 4 şey. Canlı yayınlarda anlattığım gerçekler ve püf noktaları bu postta.\n\nKaydet, Güneydoğu Asya planı yapan arkadaşına gönder.\n\nKamboçya'da seni en çok şaşırtan şey ne olurdu? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#kamboçya #phnompenh #asya #seyahat #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "globe_showing_europe-africa",
+   "kicker": "Kamboçya rehberi",
+   "title": [
+    {
+     "t": "Gelmeden önce"
+    },
+    {
+     "t": "bilmen gerekenler",
+     "hl": true
+    }
+   ],
+   "sub": "Canlı yayınlardan süzülen gerçekler",
+   "badge": "4 önemli detay"
+  },
+  {
+   "type": "qa",
+   "icon": "dollar_banknote",
+   "num": "1",
+   "title": "İki farklı para birimi",
+   "body": "Ülkede hem Amerikan doları hem de yerel para birimi riel birlikte geçerlidir, alışverişte ikisi de kullanılır.",
+   "say": "Dolar ve riel bir arada.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "qa",
+   "icon": "motor_scooter",
+   "num": "2",
+   "title": "Ulaşımda tuk-tuk",
+   "body": "Şehir içinde tuk-tuk binmek çok yaygın ve pratiktir. Uygulamalar üzerinden kolayca çağırabilirsin.",
+   "say": "Tuk-tukla rahat gezilir.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "qa",
+   "icon": "sun",
+   "num": "3",
+   "title": "Hava durumu ve sıcaklık",
+   "body": "Bölgede kış mevsimi bile sıcak geçer. Sıcakları ve nemi seviyorsan burası sana göredir, aksi takdirde zorlar.",
+   "say": "Hava her zaman sıcak.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "qa",
+   "icon": "identification_card",
+   "num": "4",
+   "title": "Vize ve resmi işlemler",
+   "body": "Vize kuralları ve güncel şartlar için her zaman resmi e-vize sitesini kontrol et, başkasının sözüyle hareket etme.",
+   "say": "Resmi siteyi kontrol et.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, Kamboçya'ya gelirken lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Dolar ve riel birlikte geçiyor"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Ulaşımda tuk-tuk kullan"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Resmi e-vize sitesine bak"
+    }
+   ],
+   "cta": "Kamboçya'yı merak eden birine gönder",
+   "disclaimer": "Genelleme değil, kendi deneyimimiz. Kurallar değişebilir."
+  }
+ ]
+}

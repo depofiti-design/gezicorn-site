@@ -1,0 +1,79 @@
+{
+ "theme": "teal",
+ "caption": "Kamboçya'da ayda 1000 dolarla yaşanır mı? Kendi deneyimim, normal bir hayat kurmak için en azından bu tutarın gerektiğini gösteriyor. Tabii bu neyi istediğine, nerede kalacağına ve nasıl harcadığına bağlı.\n\nKaydet, Güneydoğu Asya planı yaparken lazım olur.\n\nSen Kamboçya'da yaşamak ister misin? Yorumda evet ya da hayır yaz.\n\nDetaylı rehber: gezicorn.com\n\n#kamboçya #phnompenh #yurtdışındayasam #seyahat #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "money_bag",
+   "kicker": "Kamboçya'da",
+   "title": [
+    {
+     "t": "1000 dolar"
+    },
+    {
+     "t": "yeter mi?",
+     "hl": true
+    }
+   ],
+   "sub": "Kalem kalem yaşam masrafı",
+   "badge": "Kendi deneyimim"
+  },
+  {
+   "type": "qa",
+   "icon": "hotel",
+   "num": "1",
+   "title": "Ev kirası ne kadar?",
+   "body": "Stüdyo daireler veya havuzlu yerler lokasyona ve şartlara göre değişir. Ortalama 150 ila 250 dolar arası bütçe ayırmak gerekir.",
+   "say": "190 dolar kira, havuzlu daire.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "qa",
+   "icon": "motor_scooter",
+   "num": "2",
+   "title": "Ulaşım masrafı nasıl?",
+   "body": "Başkentte motor bir yaşam tarzı. Tuk-tuk fiyatları Türkiye'ye kıyasla çok uygun, kısa mesafeler bütçeyi yormuyor.",
+   "say": "Tuk-tukla ucuz seyahat.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "qa",
+   "icon": "bank",
+   "num": "3",
+   "title": "Yeme içme ve market",
+   "body": "Yerel pazarlar ve marketler uygun fiyatlı. Kendi yemeğini evde yaparsan masraf ciddi oranda düşer.",
+   "say": "Evde yemek daha hesaplı.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "qa",
+   "icon": "bar_chart",
+   "num": "4",
+   "title": "Genel bütçe yeterliliği",
+   "body": "Tek başına düzenli bir hayat kurmak ve faturaları ödemek için en az bin dolar civarı bütçe gerekiyor.",
+   "say": "En az 1000 dolar lazım.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, Asya planına ekle",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Kira ortalama 150-250 dolar"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Ulaşımda tuk-tuk çok yaygın"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "En az 1000 dolar lazım"
+    }
+   ],
+   "cta": "Asya hayali kuran birine gönder",
+   "disclaimer": "Genelleme değil, kendi deneyimimiz. Fiyatlar kişiye göre değişir."
+  }
+ ]
+}

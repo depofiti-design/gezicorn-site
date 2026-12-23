@@ -1,0 +1,70 @@
+{
+ "theme": "teal",
+ "caption": "İnternette dolaşan ucuz bilet efsanelerine inanıyor musun? Gizli sekme, salı günü teorisi ve dahası.\n\nKaydet, bilet alırken tekrar kontrol et.\n\nSen bilet alırken hangi taktiği kullanıyorsun?\n\nDetaylı rehber: gezicorn.com\n\n#ucuzbilet #ucak #seyahat #bilet #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "ticket",
+   "kicker": "Bilet Taktikleri",
+   "title": [
+    {
+     "t": "Ucuz bilet"
+    },
+    {
+     "t": "efsaneleri doğru mu?",
+     "hl": true
+    }
+   ],
+   "sub": "Hangi taktikler gerçekten işe yarıyor?",
+   "badge": "Doğru mu Yanlış mı?"
+  },
+  {
+   "type": "qa",
+   "icon": "laptop",
+   "num": "1",
+   "title": "Gizli sekme ucuz bilet bulur",
+   "body": "Çerezleri silmek ya da gizli sekme açmak fiyatları doğrudan düşürmez ama havayolu dinamik fiyatlandırma yapar.",
+   "say": "Kısmen efsane, erken rezervasyon daha önemli.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "spiral_calendar",
+   "num": "2",
+   "title": "Sadece salı günleri bilet ucuzlar",
+   "body": "Eskiden havayolları biletleri salı günü güncellerdi ama artık sistemler anlık arz talep dengesine göre çalışıyor.",
+   "say": "Haftanın her günü uygun fiyat bulunabilir.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "hourglass_done",
+   "num": "3",
+   "title": "Son dakika biletleri her zaman ucuzdur",
+   "body": "Uçuşa az kala biletler genelde pahalılaşır çünkü acil seyahat eden iş insanları yüksek fiyat ödemeye razıdır.",
+   "say": "Riskli, erken almak her zaman daha güvenli.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, bilet alırken bakarsın",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Erken plan yap"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Fiyat alarmı kur"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Esnek tarihlere bak"
+    }
+   ],
+   "cta": "Seyahat planlayan arkadaşına gönder",
+   "disclaimer": "Genel tavsiyedir, havayolu politikalarına göre değişir."
+  }
+ ]
+}

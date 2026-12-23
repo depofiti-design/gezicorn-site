@@ -1,0 +1,70 @@
+{
+ "theme": "night",
+ "caption": "Yurt dışında internete bağlanmak için eSIM mi, roaming mi yoksa yerel SIM kart mı daha mantıklı?\n\nKaydet, yurt dışına çıkmadan önce karar verirsin.\n\nSen yurt dışında hangi internet yöntemini kullanıyorsun?\n\nDetaylı rehber: gezicorn.com\n\n#yurtdisi #internet #esim #seyahat #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "mobile_phone",
+   "kicker": "Bağlantı Rehberi",
+   "title": [
+    {
+     "t": "Yurt dışında"
+    },
+    {
+     "t": "internet nasıl çözülür?",
+     "hl": true
+    }
+   ],
+   "sub": "eSIM, roaming ve yerel SIM karşılaştırması",
+   "badge": "Hangi Yöntem?"
+  },
+  {
+   "type": "qa",
+   "icon": "sparkles",
+   "num": "1",
+   "title": "eSIM avantajları",
+   "body": "Fiziksel kart değiştirmeden inmeden önce internete sahip olursun. Telefonun destekliyorsa en pratik yoldur.",
+   "say": "İnmeden bağlan.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "bank",
+   "num": "2",
+   "title": "Operatör Roaming",
+   "body": "Mevcut hattını yurt dışında kullanmaktır. Kurulumu en kolaydır ama maliyeti yüksek olabilir.",
+   "say": "Paketini önceden kontrol et.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "convenience_store",
+   "num": "3",
+   "title": "Yerel SIM kart",
+   "body": "Havalimanında veya şehirden yerel hat almaktır. Uzun kalışlarda hesaplıdır ama sıra beklemek gerekir.",
+   "say": "Pasaportunu yanında götür.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, uçuş öncesi bakarsın",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Telefonun eSIM uyumlu mu bak"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Roaming paketlerini kıyasla"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "İhtiyacına göre seç"
+    }
+   ],
+   "cta": "Yurt dışına çıkacak arkadaşına gönder",
+   "disclaimer": "Operatörlere ve ülkelere göre seçenekler değişir."
+  }
+ ]
+}

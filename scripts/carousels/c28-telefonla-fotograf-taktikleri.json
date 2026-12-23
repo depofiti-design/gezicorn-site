@@ -1,0 +1,79 @@
+{
+ "theme": "teal",
+ "caption": "Telefonla çok daha iyi seyahat fotoğrafı çekmek için 4 pratik taktik. Pahalı makineye gerek yok, bakış açını değiştir yeter.\n\nKaydet, tatilde fotoğraflarını beğenmeyen arkadaşına gönder.\n\nSen fotoğraf çekerken en çok neye dikkat edersin? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#fotoğraf #seyahat #telefon #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "camera",
+   "kicker": "Fotoğraf taktikleri",
+   "title": [
+    {
+     "t": "Telefonla daha iyi"
+    },
+    {
+     "t": "fotoğraf çek",
+     "hl": true
+    }
+   ],
+   "sub": "Harika kareler yakalamanın yolları",
+   "badge": "4 pratik adım"
+  },
+  {
+   "type": "qa",
+   "icon": "straight_ruler",
+   "num": "1",
+   "title": "Izgara çizgilerini aç",
+   "body": "Kameranın ızgara özelliğini açarak ufuk çizgisini düz tut, fotoğrafların anında profesyonel dursun.",
+   "say": "Çizgileri hizala yeter.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "magnifying_glass_tilted_left",
+   "num": "2",
+   "title": "Farklı açıdan yaklaş",
+   "body": "Sürekli aynı göz hizasından çekme. Eğil, yere yakınlaş ya da yukarıdan çekerek derinlik kat.",
+   "say": "Açını mutlaka değiştir.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "sun",
+   "num": "3",
+   "title": "Işığı arkana al",
+   "body": "Ana ışık kaynağını karşına alma, arkanda veya yanda olsun. Yüzler net ve aydınlık çıkacaktır.",
+   "say": "Işığı iyi hesapla.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "slightly_smiling_face",
+   "num": "4",
+   "title": "Objektifi silmeyi unutma",
+   "body": "Cep telefonu lensi cebimizde tozlanır ve yağlanır. Çekimden önce lensi silmek netliği anında artırır.",
+   "say": "Önce lensi temizle.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, tatilde uygula",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Izgara çizgisini kullan"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Farklı açılar dene"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Çekimden önce lensi sil"
+    }
+   ],
+   "cta": "Fotoğraf çektirmeyi sevene gönder",
+   "disclaimer": "Genel tavsiyedir, telefon modeline göre ayarlar değişebilir."
+  }
+ ]
+}

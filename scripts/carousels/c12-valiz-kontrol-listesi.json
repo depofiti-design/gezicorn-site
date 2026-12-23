@@ -1,0 +1,79 @@
+{
+ "theme": "wine",
+ "caption": "Valizi kapatıp havalimanına gittikten sonra akla gelen o unutulan şeyler. Bu liste ile hiçbir şey unutmayacaksın.\n\nKaydet, seyahat öncesi kontrol edersin.\n\nSenin valizden asla eksik etmediğin şey nedir?\n\nDetaylı rehber: gezicorn.com\n\n#valiz #seyahat #tatil #hazirlik #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "luggage",
+   "kicker": "Valiz Hazırlığı",
+   "title": [
+    {
+     "t": "Valizde"
+    },
+    {
+     "t": "en sık unutulanlar",
+     "hl": true
+    }
+   ],
+   "sub": "Yola çıkmadan son kez kontrol et",
+   "badge": "Kontrol Listesi"
+  },
+  {
+   "type": "qa",
+   "icon": "electric_plug",
+   "num": "1",
+   "title": "Dönüştürücü priz",
+   "body": "Gittiğin ülkede priz tipi farklı olabilir, şarjın bitmesin.",
+   "say": "Evrensel adaptörünü unutma.",
+   "say_label": "KONTROL"
+  },
+  {
+   "type": "qa",
+   "icon": "pill",
+   "num": "2",
+   "title": "Kişisel ilaçlar",
+   "body": "Yabancı ülkede aynı ilacı bulmak zor olabilir, reçeteli ilaçların yanında olsun.",
+   "say": "Acil durum ilaçlarını ayır.",
+   "say_label": "KONTROL"
+  },
+  {
+   "type": "qa",
+   "icon": "battery",
+   "num": "3",
+   "title": "Powerbank",
+   "body": "Tüm gün harita kullanırken telefonun şarjı biterse ortada kalırsın.",
+   "say": "Kabin bagajına koymayı unutma.",
+   "say_label": "KONTROL"
+  },
+  {
+   "type": "qa",
+   "icon": "identification_card",
+   "num": "4",
+   "title": "Yedek fotokopiler",
+   "body": "Pasaport ve kimliğin dijital ve kağıt kopyası hayat kurtarır.",
+   "say": "Farklı bir bölmeye koy.",
+   "say_label": "KONTROL"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, valiz yaparken açarsın",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Adaptör valizde"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "İlaçlar alındı"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Powerbank yanımda"
+    }
+   ],
+   "cta": "Seyahat hazırlığı yapan birine gönder",
+   "disclaimer": "Kişisel ihtiyaçlara göre liste değişebilir."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "theme": "night",
+ "caption": "Seyahat tarzın senin hakkında çok şey söylüyor. Kimi dakikası dakikasına plan yapar, kimi rüzgar nereye eserse.\n\nArkadaş grubundaki o gezgine gönder, bakalım hangi tip çıkacak.\n\nSen hangi gezgin tipisin? Yorumda A, B, C ya da D yaz.\n\nDetaylı rehber: gezicorn.com\n\n#seyahat #gezi #tatil #kesif #rota",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "compass",
+   "kicker": "Kişilik Testi",
+   "title": [
+    {
+     "t": "Sen hangi"
+    },
+    {
+     "t": "gezgin tipisin?",
+     "hl": true
+    }
+   ],
+   "sub": "Seyahat tarzın karakterini ele veriyor",
+   "badge": "Test Zamanı"
+  },
+  {
+   "type": "qa",
+   "icon": "spiral_calendar",
+   "num": "A",
+   "title": "Planlayıcı Tip",
+   "body": "Aylar öncesinden excel tablosu hazırlar. Dakikası dakikasına planlıdır, sürprizleri sevmez ama her şeyi kusursuz görür.",
+   "say": "A tipi: Excel, harita, tam zamanında uyum.",
+   "say_label": "SONUÇ"
+  },
+  {
+   "type": "qa",
+   "icon": "motor_scooter",
+   "num": "B",
+   "title": "Spontane Tip",
+   "body": "Bileti yarın alıp bugün yola çıkar. Nerede kalacağı belli değildir, anı yaşar, macerayı sever.",
+   "say": "B tipi: Rüzgar nereye, o oraya.",
+   "say_label": "SONUÇ"
+  },
+  {
+   "type": "qa",
+   "icon": "coin",
+   "num": "C",
+   "title": "Bütçeci Tip",
+   "body": "En ucuz hostel, en hesaplı sokak lezzeti ondan sorulur. Parayı idare etme konusunda birer uzmandır.",
+   "say": "C tipi: En ucuz uçuş, en akıllı bütçe.",
+   "say_label": "SONUÇ"
+  },
+  {
+   "type": "qa",
+   "icon": "hotel",
+   "num": "D",
+   "title": "Konforcu Tip",
+   "body": "Tatil onun için dinlenmektir. Lüks otel, rahat yatak ve konforlu transfer olmadan asla yola çıkmaz.",
+   "say": "D tipi: Önce konfor, sonra keşif.",
+   "say_label": "SONUÇ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Arkadaşına gönder",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Tarzını belirle"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Yorumda harfini yaz"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Gruba at, tartışın"
+    }
+   ],
+   "cta": "Hangi tip olduğunu arkadaşına sor",
+   "disclaimer": "Genelleme değil, kendi deneyimimiz."
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "theme": "wine",
+ "caption": "Tatil bütçesi hesaplarken unutulan 5 gizli masraf. Uçak ve otel ucuz diye sevinirken sonradan cüzdanı yakmayın.\n\nKaydet, tatil bütçesi yaparken açıp kontrol edersin.\n\nSeni en çok şaşırtan gizli masraf hangisi oldu? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#tatil #bütçe #seyahat #gezi #ekonomi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "coin",
+   "kicker": "Bütçe rehberi",
+   "title": [
+    {
+     "t": "Tatil bütçesinde"
+    },
+    {
+     "t": "unutulan 5 masraf",
+     "hl": true
+    }
+   ],
+   "sub": "Cüzdanının yanmaması için dikkat et",
+   "badge": "Gizli giderler"
+  },
+  {
+   "type": "qa",
+   "icon": "hotel",
+   "num": "1",
+   "title": "Şehir ve konaklama vergisi",
+   "body": "Otele vardığında ödediğin yerel şehir vergileri ve turizm harçları genelde online fiyatlara dahil edilmez.",
+   "say": "Otelde ekstra vergi çıkar.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "bus",
+   "num": "2",
+   "title": "Havalimanı transferleri",
+   "body": "Şehir merkezine uzak havalimanlarından trene veya taksiye binmek bütçeyi ciddi şekilde sarsabilir.",
+   "say": "Ulaşım maliyetini unutma.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "luggage",
+   "num": "3",
+   "title": "Bagaj ve koltuk ücretleri",
+   "body": "Ucuz uçak biletlerinin çoğuna kabin bagajı ve koltuk seçimi dahil değildir, havalimanında sürpriz yaşama.",
+   "say": "Bilet ucuz ama bagaj hariç.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "credit_card",
+   "num": "4",
+   "title": "Kart komisyonları ve DCC",
+   "body": "Yurt dışında kartla öderken yerel para birimini seçmezsen yüksek kur farkı ve komisyon ödersin.",
+   "say": "Yerel para birimini seç.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "mobile_phone",
+   "num": "5",
+   "title": "Roaming ve internet",
+   "body": "Hattının yurt dışı paketleri pahalıya patlayabilir. Gitmeden önce eSIM seçeneklerini mutlaka araştır.",
+   "say": "eSIM ile interneti çöz.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, bütçeni doğru yap",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Otel vergilerini hesaba kat"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Ulaşım ve bagajı unutma"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Yurt dışında yerel para birimi"
+    }
+   ],
+   "cta": "Gezmeyi seven arkadaşına gönder",
+   "disclaimer": "Genel tavsiyedir, masraflar ülkeye göre değişir."
+  }
+ ]
+}

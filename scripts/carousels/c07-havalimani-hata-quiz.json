@@ -1,0 +1,88 @@
+{
+ "theme": "teal",
+ "caption": "Havalimanında küçük bir hata, tüm tatil planını altüst edebilir. En sık yapılan hataları senin için listeledim.\n\nKaydet, uçuş öncesi tekrar göz atarsın. İlk kez yurt dışına çıkacak bir arkadaşına gönder.\n\nSence bu listedeki en sinir bozucu hata hangisi?\n\nDetaylı rehber: gezicorn.com\n\n#havalimani #seyahat #ucak #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "alarm_clock",
+   "kicker": "Uçuş Öncesi",
+   "title": [
+    {
+     "t": "Havalimanında"
+    },
+    {
+     "t": "yapılan 5 hata",
+     "hl": true
+    }
+   ],
+   "sub": "Bu hatalar başına iş açmasın",
+   "badge": "Quiz Zamanı"
+  },
+  {
+   "type": "qa",
+   "icon": "mobile_phone",
+   "num": "1",
+   "title": "Online check-in yapmamak",
+   "body": "Havalimanında sıra beklemek zaman kaybettirir ve bazı havayolları kontuarda ekstra ücret alır.",
+   "say": "Uçuştan 24 saat önce telefondan yap.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "luggage",
+   "num": "2",
+   "title": "Bagaj ağırlığını tartmamak",
+   "body": "Sürpriz ek bagaj ücretleriyle karşılaşmamak için evde tartmak hayat kurtarır.",
+   "say": "Sınırı zorlama, hafif çık.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "passport_control",
+   "num": "3",
+   "title": "Belgeleri son dakikaya bırakmak",
+   "body": "Pasaport, vize ve konaklama belgelerini dijital ve kağıt olarak hazır tutmamak gerginlik yaratır.",
+   "say": "Ekran görüntüsü al, internetsiz aç.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "airplane_departure",
+   "num": "4",
+   "title": "Kapı saatini kontrol etmemek",
+   "body": "Sadece biniş kartına bakıp beklemek tehlikelidir, kapı değişiklikleri anlık olabilir.",
+   "say": "Ekranları sürekli takip et.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "droplet",
+   "num": "5",
+   "title": "Sıvı kurallarını unutmak",
+   "body": "Kabin bagajına 100 ml üstü sıvı koymak güvenlikte eşyalarının çöpe gitmesine neden olur.",
+   "say": "Şeffaf poşet kullan.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Online check-in cepte"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Bagaj gramı tam"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Belgeler hazır"
+    }
+   ],
+   "cta": "İlk kez uçacak birine gönder",
+   "disclaimer": "Genel tavsiyedir, havayoluna göre kurallar değişebilir."
+  }
+ ]
+}

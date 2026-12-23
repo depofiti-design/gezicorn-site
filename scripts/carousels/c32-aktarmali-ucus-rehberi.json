@@ -1,0 +1,79 @@
+{
+ "theme": "night",
+ "caption": "Aktarmalı uçuşta panik yapma! Transit alanda nasıl hareket etmen gerektiğini ve bilinmesi gerekenleri anlattık.\n\nKaydet, aktarmalı uçuş yapacak arkadaşına gönder.\n\nŞimdiye kadar yaptığın en uzun aktarma kaç saatti? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#uçuş #aktarma #havalimanı #seyahat #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "airplane",
+   "kicker": "Uçuş rehberi",
+   "title": [
+    {
+     "t": "Aktarmalı uçuşta"
+    },
+    {
+     "t": "panik yapma",
+     "hl": true
+    }
+   ],
+   "sub": "Transit alanı ve bağlantı kuralları",
+   "badge": "Adım adım rehber"
+  },
+  {
+   "type": "qa",
+   "icon": "clipboard",
+   "num": "1",
+   "title": "Tek bilet mi, ayrı bilet mi?",
+   "body": "Bileti tek PNR koduyla aldıysan bagajın aktarılır ve gecikmede havayolu sorumludur. Ayrı bilet risklidir.",
+   "say": "Tek bilet daha güvenli.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "hourglass_done",
+   "num": "2",
+   "title": "Bağlantı süresi ne kadar?",
+   "body": "Büyük havalimanlarında terminal değiştirmek zaman alır. En az iki saatlik aktarma süresi bırakmak idealdir.",
+   "say": "Süreyi uzun tut.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "passport_control",
+   "num": "3",
+   "title": "Transit alanından çıkış",
+   "body": "Farklı havayolları veya ayrı biletlerde dışarı çıkıp pasaport kontrolünden geçmen gerekebilir, vizeyi kontrol et.",
+   "say": "Pasaporta dikkat et.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "luggage",
+   "num": "4",
+   "title": "Bagaj durumu",
+   "body": "Tek biletse bagajı genelde son noktada alırsın. Ayrı biletse bagajı alıp tekrar kontuara vermen gerekir.",
+   "say": "Biletine göre değişir.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, aktarmada rahat et",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Tek bilet almaya çalış"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Aktarma süresini uzun tut"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Bagaj durumunu kontrol et"
+    }
+   ],
+   "cta": "Aktarmalı uçacak birine gönder",
+   "disclaimer": "Genel kurallardır, havalimanı ve havayoluna göre kurallar değişir."
+  }
+ ]
+}

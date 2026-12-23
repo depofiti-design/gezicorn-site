@@ -1,0 +1,79 @@
+{
+ "theme": "teal",
+ "caption": "Doğru mu yanlış mı? Seyahat hakkında halk arasında bilinen en yaygın 4 yanlış inanışı masaya yatırdık.\n\nKaydet, seyahat mitlerini seven arkadaşına gönder.\n\nSence en saçma seyahat inanışı hangisi? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#seyahat #mit #gerçekler #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "red_question_mark",
+   "kicker": "Doğru mu yanlış mı?",
+   "title": [
+    {
+     "t": "Seyahat hakkında"
+    },
+    {
+     "t": "4 yaygın mit",
+     "hl": true
+    }
+   ],
+   "sub": "Doğru bildiğin yanlışları öğren",
+   "badge": "Test başlasın"
+  },
+  {
+   "type": "qa",
+   "icon": "airplane",
+   "num": "1",
+   "title": "Uçak biletini salı günü al",
+   "body": "Salı günü en ucuz bilet bulunur inanışı hurafedir. Fiyatlar anlık talep ve doluluk oranına göre değişir.",
+   "say": "Yanlış, talebe göre değişir.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "hotel",
+   "num": "2",
+   "title": "En ucuz fiyat otel sitesinde",
+   "body": "Her zaman otelin kendi sitesi en ucuzunu vermez. Karşılaştırma siteleri ve doğrudan aramak bazen daha avantajlıdır.",
+   "say": "Mutlaka karşılaştır.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "luggage",
+   "num": "3",
+   "title": "Son dakika gitmek yeter",
+   "body": "Güvenlik ve pasaport sırası öngörülemez. Havayolları dış hat için genelde 2-3 saat önce gelmeni önerir.",
+   "say": "Yanlış, erken git.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "credit_card",
+   "num": "4",
+   "title": "Kart her yerde geçer",
+   "body": "Bazı ülkelerde küçük esnaf hâlâ nakit ister. Kamboçya'da pazarda ve tuk-tukta nakit lazım olabiliyor.",
+   "say": "Yanında biraz nakit tut.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, yanlış bilinenleri öğren",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Bilet fiyatı güne göre sabit değil"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Havalimanına erken git"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Biraz nakit de taşı"
+    }
+   ],
+   "cta": "Seyahat eden birine gönder",
+   "disclaimer": "Genel seyahat gerçekleridir, istisnalar olabilir."
+  }
+ ]
+}

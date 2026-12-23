@@ -1,0 +1,70 @@
+{
+ "theme": "wine",
+ "caption": "Bagajın banttan çıkmadıysa ne yapman gerekir? Hakların neler ve ilk 24 saatte hangi adımları atmalısın?\n\nKaydet, havalimanında başına gelirse açıp okursun.\n\nDaha önce bagajın hiç kayboldu mu?\n\nDetaylı rehber: gezicorn.com\n\n#bagaj #havalimani #seyahat #ucak #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "luggage",
+   "kicker": "Acil Durum",
+   "title": [
+    {
+     "t": "Bagajın kaybolursa"
+    },
+    {
+     "t": "ilk 24 saatte ne yapılır?",
+     "hl": true
+    }
+   ],
+   "sub": "Montreal Sözleşmesi hakların ve PIR tutanağı",
+   "badge": "Hayat Kurtaran Bilgi"
+  },
+  {
+   "type": "qa",
+   "icon": "clipboard",
+   "num": "1",
+   "title": "Havalimanından ayrılmadan PIR çıkart",
+   "body": "Bavulun gelmediyse hemen kayıp bagaj bankosuna git ve PIR (Property Irregularity Report) tutanağı al.",
+   "say": "Tutanaksız havalimanından çıkma.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "file_cabinet",
+   "num": "2",
+   "title": "Evrakları sakla",
+   "body": "Biniş kartını, bagaj etiketini ve tutanağın kopyasını asla kaybetme.",
+   "say": "Fotoğrafını mutlaka çek.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "spiral_calendar",
+   "num": "3",
+   "title": "Yasal haklarını bil",
+   "body": "Montreal Sözleşmesi'ne göre bagaj hasarında 7 gün, gecikmesinde teslimden itibaren 21 gün içinde yazılı şikayet hakkın var.",
+   "say": "Haklarını ara, takip et.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "PIR tutanağını al"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Bagaj etiketini sakla"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Süreleri unutma"
+    }
+   ],
+   "cta": "Seyahat eden bir arkadaşına gönder",
+   "disclaimer": "Montreal Sözleşmesi md. 31. Taraf olmayan ülkelerde kurallar farklı olabilir."
+  }
+ ]
+}

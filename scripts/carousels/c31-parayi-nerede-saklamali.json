@@ -1,0 +1,79 @@
+{
+ "theme": "teal",
+ "caption": "Yolculukta parayı ve kartları nerede saklamalı? Hırsızlığa ve kaybetmeye karşı uygulayabileceğin 4 pratik taktik.\n\nKaydet, seyahat ederken cüzdanını korumak için lazım olur.\n\nSence seyahatte para saklamak için en güvenli yer neresi? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#güvenlik #seyahat #para #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "shield",
+   "kicker": "Güvenlik rehberi",
+   "title": [
+    {
+     "t": "Yolculukta parayı"
+    },
+    {
+     "t": "nerede saklamalı?",
+     "hl": true
+    }
+   ],
+   "sub": "Hırsızlıktan korunma taktikleri",
+   "badge": "4 altın kural"
+  },
+  {
+   "type": "qa",
+   "icon": "credit_card",
+   "num": "1",
+   "title": "Kartları bölüştür",
+   "body": "Tüm banka kartlarını tek bir cüzdana koyma. Farklı çantalarda ve yerlerde ayrı ayrı taşı.",
+   "say": "Hepsini tek yere koyma.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "coin",
+   "num": "2",
+   "title": "Acil durum nakiti",
+   "body": "Ana cüzdanın dışında, çantanın gizli bir gözünde veya kıyafetin içinde her zaman acil durum parası tut.",
+   "say": "Zula paran olsun.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "hotel",
+   "num": "3",
+   "title": "Otel kasası kullanımı",
+   "body": "Pasaportu ve büyük nakit parayı dışarıda taşımak yerine otel odasındaki kasada güvenle sakla.",
+   "say": "Büyük parayı kasaya koy.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "mobile_phone",
+   "num": "4",
+   "title": "Dijital cüzdan önlemi",
+   "body": "Kart bilgilerini telefonundaki güvenli cüzdana ekle, böylece cüzdanını kaybetsen bile ödeme yapabilirsin.",
+   "say": "Telefonunda da yedekle.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, cüzdanını koru",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Kartları ve parayı böl"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Otel kasasını kullan"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Acil durum nakitin olsun"
+    }
+   ],
+   "cta": "Seyahat etmeyi seven birine gönder",
+   "disclaimer": "Genel güvenlik tavsiyesidir, kişisel önlemler önemlidir."
+  }
+ ]
+}

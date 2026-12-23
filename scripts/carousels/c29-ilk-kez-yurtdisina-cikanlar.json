@@ -1,0 +1,79 @@
+{
+ "theme": "night",
+ "caption": "İlk kez yurt dışına çıkacaklar için adım adım kontrol listesi. Heyecanlı anlar yaşarken önemli detayları atlama.\n\nKaydet, ilk uçuşundan önce bu listeyi yanına al.\n\nSenin ilk yurt dışı seyahatin hangi ülkeydi? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#yurtdışı #seyahat #pasaport #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "airplane_departure",
+   "kicker": "İlk kez uçacaklara",
+   "title": [
+    {
+     "t": "Adım adım"
+    },
+    {
+     "t": "kontrol listesi",
+     "hl": true
+    }
+   ],
+   "sub": "Havalimanında ve yolda kafan rahat olsun",
+   "badge": "Hayat kurtarır"
+  },
+  {
+   "type": "qa",
+   "icon": "passport_control",
+   "num": "1",
+   "title": "Pasaport ve vize kontrolü",
+   "body": "Pasaportunun süresini ve gideceğin ülkenin vize şartlarını en baştan kontrol et, son dakikaya bırakma.",
+   "say": "Çoğu ülke en az 6 ay ister.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "envelope",
+   "num": "2",
+   "title": "Dijital ve basılı belgeler",
+   "body": "Uçak bileti, otel rezervasyonu ve sigorta poliçeni telefonda internetsiz açılacak şekilde kaydet.",
+   "say": "Ekran görüntüsü al.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "coin",
+   "num": "3",
+   "title": "Para ve ödeme yöntemleri",
+   "body": "Yanında bir miktar döviz nakit bulundur, harcamaların çoğunu temassız kartla ve yerel para biriminden yap.",
+   "say": "Nakit ve kart hazır olsun.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "mobile_phone",
+   "num": "4",
+   "title": "İletişim ve internet",
+   "body": "İndiğin an internete bağlanabilmek için eSIM ya da yerel hat seçeneklerini önceden planla.",
+   "say": "İnternet işini çöz.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, ilk uçuşunda aç",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Pasaport ve vize süresi tamam"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Rezervasyonlar telefonda açık"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "İnternet ve kart ayarları hazır"
+    }
+   ],
+   "cta": "İlk kez yurt dışına çıkacak birine gönder",
+   "disclaimer": "Genel kontrol listesidir, ülkelere göre ek belgeler gerekebilir."
+  }
+ ]
+}

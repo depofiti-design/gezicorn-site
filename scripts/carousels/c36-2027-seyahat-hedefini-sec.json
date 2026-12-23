@@ -1,0 +1,79 @@
+{
+ "theme": "wine",
+ "caption": "2027 seyahat hedefini seç! Deniz mi, şehir mi, doğa mı yoksa kültür mü? Yılbaşı yaklaşırken hayallerini şekillendir.\n\nKaydet, yeni yılda birlikte gitmek istediğin arkadaşına gönder.\n\n2027'de ilk gitmek istediğin yer neresi? Yorumda A, B, C ya da D yaz.\n\nDetaylı rehber: gezicorn.com\n\n#seyahat #hedef #2027 #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "compass",
+   "kicker": "Yeni yıl testi",
+   "title": [
+    {
+     "t": "2027 seyahat"
+    },
+    {
+     "t": "hedefini seç",
+     "hl": true
+    }
+   ],
+   "sub": "Ruhuna en uygun rota hangisi?",
+   "badge": "Test zamanı"
+  },
+  {
+   "type": "qa",
+   "icon": "beach_with_umbrella",
+   "num": "1",
+   "title": "A) Deniz, kum ve güneş",
+   "body": "Sessiz bir ada, masmavi su, palmiye gölgesi ve tropikal iklim tam sana göreyse rotan plajlar.",
+   "say": "Deniz ve huzur istiyorum.",
+   "say_label": "SEÇENEK A"
+  },
+  {
+   "type": "qa",
+   "icon": "cityscape",
+   "num": "2",
+   "title": "B) Büyük şehir ve keşif",
+   "body": "Gökdelenler, gece hayatı, müzeler, sokak lezzetleri ve dinamik bir yaşam tarzı arıyorsan metropoller seni bekliyor.",
+   "say": "Şehir hayatı ve hareket.",
+   "say_label": "SEÇENEK B"
+  },
+  {
+   "type": "qa",
+   "icon": "desert_island",
+   "num": "3",
+   "title": "C) Doğa ve macera",
+   "body": "Kamp kurmak, dağlara tırmanmak, ormanda yürümek ve doğayla baş başa kalmak ruhunu dinlendiriyorsa macera seni çağırıyor.",
+   "say": "Doğa ve kamp şart.",
+   "say_label": "SEÇENEK C"
+  },
+  {
+   "type": "qa",
+   "icon": "classical_building",
+   "num": "4",
+   "title": "D) Tarih ve kültür",
+   "body": "Antik tapınaklar, tarihi sokaklar, yerel gelenekler ve eski medeniyetleri yerinde görmek en büyük tutkun.",
+   "say": "Tarih ve kültür keşfi.",
+   "say_label": "SEÇENEK D"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, yeni yıl planını yap",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Tarzına uygun rotayı belirle"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Bütçeni ve tarihini ayarla"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Yorumda harfini seç"
+    }
+   ],
+   "cta": "Yorumda A, B, C ya da D yaz",
+   "disclaimer": "Genel eğlence testidir, seyahat planı kişiye göre değişir."
+  }
+ ]
+}

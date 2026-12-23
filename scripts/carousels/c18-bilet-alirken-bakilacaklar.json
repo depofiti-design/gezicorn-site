@@ -1,0 +1,79 @@
+{
+ "theme": "wine",
+ "caption": "Sadece ucuz diye uçak bileti alırken yapılan hatalar sonradan masrafı katlıyor. Bilet alırken bunlara mutlaka bak.\n\nKaydet, bilet almadan önce kontrol edersin.\n\nSen bilet alırken ilk neye dikkat edersin?\n\nDetaylı rehber: gezicorn.com\n\n#bilet #ucak #seyahat #plan #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "ticket",
+   "kicker": "Akıllı Bilet",
+   "title": [
+    {
+     "t": "Bilet alırken"
+    },
+    {
+     "t": "bakılacak 4 şey",
+     "hl": true
+    }
+   ],
+   "sub": "Ucuz bilet sonradan pahalıya patlamasın",
+   "badge": "Kritik Detaylar"
+  },
+  {
+   "type": "qa",
+   "icon": "luggage",
+   "num": "1",
+   "title": "Bagaj hakkı",
+   "body": "Ucuz biletler genelde sadece sırt çantası içerir. Bagaj eklersen fiyat artar.",
+   "say": "Bagaj dahil mi kontrol et.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "stopwatch",
+   "num": "2",
+   "title": "Aktarma süresi",
+   "body": "Çok kısa aktarma süresi uçağı kaçırma riski yaratır, çok uzun süre havalimanında perişan eder.",
+   "say": "İdeal süre 2 ile 4 saat arası.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "cityscape",
+   "num": "3",
+   "title": "Havalimanı uzaklığı",
+   "body": "Bazı ucuz havayolları şehre 2 saat uzaklıktaki havalimanlarına iner, taksi masrafı bilet fiyatını geçebilir.",
+   "say": "Şehir merkezine mesafesine bak.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "link",
+   "num": "4",
+   "title": "Ayrı bilet riski",
+   "body": "Aktarmalı uçuşları farklı havayollarından ayrı ayrı alırsan ilk uçak gecikirse ikinciyi kaçırırsın.",
+   "say": "Tek bilet almaya çalış.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, bilet alırken açarsın",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Bagaj hakkını kontrol et"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Aktarma süresine bak"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Havalimanı konumunu incele"
+    }
+   ],
+   "cta": "Seyahat planlayan arkadaşına gönder",
+   "disclaimer": "Havayolu kurallarına göre detaylar değişebilir."
+  }
+ ]
+}

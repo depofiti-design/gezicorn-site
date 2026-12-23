@@ -1,0 +1,70 @@
+{
+ "theme": "teal",
+ "caption": "Kamboçya Phnom Penh'de sabah rutini. 1,25 dolara kahve alıp mahallede yürümek benim deneyimim.\n\nKaydet, Güneydoğu Asya planı yapanlara gönder.\n\nSen güne kahveyle mi başlarsın?\n\nDetaylı rehber: gezicorn.com\n\n#kambocya #phnompenh #kahve #seyahat #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "hot_beverage",
+   "kicker": "Kamboçya Günlüğü",
+   "title": [
+    {
+     "t": "Phnom Penh'de"
+    },
+    {
+     "t": "bir sabahım kaç dolar?",
+     "hl": true
+    }
+   ],
+   "sub": "Kamboçya'dan kendi deneyimim",
+   "badge": "Yerel Yaşam"
+  },
+  {
+   "type": "qa",
+   "icon": "alarm_clock",
+   "num": "1",
+   "title": "Sabah rutini",
+   "body": "Kamboçya'da sabah saatleri günün en rahat zamanı. Mahallede yürüyüş yapıp güne başlıyorum.",
+   "say": "Güne yürüyüşle başlıyorum.",
+   "say_label": "DENEYİMİM"
+  },
+  {
+   "type": "qa",
+   "icon": "coin",
+   "num": "2",
+   "title": "1,25 dolarlık kahve",
+   "body": "Mahalledeki yerel yerden aldığım kahveye 6000 Riel yani yaklaşık 1,25 dolar veriyorum.",
+   "say": "Kahve keyfi burada gayet uygun.",
+   "say_label": "DENEYİMİM"
+  },
+  {
+   "type": "qa",
+   "icon": "sandwich",
+   "num": "3",
+   "title": "Sandviç ve kahvaltı",
+   "body": "Sandviç ekmeği ve kaşar peyniri alarak kahvaltımı pratik şekilde hallediyorum.",
+   "say": "Basit ve pratik kahvaltı.",
+   "say_label": "DENEYİMİM"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, Asya bütçesi için dursun",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Kahve 1,25 dolar"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Sabah yürüyüşü şart"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Yerel yaşam çok pratik"
+    }
+   ],
+   "cta": "Asya'yı merak eden arkadaşına gönder",
+   "disclaimer": "Genelleme değil, kendi deneyimim."
+  }
+ ]
+}

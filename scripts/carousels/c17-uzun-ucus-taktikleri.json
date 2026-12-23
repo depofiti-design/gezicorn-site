@@ -1,0 +1,79 @@
+{
+ "theme": "night",
+ "caption": "10 saat ve üzeri uzun uçuşlarda koltukta pert olmadan, dinç inmenin yolları. Bu taktikler hayat kurtarır.\n\nKaydet, uzun uçuş öncesi açarsın.\n\nEn uzun uçuşun kaç saatti?\n\nDetaylı rehber: gezicorn.com\n\n#uzunucus #ucak #seyahat #konfor #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "airplane",
+   "kicker": "Uçuş Konforu",
+   "title": [
+    {
+     "t": "Uzun uçuşta"
+    },
+    {
+     "t": "rahat etmenin 4 yolu",
+     "hl": true
+    }
+   ],
+   "sub": "Koltukta saatler nasıl geçer?",
+   "badge": "Konfor Rehberi"
+  },
+  {
+   "type": "qa",
+   "icon": "t-shirt",
+   "num": "1",
+   "title": "Rahat kıyafetler seç",
+   "body": "Dar kotlar yerine esnek, pamuklu ve kat kat giysiler tercih et.",
+   "say": "Eşofman en iyisidir.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "droplet",
+   "num": "2",
+   "title": "Bol su tüket",
+   "body": "Kabin kuruluğuna karşı sürekli su iç, kahve ve alkolden uzak dur.",
+   "say": "Vücudunu nemli tut.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "person_walking",
+   "num": "3",
+   "title": "Kabin içinde hareket et",
+   "body": "Kan dolaşımı için koridorda yürü, koltuğunda esneme hareketleri yap.",
+   "say": "Kan akışını sağla.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "bell",
+   "num": "4",
+   "title": "Uyku seti kullan",
+   "body": "Boyun yastığı, göz bandı ve kulak tıkacı ile kaliteli uyku çek.",
+   "say": "Gürültüyü ve ışığı kes.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, uzun uçuşta lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Rahat giyin"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Su içmeyi unutma"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Boyun yastığı al"
+    }
+   ],
+   "cta": "Uzak ülkeye uçacak arkadaşına gönder",
+   "disclaimer": "Genel seyahat tavsiyesidir."
+  }
+ ]
+}

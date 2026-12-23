@@ -1,0 +1,70 @@
+{
+ "theme": "night",
+ "caption": "Kamboçya'da lahmacun 11 dolar ama ikinci el Porsche 19 bin dolar. Bu fiyat dengesizliğinin sebebi ne?\n\nKaydet, Kamboçya gerçekleri için dursun.\n\nSence bu fiyatlar normal mi?\n\nDetaylı rehber: gezicorn.com\n\n#kambocya #phnompenh #fiyatlar #araba #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "bank",
+   "kicker": "Kamboçya Gerçekleri",
+   "title": [
+    {
+     "t": "Lahmacun 11 dolar,"
+    },
+    {
+     "t": "Porsche 19 bin dolar",
+     "hl": true
+    }
+   ],
+   "sub": "Burası Phnom Penh, her şey çok ilginç",
+   "badge": "Fiyat Dengesi"
+  },
+  {
+   "type": "qa",
+   "icon": "money_bag",
+   "num": "1",
+   "title": "Türk yemeği pahalı",
+   "body": "Bir lahmacun, ayran ve Lipton çaya 11,5 dolar verdim. Türk yemeği burada pahalı.",
+   "say": "Lahmacun burada lüks.",
+   "say_label": "DENEYİMİM"
+  },
+  {
+   "type": "qa",
+   "icon": "automobile",
+   "num": "2",
+   "title": "Lüks araçlar uygun",
+   "body": "Araçlar Amerika'dan geliyor, Türkiye'deki lüks araç vergisi yok. 2014-2015 model Porsche ilanlarını 19 bin dolara gördüm.",
+   "say": "İlanda 19 bin dolar.",
+   "say_label": "DENEYİMİM"
+  },
+  {
+   "type": "qa",
+   "icon": "light_bulb",
+   "num": "3",
+   "title": "Yaşam tarzı ve bütçe",
+   "body": "Neyi nerede harcayacağını bilirsen buralarda hayat kurmak kendi dengesini buluyor.",
+   "say": "Yerel yaşama ayak uydur.",
+   "say_label": "DENEYİMİM"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, şaşırtıcı fiyatlar dursun",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Türk yemeği pahalı"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Lüks araba ucuz"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Farklı bir ekonomik düzen"
+    }
+   ],
+   "cta": "Farklı ülkeleri seven arkadaşına gönder",
+   "disclaimer": "Genelleme değil, kendi deneyimim."
+  }
+ ]
+}

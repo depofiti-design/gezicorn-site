@@ -1,0 +1,79 @@
+{
+ "theme": "wine",
+ "caption": "Otelde değil ev kiralamada dikkat edilecek 4 önemli şey. Günlük ev kiralarken hüsrana uğramamak için bunlara bak.\n\nKaydet, tatil için ev kiralayacak arkadaşına gönder.\n\nSen otel mi yoksa ev kiralamayı mı tercih edersin? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#otel #evkiralama #seyahat #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "house",
+   "kicker": "Konaklama rehberi",
+   "title": [
+    {
+     "t": "Ev kiralarken"
+    },
+    {
+     "t": "dikkat edilecekler",
+     "hl": true
+    }
+   ],
+   "sub": "Kötü sürprizler yaşamamak için oku",
+   "badge": "4 kritik kural"
+  },
+  {
+   "type": "qa",
+   "icon": "magnifying_glass_tilted_left",
+   "num": "1",
+   "title": "Gerçekçi yorumları oku",
+   "body": "Sadece yüksek puanlara odaklanma. Son yapılan yorumları inceleyerek evin gerçek durumunu öğren.",
+   "say": "Son yorumları mutlaka oku.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "round_pushpin",
+   "num": "2",
+   "title": "Lokasyon ve güvenlik",
+   "body": "Evin konumu merkezi mi, gece yürümek güvenli mi, toplu taşımaya yakın mı haritadan mutlaka kontrol et.",
+   "say": "Konumunu haritadan incele.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "hotel",
+   "num": "3",
+   "title": "Gizli ücretler ve depozito",
+   "body": "Temizlik ücreti, hizmet bedeli ve depozito gibi ek ödemelerin toplam fiyatı ne kadar artırdığına bak.",
+   "say": "Toplam fiyata dikkat et.",
+   "say_label": "CEVAP"
+  },
+  {
+   "type": "qa",
+   "icon": "electric_plug",
+   "num": "4",
+   "title": "İçerik ve olanaklar",
+   "body": "Wi-Fi hızı, klima, sıcak su ve mutfak gereçleri gibi temel ihtiyaçların çalışıp çalışmadığını ev sahibine sor.",
+   "say": "İhtiyaçları önceden sor.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, ev kiralarken lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Son yapılan yorumları oku"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Gizli temizlik ücretine dikkat"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Konumu haritadan kontrol et"
+    }
+   ],
+   "cta": "Tatil planlayan bir arkadaşına gönder",
+   "disclaimer": "Genel tavsiyedir, platformların kuralları değişiklik gösterebilir."
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "theme": "teal",
+ "caption": "Bavul mu sırt çantası mı? Seyahat tarzını seç, hangi gruba ait olduğunu öğren.\n\nKaydet, seyahat planı yapan arkadaşına gönder.\n\nSen hangisisin? Yorumda A bavulcu ya da B sırt çantacısı yaz.\n\nDetaylı rehber: gezicorn.com\n\n#seyahat #bavul #sırtçantası #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "backpack",
+   "kicker": "Test zamanı",
+   "title": [
+    {
+     "t": "Bavul mu"
+    },
+    {
+     "t": "sırt çantası mı?",
+     "hl": true
+    }
+   ],
+   "sub": "Senin seyahat tarzın hangisi?",
+   "badge": "Seçimini yap"
+  },
+  {
+   "type": "qa",
+   "icon": "luggage",
+   "num": "1",
+   "title": "Tekerlekli bavul sevenler",
+   "body": "Her şeyi yanımda götüreyim, kıyafetlerim kırışmasın, otelden otele konforlu gezerim diyorsan sen bavulcusun.",
+   "say": "Konfor ve düzen benim için şart.",
+   "say_label": "BİRİNCİ TARZ"
+  },
+  {
+   "type": "qa",
+   "icon": "globe_showing_europe-africa",
+   "num": "2",
+   "title": "Sırt çantası takılanlar",
+   "body": "Merdivenler, taş sokaklar, hızlı aktarmalar beni durduramaz, özgürlük isterim diyorsan sırt çantası senin için.",
+   "say": "Hafif ol, özgür gez.",
+   "say_label": "İKİNCİ TARZ"
+  },
+  {
+   "type": "qa",
+   "icon": "direct_hit",
+   "num": "3",
+   "title": "Hangisi daha avantajlı?",
+   "body": "Şehir gezilerinde ve uçak altı bagaj derdi istemeyenlerde sırt çantası kazanır. Uzun tatillerde bavul öne geçer.",
+   "say": "Rotaya göre değişir.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "slightly_smiling_face",
+   "num": "4",
+   "title": "Son karar senin",
+   "body": "Önemli olan çanta değil, gideceğin yerin tadını çıkarmak. Kendine en uygun olanı seç ve yola çık.",
+   "say": "Önemli olan yola çıkmak.",
+   "say_label": "SONUÇ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, yola çıkarken düşün",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Konforcular bavul seçer"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Pratiklik arayanlar sırt çantası"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Tatil türüne göre karar ver"
+    }
+   ],
+   "cta": "Yorumda A ya da B yaz",
+   "disclaimer": "Genel tavsiyedir, tamamen kişisel tercihlere bağlıdır."
+  }
+ ]
+}

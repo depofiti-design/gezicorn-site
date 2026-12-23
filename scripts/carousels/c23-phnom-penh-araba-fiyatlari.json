@@ -1,0 +1,79 @@
+{
+ "theme": "night",
+ "caption": "Phnom Penh'de araba fiyatları neden bu kadar farklı? Kamboçya'da bürokrasi ve vergi sistemi Türkiye'den çok farklı olduğu için araç piyasası da çok başka.\n\nKaydet, taşıt fiyatlarını merak eden arkadaşına gönder.\n\nSence bir arabaya bu kadar para verilir mi? Yorumda buluşalım.\n\nDetaylı rehber: gezicorn.com\n\n#kamboçya #araba #phnompenh #yurtdışı #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "cityscape",
+   "kicker": "Kamboçya'da",
+   "title": [
+    {
+     "t": "Araba fiyatları"
+    },
+    {
+     "t": "neden farklı?",
+     "hl": true
+    }
+   ],
+   "sub": "Piyasa ve bürokrasi gerçekleri",
+   "badge": "Canlı yayın notu"
+  },
+  {
+   "type": "qa",
+   "icon": "bank",
+   "num": "1",
+   "title": "İkinci el araç piyasası",
+   "body": "Amerika'dan gelen araçlar ve farklı ithal seçenekler nedeniyle piyasa Türkiye'den çok farklı işliyor.",
+   "say": "Araçlar dışarıdan geliyor.",
+   "say_label": "DURUM"
+  },
+  {
+   "type": "qa",
+   "icon": "balance_scale",
+   "num": "2",
+   "title": "Vergi ve bürokrasi",
+   "body": "Gelişmekte olan ülkelerde bürokrasi farklı çalıştığı için fiyatlar ve piyasa dinamikleri çok hızlı değişebiliyor.",
+   "say": "Önünü görmek zor.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "qa",
+   "icon": "motor_scooter",
+   "num": "3",
+   "title": "Şehir içi ulaşım tercihi",
+   "body": "Başkentte herkes arabaya binmiyor. Motor ve tuk-tuk günlük yaşamın vazgeçilmez birer parçası.",
+   "say": "Motor bir yaşam tarzı.",
+   "say_label": "DENEYİM"
+  },
+  {
+   "type": "qa",
+   "icon": "warning",
+   "num": "4",
+   "title": "Araç alırken dikkat",
+   "body": "Ağır hasarlı veya Amerika'dan gelen araçlara dikkat etmek gerekiyor. Fiyat uygun görünse de riskler var.",
+   "say": "Hasar durumuna dikkat et.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "İthal araçlar piyasayı belirliyor"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Şehir içinde motor çok yaygın"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Hasar kaydına mutlaka bak"
+    }
+   ],
+   "cta": "Araba meraklısı bir arkadaşına gönder",
+   "disclaimer": "Genelleme değil, kendi deneyimimiz. Şartlar zamana göre değişir."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "theme": "teal",
+ "caption": "Farklı saat dilimlerine uçunca vücut saat altüst oluyor. Jet lag etkisini en aza indirmenin pratik yolları.\n\nKaydet, uzun uçuşlardan sonra lazım olur.\n\nSen saat farkına nasıl uyum sağlıyorsun?\n\nDetaylı rehber: gezicorn.com\n\n#jetlag #ucak #seyahat #saglik #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "stopwatch",
+   "kicker": "Uçuş Sonrası",
+   "title": [
+    {
+     "t": "Jet lag'i"
+    },
+    {
+     "t": "yenmenin yolları",
+     "hl": true
+    }
+   ],
+   "sub": "Vücut saatini hızlıca yeni düzene uydur",
+   "badge": "3 Pratik Yöntem"
+  },
+  {
+   "type": "qa",
+   "icon": "sun",
+   "num": "1",
+   "title": "Güneş ışığı al",
+   "body": "Gittiğin yerde gündüz vakti dışarı çıkıp gün ışığı görmek biyolojik saati en hızlı ayarlayan şeydir.",
+   "say": "İlk gün güneşe çık.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "alarm_clock",
+   "num": "2",
+   "title": "Yerel saate hemen uyum sağla",
+   "body": "Uçakta uykun gelse bile varış yerinde gece ise uyumaya çalış, gündüzse uyanık kal.",
+   "say": "Saatini uçakta ayarla.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "qa",
+   "icon": "droplet",
+   "num": "3",
+   "title": "Bol su iç",
+   "body": "Uçak kabinindeki kuru hava vücudu susuz bırakır ve yorgunluğu artırır.",
+   "say": "Alkolsüz ve kafeinsiz kal.",
+   "say_label": "GEZİCORN TAKTİĞİ"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, uzak uçuşta uygularsın",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Güneş ışığına çık"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Yerel saate uy"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Bol su tüket"
+    }
+   ],
+   "cta": "Uzak ülkeye uçacak arkadaşına gönder",
+   "disclaimer": "Genel sağlık tavsiyesidir, kişiye göre değişebilir."
+  }
+ ]
+}

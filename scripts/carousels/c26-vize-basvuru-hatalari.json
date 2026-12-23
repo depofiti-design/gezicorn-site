@@ -1,0 +1,88 @@
+{
+ "theme": "night",
+ "caption": "Vize başvurusu yaparken yapılan en büyük 5 hata. Küçük bir dikkatsizlik tüm hayallerini suya düşürebilir.\n\nKaydet, vizeye başvurmadan önce bu listeyi kontrol et.\n\nSence vize sürecinde en sinir bozucu şey ne? Yorumda yaz.\n\nDetaylı rehber: gezicorn.com\n\n#vize #seyahat #yurtdışı #gezi #tatil",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "identification_card",
+   "kicker": "Vize rehberi",
+   "title": [
+    {
+     "t": "Dosya hazırlarken"
+    },
+    {
+     "t": "yapılan 5 hata",
+     "hl": true
+    }
+   ],
+   "sub": "Red almamak için bunlara dikkat et",
+   "badge": "Kritik uyarılar"
+  },
+  {
+   "type": "qa",
+   "icon": "bank",
+   "num": "1",
+   "title": "Eksik banka dökümü",
+   "body": "Hesabında ani ve açıklanamayan para hareketleri bulundurmak ya da yetersiz bakiye göstermek en sık yapılan hatadır.",
+   "say": "Döküm düzenli olmalı.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "spiral_calendar",
+   "num": "2",
+   "title": "Tutarsız seyahat tarihleri",
+   "body": "Uçak rezervasyonu, otel tarihi ve izin dilekçesindeki günler birbirini tutmuyorsa konsolosluk şüphelenir.",
+   "say": "Tarihler birebir uysun.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "shield",
+   "num": "3",
+   "title": "Eksik seyahat sigortası",
+   "body": "Teminat süresi seyahat günlerini kapsamayan ya da eksik poliçeler doğrudan dosya iadesine veya redde yol açar.",
+   "say": "Tüm günleri kapsamalı.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "memo",
+   "num": "4",
+   "title": "İmzasız ve eski formlar",
+   "body": "Başvuru formundaki imzaların eksik olması veya güncel olmayan formların doldurulması başvuruyu yakar.",
+   "say": "Güncel form, ıslak imza.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "cross_mark",
+   "num": "5",
+   "title": "Belirsiz niyet beyanı",
+   "body": "Ülkeye neden gideceğini ve geri döneceğini kanıtlayan bağları net açıklayamamak en büyük red sebebidir.",
+   "say": "Geri dönüşün net olsun.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, vizeye başvururken aç",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Banka dökümünü düzenli tut"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Tarihleri ve rezervasyonları eşleştir"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Geri dönüş kanıtlarını ekle"
+    }
+   ],
+   "cta": "Vizeye hazırlanan birine gönder",
+   "disclaimer": "Genel kurallardır, konsolosluklar ek belge isteyebilir."
+  }
+ ]
+}

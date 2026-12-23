@@ -1,0 +1,79 @@
+{
+ "theme": "teal",
+ "caption": "Turistik şehirlerde turistleri avlamak için kurulan en yaygın 4 dolandırıcılık tuzağı. Dikkatli ol, paran gitmesin.\n\nKaydet, tatilde başına gelmesin.\n\nSana daha önce böyle bir tuzak kuruldu mu?\n\nDetaylı rehber: gezicorn.com\n\n#dolandiricilik #seyahat #tatil #turist #gezi",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "warning",
+   "kicker": "Dikkat Et",
+   "title": [
+    {
+     "t": "Turistik yerlerde"
+    },
+    {
+     "t": "4 tuzak",
+     "hl": true
+    }
+   ],
+   "sub": "Bu oyunlara sakın gelme",
+   "badge": "Dolandırıcılık Uyarıları"
+  },
+  {
+   "type": "qa",
+   "icon": "ring",
+   "num": "1",
+   "title": "Yerden düşen bilezik",
+   "body": "Yerden altın görünümlü bir yüzük veya bilezik alıp sana hediye etmeye çalışırlar, sonra para isterler.",
+   "say": "Kabul etme, uzaklaş.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "automobile",
+   "num": "2",
+   "title": "Sahte taksimetre",
+   "body": "Taksi şoförü cihazı açmaz veya sahte taksimetre ile tur attırarak yüksek ücret talep eder.",
+   "say": "Binmeden önce fiyat netleştir.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "hotel",
+   "num": "3",
+   "title": "Otel kapalı yalanı",
+   "body": "Taksi şoförü rezervasyon yaptığın otelin yandığını veya kapalı olduğunu söyleyip başka yere götürmek ister.",
+   "say": "İnanma, otelini ara.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "qa",
+   "icon": "camera",
+   "num": "4",
+   "title": "Yardımsever fotoğrafçı",
+   "body": "Fotoğrafını çekme teklif edip telefonu alarak kaçabilirler ya da bahşiş koparmaya çalışırlar.",
+   "say": "Telefonunu tanımadığın birine verme.",
+   "say_label": "DOĞRUSU"
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, tatilde lazım olur",
+   "checks": [
+    {
+     "icon": "check_mark_button",
+     "t": "Yabancılara temkinli yaklaş"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Taksiye binerken dikkat et"
+    },
+    {
+     "icon": "check_mark_button",
+     "t": "Rezervasyonunu kendin kontrol et"
+    }
+   ],
+   "cta": "Tatil planlayan arkadaşına gönder",
+   "disclaimer": "Genelleme değil, kendi deneyimimiz."
+  }
+ ]
+}
