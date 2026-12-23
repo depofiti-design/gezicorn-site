@@ -387,8 +387,14 @@ def main():
         if os.path.exists(mp3) and not force:
             print('var', r['n']); continue
         if engine == 'gemini':
-            nc, dur = gm_reel(r, mp3, mp3[:-4] + '.json')
-            print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', voice := gm_voice(r['n']), flush=True); continue
+            try:
+                nc, dur = gm_reel(r, mp3, mp3[:-4] + '.json')
+                print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', gm_voice(r['n']), flush=True); continue
+            except RuntimeError as e:
+                # Gemini kotası bitti: profesyonel yedek Chatterbox (çoklu take + hear() kontrolü). edge-tts/ElevenLabs asla.
+                print('  gemini olmadı, Chatterbox yedeği:', e, flush=True)
+                engine = 'cb'
+                prepare([x for x in specs if (not args or str(x['n']) in args) and (force or not os.path.exists(os.path.join(OUT, f"{prefix}{x['n']}.mp3")))])
         if engine in ('cb', 'edge'):
             nc, dur = cb_reel(r, mp3, mp3[:-4] + '.json', engine)
             print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', flush=True); continue
