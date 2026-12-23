@@ -4,6 +4,47 @@
 
 ---
 
+# Bali'de İşe Yarayan Uygulamalar: Taksi, Yemek, Ödeme
+
+URL: https://www.gezicorn.com/yazi/balide-ise-yarayan-uygulamalar-taksi-yemek-odeme/
+Kategori: Seyahat rehberleri
+
+> **Kısaca:** Bali'de gündelik hayatı Gojek ve Grab yönetiyor; taksi, motosiklet taksi ve yemek siparişi bu iki uygulamadan, ödeme de genelde uygulama içi cüzdandan yapılıyor.
+
+## Taksi ve Ulaşım: Gojek ile Grab
+
+Bali'ye inip valizini alır almaz yapman gereken ilk şey Gojek ve Grab uygulamalarını indirmek. İkisi de Güneydoğu Asya'nın Uber'i gibi çalışıyor: konumunu seçiyorsun, fiyat önceden görünüyor, şoför kapına geliyor. Fark şu: Gojek'te motosiklet taksi (GoRide) çok yaygın ve otomobilden belirgin şekilde ucuz, trafiğin yoğun olduğu Canggu, Seminyak, Ubud gibi bölgelerde arabadan çok daha hızlı. Grab ise turist bölgelerinde biraz daha kolay şoför buluyor, özellikle havalimanı çıkışında. İkisini de telefonunda tutup hangisi önce şoför bulursa onu kullanmak en pratik yöntem. Sokakta el kaldırıp taksi durdurmak hem pahalı hem pazarlık gerektiriyor, bu yüzden deneyimli gezginlerin çoğu artık o işe hiç girmiyor.
+
+## Yemek Siparişi: GoFood ve GrabFood
+
+Aynı iki uygulamanın içinde GoFood ve GrabFood var, yani ayrı bir şey indirmene gerek yok. Villa veya otelde kalıp dışarı çıkmak istemediğin akşamlar için birebir. Menüler İngilizce, fiyatlar uygulamada net görünüyor, kapıya kadar geliyor. Ubud ve Canggu gibi dijital göçmenlerin yoğun olduğu yerlerde teslimat süresi genelde 20 ile 40 dakika arasında. Tek dikkat edilecek nokta, bazı küçük adada (örneğin Nusa Penida, Gili Adaları) bu uygulamaların kapsama alanı zayıf, oralarda yemek siparişini unutup yürüyerek gitmek gerekiyor.
+
+## Ödeme: GoPay, OVO ve Nakit Ne Zaman Gerekir
+
+Gojek'in kendi cüzdanı GoPay, Grab'inki GrabPay. Uygulama içi yolculuk ve yemek siparişlerinde bu cüzdanlara yerel banka kartından veya bazı durumlarda yabancı kartla bakiye yüklenebiliyor. Küçük warung'larda (yerel lokanta), pazarlarda ve plaj kulüplerinin çoğunda hâlâ nakit (Endonezya rupisi) geçerli, kart okuyucu her yerde yok. Büyük restoran, cafe ve mağazalarda kart ve OVO/GoPay QR kodu kabul ediliyor. Yurt dışında kartının bloke olma ihtimaline karşı yanına hem nakit hem yedek kart almak işini kolaylaştırır; bu konuyu [yurt dışında kartın bloke olursa ne yapmalı](/yazi/yurt-disinda-kartin-bloke-olursa-ne-yapmali/) yazısında ayrıntılı anlattık.
+
+## İnternet Olmadan Hiçbiri Çalışmaz
+
+Bu uygulamaların hepsi internet istiyor, bu yüzden havalimanında iner inmez önceliğin yerel SIM kart (Telkomsel veya XL Axiata en yaygınları) ya da e-SIM almak olmalı. Bazı gezginler güvenlik ve yurt dışı bağlantısı için VPN de kullanıyor, bu konuda [yurt dışında VPN kullanmak gerekir mi](/yazi/yurt-disinda-vpn-kullanmak-gerekir-mi/) yazısına bakabilirsin. Bali'de vize durumunu netleştirmeden önce [Bali'ye (Endonezya) vizesiz mi, Türkler için kurallar](/yazi/endonezya-bali-vizesi-turkler-icin-kurallar/) yazımızı okumanı öneririz, çünkü giriş kuralları zamanla değişebiliyor.
+
+## Sık sorulan sorular
+
+### Gojek mi Grab mı daha iyi?
+İkisi de güvenilir, en pratik yöntem ikisini de yüklemek ve hangisi önce şoför bulursa onu kullanmak. Motosiklet taksi için Gojek'in GoRide seçeneği genelde daha hızlı sonuç veriyor.
+
+### Bali'de kredi kartı yeterli mi, yoksa hep nakit mi lazım?
+Büyük yerlerde kart ve dijital cüzdan geçiyor ama küçük warung, pazar ve bazı plaj kulüplerinde hâlâ nakit isteniyor, yanında mutlaka biraz rupi bulundur.
+
+### Bu uygulamalar Türkiye'deki hesabımla çalışır mı?
+Gojek ve Grab için genelde yerel telefon numarasıyla hesap açman gerekiyor, Türkiye hattınla değil Bali'de aldığın yerel SIM ya da e-SIM numarasıyla kayıt olman daha sorunsuz çalışıyor.
+
+### Her adada bu uygulamalar var mı?
+Hayır, Nusa Penida ve Gili Adaları gibi küçük adalarda kapsama zayıf veya hiç yok, oralarda tur operatörü veya yerel taksi ile anlaşmak gerekiyor.
+
+Güncel giriş kuralları ve konsolosluk bilgisi için seyahatten önce [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sayfasını kontrol etmen faydalı olur.
+
+---
+
 # Schengen Çok Girişli Vize Nedir? Kademeli Kural Nasıl İşler
 
 URL: https://www.gezicorn.com/yazi/schengen-cok-girisli-vize-kademeli-kural-nedir/
