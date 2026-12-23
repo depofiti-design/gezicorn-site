@@ -3264,7 +3264,9 @@
     "published_id": {
       "instagram_story": "18122808236083587"
     },
-    "published_at": "2026-12-23T07:00:15.688Z"
+    "published_at": "2026-12-23T07:00:15.688Z",
+    "commented_at": "2026-12-23T12:25:54.260Z",
+    "comment_result": {}
   },
   {
     "id": "hl-kam-3",
@@ -3512,7 +3514,9 @@
     "published_id": {
       "instagram_carousel": "18086505128373749"
     },
-    "published_at": "2026-12-23T05:31:14.348Z"
+    "published_at": "2026-12-23T05:31:14.348Z",
+    "commented_at": "2026-12-23T12:27:35.502Z",
+    "comment_result": {}
   },
   {
     "id": "c04-nakit-beyan-siniri",
