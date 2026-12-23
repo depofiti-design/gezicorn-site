@@ -69,7 +69,8 @@ export async function postInstagram({ image_url, caption }) {
 // (Instagram'ın video ingestion'ı redirect/querystring'de sık hata veriyor). İşleme image'dan uzun sürer,
 // max_wait_seconds yüksek tutuldu.
 export async function postInstagramReel({ video_url, caption, cover_url }) {
-  const args = { ig_user_id: IG_USER_ID, video_url, caption, media_type: 'REELS', graph_api_version: 'v21.0' };
+  const args = { ig_user_id: IG_USER_ID, video_url, caption, media_type: 'REELS', graph_api_version: 'v21.0', share_to_feed: false };
+  // KURAL (kullanıcı 23 Aralık 2026): reeller ana ızgarada değil sadece Reels sekmesinde görünsün (share_to_feed: false).
   if (cover_url) args.cover_url = cover_url; // her reel icin ozel, tek seferlik uretilmis kapak (video ilk karesi yerine)
   const container = await multiExecute([{
     tool_slug: 'INSTAGRAM_POST_IG_USER_MEDIA',

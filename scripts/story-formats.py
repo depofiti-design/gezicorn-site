@@ -76,8 +76,12 @@ def f2_sayi(a):
         d.text((W // 2, y), ln, font=f, fill=CREAM, anchor='ma')
         y += int(f.size * 1.12)
     y += 50
-    fbig = font(260, 800, 96)
-    tw = d.textlength(a['big'], font=fbig)
+    # Uzun rakamlar (18.868₺, 285-350$) kutuyu kenara tasiriyordu (23 Aralik 2026): kutu W-120'ye sigana kadar kucult.
+    for sz in (260, 230, 200, 175, 150, 130):
+        fbig = font(sz, 800, 96)
+        tw = d.textlength(a['big'], font=fbig)
+        if tw + 140 <= W - 120:
+            break
     d.rounded_rectangle([W / 2 - tw / 2 - 70, y, W / 2 + tw / 2 + 70, y + 310], radius=70, fill=ORANGE)
     d.text((W // 2, y + 155), a['big'], font=fbig, fill=NAVY, anchor='mm')
     y += 390

@@ -1,17 +1,399 @@
 [
-  { "format": "f2_sayi", "data": { "kicker": "SCHENGEN", "title": "Kısa süreli Schengen vizesi ücreti", "big": "90€", "sub": "Yetişkin için standart ücret, 6-12 yaş arası çocuklarda 45€. 6 yaş altı ücretsiz." } },
-  { "format": "f2_sayi", "data": { "kicker": "VİZE", "title": "10 yıllık pasaport harcı ne kadar?", "big": "14.761₺", "sub": "13.410 TL harç + 1.351 TL defter bedeli, 1 Ocak 2026'dan beri geçerli." } },
-  { "format": "f3_mit", "data": { "myth": "Kamboçya vizesi tamamen kaldırıldı, artık kapıda hiç işlem yok.", "stamp": "YANLIŞ", "truth": "E-vize hâlâ geçerli ve gerekli. Bazı ülkeler için kapıda vize kolaylığı var, deport haberleri bambaşka bir konu." } },
-  { "format": "f3_mit", "data": { "myth": "Schengen vizesi alınca her Schengen ülkesine süresiz oturabilirim.", "stamp": "YANLIŞ", "truth": "Schengen vizesi 180 günde en fazla 90 gün kısa süreli ziyaret hakkı verir, oturma izni ya da çalışma izni değildir." } },
-  { "format": "f4_liste", "data": { "kicker": "ÇIKMADAN ÖNCE", "title": "Yurt dışına çıkmadan önce 3 kontrol", "items": [
-    { "obj": "passport", "text": "Pasaport geçerlilik süresi en az 6 ay olmalı" },
-    { "obj": "phone", "text": "Seyahat sigortası poliçesini telefonuna kaydet" },
-    { "obj": "ticket", "text": "Dönüş bileti ya da devam bileti hazır olsun" }
-  ] } },
-  { "format": "f4_liste", "data": { "kicker": "BAŞVURUDA", "title": "Vize başvurusunda istenen ortak belgeler", "items": [
-    { "obj": "passport", "text": "En az 6 ay geçerli pasaport, boş sayfa" },
-    { "obj": "camera", "text": "Güncel biyometrik fotoğraf (son 6 ay)" },
-    { "obj": "ticket", "text": "Uçak rezervasyonu ve konaklama belgesi" }
-  ] } },
-  { "format": "f5_karsilastir", "data": { "kicker": "PASAPORT TÜRÜ FARKI", "title": "Bordo ve yeşil pasaportta vize farkı", "left": { "label": "BORDO", "obj": "passport", "big": "Vize şart", "sub": "Dubai gibi çoğu ülkede önceden vize/e-vize gerekir" }, "right": { "label": "YEŞİL", "obj": "stampobj", "big": "90 gün muaf", "sub": "Hususi pasaportta birçok ülkede vize muafiyeti var" } } }
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "SCHENGEN",
+      "title": "Kısa süreli Schengen vizesi ücreti",
+      "big": "90€",
+      "sub": "Yetişkin için standart ücret, 6-12 yaş arası çocuklarda 45€. 6 yaş altı ücretsiz."
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "VİZE",
+      "title": "10 yıllık pasaport harcı ne kadar?",
+      "big": "14.761₺",
+      "sub": "13.410 TL harç + 1.351 TL defter bedeli, 1 Ocak 2026'dan beri geçerli."
+    },
+    "until": "2026-12-31"
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "Kamboçya vizesi tamamen kaldırıldı, artık kapıda hiç işlem yok.",
+      "stamp": "YANLIŞ",
+      "truth": "E-vize hâlâ geçerli ve gerekli. Bazı ülkeler için kapıda vize kolaylığı var, deport haberleri bambaşka bir konu."
+    }
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "Schengen vizesi alınca her Schengen ülkesine süresiz oturabilirim.",
+      "stamp": "YANLIŞ",
+      "truth": "Schengen vizesi 180 günde en fazla 90 gün kısa süreli ziyaret hakkı verir, oturma izni ya da çalışma izni değildir."
+    }
+  },
+  {
+    "format": "f4_liste",
+    "data": {
+      "kicker": "ÇIKMADAN ÖNCE",
+      "title": "Yurt dışına çıkmadan önce 3 kontrol",
+      "items": [
+        {
+          "obj": "passport",
+          "text": "Pasaport geçerlilik süresi en az 6 ay olmalı"
+        },
+        {
+          "obj": "phone",
+          "text": "Seyahat sigortası poliçesini telefonuna kaydet"
+        },
+        {
+          "obj": "ticket",
+          "text": "Dönüş bileti ya da devam bileti hazır olsun"
+        }
+      ]
+    }
+  },
+  {
+    "format": "f4_liste",
+    "data": {
+      "kicker": "BAŞVURUDA",
+      "title": "Vize başvurusunda istenen ortak belgeler",
+      "items": [
+        {
+          "obj": "passport",
+          "text": "En az 6 ay geçerli pasaport, boş sayfa"
+        },
+        {
+          "obj": "camera",
+          "text": "Güncel biyometrik fotoğraf (son 6 ay)"
+        },
+        {
+          "obj": "ticket",
+          "text": "Uçak rezervasyonu ve konaklama belgesi"
+        }
+      ]
+    }
+  },
+  {
+    "format": "f5_karsilastir",
+    "data": {
+      "kicker": "PASAPORT TÜRÜ FARKI",
+      "title": "Bordo ve yeşil pasaportta vize farkı",
+      "left": {
+        "label": "BORDO",
+        "obj": "passport",
+        "big": "Vize şart",
+        "sub": "Dubai gibi çoğu ülkede önceden vize/e-vize gerekir"
+      },
+      "right": {
+        "label": "YEŞİL",
+        "obj": "stampobj",
+        "big": "90 gün muaf",
+        "sub": "Hususi pasaportta birçok ülkede vize muafiyeti var"
+      }
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "PASAPORT 2027",
+      "title": "10 yıllık pasaport 2027'de ne kadar?",
+      "big": "18.868₺",
+      "sub": "17.142,50 TL harç + defter bedeli. 1 Ocak 2027'den itibaren geçerli."
+    },
+    "from": "2027-01-01"
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "SCHENGEN SİGORTA",
+      "title": "Schengen sigortasında asgari teminat",
+      "big": "30.000€",
+      "sub": "Poliçe tüm Schengen ülkelerinde geçerli olmalı, yoksa başvuru eksik sayılır."
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "GÜMRÜK",
+      "title": "Yurt dışından getirebileceğin hediyelik sınırı",
+      "big": "430€",
+      "sub": "15 yaş altı yolcuda 150€. Kişisel kullanım kıyafetler bu sınırın dışında."
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "NAKİT BEYANI",
+      "title": "Bu tutarın üstünde nakit taşıyorsan beyan şart",
+      "big": "10.000€",
+      "sub": "Beyan edilmeyen paraya el konulabilir. Havalimanına gitmeden tutarı kontrol et."
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "PASAPORT GÜCÜ",
+      "title": "Türk pasaportuyla vizesiz ya da kolay erişim",
+      "big": "113",
+      "sub": "Henley 2026: Türk pasaportu orta sıralarda. Zirvede 192 ülkeyle Singapur."
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "MOĞOLİSTAN",
+      "title": "Moğolistan'a vizesiz kalış süresi",
+      "big": "30 gün",
+      "sub": "Turistik ziyaret için. Daha uzun kalış, iş ya da eğitim için vize gerekir."
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "MALDİVLER",
+      "title": "Maldivler varış vizesi ücreti",
+      "big": "0₺",
+      "sub": "Havalimanında varışta verilir, standart süre 30 gün."
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "KAMBOÇYA",
+      "title": "Kamboçya'da 12 aylık vize uzatması",
+      "big": "285-350$",
+      "sub": "E vizesiyle girip ülke içinde EB uzatmasına çevrilir. Acente fiyatı, 2026."
+    }
+  },
+  {
+    "format": "f2_sayi",
+    "data": {
+      "kicker": "SCHENGEN KURALI",
+      "title": "Schengen'de 180 günde en fazla",
+      "big": "90 gün",
+      "sub": "Takvim ayı değil, her gün geriye bakılan kayan 180 günlük pencere."
+    }
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "Schengen vizem var, İrlanda'ya da girerim.",
+      "stamp": "YANLIŞ",
+      "truth": "İrlanda AB üyesi ama Schengen'de değil. Ayrı İrlanda vizesi gerekir."
+    }
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "İsviçre AB'de değil, Schengen vizesi orada geçmez.",
+      "stamp": "YANLIŞ",
+      "truth": "İsviçre, Norveç, İzlanda ve Lihtenştayn Schengen'in tam üyesi. Vizen orada da geçer."
+    }
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "Arrival card vizenin yerine geçer.",
+      "stamp": "YANLIŞ",
+      "truth": "Arrival card ücretsiz bir giriş formu, vize değil. Para isteyen site sahtedir."
+    }
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "Meksika'ya Türk pasaportuyla her zaman vize gerekir.",
+      "stamp": "EKSİK",
+      "truth": "Geçerli çok girişli Schengen, ABD, Kanada, Japonya ya da İngiltere vizen varsa vizesiz gidebilirsin."
+    }
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "Work and holiday Kanada ve Almanya'da da var.",
+      "stamp": "YANLIŞ",
+      "truth": "Türkiye'nin bu anlaşması şu an sadece Avustralya ve Yeni Zelanda ile var."
+    }
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "İkinci pasaport isteyen herkese verilir.",
+      "stamp": "YANLIŞ",
+      "truth": "Otomatik verilmez. Gerekçeli dilekçeyle başvurup onay almak gerekir."
+    }
+  },
+  {
+    "format": "f3_mit",
+    "data": {
+      "myth": "Tayland'da yemek için foodpanda kullanırım.",
+      "stamp": "YANLIŞ",
+      "truth": "Foodpanda 2025'te Tayland'dan çekildi. Yemek için Grab ya da LINE MAN."
+    }
+  },
+  {
+    "format": "f4_liste",
+    "data": {
+      "kicker": "VARIŞ KARTI",
+      "title": "Arrival card ne zaman doldurulur?",
+      "items": [
+        {
+          "obj": "plane",
+          "text": "Tayland, Malezya, Singapur: varıştan en fazla 3 gün önce"
+        },
+        {
+          "obj": "pin",
+          "text": "Kamboçya e-Arrival: 7 gün önce"
+        },
+        {
+          "obj": "phone",
+          "text": "Form ücretsiz, para isteyen site sahte"
+        }
+      ]
+    }
+  },
+  {
+    "format": "f4_liste",
+    "data": {
+      "kicker": "VİZESİZ ROTALAR",
+      "title": "Bordo pasaportla vizesiz 3 rota",
+      "items": [
+        {
+          "obj": "globe",
+          "text": "Brezilya: 180 günde 90 gün"
+        },
+        {
+          "obj": "compass",
+          "text": "Tunus: 180 günde 90 gün"
+        },
+        {
+          "obj": "yurt",
+          "text": "Moğolistan: 30 güne kadar"
+        }
+      ]
+    }
+  },
+  {
+    "format": "f4_liste",
+    "data": {
+      "kicker": "ÇANTAYA EKLE",
+      "title": "Valize mutlaka girecek 3 şey",
+      "items": [
+        {
+          "obj": "suitcase",
+          "text": "Tek evrensel adaptör, cihaz başına değil"
+        },
+        {
+          "obj": "phone",
+          "text": "Sigorta poliçesinin telefonda kopyası"
+        },
+        {
+          "obj": "ticket",
+          "text": "Dönüş ya da devam bileti"
+        }
+      ]
+    }
+  },
+  {
+    "format": "f4_liste",
+    "data": {
+      "kicker": "İLK SEYAHAT",
+      "title": "İlk yurt dışı seyahatinde sıra",
+      "items": [
+        {
+          "obj": "passport",
+          "text": "Önce pasaport"
+        },
+        {
+          "obj": "stampobj",
+          "text": "Sonra vize ve sigorta"
+        },
+        {
+          "obj": "backpack",
+          "text": "En son bilet, konaklama ve bavul"
+        }
+      ]
+    }
+  },
+  {
+    "format": "f4_liste",
+    "data": {
+      "kicker": "SCHENGEN YOLU",
+      "title": "Kademeli Schengen vizesi nasıl ilerler?",
+      "items": [
+        {
+          "obj": "stampobj",
+          "text": "Önceki vizeni kurallara uygun kullan"
+        },
+        {
+          "obj": "ticket",
+          "text": "Sırayla 1 yıllık, sonra 3 yıllık"
+        },
+        {
+          "obj": "passport",
+          "text": "Sonunda 5 yıllık çok girişli vize"
+        }
+      ]
+    }
+  },
+  {
+    "format": "f5_karsilastir",
+    "data": {
+      "kicker": "2026 MI 2027 Mİ?",
+      "title": "10 yıllık pasaport zammı",
+      "left": {
+        "label": "2026",
+        "obj": "passport",
+        "big": "14.761₺",
+        "sub": "31 Aralık'a kadar ödenen harç"
+      },
+      "right": {
+        "label": "2027",
+        "obj": "stampobj",
+        "big": "18.868₺",
+        "sub": "1 Ocak 2027'den itibaren"
+      }
+    },
+    "until": "2027-01-31"
+  },
+  {
+    "format": "f5_karsilastir",
+    "data": {
+      "kicker": "VARIŞTA Mİ, VİZESİZ Mİ?",
+      "title": "İki rota, iki giriş usulü",
+      "left": {
+        "label": "MALDİVLER",
+        "obj": "plane",
+        "big": "Varışta vize",
+        "sub": "30 gün, ücretsiz"
+      },
+      "right": {
+        "label": "LAOS",
+        "obj": "stampobj",
+        "big": "E-vize / kapı",
+        "sub": "30 gün, tek giriş"
+      }
+    }
+  },
+  {
+    "format": "f5_karsilastir",
+    "data": {
+      "kicker": "C Mİ D Mİ?",
+      "title": "Schengen'de iki vize türü",
+      "left": {
+        "label": "C VİZESİ",
+        "obj": "plane",
+        "big": "Kısa seyahat",
+        "sub": "180 günde en fazla 90 gün"
+      },
+      "right": {
+        "label": "D VİZESİ",
+        "obj": "backpack",
+        "big": "Uzun kalış",
+        "sub": "Çalışma, öğrenim, aile birleşimi"
+      }
+    }
+  }
 ]

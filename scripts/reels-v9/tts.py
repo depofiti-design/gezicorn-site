@@ -42,13 +42,20 @@ CB = {}
 WM = {}
 
 
+def spoken(text):
+    """Sadece ses için: marka adını Chatterbox'a doğru okut (altyazı say metninden, değişmez)."""
+    import re
+    t = re.sub(r'(?i)gezicorn\s*(\.|nokta)\s*com', 'gezikorn nokta kom', text)
+    return re.sub(r'(?i)gezicorn', 'gezikorn', t)
+
+
 def cb_say(text, out):
     if 'p' not in CB:
         CB['p'] = subprocess.Popen([CB_PY, CB_WORKER], stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'cb_worker.log'), 'w', encoding='utf8'),
                                    text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
         while not CB['p'].stdout.readline().startswith('ready'):
             pass
-    CB['p'].stdin.write(json.dumps({'text': text, 'lang': 'tr', 'ref': CB_REF, 'out': out}, ensure_ascii=False) + '\n')
+    CB['p'].stdin.write(json.dumps({'text': spoken(text), 'lang': 'tr', 'ref': CB_REF, 'out': out}, ensure_ascii=False) + '\n')
     CB['p'].stdin.flush()
     while not (ln := CB['p'].stdout.readline()).startswith('ok'):
         if not ln:
@@ -145,7 +152,7 @@ def hear(a, text, sr=44100):
 def takes(text):
     import glob, hashlib
     os.makedirs(CACHE, exist_ok=True)
-    h = os.path.join(CACHE, hashlib.md5(text.encode()).hexdigest()[:12])
+    h = os.path.join(CACHE, hashlib.md5(spoken(text).encode()).hexdigest()[:12])
     return h, sorted(glob.glob(h + '-*.wav'))
 
 

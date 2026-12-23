@@ -82,7 +82,12 @@ async function storyA() {
   }
 
   const hook = strip(pickKisaca(latest.content) || latest.excerpt || latest.title);
-  const url = await buildStory(latest.slug, 'f1_kisaca', { title: latest.title, category: latest.category, answer: hook });
+  // KURAL (kullanıcı 23 Aralık 2026): hikayeler birbirine benziyordu. Kısaca satırında belirgin bir tutar/süre varsa
+  // A hikayesi "büyük sayı" (f2_sayi) düzeniyle çıkar, yoksa f1_kisaca. Böylece A her gün aynı düzende olmaz.
+  const num = /(\d[\d.,]*\s?(?:€|\$|₺|TL|euro|avro|dolar|baht|gün|ay|yıl)|%\s?\d[\d.,]*)/i.exec(hook);
+  const url = num && hook.length > 40
+    ? await buildStory(latest.slug, 'f2_sayi', { kicker: (latest.category || 'GEZİCORN').toLocaleUpperCase('tr'), title: latest.title, big: num[1].replace(/\s?(euro|avro)$/i, '€').replace(/\s?dolar$/i, '$').replace(/\s?TL$/, '₺'), sub: hook.length > 150 ? hook.slice(0, hook.lastIndexOf(' ', 147)) + '...' : hook })
+    : await buildStory(latest.slug, 'f1_kisaca', { title: latest.title, category: latest.category, answer: hook });
   if (process.env.DRY_RUN) { console.log('[A] DRY_RUN, paylaşılmadı:', url); return null; }
   const storyId = await postInstagramStory({ image_url: url });
   console.log('[A] Instagram hikaye:', storyId, latest.slug);
@@ -105,7 +110,7 @@ async function storyB() {
   const last = (stateSnap.exists() && stateSnap.data().evergreen_last) || {};
   const today = new Date().toISOString().slice(0, 10);
   const now = Date.now();
-  const ok = pool.filter((e) => !(e.until && e.until < today))
+  const ok = pool.filter((e) => !(e.until && e.until < today) && !(e.from && e.from > today))
     .filter((e) => !last[egKey(e)] || now - last[egKey(e)] > EVERGREEN_GAP_DAYS * 864e5)
     .sort((x, y) => (last[egKey(x)] || 0) - (last[egKey(y)] || 0));
   if (!ok.length) { console.log(`[B] Son ${EVERGREEN_GAP_DAYS} günde atılmamış evergreen kayıt yok, atlanıyor.`); return null; }
