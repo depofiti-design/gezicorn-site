@@ -1282,26 +1282,26 @@ Kategori: Güncel haberler
 |Süre|2026 harç|2027 harç (hesaplanan)|Fark|
 |---|---|---|---|
 |6 ay|2.806,50 TL|3.587,50 TL|+781 TL|
-|1 yıl|4.103,10 TL|5.244,90 TL|+1.142 TL|
-|2 yıl|6.698,60 TL|8.562,80 TL|+1.864 TL|
+|1 yıl|4.103,00 TL|5.244,80 TL|+1.142 TL|
+|2 yıl|6.698,50 TL|8.562,60 TL|+1.864 TL|
 |3 yıl|9.516,00 TL|12.164,30 TL|+2.648 TL|
 |10 yıl|13.410,40 TL|17.142,50 TL|+3.732 TL|
 
-2027 tutarları, 2026 harçlarının %27,83 oranında artırılmasıyla hesaplanmıştır. Kesin tarife yılbaşında yürürlüğe girer, ödeme yapmadan önce tutarı NVİ randevu ekranında kontrol et.
+2026 tutarları 492 sayılı Harçlar Kanunu (8) sayılı tarifeden alındı. 2027 tutarları %27,83 oranıyla, kanunun 10 kuruşa kadarki kesirleri atma kuralına göre hesaplandı. Kesin tarife yılbaşında yürürlüğe girer, ödeme yapmadan önce tutarı NVİ randevu ekranında kontrol et.
 
 ## Defter bedeli de zamlanıyor
 
 Harca ek olarak her pasaport için ayrıca **defter bedeli** ödenir ve bu bedel pasaportun süresine göre değişmez. 2026'da yaklaşık 1.351 TL olan defter bedelinin 2027'de yaklaşık **1.726 TL** olması bekleniyor. Bu yüzden toplam maliyet şöyle oluyor:
 
 - 10 yıllık pasaport: yaklaşık 17.142,50 + 1.726 = **18.868 TL**
-- 1 yıllık pasaport: yaklaşık 5.244,90 + 1.726 = **6.971 TL**
+- 1 yıllık pasaport: yaklaşık 5.244,80 + 1.726 = **6.971 TL**
 - 6 aylık pasaport: yaklaşık 3.587,50 + 1.726 = **5.313 TL**
 
 Yeşil (hususi) pasaport sahipleri ve harçtan muaf tutulan öğrenciler harç ödemez, sadece defter bedelini öder. Yani zam onları da defter bedeli kadar etkiler. Pasaport türleri arasındaki farkları [bordo, yeşil ve gri pasaport rehberimizde](/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/) anlattık.
 
 ## Hangi süre daha mantıklı?
 
-Yıllık maliyete bölünce en ucuz seçenek açık ara 10 yıllık pasaport: yılına yaklaşık 1.714 TL harç düşüyor. 1 yıllık pasaportta bu rakam 5.244,90 TL. Kısa süreli pasaportu ancak kısa vadede tek bir seyahat için gerçekten gerekiyorsa düşün.
+Yıllık maliyete bölünce en ucuz seçenek açık ara 10 yıllık pasaport: yılına yaklaşık 1.714 TL harç düşüyor. 1 yıllık pasaportta bu rakam 5.244,80 TL. Kısa süreli pasaportu ancak kısa vadede tek bir seyahat için gerçekten gerekiyorsa düşün.
 
 ## Zamdan önce ne yapmalı?
 

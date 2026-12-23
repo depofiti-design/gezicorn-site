@@ -1,0 +1,65 @@
+{
+ "theme": "teal",
+ "caption": "Pasaport harcı 1 Ocak 2027'de yüzde 27,83 artıyor. 10 yıllık pasaportun harcı 13.410,40 TL'den 17.142,50 TL'ye çıkıyor, defter bedeli ayrıca ödeniyor.\n\nTüm süreler 2. sayfada. Yenileme yaklaşıyorsa başvuruyu 31 Aralık'tan önce tamamlamak en güvenli yol.\n\nKaydet, pasaportu yakında bitecek birine gönder.\n\nSenin pasaportun ne zaman bitiyor?\n\nDetaylı rehber: gezicorn.com\n\n#pasaport #pasaportharci #yurtdisi #seyahat #harc",
+ "slides": [
+  {
+   "type": "cover",
+   "icon": "passport_control",
+   "kicker": "1 Ocak 2027",
+   "title": [
+    {"t": "10 yıllık pasaport harcı"},
+    {"t": "17.142 TL oluyor", "hl": true}
+   ],
+   "sub": "Bugün 13.410 TL, fark 3.732 TL",
+   "badge": "Tüm süreler içeride"
+  },
+  {
+   "type": "rows",
+   "icon": "chart_increasing",
+   "title": "2026 ve 2027 harçları",
+   "sub": "Artış oranı %27,83",
+   "rows": [
+    {"icon": "hourglass_done", "tone": "dark", "label": "6 ay", "value": "2.806,50 → 3.587,50 TL"},
+    {"icon": "calendar", "tone": "dark", "label": "1 yıl", "value": "4.103 → 5.244,80 TL"},
+    {"icon": "calendar", "tone": "dark", "label": "2 yıl", "value": "6.698,50 → 8.562,60 TL"},
+    {"icon": "calendar", "tone": "dark", "label": "3 yıl", "value": "9.516 → 12.164,30 TL"},
+    {"icon": "money_bag", "tone": "yellow", "label": "10 yıl", "value": "13.410,40 → 17.142,50 TL"}
+   ],
+   "note": "Defter bedeli bu tutarlara dahil değil, ayrıca ödenir"
+  },
+  {
+   "type": "rows",
+   "icon": "balance_scale",
+   "title": "Hangi süre mantıklı?",
+   "sub": "Yıllık maliyete bölünce",
+   "rows": [
+    {"icon": "check_mark_button", "tone": "green", "label": "10 yıllık, yılına", "value": "yaklaşık 1.714 TL"},
+    {"icon": "cross_mark", "tone": "red", "label": "1 yıllık, yılına", "value": "5.244,80 TL"},
+    {"icon": "light_bulb", "tone": "dark", "label": "Kısa süreli pasaport", "value": "Sadece tek acil seyahat için"}
+   ]
+  },
+  {
+   "type": "rows",
+   "icon": "alarm_clock",
+   "title": "Zamdan önce ne yapmalı?",
+   "sub": "Yenileme yaklaşıyorsa",
+   "rows": [
+    {"icon": "receipt", "tone": "green", "label": "1", "value": "Harcı 31 Aralık'tan önce öde"},
+    {"icon": "spiral_calendar", "tone": "green", "label": "2", "value": "Randevuyu yıl bitmeden al"},
+    {"icon": "identification_card", "tone": "green", "label": "3", "value": "Başvuruyu 2026'da tamamla"},
+    {"icon": "warning", "tone": "yellow", "label": "Dikkat", "value": "Ocak başvurusunda fark riski var"}
+   ]
+  },
+  {
+   "type": "outro",
+   "icon": "bookmark",
+   "title": "Kaydet, lazım olur",
+   "checks": [
+    {"icon": "money_bag", "t": "10 yıllık harç 17.142,50 TL"},
+    {"icon": "calendar", "t": "Zam 1 Ocak 2027'de"},
+    {"icon": "identification_card", "t": "Başvuruyu yıl bitmeden yap"}
+   ],
+   "disclaimer": "Kaynak: 492 sayılı Harçlar Kanunu, VUK Tebliği 599 (RG 24.11.2026). 2027 tutarları hesaplanmıştır."
+  }
+ ]
+}
