@@ -1862,7 +1862,8 @@
           "icon": "bed",
           "unit": "TUZAK",
           "top": "PARANI YAKAN",
-          "say": "Otel rezervasyonunda paranı yakan yedi tuzak. Birincisini herkes yapıyor, kaydet."
+          "say": "Otel rezervasyonunda paranı yakan yedi tuzak. Birincisini herkes yapıyor, kaydet.",
+          "photo": "k3"
         },
         {
           "type": "item",
@@ -1945,7 +1946,8 @@
           "icon": "bag",
           "unit": "ADIM",
           "top": "HAVALİMANINDA",
-          "say": "Bagajın kaybolursa ne yapmalısın? Bu beş adımı bilmeyen hakkını kaybediyor, kaydet."
+          "say": "Bagajın kaybolursa ne yapmalısın? Bu beş adımı bilmeyen hakkını kaybediyor, kaydet.",
+          "photo": "k1"
         },
         {
           "type": "item",
@@ -2012,7 +2014,8 @@
           "icon": "ticket",
           "unit": "HAK",
           "top": "HAVAYOLU SÖYLEMEZ",
-          "say": "Uçuşun iptal oldu ya da rötar yaptı. Havayolunun sana söylemediği altı hak, kaydet."
+          "say": "Uçuşun iptal oldu ya da rötar yaptı. Havayolunun sana söylemediği altı hak, kaydet.",
+          "photo": "k2"
         },
         {
           "type": "item",
@@ -2087,7 +2090,8 @@
           "icon": "visa",
           "unit": "HATA",
           "top": "YENİ BAŞLAYANLARIN",
-          "say": "İlk yurt dışı seyahatinde yapılan yedi hata. Altıncısı gümrükte başını yakabilir, kaydet."
+          "say": "İlk yurt dışı seyahatinde yapılan yedi hata. Altıncısı gümrükte başını yakabilir, kaydet.",
+          "photo": "k2"
         },
         {
           "type": "item",
