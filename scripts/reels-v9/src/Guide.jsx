@@ -170,18 +170,19 @@ const Hook = ({ s, r, items }) => {
 
 const Item = ({ s, k, theme, hf }) => {
   const f = useCurrentFrame();
-  const pill = sp(f, 2, { damping: 10 }), ic = sp(f, 6, { damping: 9, mass: 0.8 }), lt = sp(f, 12), num = sp(f, 10, { damping: 7 });
-  const bob = Math.sin(f / 14) * 10;
+  const E = (d, len = 12) => interpolate(f, [d, d + len], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const pill = E(0), ic = E(3, 14), lt = E(8), num = E(10, 8);
+  const bob = Math.sin(f / 18) * 5;
   const Icon = ICONS[s.icon] || ICONS.pin;
   return (
     <AbsoluteFill style={{ alignItems: 'center', fontFamily: F }}>
-      <div style={{ position: 'absolute', top: 300, transform: `scale(${pill})`, background: theme, color: '#fff', fontWeight: 800, fontSize: 50, padding: '14px 40px', borderRadius: 50, border: `5px solid ${P.ink}`, boxShadow: `6px 6px 0 ${P.ink}`, letterSpacing: 1 }}>{s.pill}</div>
-      <div style={{ position: 'absolute', top: 440, width: 600, height: 560, background: P.card, borderRadius: 48, border: `6px solid ${P.ink}`, boxShadow: `16px 16px 0 ${P.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${ic}) rotate(${(1 - ic) * -10}deg)` }}>
-        {hf ? <Img src={staticFile(`img/hf/ikon/${HF[s.icon]}.png`)} style={{ width: 400, height: 400, objectFit: 'contain', transform: `translateY(${bob}px) rotate(${Math.sin(f / 20) * 3}deg)`, filter: 'drop-shadow(0 18px 22px rgba(20,32,43,.25))' }} />
-          : <svg width="420" height="420" viewBox="0 0 200 200" style={{ transform: `translateY(${bob}px) rotate(${Math.sin(f / 20) * 3}deg)` }}>{Icon(theme)}</svg>}
-        <div style={{ position: 'absolute', top: -44, left: -44, width: 120, height: 120, borderRadius: 60, background: P.or, border: `6px solid ${P.ink}`, color: '#fff', fontWeight: 800, fontSize: 70, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${num})` }}>{k}</div>
+      <div style={{ position: 'absolute', top: 300, opacity: pill, transform: `translateY(${(1 - pill) * 24}px)`, background: theme, color: '#fff', fontWeight: 800, fontSize: 50, padding: '14px 40px', borderRadius: 50, border: `5px solid ${P.ink}`, boxShadow: `6px 6px 0 ${P.ink}`, letterSpacing: 1 }}>{s.pill}</div>
+      <div style={{ position: 'absolute', top: 440, width: 600, height: 560, background: P.card, borderRadius: 48, border: `6px solid ${P.ink}`, boxShadow: `16px 16px 0 ${P.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: ic, transform: `translateY(${(1 - ic) * 40}px) scale(${0.94 + 0.06 * ic})` }}>
+        {hf ? <Img src={staticFile(`img/hf/ikon/${HF[s.icon]}.png`)} style={{ width: 400, height: 400, objectFit: 'contain', transform: `translateY(${bob}px) rotate(0deg)`, filter: 'drop-shadow(0 18px 22px rgba(20,32,43,.25))' }} />
+          : <svg width="420" height="420" viewBox="0 0 200 200" style={{ transform: `translateY(${bob}px)` }}>{Icon(theme)}</svg>}
+        <div style={{ position: 'absolute', top: -44, left: -44, width: 120, height: 120, borderRadius: 60, background: P.or, border: `6px solid ${P.ink}`, color: '#fff', fontWeight: 800, fontSize: 70, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: num, transform: `scale(${0.8 + 0.2 * num})` }}>{k}</div>
       </div>
-      <div style={{ position: 'absolute', top: 1060, left: 60, right: 60, background: P.ink, borderRadius: 26, padding: '28px 36px 30px 50px', overflow: 'hidden', transform: `translateX(${(1 - lt) * -1100}px)` }}>
+      <div style={{ position: 'absolute', top: 1060, left: 60, right: 60, background: P.ink, borderRadius: 26, padding: '28px 36px 30px 50px', overflow: 'hidden', opacity: lt, transform: `translateY(${(1 - lt) * 30}px)` }}>
         <div style={{ position: 'absolute', left: 0, top: 0, bottom: 0, width: 16, background: P.or }} />
         <div style={{ color: '#fff', fontWeight: 800, fontSize: s.title.length > 22 ? 56 : 66, lineHeight: 1.05 }}>{up(s.title)}</div>
         <div style={{ color: '#fff', opacity: 0.8, fontWeight: 600, fontSize: 38, marginTop: 10 }}>{s.sub}</div>
@@ -214,10 +215,10 @@ const Captions = ({ al, total }) => {
   const c = cs[i];
   const p = spring({ frame: Math.round((t - c[0].s) * FPS), fps: FPS, config: { damping: 14 } });
   return (
-    <div style={{ position: 'absolute', left: 60, right: 60, top: 1330, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '4px 28px', fontFamily: F, transform: `scale(${0.88 + 0.12 * p})` }}>
+    <div style={{ position: 'absolute', left: 60, right: 60, top: 1330, textAlign: 'center', lineHeight: 1.25, fontSize: 62, fontWeight: 800, wordSpacing: 6, fontFamily: F, opacity: Math.min(1, 0.4 + p), transform: `translateY(${(1 - p) * 10}px)` }}>
       {c.map((w, k) => {
         const on = t >= w.s - 0.03, cur = on && t < w.e + 0.05;
-        return <span key={k} style={{ fontWeight: 800, fontSize: 62, color: cur ? P.or : on ? P.ink : 'rgba(20,32,43,.35)', transform: cur ? 'scale(1.04)' : 'none', whiteSpace: 'nowrap' }}>{w.w}</span>;
+        return <React.Fragment key={k}>{k > 0 && ' '}<span style={{ fontWeight: 800, fontSize: 62, wordSpacing: 0, color: cur ? P.or : on ? P.ink : 'rgba(20,32,43,.35)', whiteSpace: 'nowrap' }}>{w.w}</span></React.Fragment>;
       })}
     </div>
   );
@@ -242,7 +243,6 @@ export const Guide = ({ n, al, aud }) => {
   return (
     <AbsoluteFill style={{ fontFamily: F }}>
       <Bg theme={theme} />
-      <Audio src={staticFile('sfx/bed.mp3')} volume={0.06} loop />
       <Audio src={staticFile(`audio/${aud || n}.mp3`)} volume={1} />
       {r.scenes.map((s, i) => {
         const [a, b] = tm[i];
@@ -258,9 +258,7 @@ export const Guide = ({ n, al, aud }) => {
               </Out>
             </Sequence>
             {s.type === 'item' && <Sequence from={a} durationInFrames={dur}><Progress k={idx} n={nItems} f0={0} /></Sequence>}
-            {i > 0 && r.leak !== false && <Sequence from={a - 7} durationInFrames={16}><Leak src={i % 2 ? 'g11' : 'g14'} /></Sequence>}
-            {i > 0 && <Sequence from={a - 3} durationInFrames={20}><Audio src={staticFile('sfx/whoosh.mp3')} volume={0.25} /></Sequence>}
-            {s.type === 'item' && <Sequence from={a + 8} durationInFrames={20}><Audio src={staticFile('sfx/pop.wav')} volume={0.3} /></Sequence>}
+            {i > 0 && r.leak === true && <Sequence from={a - 7} durationInFrames={16}><Leak src={i % 2 ? 'g11' : 'g14'} /></Sequence>}
           </React.Fragment>
         );
       })}

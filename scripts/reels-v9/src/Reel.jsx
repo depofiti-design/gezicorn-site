@@ -45,6 +45,11 @@ export const words = (al) => {
       out.splice(i, 2);
     }
   }
+  // TTS için fonetik yazılan "çek inde" altyazıda "check-in'de" görünsün
+  for (let i = out.length - 2; i >= 0; i--) {
+    const m = /^çek$/i.test(out[i].w) && out[i + 1].w.match(/^in(i|de|e|den)?([^\wçğıöşü]*)$/i);
+    if (m) { out[i] = { w: 'check-in' + (m[1] ? "'" + m[1] : '') + m[2], s: out[i].s, e: out[i + 1].e }; out.splice(i + 1, 1); }
+  }
   return numify(out);
 };
 // Altyazıda yazıyla söylenen sayıları rakama çevir ("on üç bin dört yüz liradan" -> "13.400 liradan")
