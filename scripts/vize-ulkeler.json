@@ -1,0 +1,2844 @@
+[
+ {
+  "u": "ABD",
+  "b": "Amerika",
+  "s": "abd-vizesi-neden-bu-kadar-zor",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "B1/B2 vizesi ve mülakat."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Afganistan",
+  "b": "Güney Asya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Almanya",
+  "b": "Avrupa",
+  "s": "almanya-vizesi-nasil-alinir",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Andorra",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Fransa ya da İspanya üzerinden girildiği için çift ya da çok girişli Schengen vizesi gerekir."
+  },
+  "py": {
+   "t": "u",
+   "k": "Teyit et",
+   "n": "Yeşil pasaport için resmi kaynaktan kontrol et. Bordo kuralı geçerli olmayabilir."
+  }
+ },
+ {
+  "u": "Angola",
+  "b": "Afrika",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Antigua-Barbuda",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Arjantin",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Arnavutluk",
+  "b": "Balkanlar",
+  "s": "balkanlara-vizesiz-gidilir-mi-turkler-icin",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "İlk giriş tarihinden itibaren sayılır."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Özel pasaport da kapsamda."
+  }
+ },
+ {
+  "u": "Avustralya",
+  "b": "Okyanusya",
+  "s": "avustralya-vizesi-turkler-icin-ne-kadar-zor",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Subclass 600 ziyaretçi vizesi."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Avusturya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Azerbaycan",
+  "b": "Kafkasya",
+  "s": "azerbaycana-kimlikle-giris-var-mi-turkler-icin",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Bahamalar",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Bahreyn",
+  "b": "Orta Doğu",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Bangladeş",
+  "b": "Güney Asya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Barbados",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "6 ay",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Belarus",
+  "b": "Doğu Avrupa",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Belçika",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Belize",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Benin",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Bolivya",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Bosna-Hersek",
+  "b": "Balkanlar",
+  "s": "balkanlara-vizesiz-gidilir-mi-turkler-icin",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Transit geçişe de izin var."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Hususi pasaport da kapsamda."
+  }
+ },
+ {
+  "u": "Botsvana",
+  "b": "Afrika",
+  "pb": {
+   "t": "v",
+   "k": "365 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "365 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Brezilya",
+  "b": "Amerika",
+  "s": "brezilya-vizesi-turkler-icin-gerekli-mi",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Brunei",
+  "b": "Güneydoğu Asya",
+  "pb": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Bulgaristan",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Burkina Faso",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Burundi",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Butan",
+  "b": "Güney Asya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Cabo Verde",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "Cezayir",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Cibuti",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Çad",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Çekya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Çin",
+  "b": "Doğu Asya",
+  "s": "cin-vizesi-turkler-icin-nasil-alinir",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Danimarka",
+  "b": "Avrupa",
+  "s": "danimarka-schengen-vizesinde-bekleme-listesi-basladi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Doğu Timor",
+  "b": "Güneydoğu Asya",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Vize sınır kapısında alınır."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "Dominika",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "21 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "21 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Dominik Cumhuriyeti",
+  "b": "Amerika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Vize havalimanında alınır."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Dubai (BAE)",
+  "b": "Orta Doğu",
+  "s": "dubai-vizesi-turkler-icin-bordo-yesil-pasaport",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Bordo pasaportla vize gerekiyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Hususi, hizmet ve diplomatik pasaport vizeden muaf."
+  }
+ },
+ {
+  "u": "Ekvator",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Ekvator Ginesi",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "El Salvador",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Endonezya",
+  "b": "Güneydoğu Asya",
+  "s": "endonezya-bali-vizesi-turkler-icin-kurallar",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Varışta QR kodlu giriş beyanı (All Indonesia) doldurulur."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Eritre",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Ermenistan",
+  "b": "Kafkasya",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "1 Ocak 2026 itibarıyla 21 günlük e-vize."
+  }
+ },
+ {
+  "u": "Estonya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Esvatini",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Sınırda ücretsiz giriş damgası, 30 gün."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "Etiyopya",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Fas",
+  "b": "Afrika",
+  "s": "fas-vizesi-turkler-icin-gerekli-mi",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Fiji",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Fildişi Sahili",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Filipinler",
+  "b": "Güneydoğu Asya",
+  "s": "filipinler-vizesi-turkler-icin-gerekli-mi",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Filistin",
+  "b": "Orta Doğu",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Giriş İsrail üzerinden olduğu için İsrail vizesi gerekir."
+  },
+  "py": {
+   "t": "u",
+   "k": "Teyit et",
+   "n": "Yeşil pasaport için resmi kaynaktan kontrol et. Bordo kuralı geçerli olmayabilir."
+  }
+ },
+ {
+  "u": "Finlandiya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Fransa",
+  "b": "Avrupa",
+  "s": "fransa-schengen-vizesinde-bekleme-listesi-basladi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Gabon",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Gambiya",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Gana",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Gine",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Gine Bissau",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "GKRY (Güney Kıbrıs)",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Grenada",
+  "b": "Amerika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Guatemala",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Guyana",
+  "b": "Amerika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Güney Afrika",
+  "b": "Afrika",
+  "s": "guney-afrika-vizesi-turkler-icin-gerekli-mi",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Sınırda ücretsiz giriş damgası, 30 gün."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Güney Kore",
+  "b": "Doğu Asya",
+  "s": "guney-kore-vize-surecinde-dikkat-edilmesi-gerekenler",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "K-ETA onayı gerekli, en az 72 saat önce alınır."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "K-ETA onayı gerekli, en az 72 saat önce alınır."
+  }
+ },
+ {
+  "u": "Güney Sudan",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Gürcistan",
+  "b": "Kafkasya",
+  "s": "gurcistan-vizesi-turkler-icin-kimlikle-giris-sigorta",
+  "pb": {
+   "t": "v",
+   "k": "1 yıl",
+   "n": "Yeni tip çipli kimlikle de girilir. 2026'dan beri en az 30.000 GEL teminatlı sigorta zorunlu."
+  },
+  "py": {
+   "t": "v",
+   "k": "1 yıl",
+   "n": "Tüm pasaport türleri muaf. Sigorta şartı aynı."
+  }
+ },
+ {
+  "u": "Haiti",
+  "b": "Amerika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Havalimanında 10 USD turist kartı alınır."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Hırvatistan",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Hindistan",
+  "b": "Güney Asya",
+  "s": "hindistan-e-vizesi-turkler-icin-nasil-alinir",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Hollanda",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Hollanda Antilleri (Curaçao vb.)",
+  "b": "Amerika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Honduras",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Hong Kong",
+  "b": "Doğu Asya",
+  "s": "hong-konga-giriste-vize-gerekiyor-mu",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Türk vatandaşları için vizesiz giriş."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İngiltere",
+  "b": "Avrupa",
+  "s": "ingiltere-vizesi-schengenden-farkli-mi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen dışında, ayrı vize gerekiyor."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Irak",
+  "b": "Orta Doğu",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "15 yaş altı ve 50 yaş üstü için 30 gün vizesiz giriş var."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İran",
+  "b": "Orta Doğu",
+  "s": "iran-vizesi-turkler-icin-90-gun-vizesiz-mi",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İrlanda",
+  "b": "Avrupa",
+  "s": "irlanda-vizesi-turkler-icin-gerekli-mi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İspanya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İsrail",
+  "b": "Orta Doğu",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İsveç",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İsviçre",
+  "b": "Avrupa",
+  "s": "isvicre-norvec-schengen-vizesine-dahil-mi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İtalya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "İzlanda",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Jamaika",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Japonya",
+  "b": "Doğu Asya",
+  "s": "japonya-vizesi-turkler-icin-zor-mu",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Turistik ve kısa iş ziyareti için vizesiz."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Tüm pasaport türleri için aynı."
+  }
+ },
+ {
+  "u": "Kamboçya",
+  "b": "Güneydoğu Asya",
+  "s": "kambocya-vizesi-turkler-icin-e-vize-sureci",
+  "pb": {
+   "t": "e",
+   "k": "E-vize ya da varışta",
+   "n": "Ayrıca ücretsiz e-Arrival Card gerekiyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 30 gün",
+   "n": "180 gün içinde 30 güne kadar vizesiz."
+  }
+ },
+ {
+  "u": "Kamerun",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Muafiyet sadece resmi heyetler için."
+  }
+ },
+ {
+  "u": "Kanada",
+  "b": "Amerika",
+  "s": "kanada-vizesi-basvuru-sureci-red-sebepleri",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Ziyaretçi vizesi başvurusu gerekiyor."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Karadağ",
+  "b": "Balkanlar",
+  "s": "karadag-turklere-vize-sarti-getirdi-1-kasim-2026",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Geçerli Schengen, ABD ya da İngiltere vizesi olanlar 30 güne kadar girebilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Katar",
+  "b": "Orta Doğu",
+  "s": "katar-vizesi-turkler-icin-90-gun-vizesiz-mi",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Kazakistan",
+  "b": "Orta Asya",
+  "s": "kazakistana-vizesiz-girmek-mumkun-mu",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "1 Kasım 2026 itibarıyla qazeta.kz üzerinden e-izin başladı, 1 Temmuz 2027den sonra zorunlu."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Tüm pasaport türleri için aynı kural. Pasaport 6 ay geçerli olmalı."
+  }
+ },
+ {
+  "u": "Kenya",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Ücretli eTA başvurusu yapılır."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Kırgızistan",
+  "b": "Orta Asya",
+  "s": "kirgizistan-vizesi-turkler-icin-ne-gerekiyor",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Visa-run ile süre sıfırlanmıyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Bordo ile aynı kural."
+  }
+ },
+ {
+  "u": "Kiribati",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "KKTC",
+  "b": "Avrupa",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Kolombiya",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Komorlar",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "Kongo Cumhuriyeti",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Kongo DC",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Kosova",
+  "b": "Balkanlar",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Kosta Rika",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Kuveyt",
+  "b": "Orta Doğu",
+  "s": "kuveyt-vizesi-turkler-icin-nasil-alinir",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Sınırda ücretsiz vize."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Kuzey Kore",
+  "b": "Doğu Asya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Kuzey Makedonya",
+  "b": "Balkanlar",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Küba",
+  "b": "Amerika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce online giriş formu doldurulur."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Laos",
+  "b": "Güneydoğu Asya",
+  "s": "laos-vizesi-turkler-icin-kapida-mi-e-vize-mi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Lesotho",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Letonya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Liberya",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Libya",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Lihtenştayn",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Litvanya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Lübnan",
+  "b": "Orta Doğu",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Lüksemburg",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Macaristan",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Madagaskar",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "Makao",
+  "b": "Doğu Asya",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Malavi",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Muafiyet sadece resmi görevler için."
+  }
+ },
+ {
+  "u": "Maldivler",
+  "b": "Güney Asya",
+  "s": "maldivler-vizesi-turkler-icin-varista-vize-kac-gun",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Varışta ücretsiz vize verilir."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "Malezya",
+  "b": "Güneydoğu Asya",
+  "s": "malezyaya-kac-gun-vizesiz-kalinabilir",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Varıştan önceki 3 gün içinde ücretsiz MDAC. Pasaport 6 ay geçerli olmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Tüm pasaport türleri için 90 gün. MDAC gerekli."
+  }
+ },
+ {
+  "u": "Mali",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Malta",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Marşal Adaları",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "u",
+   "k": "Teyit et",
+   "n": "Yeşil pasaport için resmi kaynaktan kontrol et. Bordo kuralı geçerli olmayabilir."
+  }
+ },
+ {
+  "u": "Mauritius",
+  "b": "Afrika",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Meksika",
+  "b": "Amerika",
+  "s": "meksika-vizesi-turkler-icin-gerekli-mi",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Havayoluyla girişte e-vize (SAE) alınabilir."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Hususi pasaporta etiket vize gerekir."
+  }
+ },
+ {
+  "u": "Mısır",
+  "b": "Afrika",
+  "s": "misir-vizesi-turkler-icin-e-vize-kapida-vize",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Vize sınır kapısında alınır."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Mikronezya",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Moğolistan",
+  "b": "Doğu Asya",
+  "s": "mogolistan-vizesi-turkler-icin-30-gun-vizesiz-mi",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Moldova",
+  "b": "Doğu Avrupa",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Monako",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Moritanya",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Mozambik",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Myanmar",
+  "b": "Güneydoğu Asya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Namibya",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Varışta ya da online vize."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "Nauru",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Nepal",
+  "b": "Güney Asya",
+  "s": "nepal-vizesi-turkler-icin-varista-mi-alinir",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Nijer",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Nijerya",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Nikaragua",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Norveç",
+  "b": "Avrupa",
+  "s": "isvicre-norvec-schengen-vizesine-dahil-mi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Orta Afrika Cumhuriyeti",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Özbekistan",
+  "b": "Orta Asya",
+  "s": "ozbekistan-vize-kurallari-kalis-suresi",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Otel ya da adres kaydı önemli. Pasaport 6 ay geçerli olmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Pakistan",
+  "b": "Güney Asya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Palau",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Panama",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "3 ay",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "3 ay",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Papua Yeni Gine",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Paraguay",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Peru",
+  "b": "Amerika",
+  "s": "peru-vizesi-turkler-icin-90-gun-vizesiz-mi",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Polonya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Portekiz",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Romanya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Ruanda",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Rusya",
+  "b": "Doğu Avrupa",
+  "s": "rusya-e-vize-basvurusu-nasil-yapilir",
+  "pb": {
+   "t": "e",
+   "k": "E-vize ya da konsolosluk",
+   "n": "Başvuru türü seyahat amacına göre değişir."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün (180 günde 90)",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Samoa",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Sao Tome ve Principe",
+  "b": "Afrika",
+  "pb": {
+   "t": "v",
+   "k": "15 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "15 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Schengen bölgesi",
+  "b": "Avrupa",
+  "s": "schengen-bolgesi-hangi-ulkeleri-kapsiyor",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "29 ülkeyi kapsayan tek Schengen vizesi."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Hususi pasaport Schengen ülkelerinde vizeden muaf."
+  }
+ },
+ {
+  "u": "Senegal",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Seyşeller",
+  "b": "Afrika",
+  "pb": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Önceden Seyahat İzni (TA) başvurusu gerekir."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Sırbistan",
+  "b": "Balkanlar",
+  "s": "balkanlara-vizesiz-gidilir-mi-turkler-icin",
+  "pb": {
+   "t": "v",
+   "k": "6 ayda 90 gün",
+   "n": "Sınırda dönüş bileti ve nakit sorulabilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "6 ayda 90 gün",
+   "n": "Hususi pasaport vizeden muaf."
+  }
+ },
+ {
+  "u": "Sierra Leone",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Singapur",
+  "b": "Güneydoğu Asya",
+  "s": "singapur-vizesi-turkler-icin-kac-gun-vizesiz",
+  "pb": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Slovakya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Slovenya",
+  "b": "Avrupa",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Solomon Adaları",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Somali",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Sri Lanka",
+  "b": "Güney Asya",
+  "s": "sri-lanka-vizesi-eta-turkler-icin-nasil-alinir",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Ücretsiz ETA alınır."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "St. Kitts ve Nevis",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "St. Lucia",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "St. Vincent-Grenadines",
+  "b": "Amerika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Sudan",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Hususi pasaportla da varışta vize."
+  }
+ },
+ {
+  "u": "Surinam",
+  "b": "Amerika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Suriye",
+  "b": "Orta Doğu",
+  "pb": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Bordo pasaportla sınırda harç ödenir."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Suudi Arabistan",
+  "b": "Orta Doğu",
+  "s": "suudi-arabistan-vizesi-turkler-icin-nasil-alinir",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Şili",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Tacikistan",
+  "b": "Orta Asya",
+  "s": "orta-asyada-vizesiz-ulkeler-listesi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Bordo pasaportla vize gerekiyor, resmi portaldan başvurulur."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 60 gün",
+   "n": "Hususi pasaport vizeden muaf. Varıştan sonra adres kaydı gerekir."
+  }
+ },
+ {
+  "u": "Tanzanya",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Tayland",
+  "b": "Güneydoğu Asya",
+  "s": "tayland-vize-muafiyeti-kuru-sezon-rehberi",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Varıştan önce TDAC dijital varış kartı doldurulur."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Tayvan",
+  "b": "Doğu Asya",
+  "s": "tayvan-vizesi-turkler-icin-nasil-alinir",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Ücretsiz e-vize, 30 gün."
+  },
+  "py": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  }
+ },
+ {
+  "u": "Togo",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Tonga",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Trinidad-Tobago",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Tunus",
+  "b": "Afrika",
+  "s": "tunus-vizesi-turkler-icin-gerekli-mi",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Tuvalu",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Türkmenistan",
+  "b": "Orta Asya",
+  "s": "orta-asyada-vizesiz-ulkeler-listesi",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Davet mektubuna bağlı vize, genelde tur operatörüyle."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Davet şartlarına bağlı."
+  }
+ },
+ {
+  "u": "Uganda",
+  "b": "Afrika",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Ukrayna",
+  "b": "Doğu Avrupa",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Umman",
+  "b": "Orta Doğu",
+  "s": "umman-vizesi-turkler-icin-nasil-alinir",
+  "pb": {
+   "t": "v",
+   "k": "30 gün (180 günde 90)",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Uruguay",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Ürdün",
+  "b": "Orta Doğu",
+  "s": "urdun-vizesi-turkler-icin-on-kapida-vize",
+  "pb": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Vanuatu",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "30 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Venezuela",
+  "b": "Amerika",
+  "pb": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Vietnam",
+  "b": "Güneydoğu Asya",
+  "s": "vietnam-vizesi-turkler-icin-e-vize-sureci",
+  "pb": {
+   "t": "e",
+   "k": "E-vize",
+   "n": "Resmi e-vize portalından başvuru yapılır."
+  },
+  "py": {
+   "t": "v",
+   "k": "90 gün",
+   "n": "Hususi, hizmet ve diplomatik pasaport 90 güne kadar vizeden muaf."
+  }
+ },
+ {
+  "u": "Yemen",
+  "b": "Orta Doğu",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Yeni Zelanda",
+  "b": "Okyanusya",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  },
+  "py": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Yola çıkmadan önce konsolosluktan vize alınmalı."
+  }
+ },
+ {
+  "u": "Yunanistan",
+  "b": "Avrupa",
+  "s": "yunan-adalarina-ekspres-vize-turkler-icin-nasil-alinir",
+  "pb": {
+   "t": "x",
+   "k": "Önceden vize",
+   "n": "Schengen vizesiyle girilir."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Zambiya",
+  "b": "Afrika",
+  "pb": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  },
+  "py": {
+   "t": "v",
+   "k": "180 günde 90 gün",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ },
+ {
+  "u": "Zimbabve",
+  "b": "Afrika",
+  "pb": {
+   "t": "e",
+   "k": "E-vize / varışta",
+   "n": "Önceden e-vize ya da girişte vize alınabiliyor."
+  },
+  "py": {
+   "t": "v",
+   "k": "Vizesiz",
+   "n": "Dışişleri listesine göre vizeden muaf."
+  }
+ }
+]
