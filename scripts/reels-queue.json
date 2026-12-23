@@ -3546,6 +3546,11 @@
     "commented_at": "2026-12-23T05:32:00.170Z",
     "comment_result": {
       "facebook": "1993520498022822_4713533882227007"
+    },
+    "replaced": {
+      "note": "23 Ara: hatali surum, duzeltilmisi 129b",
+      "fb_deleted": "silindi 1993520498022822",
+      "ig_old_manual_delete": "17919312309561811"
     }
   },
   {
@@ -3652,5 +3657,29 @@
     "comment_fb": "2027 pasaport harçları, defter bedeli ve zamdan önce yapılacaklar: https://www.gezicorn.com/yazi/2027-pasaport-harci-ne-kadar/",
     "published_id": null,
     "published_at": null
+  },
+  {
+    "id": "reel-129b-reel-v9-129-havalimaninda-7-hata",
+    "platform": "reel_both",
+    "publish_at": "2026-12-23T09:17:32.785Z",
+    "video_url": "https://www.gezicorn.com/img/social/reels-web/reel-v9-129-havalimaninda-7-hata.mp4",
+    "title": "Havalimanında para ve zaman kaybettiren 7 hata",
+    "caption_ig": "Havalimanında para ve zaman kaybettiren 7 hata ✈️ Kaydet.\n\n1. Powerbank bavula girmez, yedek lityum pil sadece kabinde\n2. Kabinde sıvılar 100 ml kaplarda, şeffaf 1 litrelik poşette (çoğu havalimanı)\n3. Pek çok ülke dönüşten sonra 6 ay geçerli pasaport ister\n4. Bazı ucuz havayolları kontuarda check-in ücreti alır: online yap\n5. Kabin çantası ölçüsü havayoluna göre değişir, kapıda ek ücret çıkabilir\n6. Dış hatta en az 3 saat önce orada ol\n7. Havalimanında döviz kuru genelde kötü, sadece ihtiyacın kadar bozdur\n\nYakında uçacak birine gönder. Ayrıntılar gezicorn.com'da.\n\n#havalimanı #seyahat #ucakbileti #seyahatipuclari #yurtdisi",
+    "caption_fb": "Havalimanında para ve zaman kaybettiren 7 hata: powerbank bavula girmez, kabinde sıvılar 100 ml kaplarda, pek çok ülke dönüşten sonra 6 ay geçerli pasaport ister, bazı ucuz havayolları kontuarda check-in ücreti alır, kabin çantası ölçüsü havayoluna göre değişir, dış hatta 3 saat önce git, havalimanında yüklü döviz bozdurma.\n\nSen hangisini yaşadın?\n\nDetaylar: https://www.gezicorn.com/yazi/apis-nedir-check-inde-pasaport-bilgisi-neden-isteniyor/",
+    "published_id": {
+      "instagram": "17899311411432920",
+      "facebook": "1195162419573937"
+    },
+    "published_at": "2026-12-23T09:17:32.785Z",
+    "article_slug": "apis-nedir-check-inde-pasaport-bilgisi-neden-isteniyor",
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/havalimaninda-7-hata-cover.jpg",
+    "youtube_short": {
+      "id": "nUscVDOIdmo",
+      "publish_at": "2026-12-23T06:05:00.000Z"
+    },
+    "commented_at": "2026-12-23T05:32:00.170Z",
+    "comment_result": {
+      "facebook": "1993520498022822_4713533882227007"
+    }
   }
 ]
