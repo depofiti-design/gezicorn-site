@@ -217,7 +217,7 @@ const Captions = ({ al, total }) => {
     <div style={{ position: 'absolute', left: 60, right: 60, top: 1330, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '4px 28px', fontFamily: F, transform: `scale(${0.88 + 0.12 * p})` }}>
       {c.map((w, k) => {
         const on = t >= w.s - 0.03, cur = on && t < w.e + 0.05;
-        return <span key={k} style={{ fontWeight: 800, fontSize: 62, color: cur ? P.or : on ? P.ink : 'rgba(20,32,43,.35)', transform: cur ? 'scale(1.04)' : 'none' }}>{w.w}</span>;
+        return <span key={k} style={{ fontWeight: 800, fontSize: 62, color: cur ? P.or : on ? P.ink : 'rgba(20,32,43,.35)', transform: cur ? 'scale(1.04)' : 'none', whiteSpace: 'nowrap' }}>{w.w}</span>;
       })}
     </div>
   );

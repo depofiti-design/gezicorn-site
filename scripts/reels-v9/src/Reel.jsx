@@ -105,12 +105,16 @@ const numify = (ws) => {
   }
   return out;
 };
+// Kullanıcı 23 Ara 2026: "gezicorn.com" altyazıda eksik/bölünmüş/kesik çıkmasın, tek parça ve kendi satırında görünsün.
+export const isSite = (w) => /gezicorn\.com/i.test(w);
+export const capTxt = (w) => (isSite(w) ? w.replace(/gezicorn\.com/i, 'gezicorn.com') : up(w));
 export const chunks = (ws) => {
   const out = []; let cur = [];
   ws.forEach((w, i) => {
+    if (isSite(w.w) && cur.length) { out.push(cur); cur = []; }
     cur.push(w);
     const len = cur.map((x) => x.w).join(' ').length;
-    if (cur.length >= 4 || len > 22 || /[.,:!?]$/.test(w.w) || i === ws.length - 1) { out.push(cur); cur = []; }
+    if (isSite(w.w) || cur.length >= 4 || len > 22 || /[.,:!?]$/.test(w.w) || i === ws.length - 1) { out.push(cur); cur = []; }
   });
   return out;
 };
@@ -521,7 +525,7 @@ const Captions = ({ al, total }) => {
       {c.map((w, k) => {
         const on = t >= w.s - 0.03;
         const cur = on && t < w.e + 0.05;
-        return <span key={k} style={{ fontWeight: 800, fontSize: 64, color: cur ? C.ink : on ? C.paper : 'rgba(255,251,245,.45)', background: cur ? C.yl : 'transparent', padding: '0 10px', borderRadius: 12, textShadow: cur ? 'none' : `4px 4px 0 ${C.ink}`, transform: cur ? 'scale(1.08)' : 'none' }}>{up(w.w)}</span>;
+        return <span key={k} style={{ fontWeight: 800, fontSize: 64, color: cur ? C.ink : on ? C.paper : 'rgba(255,251,245,.45)', background: cur ? C.yl : 'transparent', padding: '0 10px', borderRadius: 12, textShadow: cur ? 'none' : `4px 4px 0 ${C.ink}`, transform: cur ? 'scale(1.08)' : 'none', whiteSpace: 'nowrap' }}>{capTxt(w.w)}</span>;
       })}
     </div>
   );

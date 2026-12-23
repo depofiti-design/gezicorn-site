@@ -110,6 +110,11 @@ async function storyB() {
   const last = (stateSnap.exists() && stateSnap.data().evergreen_last) || {};
   const today = new Date().toISOString().slice(0, 10);
   const now = Date.now();
+  // Öne çıkan serisi (story-highlights.json, 23 Ara 2026): seri günü B atlanır (blok bozulmasın),
+  // serideki kayıtlar da evergreen'de 21 gün atılmış sayılır (tekrar olmasın).
+  const hl = JSON.parse(readFileSync(path.join(HERE, 'story-highlights.json'), 'utf-8')).items;
+  if (hl.some((h) => h.at.slice(0, 10) === today)) { console.log('[B] Bugün öne çıkan serisi var, atlanıyor.'); return null; }
+  for (const h of hl) { const t = Date.parse(h.at), k = egKey(h); if (t <= now && (!last[k] || last[k] < t)) last[k] = t; }
   const ok = pool.filter((e) => !(e.until && e.until < today) && !(e.from && e.from > today))
     .filter((e) => !last[egKey(e)] || now - last[egKey(e)] > EVERGREEN_GAP_DAYS * 864e5)
     .sort((x, y) => (last[egKey(x)] || 0) - (last[egKey(y)] || 0));

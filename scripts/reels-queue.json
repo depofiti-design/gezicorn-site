@@ -3211,5 +3211,75 @@
         "gezicorn"
       ]
     }
+  },
+  {
+    "id": "hl-kam-1",
+    "platform": "story_ig",
+    "publish_at": "2026-12-24T08:00:00Z",
+    "highlight": "Kamboçya",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-1.jpg"
+  },
+  {
+    "id": "hl-kam-2",
+    "platform": "story_ig",
+    "publish_at": "2026-12-24T08:30:00Z",
+    "highlight": "Kamboçya",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-2.jpg"
+  },
+  {
+    "id": "hl-kam-3",
+    "platform": "story_ig",
+    "publish_at": "2026-12-24T09:00:00Z",
+    "highlight": "Kamboçya",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-3.jpg"
+  },
+  {
+    "id": "hl-kam-4",
+    "platform": "story_ig",
+    "publish_at": "2026-12-24T09:30:00Z",
+    "highlight": "Kamboçya",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-4.jpg"
+  },
+  {
+    "id": "hl-kam-5",
+    "platform": "story_ig",
+    "publish_at": "2026-12-24T10:00:00Z",
+    "highlight": "Kamboçya",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-5.jpg"
+  },
+  {
+    "id": "hl-avr-1",
+    "platform": "story_ig",
+    "publish_at": "2026-12-25T08:00:00Z",
+    "highlight": "Avrupa",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-1.jpg"
+  },
+  {
+    "id": "hl-avr-2",
+    "platform": "story_ig",
+    "publish_at": "2026-12-25T08:30:00Z",
+    "highlight": "Avrupa",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-2.jpg"
+  },
+  {
+    "id": "hl-avr-3",
+    "platform": "story_ig",
+    "publish_at": "2026-12-25T09:00:00Z",
+    "highlight": "Avrupa",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-3.jpg"
+  },
+  {
+    "id": "hl-haz-1",
+    "platform": "story_ig",
+    "publish_at": "2026-12-25T09:30:00Z",
+    "highlight": "Hazırlık",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-1.jpg"
+  },
+  {
+    "id": "hl-haz-2",
+    "platform": "story_ig",
+    "publish_at": "2026-12-25T10:00:00Z",
+    "highlight": "Hazırlık",
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-2.jpg"
   }
 ]
