@@ -7,7 +7,7 @@
 import { readFileSync, writeFileSync } from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { postInstagramStory, postInstagramCarousel, postInstagramReel, postFacebookLink, postFacebookVideo, postFacebookComment, postInstagramComment } from './lib-social.js';
+import { postFacebook, postInstagramStory, postInstagramCarousel, postInstagramReel, postFacebookLink, postFacebookVideo, postFacebookComment, postInstagramComment } from './lib-social.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const QUEUE = path.join(__dirname, 'reels-queue.json');
@@ -23,7 +23,7 @@ const TR_OFFSET_MS = 3 * 3600 * 1000; // Türkiye saati UTC+3, takvim günü bun
 const trDay = (iso) => new Date(new Date(iso).getTime() + TR_OFFSET_MS).toISOString().slice(0, 10);
 // story_ig (23 Ara 2026, öne çıkan serisi): hikaye reel limitine sayılmaz.
 // carousel_ig (23 Ara 2026): kaydırmalı post, günde 2, reel limitine sayılmaz.
-const plats = (x) => x.platform === 'story_ig' || x.platform === 'carousel_ig' ? [] : x.platform === 'reel_fb' || x.platform === 'facebook_link' ? ['fb'] : x.platform === 'reel_ig' ? ['ig'] : ['ig', 'fb'];
+const plats = (x) => x.platform === 'story_ig' || x.platform === 'carousel_ig' ? [] : x.platform === 'reel_fb' || x.platform === 'facebook_link' || x.platform === 'photo_fb' ? ['fb'] : x.platform === 'reel_ig' ? ['ig'] : ['ig', 'fb'];
 
 const todayKey = trDay(new Date(now).toISOString());
 const state = {};
@@ -59,6 +59,8 @@ if (item.platform === 'story_ig') {
   result = { instagram_story: await postInstagramStory({ image_url: item.image_url }) };
 } else if (item.platform === 'carousel_ig') {
   result = { instagram_carousel: await postInstagramCarousel({ image_urls: item.image_urls, caption: item.caption_ig }) };
+} else if (item.platform === 'photo_fb') {
+  result = { facebook: await postFacebook({ image_url: item.image_url, caption: item.caption_fb }) };
 } else if (item.platform === 'facebook_link') {
   result = { facebook: await postFacebookLink({ link: item.link, message: item.message }) };
 } else if (item.platform === 'reel_ig') {
@@ -86,16 +88,12 @@ if (due.length > 1) console.log(`Not: ${due.length - 1} öğe daha vadesi gelmi�
 // Yayından hemen sonra site linkli bir tanıtım yorumu atar (kullanıcı 14 Kasım 2026). Composio'da yorum
 // SABİTLEME aksiyonu yok, sadece oluşturma var; sabitlemek istenirse Meta uygulamasından elle yapılmalı.
 if (item.article_slug) {
-  const msg = `Bu konu ve ücretsiz rota planı önerileri dahil daha fazla pratik bilgi için yazımıza bakabilirsin: https://www.gezicorn.com/yazi/${item.article_slug}/`;
+  const msg = item.comment_fb || `Bu konu ve ücretsiz rota planı önerileri dahil daha fazla pratik bilgi için yazımıza bakabilirsin: https://www.gezicorn.com/yazi/${item.article_slug}/`;
   const commentResult = {};
   try {
     if (result.facebook) commentResult.facebook = await postFacebookComment({ object_id: result.facebook, message: msg });
   } catch (e) { console.error('[yorum/FB] hata:', e.message || e); }
-  if (result.instagram) {
-    await new Promise((r) => setTimeout(r, 20000));
-    try { commentResult.instagram = await postInstagramComment({ ig_media_id: result.instagram, message: msg }); }
-    catch (e) { console.error('[yorum/IG] hata:', e.message || e); }
-  }
+  // Instagram'a link yorumu YOK (kullanıcı 23 Ara: IG yorumunda link tıklanmıyor), sadece Facebook.
   item.commented_at = new Date().toISOString();
   item.comment_result = commentResult;
 }

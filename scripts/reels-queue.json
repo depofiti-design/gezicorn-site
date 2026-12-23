@@ -3524,5 +3524,49 @@
     "published_at": null,
     "article_slug": "apis-nedir-check-inde-pasaport-bilgisi-neden-isteniyor",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/havalimaninda-7-hata-cover.jpg"
+  },
+  {
+    "id": "c01-powerbank-2027-fb",
+    "platform": "photo_fb",
+    "publish_at": "2026-12-25T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c01-powerbank-2027/fb.jpg",
+    "caption_fb": "1 Ocak 2027'den itibaren uçakta powerbank kuralı değişiyor.\n\n🔋 100 Wh üstü powerbank yolcuya tamamen yasak.\n🔋 Kişi başı en fazla 2 powerbank.\n🔋 Bagaja vermek zaten yasak, sadece kabinde.\n🔋 Kaç Wh olduğunu bulmak için: mAh × 3,7 ÷ 1000. 20.000 mAh yaklaşık 74 Wh eder, sorun yok. 30.000 mAh 111 Wh eder, artık alınmıyor.\n\nKural IATA'nın yeni düzenlemesinden, havayolları buna göre uyguluyor. Yılbaşı tatiline çıkacaksan şimdiden bak.\n\nSenin powerbankin kaç mAh?\n\nTüm ayrıntılar ve örnek hesaplar ilk yorumda 👇",
+    "article_slug": "ucakta-powerbank-tasima-kurallari-nedir",
+    "comment_fb": "Powerbank kuralının tamamı, Wh hesabı ve 2027 değişikliği: https://www.gezicorn.com/yazi/ucakta-powerbank-tasima-kurallari-nedir/",
+    "published_id": null,
+    "published_at": null
+  },
+  {
+    "id": "c04-nakit-beyan-siniri-fb",
+    "platform": "photo_fb",
+    "publish_at": "2026-12-26T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c04-nakit-beyan-siniri/fb.jpg",
+    "caption_fb": "Yurt dışına çıkarken yanında ne kadar nakit taşıyabilirsin?\n\n💶 10.000 euroya kadar: beyan gerekmiyor.\n💶 10.000 euro üstü: gümrükte yazılı beyan zorunlu.\n💶 Dolar ve euro ayrı ayrı değil, hepsinin toplamına bakılıyor. Örneğin 6.000 euro + 5.000 dolar sınırı geçer.\n💶 Sınırı aşmak suç değil, beyan etmemek sorun. Beyan edilmeyen paraya el konulabilir.\n\nTL için ayrı bir sınır var, yola çıkmadan Ticaret Bakanlığı'ndan güncel rakama bak.\n\nSen yurt dışında nakit mi kart mı kullanıyorsun?\n\nAyrıntılar ilk yorumda 👇",
+    "article_slug": "yurt-disina-ne-kadar-nakit-cikarilabilir-beyan-siniri",
+    "comment_fb": "Nakit beyan sınırı, örnekler ve TL kuralı: https://www.gezicorn.com/yazi/yurt-disina-ne-kadar-nakit-cikarilabilir-beyan-siniri/",
+    "published_id": null,
+    "published_at": null
+  },
+  {
+    "id": "c02-ees-parmak-izi-fb",
+    "platform": "photo_fb",
+    "publish_at": "2026-12-27T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c02-ees-parmak-izi/fb.jpg",
+    "caption_fb": "Avrupa'ya giderken pasaporta artık damga basılmıyor.\n\n🛂 10 Nisan 2026'dan beri Schengen'in tüm kapılarında EES var.\n🛂 İlk girişte parmak izi ve yüz fotoğrafı alınıyor.\n🛂 Kayıt 3 yıl saklanıyor, sonraki girişler daha hızlı.\n🛂 180 günde 90 gün kuralı artık otomatik sayılıyor, gün aşımı anında görünüyor.\n🛂 EES vize değil. ETIAS ayrı bir izin ve henüz zorunlu değil.\n\nSen EES kaydını yaptırdın mı, sırada ne kadar bekledin?\n\nAyrıntılar ilk yorumda 👇",
+    "article_slug": "ab-giris-cikis-sistemi-ees-tam-devrede",
+    "comment_fb": "EES nedir, sınırda ne değişti, nelere dikkat etmeli: https://www.gezicorn.com/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/",
+    "published_id": null,
+    "published_at": null
+  },
+  {
+    "id": "c03-pasaport-polisi-sorulari-fb",
+    "platform": "photo_fb",
+    "publish_at": "2026-12-28T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c03-pasaport-polisi-sorulari/fb.jpg",
+    "caption_fb": "Pasaport kontrolünde en sık sorulan 5 soru:\n\n❓ Ziyaret amacınız ne?\n❓ Kaç gün kalacaksınız?\n❓ Nerede kalacaksınız?\n❓ Ne kadar paranız var?\n❓ Dönüş biletiniz var mı?\n\nMantık hep aynı: kısa ve net cevap ver, otel rezervasyonunu ve dönüş biletini çıktı olarak ya da telefonda tek dokunuşla açılır halde tut. Sorular ülkeye göre değişebilir, bu genel bir tavsiye.\n\nSana pasaport kontrolünde sorulan en garip soru neydi?\n\nÖrnek cevaplar ve kontrol listesi ilk yorumda 👇",
+    "article_slug": "havalimaninda-pasaport-gumruk-kontrolu-nelere-dikkat",
+    "comment_fb": "Pasaport ve gümrük kontrolünde dikkat edilecekler: https://www.gezicorn.com/yazi/havalimaninda-pasaport-gumruk-kontrolu-nelere-dikkat/",
+    "published_id": null,
+    "published_at": null
   }
 ]

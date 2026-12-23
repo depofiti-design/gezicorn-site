@@ -124,7 +124,7 @@ def s_cover(im, d, s):
         y = center_text(d, ls, f, y + 26, SOFT, 1.25)
     if s.get('badge'):
         y = pill(im, d, s['badge'], W // 2, y + 36, font(36, 800), (214, 48, 49, 255), WHITE)
-    pill(im, d, 'Kaydır  →', W // 2, max(y + 50, H - 230), font(34, 800), (255, 255, 255, 255), INK)
+    pill(im, d, s.get('pill', 'Kaydır  →'), W // 2, max(y + 50, H - 230), font(34, 800), (255, 255, 255, 255), INK)
 
 
 def s_rows(im, d, s):
@@ -221,5 +221,17 @@ def render(spec, out):
     print('ok', n, '->', out)
 
 
+def render_fb(spec, out_file):
+    # Facebook tek görsel: sadece kapak, 'Kaydır' yerine açıklamaya yönlendirme, sayfa noktası yok.
+    s = dict(spec['slides'][0]); s['pill'] = spec.get('fb_pill', 'Detaylar açıklamada  ↓')
+    im = background(s.get('theme', spec.get('theme', 'teal'))); d = ImageDraw.Draw(im)
+    s_cover(im, d, s); f = font(26, 600)
+    d.text((60, H - 52), '@gezicorn', font=f, fill=(255, 255, 255, 200), anchor='lm')
+    d.text((W - 60, H - 52), 'gezicorn.com', font=f, fill=(255, 255, 255, 200), anchor='rm')
+    im.convert('RGB').save(out_file, quality=92); print('ok fb ->', out_file)
+
+
 if __name__ == '__main__':
-    render(json.load(open(sys.argv[1], encoding='utf-8')), sys.argv[2])
+    spec = json.load(open(sys.argv[1], encoding='utf-8'))
+    if len(sys.argv) > 3 and sys.argv[3] == '--fb': render_fb(spec, sys.argv[2])
+    else: render(spec, sys.argv[2])
