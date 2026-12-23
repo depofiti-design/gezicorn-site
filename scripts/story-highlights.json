@@ -1,15 +1,575 @@
 {
-  "note": "Öne çıkan hikaye serisi (kullanıcı 23 Ara 2026): öne çıkanlar Kamboçya / Hazırlık / Avrupa. Gün 1 Kamboçya 5, gün 2 Avrupa 3 + Hazırlık 2, art arda blok. Bilgiler llms-full.txt Kısaca satırlarından.",
-  "items": [
-    {"id": "hl-kam-1", "hl": "Kamboçya", "at": "2026-12-24T08:00:00Z", "format": "f5_karsilastir", "data": {"kicker": "KAMBOÇYA GİRİŞ", "title": "Türk pasaportuyla 2 yol", "left": {"label": "E-VİZE", "obj": "phone", "big": "Online", "sub": "evisa.gov.kh, 30 gün, kuyruk yok"}, "right": {"label": "VARIŞTA", "obj": "stampobj", "big": "Kapıda", "sub": "Havalimanı ve sınırda, 30 gün"}}},
-    {"id": "hl-kam-2", "hl": "Kamboçya", "at": "2026-12-24T08:30:00Z", "format": "f4_liste", "data": {"kicker": "KAMBOÇYA E-ARRIVAL", "title": "Uçmadan önce bu formu doldur", "items": [{"obj": "phone", "text": "Resmi site: arrival.gov.kh, ücretsiz"}, {"obj": "plane", "text": "Varıştan en fazla 7 gün önce"}, {"obj": "ticket", "text": "Çıkan QR kodu yanında bulundur"}]}},
-    {"id": "hl-kam-3", "hl": "Kamboçya", "at": "2026-12-24T09:00:00Z", "format": "f2_sayi", "data": {"kicker": "KAMBOÇYA UZUN KALIŞ", "title": "12 aylık EB vize uzatması", "big": "285-350$", "sub": "Turist (T) değil E vizesiyle gir, ülke içinde EB uzatmasına çevir. Acente fiyatı, 2026."}},
-    {"id": "hl-kam-4", "hl": "Kamboçya", "at": "2026-12-24T09:30:00Z", "format": "f3_mit", "data": {"myth": "Kamboçya'ya turist vizesiyle gidip banka hesabı açarım.", "stamp": "YANLIŞ", "truth": "Bankalar genelde en az 3 aylık vize ister. Yabancıların tercihi ABA Bank ve ACLEDA."}},
-    {"id": "hl-kam-5", "hl": "Kamboçya", "at": "2026-12-24T10:00:00Z", "format": "f4_liste", "data": {"kicker": "KAMBOÇYA UYGULAMALAR", "title": "Gitmeden telefona indir", "items": [{"obj": "tuktuk", "text": "PassApp ve Grab: tuk-tuk, taksi"}, {"obj": "phone", "text": "Bakong Tourists: ödeme"}, {"obj": "pin", "text": "Google Maps ve Translate: yol, çeviri"}]}},
-    {"id": "hl-avr-1", "hl": "Avrupa", "at": "2026-12-25T08:00:00Z", "format": "f2_sayi", "data": {"kicker": "SCHENGEN KURALI", "title": "Schengen'de 180 günde en fazla", "big": "90 gün", "sub": "Takvim ayı değil, her gün geriye bakılan kayan 180 günlük pencere."}},
-    {"id": "hl-avr-2", "hl": "Avrupa", "at": "2026-12-25T08:30:00Z", "format": "f3_mit", "data": {"myth": "Schengen vizem var, İrlanda'ya da girerim.", "stamp": "YANLIŞ", "truth": "İrlanda AB üyesi ama Schengen'de değil. Ayrı İrlanda vizesi gerekir."}},
-    {"id": "hl-avr-3", "hl": "Avrupa", "at": "2026-12-25T09:00:00Z", "format": "f5_karsilastir", "data": {"kicker": "C Mİ D Mİ?", "title": "Schengen'de iki vize türü", "left": {"label": "C VİZESİ", "obj": "plane", "big": "Kısa seyahat", "sub": "180 günde en fazla 90 gün"}, "right": {"label": "D VİZESİ", "obj": "backpack", "big": "Uzun kalış", "sub": "Çalışma, öğrenim, aile birleşimi"}}},
-    {"id": "hl-haz-1", "hl": "Hazırlık", "at": "2026-12-25T09:30:00Z", "format": "f4_liste", "data": {"kicker": "ÇIKMADAN ÖNCE", "title": "Yurt dışına çıkmadan önce 3 kontrol", "items": [{"obj": "passport", "text": "Pasaport geçerlilik süresi en az 6 ay olmalı"}, {"obj": "phone", "text": "Seyahat sigortası poliçesini telefonuna kaydet"}, {"obj": "ticket", "text": "Dönüş ya da devam biletini hazır tut"}]}},
-    {"id": "hl-haz-2", "hl": "Hazırlık", "at": "2026-12-25T10:00:00Z", "format": "f2_sayi", "data": {"kicker": "NAKİT BEYANI", "title": "Bu tutarın üstünde nakit taşıyorsan beyan şart", "big": "10.000€", "sub": "Beyan edilmeyen paraya el konulabilir. Havalimanına gitmeden tutarı kontrol et."}}
-  ]
+ "note": "Öne çıkan hikaye serisi (kullanıcı 23 Ara 2026): öne çıkanlar Kamboçya / Hazırlık / Avrupa. Gün 1 Kamboçya 5, gün 2 Avrupa 3 + Hazırlık 2, art arda blok. Bilgiler llms-full.txt Kısaca satırlarından. 26-30 Ara: günde 5 hikaye (TR 10:00, 12:30, 15:00, 18:00, 21:00), kullanıcı 23 Ara \"normal hikayeler günde 5\". Bilgiler llms-full.txt, Gemini taslak + elle kaynak kontrolü.",
+ "items": [
+  {
+   "id": "hl-kam-1",
+   "hl": "Kamboçya",
+   "at": "2026-12-24T08:00:00Z",
+   "format": "f5_karsilastir",
+   "data": {
+    "kicker": "KAMBOÇYA GİRİŞ",
+    "title": "Türk pasaportuyla 2 yol",
+    "left": {
+     "label": "E-VİZE",
+     "obj": "phone",
+     "big": "Online",
+     "sub": "evisa.gov.kh, 30 gün, kuyruk yok"
+    },
+    "right": {
+     "label": "VARIŞTA",
+     "obj": "stampobj",
+     "big": "Kapıda",
+     "sub": "Havalimanı ve sınırda, 30 gün"
+    }
+   }
+  },
+  {
+   "id": "hl-kam-2",
+   "hl": "Kamboçya",
+   "at": "2026-12-24T08:30:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "KAMBOÇYA E-ARRIVAL",
+    "title": "Uçmadan önce bu formu doldur",
+    "items": [
+     {
+      "obj": "phone",
+      "text": "Resmi site: arrival.gov.kh, ücretsiz"
+     },
+     {
+      "obj": "plane",
+      "text": "Varıştan en fazla 7 gün önce"
+     },
+     {
+      "obj": "ticket",
+      "text": "Çıkan QR kodu yanında bulundur"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-kam-3",
+   "hl": "Kamboçya",
+   "at": "2026-12-24T09:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "KAMBOÇYA UZUN KALIŞ",
+    "title": "12 aylık EB vize uzatması",
+    "big": "285-350$",
+    "sub": "Turist (T) değil E vizesiyle gir, ülke içinde EB uzatmasına çevir. Acente fiyatı, 2026."
+   }
+  },
+  {
+   "id": "hl-kam-4",
+   "hl": "Kamboçya",
+   "at": "2026-12-24T09:30:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "Kamboçya'ya turist vizesiyle gidip banka hesabı açarım.",
+    "stamp": "YANLIŞ",
+    "truth": "Bankalar genelde en az 3 aylık vize ister. Yabancıların tercihi ABA Bank ve ACLEDA."
+   }
+  },
+  {
+   "id": "hl-kam-5",
+   "hl": "Kamboçya",
+   "at": "2026-12-24T10:00:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "KAMBOÇYA UYGULAMALAR",
+    "title": "Gitmeden telefona indir",
+    "items": [
+     {
+      "obj": "tuktuk",
+      "text": "PassApp ve Grab: tuk-tuk, taksi"
+     },
+     {
+      "obj": "phone",
+      "text": "Bakong Tourists: ödeme"
+     },
+     {
+      "obj": "pin",
+      "text": "Google Maps ve Translate: yol, çeviri"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-avr-1",
+   "hl": "Avrupa",
+   "at": "2026-12-25T08:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "SCHENGEN KURALI",
+    "title": "Schengen'de 180 günde en fazla",
+    "big": "90 gün",
+    "sub": "Takvim ayı değil, her gün geriye bakılan kayan 180 günlük pencere."
+   }
+  },
+  {
+   "id": "hl-avr-2",
+   "hl": "Avrupa",
+   "at": "2026-12-25T08:30:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "Schengen vizem var, İrlanda'ya da girerim.",
+    "stamp": "YANLIŞ",
+    "truth": "İrlanda AB üyesi ama Schengen'de değil. Ayrı İrlanda vizesi gerekir."
+   }
+  },
+  {
+   "id": "hl-avr-3",
+   "hl": "Avrupa",
+   "at": "2026-12-25T09:00:00Z",
+   "format": "f5_karsilastir",
+   "data": {
+    "kicker": "C Mİ D Mİ?",
+    "title": "Schengen'de iki vize türü",
+    "left": {
+     "label": "C VİZESİ",
+     "obj": "plane",
+     "big": "Kısa seyahat",
+     "sub": "180 günde en fazla 90 gün"
+    },
+    "right": {
+     "label": "D VİZESİ",
+     "obj": "backpack",
+     "big": "Uzun kalış",
+     "sub": "Çalışma, öğrenim, aile birleşimi"
+    }
+   }
+  },
+  {
+   "id": "hl-haz-1",
+   "hl": "Hazırlık",
+   "at": "2026-12-25T09:30:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "ÇIKMADAN ÖNCE",
+    "title": "Yurt dışına çıkmadan önce 3 kontrol",
+    "items": [
+     {
+      "obj": "passport",
+      "text": "Pasaport geçerlilik süresi en az 6 ay olmalı"
+     },
+     {
+      "obj": "phone",
+      "text": "Seyahat sigortası poliçesini telefonuna kaydet"
+     },
+     {
+      "obj": "ticket",
+      "text": "Dönüş ya da devam biletini hazır tut"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-haz-2",
+   "hl": "Hazırlık",
+   "at": "2026-12-25T10:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "NAKİT BEYANI",
+    "title": "Bu tutarın üstünde nakit taşıyorsan beyan şart",
+    "big": "10.000€",
+    "sub": "Beyan edilmeyen paraya el konulabilir. Havalimanına gitmeden tutarı kontrol et."
+   }
+  },
+  {
+   "id": "hl-kam-7",
+   "hl": "Kamboçya",
+   "at": "2026-12-26T07:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "PHNOM PENH BÜTÇE",
+    "title": "Aylık düzgün yaşam için en az",
+    "big": "700$",
+    "sub": "Tek kişilik ev kirası 200-250 dolar. Kenarda 2-3 bin dolar kötü gün parası tut."
+   }
+  },
+  {
+   "id": "hl-kam-8",
+   "hl": "Kamboçya",
+   "at": "2026-12-26T09:30:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "İKLİM REHBERİ",
+    "title": "Kamboçya'da hava durumu",
+    "items": [
+     {
+      "obj": "globe",
+      "text": "Kasım sonu şubat arası kuru ve serin sezon"
+     },
+     {
+      "obj": "plane",
+      "text": "Mart ve nisan yılın en sıcak ayları"
+     },
+     {
+      "obj": "pin",
+      "text": "Mayıs ekim arası yağmur sezonu"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-kam-11",
+   "hl": "Kamboçya",
+   "at": "2026-12-26T12:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "E-ARRIVAL CARD",
+    "title": "Varıştan kaç gün önce doldurulur?",
+    "big": "7 gün",
+    "sub": "arrival.gov.kh adresinden ücretsiz doldurulur. Onay kodunu sakla."
+   }
+  },
+  {
+   "id": "hl-kam-12",
+   "hl": "Kamboçya",
+   "at": "2026-12-26T15:00:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "Kamboçya e-Arrival Card ücretli bir belgedir.",
+    "stamp": "YANLIŞ",
+    "truth": "Form tamamen ücretsizdir. Para talep eden siteler aracı veya sahtedir."
+   }
+  },
+  {
+   "id": "hl-kam-13",
+   "hl": "Kamboçya",
+   "at": "2026-12-26T18:00:00Z",
+   "format": "f5_karsilastir",
+   "data": {
+    "kicker": "VİZE TÜRLERİ",
+    "title": "Kamboçya giriş seçenekleri",
+    "left": {
+     "label": "T VİZESİ",
+     "obj": "plane",
+     "big": "Turist",
+     "sub": "Ülke içinde 1 kez, 30 gün uzatılır"
+    },
+    "right": {
+     "label": "E VİZESİ",
+     "obj": "backpack",
+     "big": "Business",
+     "sub": "Uzun süreli kalış ve uzatma kapısı"
+    }
+   }
+  },
+  {
+   "id": "hl-avr-5",
+   "hl": "Avrupa",
+   "at": "2026-12-27T07:00:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "Schengen vizesi sadece başvurulan ülkede geçerlidir.",
+    "stamp": "YANLIŞ",
+    "truth": "Geçerli bir Schengen vizesi bölgedeki 29 ülkenin tamamında geçerlidir."
+   }
+  },
+  {
+   "id": "hl-avr-8",
+   "hl": "Avrupa",
+   "at": "2026-12-27T09:30:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "EES SİSTEMİ",
+    "title": "Schengen sınırında damga devri",
+    "big": "10 Nisan",
+    "sub": "2026'da tam devreye girdi. Pasaporta damga yerine parmak izi alınıyor."
+   }
+  },
+  {
+   "id": "hl-avr-9",
+   "hl": "Avrupa",
+   "at": "2026-12-27T12:00:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "AB Dijital Seyahat uygulaması Türk vatandaşlarına vize muafiyeti getiriyor.",
+    "stamp": "YANLIŞ",
+    "truth": "Uygulama vize kurallarını değiştirmez, sadece sınır işlemlerini dijitalleştirir."
+   }
+  },
+  {
+   "id": "hl-avr-10",
+   "hl": "Avrupa",
+   "at": "2026-12-27T15:00:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "DANİMARKA VİZESİ",
+    "title": "Danimarka vizesinde yeni sistem",
+    "items": [
+     {
+      "obj": "phone",
+      "text": "Doğrudan tarih seçimi kaldırıldı"
+     },
+     {
+      "obj": "ticket",
+      "text": "Sıra gelince randevu e-posta ile bildirilir"
+     },
+     {
+      "obj": "compass",
+      "text": "Bildirimden sonra onay için 3 gün süren var"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-avr-11",
+   "hl": "Avrupa",
+   "at": "2026-12-27T18:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "DANİMARKA VİZESİ",
+    "title": "Danimarka bekleme listesi hedefi",
+    "big": "15 gün",
+    "sub": "İşlem süresini kısaltmak için getirildi. Bu süreçte pasaport sende kalıyor."
+   }
+  },
+  {
+   "id": "hl-haz-4",
+   "hl": "Hazırlık",
+   "at": "2026-12-28T07:00:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "Yurt dışından gelirken icralık veya borçlu olmam uçağa binmeme engeldir.",
+    "stamp": "YANLIŞ",
+    "truth": "Özel borç ya da vergi borcu tek başına çıkış yasağı sebebi değil. e-Devlet'ten sorgula."
+   }
+  },
+  {
+   "id": "hl-haz-5",
+   "hl": "Hazırlık",
+   "at": "2026-12-28T09:30:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "BAGAJ HAKKI",
+    "title": "THY ve Pegasus dış hat hakları",
+    "items": [
+     {
+      "obj": "backpack",
+      "text": "THY ekonomi kabin: 1 parça 8 kg"
+     },
+     {
+      "obj": "ticket",
+      "text": "Pegasus Light paket: sadece 3 kg çanta"
+     },
+     {
+      "obj": "passport",
+      "text": "Uçak altı bagaj pakete göre değişir"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-haz-6",
+   "hl": "Hazırlık",
+   "at": "2026-12-28T12:00:00Z",
+   "format": "f5_karsilastir",
+   "data": {
+    "kicker": "KİMLİKLE GİRİŞ",
+    "title": "Pasaportsuz gidilen 2 rota",
+    "left": {
+     "label": "GÜRCİSTAN",
+     "obj": "passport",
+     "big": "1 yıl",
+     "sub": "1 yıla kadar kalış, çipli kimlikle"
+    },
+    "right": {
+     "label": "KKTC",
+     "obj": "globe",
+     "big": "Kimlikle",
+     "sub": "Yeni tip çipli kimlik kartı yeterli"
+    }
+   }
+  },
+  {
+   "id": "hl-haz-7",
+   "hl": "Hazırlık",
+   "at": "2026-12-28T15:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "POWERBANK KURALI",
+    "title": "Uçakta taşınabilecek azami sınır",
+    "big": "160 Wh",
+    "sub": "100 Wh altı serbest, 100-160 Wh arası onay gerektirir. Valize asla konulmaz."
+   }
+  },
+  {
+   "id": "hl-haz-8",
+   "hl": "Hazırlık",
+   "at": "2026-12-28T18:00:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "Yurt dışında kartla ödeme yaparken TL seçeneği her zaman daha avantajlıdır.",
+    "stamp": "YANLIŞ",
+    "truth": "TL seçimi gizli bir kur farkı (DCC) ekler. Her zaman yerel para birimi seçilmelidir."
+   }
+  },
+  {
+   "id": "hl-kam-10",
+   "hl": "Kamboçya",
+   "at": "2026-12-29T07:00:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "ANGKOR WAT",
+    "title": "Tapınak gezisi ipuçları",
+    "items": [
+     {
+      "obj": "ticket",
+      "text": "Biletler Angkor Enterprise gişesinden"
+     },
+     {
+      "obj": "compass",
+      "text": "Gün doğumu için giriş 05.00 civarı"
+     },
+     {
+      "obj": "globe",
+      "text": "Omuz ve dizler kapalı olmalı"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-kam-14",
+   "hl": "Kamboçya",
+   "at": "2026-12-29T09:30:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "SICAKTA DİKKAT",
+    "title": "Kamboçya'da sağlık önlemleri",
+    "items": [
+     {
+      "obj": "phone",
+      "text": "Musluk suyu içilmiyor, şişe suyu tercih et"
+     },
+     {
+      "obj": "globe",
+      "text": "Öğle güneşinde uzun yürüyüş planlama"
+     },
+     {
+      "obj": "stampobj",
+      "text": "Günde en az 2-3 litre su iç"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-kam-16",
+   "hl": "Kamboçya",
+   "at": "2026-12-29T12:00:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "Kamboçya'da EB vizesi almak çalışma hakkı kazandırır.",
+    "stamp": "YANLIŞ",
+    "truth": "EB uzatması tek başına çalışma hakkı vermez, ayrıca çalışma izni şarttır."
+   }
+  },
+  {
+   "id": "hl-kam-15",
+   "hl": "Kamboçya",
+   "at": "2026-12-29T15:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "ÇALIŞMA İZNİ",
+    "title": "Kamboçya'da iş izni süresi",
+    "big": "1 yıl",
+    "sub": "Tarihinden bağımsız olarak her yıl aralık sonunda biter."
+   }
+  },
+  {
+   "id": "hl-avr-12",
+   "hl": "Avrupa",
+   "at": "2026-12-29T18:00:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "UK ETA belgesini alarak İngiltere'ye vizesiz girebilirim.",
+    "stamp": "YANLIŞ",
+    "truth": "Türkiye bu listede yok. Türk vatandaşlarının önceden vize alması zorunludur."
+   }
+  },
+  {
+   "id": "hl-avr-15",
+   "hl": "Avrupa",
+   "at": "2026-12-30T07:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "AB261 HAKKI",
+    "title": "Uçuş iptalinde azami tazminat",
+    "big": "600€",
+    "sub": "3.500 kilometreden uzun uçuşlarda ve 3+ saat gecikmelerde geçerlidir."
+   }
+  },
+  {
+   "id": "hl-haz-9",
+   "hl": "Hazırlık",
+   "at": "2026-12-30T09:30:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "KONSOLOSLUK",
+    "title": "Gözaltına alınınca ilk adımlar",
+    "items": [
+     {
+      "obj": "phone",
+      "text": "Konsolosluğa haber verilmesini iste"
+     },
+     {
+      "obj": "passport",
+      "text": "Anlamadığın hiçbir belgeyi imzalama"
+     },
+     {
+      "obj": "ticket",
+      "text": "Avukat ve tercüman talep et"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hl-haz-10",
+   "hl": "Hazırlık",
+   "at": "2026-12-30T12:00:00Z",
+   "format": "f2_sayi",
+   "data": {
+    "kicker": "GEÇİCİ PASAPORT",
+    "title": "Geçici pasaport ne kadar geçerli?",
+    "big": "1 ay",
+    "sub": "İlke olarak bir ay geçerlidir. İstisnai durumlarda en fazla 1 yıla uzatılabilir."
+   }
+  },
+  {
+   "id": "hl-haz-11",
+   "hl": "Hazırlık",
+   "at": "2026-12-30T15:00:00Z",
+   "format": "f3_mit",
+   "data": {
+    "myth": "Pasaportumun süresi bittikten sonra da kısa süre seyahat edebilirim.",
+    "stamp": "YANLIŞ",
+    "truth": "Birçok ülke girişten itibaren en az 6 ay geçerlilik ister. Süre kısaysa uçağa alınmayabilirsin."
+   }
+  },
+  {
+   "id": "hl-haz-12",
+   "hl": "Hazırlık",
+   "at": "2026-12-30T18:00:00Z",
+   "format": "f4_liste",
+   "data": {
+    "kicker": "FOTOĞRAF KURALLARI",
+    "title": "Biyometrik pasaport fotoğrafı",
+    "items": [
+     {
+      "obj": "globe",
+      "text": "Beyaz ve düz fon önünde çekilmeli"
+     },
+     {
+      "obj": "passport",
+      "text": "Nötr ifade, ağız kapalı olmalı"
+     },
+     {
+      "obj": "phone",
+      "text": "Gözlüksüz ve gölgesiz olmalı"
+     }
+    ]
+   }
+  }
+ ]
 }

@@ -66,6 +66,9 @@ async function buildStory(tag, fmt, data) {
 }
 
 async function storyA() {
+  const today = new Date().toISOString().slice(0, 10);
+  const hlA = JSON.parse(readFileSync(path.join(HERE, 'story-highlights.json'), 'utf-8')).items;
+  if (!process.env.FORCE_SLUG && hlA.some((h) => h.at.slice(0, 10) === today)) { console.log('[A] Bugün öne çıkan serisi var (günde 5), atlanıyor.'); return null; }
   const snap = await getDocs(collection(db, 'posts'));
   const posts = snap.docs.map((d) => d.data()).filter((p) => p.published);
   posts.sort((a, b) => (b.created_at?.seconds || 0) - (a.created_at?.seconds || 0));
