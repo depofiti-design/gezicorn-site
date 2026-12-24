@@ -3323,7 +3323,11 @@
     "platform": "story_ig",
     "publish_at": "2026-12-24T18:00:00Z",
     "highlight": "Avrupa",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-2.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-2.jpg",
+    "published_id": {
+      "instagram_story": "18663016357049784"
+    },
+    "published_at": "2026-12-24T18:00:15.027Z"
   },
   {
     "id": "hl-avr-3",
