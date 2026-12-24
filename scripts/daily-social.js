@@ -102,7 +102,7 @@ async function storyA() {
 // hafızası yoktu (8 kayıt = her biri 8 günde bir). Artık settings/social_automation.evergreen_last'ta her kaydın son
 // paylaşım zamanı tutulur, EVERGREEN_GAP_DAYS dolmadan aynı kayıt atılmaz; uygun kayıt yoksa B o gün atlanır.
 // Haber niteliğindeki kayıt evergreen değildir; zorunluysa "until": "YYYY-MM-DD" ile süre verilir, sonra hiç atılmaz.
-const EVERGREEN_GAP_DAYS = 21;
+const EVERGREEN_GAP_DAYS = 30;
 const egKey = (e) => (e.data.title || e.data.myth || JSON.stringify(e.data)).toLowerCase().normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
 
