@@ -1,0 +1,24 @@
+{"theme":"night",
+"caption":"Rusya'ya vizesiz seyahat gündemde. Kültür ve Turizm Bakanı Ersoy, 23 Aralık'ta Moskova'da kısa süreli turistik seyahatler için vize muafiyeti önerdiğini açıkladı. Ama henüz resmi bir karar yok, bordo pasaportla Rusya'ya hâlâ vize gerekiyor.\n\nŞu an ne geçerli, ne takip edilmeli, 3. ve 4. sayfaya bak.\n\nKaydet, Rusya'ya gitmek isteyen birine gönder. Karar çıkınca ilk biz yazacağız.\n\nVize kalkarsa ilk nereye gidersin, Moskova mı St. Petersburg mu?\n\nDetaylı rehber: gezicorn.com\n\n#rusya #vize #vizesiz #moskova #seyahat",
+"slides":[
+{"type":"cover","icon":"globe_showing_europe-africa","kicker":"Son gelişme","title":[{"t":"Rusya'ya vizesiz"},{"t":"seyahat gündemde","hl":true}],"sub":"Öneri masada, karar henüz yok","badge":"Ne biliniyor?"},
+{"type":"rows","icon":"memo","title":"Ne oldu?","sub":"23 Aralık 2026, Moskova","rows":[
+ {"icon":"classical_building","tone":"dark","label":"Görüşme","value":"Bakan Ersoy ile Rus Ekonomi Bakanı"},
+ {"icon":"passport_control","tone":"yellow","label":"Öneri","value":"Kısa turistik gezide vize muafiyeti"},
+ {"icon":"airplane","tone":"dark","label":"2027 yazı","value":"Haftada 750'ye kadar uçuş konuşuldu"},
+ {"icon":"warning","tone":"red","label":"Durum","value":"Resmi karar henüz yok"}]},
+{"type":"rows","icon":"magnifying_glass_tilted_left","title":"Şu an ne geçerli?","sub":"Bugünkü kurallar","rows":[
+ {"icon":"cross_mark","tone":"red","label":"Bordo pasaport","value":"Vize gerekli"},
+ {"icon":"laptop","tone":"yellow","label":"Kısa turistik gezi","value":"Online e-vize ile"},
+ {"icon":"check_mark_button","tone":"green","label":"Yeşil ve gri pasaport","value":"2019'dan beri vizesiz"}],
+ "note":"E-vizeyi sadece resmi portaldan al: evisa.kdmid.ru"},
+{"type":"rows","icon":"pushpin","title":"Neyi takip etmeli?","rows":[
+ {"icon":"receipt","tone":"dark","value":"İki ülke arasında imzalanan anlaşma metni"},
+ {"icon":"calendar","tone":"dark","value":"Yürürlük tarihi, imzadan sonra gelir"},
+ {"icon":"hourglass_done","tone":"dark","value":"Kaç güne kadar vizesiz kalınabileceği"}]},
+{"type":"outro","icon":"bookmark","title":"Kaydet, karar çıkınca bak","checks":[
+ {"icon":"cross_mark","t":"Şimdilik bordo pasaporta vize gerekli"},
+ {"icon":"ticket","t":"Bilet almadan önce e-vizeni al"},
+ {"icon":"bell","t":"Karar çıkınca Gezicorn'da yazacağız"}],
+ "disclaimer":"Kaynak: Kültür ve Turizm Bakanı açıklaması, 23.12.2026. Yeşil ve gri pasaport muafiyeti 7.8.2019'dan beri yürürlükte."}
+]}

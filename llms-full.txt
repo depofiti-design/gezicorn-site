@@ -10061,9 +10061,21 @@ Kurallar değişebilir. [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr)
 URL: https://www.gezicorn.com/yazi/rusya-e-vize-basvurusu-nasil-yapilir/
 Kategori: Vize rehberleri
 
-> **Kısaca:** Rusya'ya Türk pasaportuyla vizesiz girilemez. Kısa turistik seyahatler için genelde online e-vize alınabiliyor, uzun ya da farklı amaçlı seyahatler için konsolosluk vizesi gerekir. Güncel uygunluğu resmi portalda kontrol et.
+> **Kısaca:** Rusya'ya bordo Türk pasaportuyla bugün vizesiz girilemez. Kısa turistik seyahatler için online e-vize alınabiliyor. 23 Aralık 2026'da Kültür ve Turizm Bakanı kısa turistik seyahatlerde vize muafiyeti önerdiğini açıkladı, ancak henüz resmi karar yok.
 
 Rusya, Orta Asya ve Doğu Avrupa rotasında en çok merak edilen ülkelerden biri. Kızıl Meydan'a kar yağarken bakmak kadar büyüleyici bir şey az.
+
+## Güncel: Rusya'ya vize muafiyeti gündemde (Aralık 2026)
+
+Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 23 Aralık 2026'da Moskova'da Rusya Ekonomik Kalkınma Bakanı ile görüştü ve Türk vatandaşlarına **kısa süreli turistik seyahatlerde vize muafiyeti** önerdiğini açıkladı. Görüşmede 2027 yaz sezonu için haftada 750'ye kadar uçuş da konuşuldu.
+
+Bilmen gerekenler:
+
+- **Henüz karar yok.** Bu bir öneri. Muafiyetin geçerli olması için iki ülkenin anlaşması ve yürürlük tarihinin açıklanması gerekir.
+- **Bugün bordo pasaporta vize gerekli.** Bilet aldıysan e-vizeni beklemeden al.
+- **Yeşil (hususi) ve gri (hizmet) pasaport** sahipleri 7 Ağustos 2019'dan beri Rusya'ya vizesiz gidebiliyor, bu değişmedi.
+
+Karar resmileşirse bu bölümü güncelleyeceğiz. Diğer vizesiz seçenekler için [vize tablosuna](/vize-tablosu/) bak.
 
 ## Vize durumu
 
@@ -10102,6 +10114,10 @@ Moskova ve Saint Petersburg klasik ikili. Tarihi dokusuyla Saint Petersburg, gen
 - Rusya'da ödeme konusunu başvurudan önce planla: [nakit mi kart mı](/yazi/yurt-disinda-nakit-mi-kart-mi-kullanmali/).
 
 ## Sık sorulan sorular
+
+### Rusya'ya vize muafiyeti geldi mi?
+
+Hayır, henüz gelmedi. Aralık 2026'da Türkiye kısa turistik seyahatler için vize muafiyeti önerdi, ancak resmi karar ve yürürlük tarihi açıklanmadı. Şimdilik bordo pasaportla e-vize ya da konsolosluk vizesi gerekiyor.
 
 ### Rusya'ya Türkler vizesiz girebilir mi?
 Hayır, vize gerekiyor.

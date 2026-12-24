@@ -1,0 +1,25 @@
+{"theme":"wine",
+"caption":"1 Ocak 2027'de seyahat edenin cebine dokunan değişiklikler: pasaport harcı, defter bedeli, yurt dışı çıkış harcı ve uçakta powerbank kuralı.\n\nYeniden değerleme oranı yüzde 27,83 (Resmî Gazete, 24 Kasım 2026). Zamdan önce ne yapman gerektiği 4. sayfada.\n\nKaydet, yılbaşında yurt dışına çıkacak birine gönder.\n\nSen 2027'nin ilk yurt dışı gezisini ne zaman yapıyorsun?\n\nDetaylı rehber: gezicorn.com\n\n#2027 #pasaport #harc #yurtdisi #seyahat",
+"slides":[
+{"type":"cover","icon":"spiral_calendar","kicker":"1 Ocak 2027","title":[{"t":"Yılbaşında"},{"t":"neler değişiyor?","hl":true}],"sub":"Seyahat edenin cebine dokunan 4 değişiklik","badge":"Kaydet"},
+{"type":"rows","icon":"chart_increasing","title":"Harçlar artıyor","sub":"Yeniden değerleme oranı %27,83","rows":[
+ {"icon":"passport_control","tone":"yellow","label":"10 yıllık pasaport harcı","value":"13.410 → 17.142 TL"},
+ {"icon":"calendar","tone":"dark","label":"1 yıllık pasaport harcı","value":"4.103 → 5.245 TL"},
+ {"icon":"money_with_wings","tone":"orange","label":"Yurt dışı çıkış harcı","value":"1.250 → 1.590 TL"},
+ {"icon":"receipt","tone":"dark","label":"Defter bedeli (tahmini)","value":"1.351 → 1.726 TL"}],
+ "note":"Kesin tutarı ödemeden önce NVİ ekranında gör"},
+{"type":"rows","icon":"battery","title":"Uçakta powerbank","sub":"IATA kuralı, 68. baskı","rows":[
+ {"icon":"prohibited","tone":"red","label":"100 Wh üstü","value":"Yolcuya yasak"},
+ {"icon":"battery","tone":"yellow","label":"Kişi başı","value":"En fazla 2 powerbank"},
+ {"icon":"luggage","tone":"dark","label":"Bagaja vermek","value":"Asla, sadece kabinde"}],
+ "note":"Wh = mAh × 3,7 ÷ 1000. 20.000 mAh = 74 Wh"},
+{"type":"rows","icon":"alarm_clock","title":"Zamdan önce ne yapmalı?","sub":"31 Aralık'a kadar","rows":[
+ {"icon":"check_mark_button","tone":"green","label":"Pasaport","value":"Harcı öde, başvuruyu tamamla"},
+ {"icon":"check_mark_button","tone":"green","label":"Çıkış harcı","value":"1.250 TL ile öde"},
+ {"icon":"stopwatch","tone":"yellow","label":"10 Ocak'a kadar çıkışta","value":"Fark istenmez"}]},
+{"type":"outro","icon":"bookmark","title":"Kaydet, lazım olur","checks":[
+ {"icon":"passport_control","t":"10 yıllık pasaport 17.142 TL olacak"},
+ {"icon":"money_with_wings","t":"Çıkış harcı 1.590 TL"},
+ {"icon":"battery","t":"Powerbank 100 Wh altı, en fazla 2"}],
+ "disclaimer":"Kaynak: 492 sayılı Harçlar Kanunu (8) sayılı tarife; 5597 sayılı Kanun; VUK Genel Tebliği 599, RG 24.11.2026; IATA DGR 68. baskı."}
+]}

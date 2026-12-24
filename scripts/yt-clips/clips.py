@@ -61,6 +61,11 @@ def pick(d, n=4):
     by = {s['i']: s for s in segs}
     picks = []
     for k, p in enumerate(out, 1):
+        if p.get('start_i') not in by and isinstance(p.get('start_i'), (int, float)):
+            # Gemini bazen saniye döndürüyor: en yakın cümleye eşle
+            sec = lambda t: min(segs, key=lambda s: abs(s['start'] - t))['i']
+            p['start_i'] = sec(p['start_i'])
+            p['end_i'] = max(p['start_i'], sec(p.get('end_i', p['start_i'])))
         if p.get('start_i') not in by:
             print('atlandı (geçersiz numara)', k, p.get('start_i')); continue
         p['end_i'] = min(p.get('end_i', p['start_i']), max(by))
@@ -125,6 +130,8 @@ def frame_png(hook, vh, path):
         f = font(FONT_B, f.size - 8); lines = wrap(g, tr_upper(hook), f, W - 140)
     lh = int(f.size * 1.12)
     y = (top - lh * len(lines)) // 2 if tight else top - 50 - lh * len(lines)
+    if y < 60:  # video tüm kareyi kaplıyorsa kanca bandı videonun üstüne biner, taşmaz
+        y = 90
     for ln in lines:
         tw = g.textlength(ln, font=f)
         x = (W - tw) / 2
