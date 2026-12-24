@@ -3290,7 +3290,9 @@
     "published_id": {
       "instagram_story": "17993442863876852"
     },
-    "published_at": "2026-12-24T09:30:14.685Z"
+    "published_at": "2026-12-24T09:30:14.685Z",
+    "commented_at": "2026-12-24T12:36:29.113Z",
+    "comment_result": {}
   },
   {
     "id": "hl-kam-5",
@@ -3301,7 +3303,9 @@
     "published_id": {
       "instagram_story": "18293533615291009"
     },
-    "published_at": "2026-12-24T12:00:26.961Z"
+    "published_at": "2026-12-24T12:00:26.961Z",
+    "commented_at": "2026-12-24T12:34:55.719Z",
+    "comment_result": {}
   },
   {
     "id": "hl-avr-1",
