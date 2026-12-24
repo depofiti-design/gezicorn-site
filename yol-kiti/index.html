@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Gezicorn Yol Kiti</title>
+<meta name="claude:search" content="Gezicorn markalı birleşik seyahat uygulaması prototipi. Dört sekme: ortak cüzdan (çoklu para birimi, kim ödedi, kişi başı pay ve en az transferle borç kapatma, günlük harcama limiti), 201 ülke için bordo ve yeşil pasaport vize durumu (çevrimdışı, Dışişleri listesinden) ve gidilen ülkelerin damga koleksiyonu, Schengen 90/180 gün sayacı ve planlanan gezide en fazla kaç gün kalınabileceği, hazırlık sekmesinde geri sayım, pasaport geçerlilik kontrolü ve çanta listesi. Harcama düzenleme, kişiye özel bölüşüm, ödendi işareti, hesap özetini kopyalama, ilk açılışta örnek ya da boş gezi seçimi. Telefon görünümlü, teal ve krem renkli.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0F766E">
+<link rel="manifest" href="/yol-kiti/manifest.webmanifest">
+<link rel="icon" href="/yol-kiti/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/yol-kiti/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Yol Kiti">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--field:light-dark(#F2B705,#3a2c00);--bg:light-dark(#F6F2E6,#0d1716);--card:light-dark(#fff,#15211f);--ink:light-dark(#10201e,#e9f1ef);--mute:light-dark(#5b6b68,#93a5a1);--line:light-dark(#e4dfd0,#24332f);--teal:#0F766E;--tealT:light-dark(#0F766E,#5fd3c5);--no:light-dark(#b3261e,#ff8a80);--or:light-dark(#b4441c,#ff9e7a);--v:light-dark(#1b7a3d,#6fdc94);--e:light-dark(#9a6700,#f2c94c);--x:light-dark(#b3261e,#ff8a80)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--field);color:var(--ink);font:16px/1.5 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+.wrap{display:flex;gap:48px;justify-content:center;align-items:center;padding:32px 16px;min-height:100vh;flex-wrap:wrap}
+.side{max-width:360px;color:light-dark(#10201e,#f6f2e6)}
+.side h1{font-size:44px;line-height:1.05;margin:0 0 14px;font-weight:800}
+.side p{margin:0 0 10px}.side ul{margin:0 0 10px;padding-left:20px}
+.phone{width:min(410px,100%);height:min(840px,calc(100vh - 32px));min-height:620px;background:var(--bg);border-radius:36px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 80px rgba(0,0,0,.3);border:8px solid #10201e}
+@media(max-width:520px){.wrap{padding:0}.side{display:none}.phone{border:0;border-radius:0;height:100vh;height:100dvh;width:100%}}
+header{background:#10201e;color:#f6f2e6;padding:16px 18px}
+header .k{font-size:13px;color:#a9bbb7;font-weight:600}
+header .m{font-size:38px;font-weight:800;line-height:1.05;margin:2px 0 8px}
+header .bar{height:10px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+header .bar i{display:block;height:100%;background:#F2B705;border-radius:99px}
+header .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;font-size:12px;color:#a9bbb7;font-weight:600}
+header .g b{display:block;color:#fff;font-size:17px}
+main{flex:1;overflow-y:auto;padding:14px 14px 8px}
+.view{display:none}.view.on{display:block}
+h2{font-size:18px;margin:8px 0 10px}
+input,select{font:16px inherit;font-family:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:0 12px;min-height:46px;width:100%}
+:focus-visible{outline:3px solid #F2B705;outline-offset:2px}
+form,.box{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:8px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;margin-bottom:12px}
+.w{grid-column:1/-1}
+label.l{font-size:12px;color:var(--mute);font-weight:600;display:block}
+.btn{border:0;border-radius:12px;min-height:46px;padding:0 18px;font:700 15px inherit;font-family:inherit;background:var(--teal);color:#fff;cursor:pointer}
+.ghost{background:transparent;color:var(--tealT);border:1.5px solid var(--line)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:light-dark(#ebe6d8,#1c2a27);border-radius:14px;padding:4px;gap:4px;margin-bottom:12px}
+.seg button{all:unset;text-align:center;min-height:44px;border-radius:10px;font-weight:700;font-size:14px;cursor:pointer;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.it{display:grid;grid-template-columns:40px minmax(0,1fr) auto 44px;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 6px 8px 10px;margin-bottom:6px}
+.ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:800}
+.n{font-weight:700;font-size:15px}.s{font-size:12.5px;color:var(--mute)}
+.a{text-align:end;font-weight:800}.a small{display:block;font-weight:600;color:var(--mute);font-size:12px}
+.del{min-height:44px;min-width:44px;border:0;background:transparent;color:var(--no);font-size:20px;cursor:pointer;border-radius:10px}
+.note{font-size:13px;color:var(--mute)}
+.ppl{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.chip{display:inline-flex;align-items:center;gap:2px;min-height:46px;padding:0 2px 0 12px;border-radius:99px;background:var(--card);border:1.5px solid var(--line);font-weight:700;font-size:14px}
+.chip button{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border-radius:99px;color:var(--mute)}
+.bal{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:8px;font-weight:600}
+.pos{color:var(--v)}.neg{color:var(--x)}
+.tr{display:flex;align-items:center;gap:8px;background:light-dark(#e3f2ef,#14312c);border-radius:12px;padding:10px 12px;margin-bottom:6px;font-weight:700}
+/* vize */
+.vrow{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:6px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;position:relative}
+.vrow.big{border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);margin-top:14px}
+.vrow .tag{position:absolute;top:-10px;right:58px;transform:rotate(-5deg);font:700 10px "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--or);border:2px solid var(--or);border-radius:5px;padding:0 5px;background:var(--card);text-transform:uppercase}
+.vrow .k{font-weight:800;font-size:15px}
+.vrow[data-t=v] .k{color:var(--v)}.vrow[data-t=e] .k{color:var(--e)}.vrow[data-t=x] .k{color:var(--x)}.vrow[data-t=u] .k{color:var(--mute)}
+.vrow .nn{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.vrow a{grid-column:1/-1;font-size:13px;font-weight:700;color:var(--tealT)}
+.been{all:unset;cursor:pointer;width:44px;height:44px;grid-row:1/3;grid-column:2;display:grid;place-items:center;border-radius:50%;border:2px dashed var(--line);color:var(--mute);font-size:11px;font-weight:800;text-align:center;line-height:1}
+.been[aria-pressed=true]{border:2px solid var(--or);color:var(--or);transform:rotate(-10deg)}
+.stamps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stamp{aspect-ratio:1;border:2.5px solid var(--c);color:var(--c);border-radius:50%;display:grid;place-items:center;text-align:center;font:700 11px "JetBrains Mono",monospace;text-transform:uppercase;padding:8px;transform:rotate(var(--r));background:var(--card);position:relative}
+.stamp:before{content:"";position:absolute;inset:4px;border:1px dashed var(--c);border-radius:50%}
+.stamp b{display:block;font:800 13px "Plus Jakarta Sans",sans-serif;text-transform:none;word-break:break-word}
+.cnt{font:700 13px "JetBrains Mono",monospace;color:var(--mute);margin:4px 0 8px}
+/* schengen */
+.ring{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:12px}
+.ring svg{width:120px;height:120px}
+.ring .big{font-size:30px;font-weight:800;line-height:1}
+.res{background:var(--teal);color:#fff;border-radius:16px;padding:14px;margin-bottom:12px;font-weight:600}
+.res b{font-size:28px;display:block;line-height:1.1}
+.res.bad{background:#b3261e}
+/* hazirlik */
+.cd{background:var(--teal);color:#fff;border-radius:20px;padding:16px 18px;margin-bottom:12px}
+.cd .m{font-size:48px;font-weight:800;line-height:1}
+.pp{border-radius:14px;padding:12px;margin-bottom:12px;font-weight:600;border:2px solid}
+.pp.ok{border-color:var(--v);color:var(--v)}.pp.bad{border-color:var(--x);color:var(--x)}
+.chk label{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:6px;min-height:52px;font-weight:600;cursor:pointer}
+.chk input{width:22px;height:22px;min-height:0;accent-color:var(--teal);flex:none}
+.chk input:checked+span{text-decoration:line-through;color:var(--mute)}
+nav{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--line);background:var(--card)}
+nav button{all:unset;text-align:center;padding:8px 0 10px;font-size:12px;font-weight:700;color:var(--mute);cursor:pointer;min-height:52px}
+nav button svg{display:block;margin:0 auto 2px;width:24px;height:24px}
+nav button[aria-current=page]{color:var(--tealT)}
+.mo{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:12px}
+.mo button,.pf button{all:unset;cursor:pointer;text-align:center;min-height:44px;border-radius:12px;background:var(--card);border:1.5px solid var(--line);font-weight:700;font-size:13px}
+.mo button[aria-pressed=true],.pf button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.pf{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px}.pf button{padding:0 6px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;margin-bottom:10px}
+.pc h3{margin:0;font-size:17px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.pc .sc{font:700 13px 'JetBrains Mono',monospace;color:var(--tealT)}
+.pc .tg{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.pc .tg span{font-size:12px;font-weight:700;padding:4px 9px;border-radius:99px;background:#eef5f4;color:var(--tealT)}
+.pc .tg span.w{background:#fff4d6;color:#7a5b00}.pc .tg span.x{background:#fde8e6;color:#b3261e}
+.pc .rt{font-size:14px;line-height:1.5}.pc a{color:var(--tealT);font-weight:700;font-size:13px}
+.phone{position:relative}
+.ed{all:unset;cursor:pointer;display:block;border-radius:8px;min-height:44px}
+.ed:focus-visible{outline:3px solid #F2B705}
+.who{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.who .l{width:100%}
+.who label{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border-radius:99px;border:1.5px solid var(--line);font-weight:700;font-size:14px;cursor:pointer}
+.who input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.who label:has(input:checked){background:var(--teal);border-color:var(--teal);color:#fff}
+.who label:has(input:focus-visible){outline:3px solid #F2B705;outline-offset:2px}
+.row2{display:flex;gap:8px}.row2 .btn{flex:1}
+.cats{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:12px}
+.cats .sb{display:flex;height:12px;border-radius:99px;overflow:hidden;background:var(--line);margin:4px 0 10px}
+.cats .lg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;font-size:13px;font-weight:600}
+.cats .lg span{display:flex;align-items:center;gap:6px}.cats .lg i{width:10px;height:10px;border-radius:3px;flex:none}
+.cats .lg em{margin-left:auto;font-style:normal;color:var(--mute)}
+.tr .btn{min-height:44px;padding:0 12px;font-size:13px}
+.err{color:var(--x);font-weight:700;font-size:14px;margin:-4px 0 10px}
+.toast{position:absolute;left:12px;right:12px;bottom:84px;background:#10201e;color:#f6f2e6;border-radius:14px;padding:6px 6px 6px 14px;display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.3);z-index:5}
+.toast[hidden]{display:none}
+.toast button{all:unset;cursor:pointer;color:#F2B705;font-weight:800;min-height:44px;padding:0 12px;margin-left:auto;border-radius:10px}
+.ob{position:absolute;inset:0;background:var(--bg);z-index:9;display:flex;flex-direction:column;justify-content:center;padding:28px 24px;gap:14px;overflow-y:auto}
+.ob[hidden]{display:none}
+.ob h2{font-size:30px;line-height:1.1;margin:0}
+.ob ol{margin:0;padding-left:20px;display:grid;gap:8px}
+.ob .logo{width:56px;height:56px;border-radius:16px;background:#10201e;color:#F2B705;display:grid;place-items:center;font-weight:800;font-size:26px}
+.foot{font-size:12.5px;color:var(--mute);margin:14px 2px 4px}
+.foot a{color:var(--tealT);font-weight:700}
+.stamp{cursor:pointer;border-width:2.5px;font-family:"JetBrains Mono",monospace}
+button.stamp{all:unset;box-sizing:border-box;aspect-ratio:1;border:2.5px solid var(--c);color:var(--c);border-radius:50%;display:grid;place-items:center;text-align:center;font:700 11px "JetBrains Mono",monospace;text-transform:uppercase;padding:8px;transform:rotate(var(--r));background:var(--card);position:relative;cursor:pointer}
+button.stamp:focus-visible{outline:3px solid #F2B705}
+.it.on{border-color:var(--teal);box-shadow:0 0 0 2px var(--teal)}
+.tr{flex-wrap:wrap}
+textarea{font:14px/1.45 inherit;font-family:inherit;width:100%;min-height:150px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="side">
+    <h1>Gezicorn Yol Kiti</h1>
+    <p>Siteye girip çıkmadan yolda işe yarayanlar tek uygulamada. İnternet ve hesap gerekmez, her şey telefonda kalır.</p>
+    <ul>
+      <li><b>Ortak cüzdan:</b> kim ne ödedi, kim kime ne kadar verecek.</li>
+      <li><b>201 ülke vize:</b> bordo ve yeşil pasaport, Dışişleri listesinden.</li>
+      <li><b>Damga koleksiyonu:</b> gittiğin ülkeleri işaretle.</li>
+      <li><b>Schengen 90/180:</b> kaç gün hakkın kaldı.</li>
+      <li><b>Hazırlık:</b> geri sayım, pasaport süresi, çanta.</li>
+    </ul>
+    <p style="font-size:13px;opacity:.75">Örnek veri: 3 kişilik Roma gezisi. Kurlar örnektir. Vize bilgisi 23 Aralık 2026 tarihli Dışişleri listesinden; yola çıkmadan resmi kaynaktan teyit et.</p>
+  </div>
+  <div class="phone">
+    <header id="hd"></header>
+    <main>
+      <section class="view on" id="v-cuz">
+        <div class="seg" role="group" aria-label="Cüzdan görünümü"><button data-cs="h" aria-pressed="true">Harcamalar</button><button data-cs="b" aria-pressed="false">Hesaplaşma</button></div>
+        <div id="cz-h">
+          <form id="f">
+            <input class="w" id="fn" placeholder="Ne aldın? Örn. Pizza" required aria-label="Harcama adı">
+            <input id="fa" type="number" inputmode="decimal" step="0.01" min="0" placeholder="Tutar" required aria-label="Tutar">
+            <select id="fc" aria-label="Para birimi"></select>
+            <select id="fp" aria-label="Kim ödedi"></select>
+            <select id="fk" aria-label="Kategori"></select>
+            <div class="w who" id="fw" role="group" aria-label="Kimler arasında bölünsün"></div>
+            <div class="w row2"><button class="btn" id="fs">Ekle</button><button type="button" class="btn ghost" id="fx" hidden>Vazgeç</button></div>
+          </form>
+          <div id="cats"></div>
+          <div id="items"></div>
+        </div>
+        <div id="cz-b" hidden>
+          <h2>Kişiler</h2>
+          <div class="ppl" id="ppl"></div>
+          <form id="pf" style="grid-template-columns:minmax(0,1fr) auto"><input id="pn" placeholder="Kişi ekle" aria-label="Kişi adı"><button class="btn">Ekle</button></form>
+          <h2>Kim ne durumda?</h2>
+          <div id="bal"></div>
+          <h2>En az transferle kapat</h2>
+          <div id="tr"></div>
+          <div id="pays"></div>
+          <button class="btn ghost" id="share" type="button" style="width:100%;margin-top:6px">Hesap özetini kopyala</button>
+          <div id="shr"></div>
+        </div>
+      </section>
+      <section class="view" id="v-viz">
+        <div class="seg" role="group" aria-label="Pasaport"><button data-pp="pb" aria-pressed="true">Bordo</button><button data-pp="py" aria-pressed="false">Yeşil</button></div>
+        <div class="seg" role="group" aria-label="Vize görünümü"><button data-vs="a" aria-pressed="true">Ülke ara</button><button data-vs="d" aria-pressed="false">Damgalarım</button></div>
+        <div id="vz-a">
+          <input id="q" type="search" placeholder="201 ülke içinde ara" aria-label="Ülke ara" style="margin-bottom:8px">
+          <select id="vf" aria-label="Duruma göre süz" style="margin-bottom:6px"><option value="">Hepsi</option><option value="v">Vizesiz</option><option value="e">E-vize ya da kapıda</option><option value="x">Önceden vize</option></select>
+          <div class="cnt" id="vc"></div>
+          <div id="vl"></div>
+          <p class="foot">Kaynak: T.C. Dışişleri Bakanlığı vize listesi, 23 Aralık 2026. Kurallar değişebilir, yola çıkmadan <a href="https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa" target="_blank" rel="noopener">resmi listeden</a> teyit et.</p>
+        </div>
+        <div id="vz-d" hidden>
+          <div class="cnt" id="dc"></div>
+          <div class="stamps" id="st"></div>
+        </div>
+      </section>
+      <section class="view" id="v-sch">
+        <div class="ring" id="ring"></div>
+        <h2>Schengen'e girişlerin</h2>
+        <form id="sf" style="grid-template-columns:1fr 1fr auto">
+          <div><label class="l" for="s1">Giriş</label><input id="s1" type="date" required></div>
+          <div><label class="l" for="s2">Çıkış</label><input id="s2" type="date" required></div>
+          <button class="btn" style="align-self:end">Ekle</button>
+        </form>
+        <p class="err" id="se" role="alert" hidden></p>
+        <div id="sl"></div>
+        <h2>Planladığın giriş</h2>
+        <div class="box" style="grid-template-columns:1fr"><label class="l" for="s3">Bu tarihte girersem en fazla kaç gün kalabilirim?</label><input id="s3" type="date"></div>
+        <div id="sr"></div>
+        <p class="note">Kural: herhangi bir 180 günlük dönemde en fazla 90 gün. Giriş ve çıkış günü sayılır. Resmi kontrol için AB Komisyonu'nun kısa kalış hesaplayıcısına bak.</p>
+      </section>
+      <section class="view" id="v-haz">
+        <div class="cd"><div style="color:#cfe7e3;font-size:13px">Yolculuğa</div><div class="m" id="cd"></div><div id="cdL" style="font-weight:600"></div></div>
+        <div class="box">
+          <div class="w"><label class="l" for="tn">Gezi adı</label><input id="tn"></div>
+          <div><label class="l" for="tb">Bütçe (₺)</label><input id="tb" type="number" inputmode="decimal"></div>
+          <div><label class="l" for="tx">Pasaport bitişi</label><input id="tx" type="date"></div>
+          <div><label class="l" for="ts">Gidiş</label><input id="ts" type="date"></div>
+          <div><label class="l" for="te">Dönüş</label><input id="te" type="date"></div>
+        </div>
+        <div id="pp"></div>
+        <h2>Kurlar (1 birim = ₺)</h2>
+        <div class="box" id="rates" style="grid-template-columns:1fr 1fr"></div>
+        <form id="rf" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto"><input id="rc" placeholder="Kod, örn. JPY" maxlength="3" aria-label="Para birimi kodu" autocapitalize="characters"><input id="rv" type="number" step="0.0001" min="0" inputmode="decimal" placeholder="1 birim kaç ₺" aria-label="Kur"><button class="btn">Ekle</button></form>
+        <h2>Çanta ve evrak</h2>
+        <div class="chk" id="chk"></div>
+        <form id="cf" style="grid-template-columns:minmax(0,1fr) auto"><input id="cn" placeholder="Listeye ekle" aria-label="Yeni madde"><button class="btn">Ekle</button></form>
+        <div class="row2" style="margin-top:8px"><button class="btn ghost" id="reset" type="button">Örnek veriye dön</button><button class="btn ghost" id="wipe" type="button">Boş gezi başlat</button></div>
+        <p class="foot">Veriler sadece bu cihazda saklanır. Rehberler ve güncel vize yazıları: <a href="https://www.gezicorn.com/" target="_blank" rel="noopener">gezicorn.com</a></p>
+      </section>
+      <section class="view" id="v-pln">
+        <h2>Ne zaman gideceksin?</h2>
+        <div class="mo" id="pm"></div>
+        <div class="box" style="grid-template-columns:1fr 1fr"><div><label class="l" for="pd">Kaç gün</label><input id="pd" type="number" min="3" max="30" inputmode="numeric"></div><div><label class="l" for="pps">Pasaport</label><select id="pps"><option value="pb">Bordo</option><option value="py">Yeşil</option></select></div></div>
+        <h2>Ne seversin?</h2>
+        <div class="pf" id="pq"></div>
+        <div id="pr"></div>
+        <p class="note">İklim puanı uzun yıllar ortalamasına göre kabadır; festival tarihleri ay takvimine göre her yıl kayar, yaklaşık aydır. Fiyat seviyesi göreli: $ ucuz, $$$ pahalı. Vize durumu Vize sekmesindeki listeden gelir, yola çıkmadan resmi kaynağı kontrol et.</p>
+      </section>
+    </main>
+    <nav>
+      <button data-v="cuz" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M16 15h2"/></svg>Cüzdan</button>
+      <button data-v="viz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="11" r="3.5"/><path d="M9 17h6"/></svg>Vize</button>
+      <button data-v="sch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/></svg>Schengen</button>
+      <button data-v="haz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="7" width="12" height="13" rx="2"/><path d="M9 7V4h6v3M9 20v1M15 20v1"/></svg>Hazırlık</button>
+      <button data-v="pln"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-6-5.6-6-11a6 6 0 0 1 12 0c0 5.4-6 11-6 11z"/><circle cx="12" cy="10" r="2.3"/></svg>Planla</button>
+    </nav>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden><span id="tm"></span><button id="tu" type="button">Geri al</button></div>
+    <div class="ob" id="ob" hidden>
+      <div class="logo" aria-hidden="true">G</div>
+      <h2>Yol Kiti'ne hoş geldin</h2>
+      <ol>
+        <li>Ortak harcamaları gir, kim kime ne borçlu anında çıksın.</li>
+        <li>201 ülkenin vize durumuna internet olmadan bak, gittiklerine damga bas.</li>
+        <li>Schengen 90/180 hakkını ve yola çıkış geri sayımını takip et.</li>
+      </ol>
+      <button class="btn" id="obS" type="button">Örnek Roma gezisiyle bak</button>
+      <button class="btn ghost" id="obE" type="button">Kendi gezimi başlat</button>
+      <p class="note">Hesap yok, reklam yok. Her şey bu cihazda kalır.</p>
+    </div>
+  </div>
+</div>
+<script>
+{
+const D=[{"u":"ABD","b":"Amerika","s":"abd-vizesi-neden-bu-kadar-zor","pb":{"t":"x","k":"Önceden vize","n":"B1/B2 vizesi ve mülakat."},"py":{"t":"x","k":"Önceden vize"}},{"u":"Afganistan","b":"Güney Asya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Almanya","b":"Avrupa","s":"almanya-vizesi-nasil-alinir","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Andorra","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Fransa ya da İspanya üzerinden girildiği için çift ya da çok girişli Schengen vizesi gerekir."},"py":{"t":"u","k":"Teyit et","n":"Yeşil pasaport için resmi kaynaktan kontrol et. Bordo kuralı geçerli olmayabilir."}},{"u":"Angola","b":"Afrika","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Antigua-Barbuda","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Arjantin","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Arnavutluk","b":"Balkanlar","s":"balkanlara-vizesiz-gidilir-mi-turkler-icin","pb":{"t":"v","k":"90 gün","n":"İlk giriş tarihinden itibaren sayılır."},"py":{"t":"v","k":"90 gün","n":"Özel pasaport da kapsamda."}},{"u":"Avustralya","b":"Okyanusya","s":"avustralya-vizesi-turkler-icin-ne-kadar-zor","pb":{"t":"x","k":"Önceden vize","n":"Subclass 600 ziyaretçi vizesi."},"py":{"t":"x","k":"Önceden vize"}},{"u":"Avusturya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Azerbaycan","b":"Kafkasya","s":"azerbaycana-kimlikle-giris-var-mi-turkler-icin","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Bahamalar","b":"Amerika","pb":{"t":"v","k":"Vizesiz"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Bahreyn","b":"Orta Doğu","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"v","k":"90 gün"}},{"u":"Bangladeş","b":"Güney Asya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Barbados","b":"Amerika","pb":{"t":"v","k":"6 ay"},"py":{"t":"v","k":"90 gün"}},{"u":"Belarus","b":"Doğu Avrupa","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Belçika","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Belize","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Benin","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Bolivya","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Bosna-Hersek","b":"Balkanlar","s":"balkanlara-vizesiz-gidilir-mi-turkler-icin","pb":{"t":"v","k":"180 günde 90 gün","n":"Transit geçişe de izin var."},"py":{"t":"v","k":"180 günde 90 gün","n":"Hususi pasaport da kapsamda."}},{"u":"Botsvana","b":"Afrika","pb":{"t":"v","k":"365 günde 90 gün"},"py":{"t":"v","k":"365 günde 90 gün"}},{"u":"Brezilya","b":"Amerika","s":"brezilya-vizesi-turkler-icin-gerekli-mi","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Brunei","b":"Güneydoğu Asya","pb":{"t":"v","k":"Vizesiz"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Bulgaristan","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Burkina Faso","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Burundi","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Butan","b":"Güney Asya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Cabo Verde","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"Cezayir","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"90 gün"}},{"u":"Cibuti","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"v","k":"90 gün"}},{"u":"Çad","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Çekya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Çin","b":"Doğu Asya","s":"cin-vizesi-turkler-icin-nasil-alinir","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"30 gün"}},{"u":"Danimarka","b":"Avrupa","s":"danimarka-schengen-vizesinde-bekleme-listesi-basladi","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Doğu Timor","b":"Güneydoğu Asya","pb":{"t":"e","k":"E-vize / varışta","n":"Vize sınır kapısında alınır."},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"Dominika","b":"Amerika","pb":{"t":"v","k":"21 gün"},"py":{"t":"v","k":"21 gün"}},{"u":"Dominik Cumhuriyeti","b":"Amerika","pb":{"t":"e","k":"E-vize / varışta","n":"Vize havalimanında alınır."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Dubai (BAE)","b":"Orta Doğu","s":"dubai-vizesi-turkler-icin-bordo-yesil-pasaport","pb":{"t":"x","k":"Önceden vize","n":"Bordo pasaportla vize gerekiyor."},"py":{"t":"v","k":"90 gün","n":"Hususi, hizmet ve diplomatik pasaport vizeden muaf."}},{"u":"Ekvator","b":"Amerika","pb":{"t":"v","k":"180 günde 90 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Ekvator Ginesi","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"El Salvador","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Endonezya","b":"Güneydoğu Asya","s":"endonezya-bali-vizesi-turkler-icin-kurallar","pb":{"t":"v","k":"30 gün","n":"Varışta QR kodlu giriş beyanı (All Indonesia) doldurulur."},"py":{"t":"v","k":"30 gün"}},{"u":"Eritre","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Ermenistan","b":"Kafkasya","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"e","k":"E-vize / varışta","n":"1 Ocak 2026 itibarıyla 21 günlük e-vize."}},{"u":"Estonya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Esvatini","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta","n":"Sınırda ücretsiz giriş damgası, 30 gün."},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"Etiyopya","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Fas","b":"Afrika","s":"fas-vizesi-turkler-icin-gerekli-mi","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Fiji","b":"Okyanusya","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Fildişi Sahili","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Filipinler","b":"Güneydoğu Asya","s":"filipinler-vizesi-turkler-icin-gerekli-mi","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Filistin","b":"Orta Doğu","pb":{"t":"x","k":"Önceden vize","n":"Giriş İsrail üzerinden olduğu için İsrail vizesi gerekir."},"py":{"t":"u","k":"Teyit et","n":"Yeşil pasaport için resmi kaynaktan kontrol et. Bordo kuralı geçerli olmayabilir."}},{"u":"Finlandiya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Fransa","b":"Avrupa","s":"fransa-schengen-vizesinde-bekleme-listesi-basladi","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Gabon","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Gambiya","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Gana","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Gine","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Gine Bissau","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"GKRY (Güney Kıbrıs)","b":"Avrupa","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Grenada","b":"Amerika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"90 gün"}},{"u":"Guatemala","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Guyana","b":"Amerika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Güney Afrika","b":"Afrika","s":"guney-afrika-vizesi-turkler-icin-gerekli-mi","pb":{"t":"e","k":"E-vize / varışta","n":"Sınırda ücretsiz giriş damgası, 30 gün."},"py":{"t":"v","k":"30 gün"}},{"u":"Güney Kore","b":"Doğu Asya","s":"guney-kore-vize-surecinde-dikkat-edilmesi-gerekenler","pb":{"t":"v","k":"90 gün","n":"K-ETA onayı gerekli, en az 72 saat önce alınır."},"py":{"t":"v","k":"90 gün","n":"K-ETA onayı gerekli, en az 72 saat önce alınır."}},{"u":"Güney Sudan","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Gürcistan","b":"Kafkasya","s":"gurcistan-vizesi-turkler-icin-kimlikle-giris-sigorta","pb":{"t":"v","k":"1 yıl","n":"Yeni tip çipli kimlikle de girilir. 2026'dan beri en az 30.000 GEL teminatlı sigorta zorunlu."},"py":{"t":"v","k":"1 yıl","n":"Tüm pasaport türleri muaf. Sigorta şartı aynı."}},{"u":"Haiti","b":"Amerika","pb":{"t":"e","k":"E-vize / varışta","n":"Havalimanında 10 USD turist kartı alınır."},"py":{"t":"x","k":"Önceden vize"}},{"u":"Hırvatistan","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Hindistan","b":"Güney Asya","s":"hindistan-e-vizesi-turkler-icin-nasil-alinir","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Hollanda","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Hollanda Antilleri (Curaçao vb.)","b":"Amerika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Honduras","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Hong Kong","b":"Doğu Asya","s":"hong-konga-giriste-vize-gerekiyor-mu","pb":{"t":"v","k":"90 gün","n":"Türk vatandaşları için vizesiz giriş."},"py":{"t":"v","k":"90 gün"}},{"u":"İngiltere","b":"Avrupa","s":"ingiltere-vizesi-schengenden-farkli-mi","pb":{"t":"x","k":"Önceden vize","n":"Schengen dışında, ayrı vize gerekiyor."},"py":{"t":"x","k":"Önceden vize"}},{"u":"Irak","b":"Orta Doğu","pb":{"t":"x","k":"Önceden vize","n":"15 yaş altı ve 50 yaş üstü için 30 gün vizesiz giriş var."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"İran","b":"Orta Doğu","s":"iran-vizesi-turkler-icin-90-gun-vizesiz-mi","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"İrlanda","b":"Avrupa","s":"irlanda-vizesi-turkler-icin-gerekli-mi","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"İspanya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"İsrail","b":"Orta Doğu","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"İsveç","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"İsviçre","b":"Avrupa","s":"isvicre-norvec-schengen-vizesine-dahil-mi","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"İtalya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"İzlanda","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Jamaika","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Japonya","b":"Doğu Asya","s":"japonya-vizesi-turkler-icin-zor-mu","pb":{"t":"v","k":"90 gün","n":"Turistik ve kısa iş ziyareti için vizesiz."},"py":{"t":"v","k":"90 gün","n":"Tüm pasaport türleri için aynı."}},{"u":"Kamboçya","b":"Güneydoğu Asya","s":"kambocya-vizesi-turkler-icin-e-vize-sureci","pb":{"t":"e","k":"E-vize ya da varışta","n":"Ayrıca ücretsiz e-Arrival Card gerekiyor."},"py":{"t":"v","k":"180 günde 30 gün","n":"180 gün içinde 30 güne kadar vizesiz."}},{"u":"Kamerun","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize","n":"Muafiyet sadece resmi heyetler için."}},{"u":"Kanada","b":"Amerika","s":"kanada-vizesi-basvuru-sureci-red-sebepleri","pb":{"t":"x","k":"Önceden vize","n":"Ziyaretçi vizesi başvurusu gerekiyor."},"py":{"t":"x","k":"Önceden vize"}},{"u":"Karadağ","b":"Balkanlar","s":"karadag-turklere-vize-sarti-getirdi-1-kasim-2026","pb":{"t":"x","k":"Önceden vize","n":"Geçerli Schengen, ABD ya da İngiltere vizesi olanlar 30 güne kadar girebilir."},"py":{"t":"v","k":"30 gün"}},{"u":"Katar","b":"Orta Doğu","s":"katar-vizesi-turkler-icin-90-gun-vizesiz-mi","pb":{"t":"v","k":"180 günde 90 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Kazakistan","b":"Orta Asya","s":"kazakistana-vizesiz-girmek-mumkun-mu","pb":{"t":"v","k":"180 günde 90 gün","n":"1 Kasım 2026 itibarıyla qazeta.kz üzerinden e-izin başladı, 1 Temmuz 2027den sonra zorunlu."},"py":{"t":"v","k":"180 günde 90 gün","n":"Tüm pasaport türleri için aynı kural. Pasaport 6 ay geçerli olmalı."}},{"u":"Kenya","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta","n":"Ücretli eTA başvurusu yapılır."},"py":{"t":"v","k":"90 gün"}},{"u":"Kırgızistan","b":"Orta Asya","s":"kirgizistan-vizesi-turkler-icin-ne-gerekiyor","pb":{"t":"v","k":"180 günde 90 gün","n":"Visa-run ile süre sıfırlanmıyor."},"py":{"t":"v","k":"180 günde 90 gün","n":"Bordo ile aynı kural."}},{"u":"Kiribati","b":"Okyanusya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"KKTC","b":"Avrupa","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Kolombiya","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Komorlar","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"Kongo Cumhuriyeti","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Kongo DC","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Kosova","b":"Balkanlar","pb":{"t":"v","k":"180 günde 90 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Kosta Rika","b":"Amerika","pb":{"t":"v","k":"180 günde 30 gün"},"py":{"t":"v","k":"180 günde 30 gün"}},{"u":"Kuveyt","b":"Orta Doğu","s":"kuveyt-vizesi-turkler-icin-nasil-alinir","pb":{"t":"e","k":"E-vize / varışta","n":"Sınırda ücretsiz vize."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Kuzey Kore","b":"Doğu Asya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Kuzey Makedonya","b":"Balkanlar","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Küba","b":"Amerika","pb":{"t":"x","k":"Önceden vize","n":"Yola çıkmadan önce online giriş formu doldurulur."},"py":{"t":"v","k":"90 gün"}},{"u":"Laos","b":"Güneydoğu Asya","s":"laos-vizesi-turkler-icin-kapida-mi-e-vize-mi","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Lesotho","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Letonya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Liberya","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Libya","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Lihtenştayn","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Litvanya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Lübnan","b":"Orta Doğu","pb":{"t":"v","k":"180 günde 90 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Lüksemburg","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Macaristan","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Madagaskar","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"Makao","b":"Doğu Asya","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Malavi","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize","n":"Muafiyet sadece resmi görevler için."}},{"u":"Maldivler","b":"Güney Asya","s":"maldivler-vizesi-turkler-icin-varista-vize-kac-gun","pb":{"t":"e","k":"E-vize / varışta","n":"Varışta ücretsiz vize verilir."},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"Malezya","b":"Güneydoğu Asya","s":"malezyaya-kac-gun-vizesiz-kalinabilir","pb":{"t":"v","k":"90 gün","n":"Varıştan önceki 3 gün içinde ücretsiz MDAC. Pasaport 6 ay geçerli olmalı."},"py":{"t":"v","k":"90 gün","n":"Tüm pasaport türleri için 90 gün. MDAC gerekli."}},{"u":"Mali","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Malta","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Marşal Adaları","b":"Okyanusya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"u","k":"Teyit et","n":"Yeşil pasaport için resmi kaynaktan kontrol et. Bordo kuralı geçerli olmayabilir."}},{"u":"Mauritius","b":"Afrika","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Meksika","b":"Amerika","s":"meksika-vizesi-turkler-icin-gerekli-mi","pb":{"t":"e","k":"E-vize / varışta","n":"Havayoluyla girişte e-vize (SAE) alınabilir."},"py":{"t":"x","k":"Önceden vize","n":"Hususi pasaporta etiket vize gerekir."}},{"u":"Mısır","b":"Afrika","s":"misir-vizesi-turkler-icin-e-vize-kapida-vize","pb":{"t":"e","k":"E-vize / varışta","n":"Vize sınır kapısında alınır."},"py":{"t":"v","k":"90 gün"}},{"u":"Mikronezya","b":"Okyanusya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Moğolistan","b":"Doğu Asya","s":"mogolistan-vizesi-turkler-icin-30-gun-vizesiz-mi","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Moldova","b":"Doğu Avrupa","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Monako","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Vize başvurusu Türkiye'deki Fransa temsilciliklerine yapılır, Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Moritanya","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"v","k":"90 gün"}},{"u":"Mozambik","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Myanmar","b":"Güneydoğu Asya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Namibya","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta","n":"Varışta ya da online vize."},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"Nauru","b":"Okyanusya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Nepal","b":"Güney Asya","s":"nepal-vizesi-turkler-icin-varista-mi-alinir","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Nijer","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Nijerya","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Nikaragua","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Norveç","b":"Avrupa","s":"isvicre-norvec-schengen-vizesine-dahil-mi","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Orta Afrika Cumhuriyeti","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Özbekistan","b":"Orta Asya","s":"ozbekistan-vize-kurallari-kalis-suresi","pb":{"t":"v","k":"30 gün","n":"Otel ya da adres kaydı önemli. Pasaport 6 ay geçerli olmalı."},"py":{"t":"v","k":"30 gün"}},{"u":"Pakistan","b":"Güney Asya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Palau","b":"Okyanusya","pb":{"t":"v","k":"Vizesiz"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Panama","b":"Amerika","pb":{"t":"v","k":"3 ay"},"py":{"t":"v","k":"3 ay"}},{"u":"Papua Yeni Gine","b":"Okyanusya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Paraguay","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Peru","b":"Amerika","s":"peru-vizesi-turkler-icin-90-gun-vizesiz-mi","pb":{"t":"v","k":"180 günde 90 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Polonya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Portekiz","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Romanya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Ruanda","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Rusya","b":"Doğu Avrupa","s":"rusya-e-vize-basvurusu-nasil-yapilir","pb":{"t":"e","k":"E-vize ya da konsolosluk","n":"Başvuru türü seyahat amacına göre değişir."},"py":{"t":"v","k":"30 gün (180 günde 90)"}},{"u":"Samoa","b":"Okyanusya","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"San Marino","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Dışişleri listesinde yok. Giriş İtalya üzerinden olduğu için Schengen vizesi gerekir."},"py":{"t":"u","k":"Teyit et","n":"Yeşil pasaport için resmi kaynaktan kontrol et. Bordo kuralı geçerli olmayabilir."}},{"u":"Sao Tome ve Principe","b":"Afrika","pb":{"t":"v","k":"15 gün"},"py":{"t":"v","k":"15 gün"}},{"u":"Schengen bölgesi","b":"Avrupa","s":"schengen-bolgesi-hangi-ulkeleri-kapsiyor","pb":{"t":"x","k":"Önceden vize","n":"29 ülkeyi kapsayan tek Schengen vizesi."},"py":{"t":"v","k":"180 günde 90 gün","n":"Hususi pasaport Schengen ülkelerinde vizeden muaf."}},{"u":"Senegal","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Seyşeller","b":"Afrika","pb":{"t":"v","k":"Vizesiz","n":"Önceden Seyahat İzni (TA) başvurusu gerekir."},"py":{"t":"v","k":"Vizesiz"}},{"u":"Sırbistan","b":"Balkanlar","s":"balkanlara-vizesiz-gidilir-mi-turkler-icin","pb":{"t":"v","k":"6 ayda 90 gün","n":"Sınırda dönüş bileti ve nakit sorulabilir."},"py":{"t":"v","k":"6 ayda 90 gün","n":"Hususi pasaport vizeden muaf."}},{"u":"Sierra Leone","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Singapur","b":"Güneydoğu Asya","s":"singapur-vizesi-turkler-icin-kac-gun-vizesiz","pb":{"t":"v","k":"Vizesiz"},"py":{"t":"v","k":"30 gün"}},{"u":"Slovakya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Slovenya","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Solomon Adaları","b":"Okyanusya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Somali","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Sri Lanka","b":"Güney Asya","s":"sri-lanka-vizesi-eta-turkler-icin-nasil-alinir","pb":{"t":"e","k":"E-vize / varışta","n":"Ücretsiz ETA alınır."},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"St. Kitts ve Nevis","b":"Amerika","pb":{"t":"v","k":"180 günde 90 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"St. Lucia","b":"Amerika","pb":{"t":"v","k":"Vizesiz"},"py":{"t":"v","k":"Vizesiz"}},{"u":"St. Vincent-Grenadines","b":"Amerika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"90 gün"}},{"u":"Sudan","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"e","k":"E-vize / varışta","n":"Hususi pasaportla da varışta vize."}},{"u":"Surinam","b":"Amerika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"90 gün"}},{"u":"Suriye","b":"Orta Doğu","pb":{"t":"v","k":"Vizesiz","n":"Bordo pasaportla sınırda harç ödenir."},"py":{"t":"v","k":"Vizesiz"}},{"u":"Suudi Arabistan","b":"Orta Doğu","s":"suudi-arabistan-vizesi-turkler-icin-nasil-alinir","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Şili","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Tacikistan","b":"Orta Asya","s":"orta-asyada-vizesiz-ulkeler-listesi","pb":{"t":"x","k":"Önceden vize","n":"Bordo pasaportla vize gerekiyor, resmi portaldan başvurulur."},"py":{"t":"v","k":"180 günde 60 gün","n":"Hususi pasaport vizeden muaf. Varıştan sonra adres kaydı gerekir."}},{"u":"Tanzanya","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"v","k":"90 gün"}},{"u":"Tayland","b":"Güneydoğu Asya","s":"tayland-vize-muafiyeti-kuru-sezon-rehberi","pb":{"t":"v","k":"30 gün","n":"Varıştan önce TDAC dijital varış kartı doldurulur."},"py":{"t":"v","k":"30 gün"}},{"u":"Tayvan","b":"Doğu Asya","s":"tayvan-vizesi-turkler-icin-nasil-alinir","pb":{"t":"e","k":"E-vize / varışta","n":"Ücretsiz e-vize, 30 gün."},"py":{"t":"e","k":"E-vize / varışta"}},{"u":"Togo","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Tonga","b":"Okyanusya","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Trinidad-Tobago","b":"Amerika","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Tunus","b":"Afrika","s":"tunus-vizesi-turkler-icin-gerekli-mi","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Tuvalu","b":"Okyanusya","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Türkmenistan","b":"Orta Asya","s":"orta-asyada-vizesiz-ulkeler-listesi","pb":{"t":"x","k":"Önceden vize","n":"Davet mektubuna bağlı vize, genelde tur operatörüyle."},"py":{"t":"v","k":"30 gün","n":"Davet şartlarına bağlı."}},{"u":"Uganda","b":"Afrika","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Ukrayna","b":"Doğu Avrupa","pb":{"t":"v","k":"180 günde 90 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Umman","b":"Orta Doğu","s":"umman-vizesi-turkler-icin-nasil-alinir","pb":{"t":"v","k":"30 gün (180 günde 90)"},"py":{"t":"v","k":"90 gün"}},{"u":"Uruguay","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Ürdün","b":"Orta Doğu","s":"urdun-vizesi-turkler-icin-on-kapida-vize","pb":{"t":"v","k":"180 günde 90 gün"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Vanuatu","b":"Okyanusya","pb":{"t":"v","k":"30 gün"},"py":{"t":"v","k":"30 gün"}},{"u":"Vatikan","b":"Avrupa","pb":{"t":"x","k":"Önceden vize","n":"Giriş İtalya üzerinden, Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün","n":"Dışişleri İtalya maddesi: muafiyet Vatikan için de geçerli."}},{"u":"Venezuela","b":"Amerika","pb":{"t":"v","k":"90 gün"},"py":{"t":"v","k":"90 gün"}},{"u":"Vietnam","b":"Güneydoğu Asya","s":"vietnam-vizesi-turkler-icin-e-vize-sureci","pb":{"t":"e","k":"E-vize","n":"Resmi e-vize portalından başvuru yapılır."},"py":{"t":"v","k":"90 gün","n":"Hususi, hizmet ve diplomatik pasaport 90 güne kadar vizeden muaf."}},{"u":"Yemen","b":"Orta Doğu","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"v","k":"Vizesiz"}},{"u":"Yeni Zelanda","b":"Okyanusya","pb":{"t":"x","k":"Önceden vize"},"py":{"t":"x","k":"Önceden vize"}},{"u":"Yunanistan","b":"Avrupa","s":"yunan-adalarina-ekspres-vize-turkler-icin-nasil-alinir","pb":{"t":"x","k":"Önceden vize","n":"Schengen vizesiyle girilir."},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Zambiya","b":"Afrika","pb":{"t":"v","k":"Vizesiz"},"py":{"t":"v","k":"180 günde 90 gün"}},{"u":"Zimbabve","b":"Afrika","pb":{"t":"e","k":"E-vize / varışta"},"py":{"t":"v","k":"Vizesiz"}}];
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const K=[['Yemek','#d9480f'],['Konaklama','#1864ab'],['Ulaşım','#0F766E'],['Gezi','#7048e8'],['Alışveriş','#c2255c'],['Diğer','#5c677d']];
+const GEN={v:'Dışişleri listesine göre vizeden muaf.',e:'Önceden e-vize ya da girişte vize alınabiliyor.',x:'Yola çıkmadan önce konsolosluktan vize alınmalı.'};
+const pad=n=>String(n).padStart(2,'0'),fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const plus=n=>{const d=new Date();d.setDate(d.getDate()+n);return fmt(d)};
+const day=s=>{if(!s)return NaN;const[a,b,c]=s.split('-').map(Number);return Date.UTC(a,b-1,c)/864e5};
+const ds=n=>new Date(n*864e5).toLocaleDateString('tr-TR',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+const today=()=>day(fmt(new Date()));
+const CHK=[['Pasaport ve gerekiyorsa vize',0],['Seyahat sağlık sigortası',0],['Otel ve dönüş bileti çıktısı',0],['eSIM ya da yurt dışı paketi',0],['Banka kartı yurt dışına açıldı',0]];
+const RATES={TRY:1,EUR:45.2,USD:42.9,GBP:54.1};
+const sample=()=>({ob:1,view:'cuz',cs:'h',vs:'a',pp:'pb',name:'Roma, 5 gün',budget:60000,start:plus(24),end:plus(28),pex:plus(200),
+ rates:{...RATES},people:['Ben','Deniz','Ece'],
+ items:[{n:'Uçak biletleri',a:21600,c:'TRY',k:2,p:0},{n:'Airbnb, 4 gece',a:480,c:'EUR',k:1,p:1},{n:'Kolezyum girişi',a:54,c:'EUR',k:3,p:2},{n:'Pizza ve gelato',a:63,c:'EUR',k:0,p:0,w:[0,1]}],
+ been:['Gürcistan','Yunanistan','Bosna-Hersek'],sch:[{a:plus(-120),b:plus(-109)}],plan:plus(24),pay:[],
+ chk:[['Pasaport ve Schengen vizesi',1],['Seyahat sağlık sigortası',1],['Otel ve dönüş bileti çıktısı',0],['eSIM kuruldu',0],['Banka kartı yurt dışına açıldı',0]]});
+const empty=()=>({ob:1,view:'haz',cs:'h',vs:'a',pp:'pb',name:'Yeni gezi',budget:0,start:'',end:'',pex:'',rates:{...RATES},people:['Ben'],items:[],been:[],sch:[],plan:'',pay:[],chk:CHK.map(x=>[...x])});
+let st=sample(),edit=null,sel=null;
+const tl=i=>i.a*(st.rates[i.c]||0);
+const money=n=>Math.round(n).toLocaleString('tr-TR')+' ₺';
+const save=()=>{try{localStorage.setItem('gyk',JSON.stringify(st))}catch(e){}};
+const spent=()=>st.items.reduce((s,i)=>s+tl(i),0);
+const who=i=>{const n=st.people.length,w=(i.w||[]).filter(j=>j>=0&&j<n);return w.length?w:st.people.map((_,j)=>j)};
+const snap=()=>JSON.stringify(st);
+/* toast */
+let tt,undoFn=null;
+function toast(m,u){$('tm').textContent=m;undoFn=u||null;$('tu').hidden=!u;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>{$('toast').hidden=true;undoFn=null},u?6000:2600)}
+$('tu').onclick=()=>{if(undoFn){undoFn();undoFn=null}$('toast').hidden=true};
+const undoTo=s=>()=>{st=JSON.parse(s);edit=null;sel=null;save();all();toast('Geri alındı')};
+/* header per tab */
+function head(){
+  const h=$('hd'),t=today();
+  if(st.view==='viz'){const v=D.filter(r=>r[st.pp].t==='v').length;h.innerHTML=`<div class="k">${st.pp==='pb'?'Bordo':'Yeşil'} pasaportla</div><div class="m">${v} ülke vizesiz</div><div class="g"><div><b>${D.filter(r=>r[st.pp].t==='e').length}</b>E-vize/kapıda</div><div><b>${D.filter(r=>r[st.pp].t==='x').length}</b>Önceden vize</div><div><b>${st.been.length}</b>Damgan</div></div>`;return}
+  if(st.view==='sch'){const u=used(t);h.innerHTML=`<div class="k">Schengen, bugün itibarıyla</div><div class="m">${Math.max(0,90-u)} gün hakkın var</div><div class="bar"><i style="width:${Math.min(100,u/90*100)}%"></i></div><div class="g"><div><b>${u}</b>Kullanılan</div><div><b>${st.sch.length}</b>Kayıtlı giriş</div><div><b>180</b>Gün pencere</div></div>`;return}
+  if(st.view==='pln'){const P=st.pln;h.innerHTML=`<div class="k">${AYT[P.m]}, ${P.d} gün</div><div class="m">${esc(st._top||'Tercih seç')}</div><div class="g"><div><b>${P.f.length}</b>Tercih</div><div><b>${PL.length}</b>Ülke tarandı</div><div><b>${st.pp==='pb'?'Bordo':'Yeşil'}</b>Pasaport</div></div>`;return}
+  const sp=spent(),S=day(st.start),E=day(st.end),pp=money(sp/Math.max(1,st.people.length));
+  if(!(st.budget>0)){h.innerHTML=`<div class="k">${esc(st.name||'Gezi')}: toplam harcama</div><div class="m">${money(sp)}</div><div class="g"><div><b>${st.items.length}</b>Harcama</div><div><b>${pp}</b>Kişi başı</div><div><b>${st.people.length}</b>Kişi</div></div>`;return}
+  const left=st.budget-sp,rem=isNaN(E)?1:Math.max(1,E-Math.max(t,isNaN(S)?t:S)+1);
+  h.innerHTML=`<div class="k">${esc(st.name||'Gezi')}: kalan bütçe</div><div class="m" style="${left<0?'color:#ff8a80':''}">${money(left)}</div><div class="bar"><i style="width:${Math.max(0,Math.min(100,sp/st.budget*100||0))}%"></i></div><div class="g"><div><b>${money(sp)}</b>Harcanan</div><div><b>${money(Math.max(0,left)/rem)}</b>Günlük limit</div><div><b>${pp}</b>Kişi başı</div></div>`;
+}
+/* cuzdan */
+function whoForm(){
+  const n=st.people.length,s=sel||st.people.map((_,j)=>j);
+  $('fw').innerHTML=n<2?'':`<span class="l">Kimler arasında bölünsün</span>`+st.people.map((p,i)=>`<label><input type="checkbox" data-w="${i}"${s.includes(i)?' checked':''}>${esc(p)}</label>`).join('');
+}
+function ledger(){
+  const n=st.people.length,paid=st.people.map(()=>0),share=st.people.map(()=>0);
+  st.items.forEach(i=>{const v=tl(i);if(paid[i.p]!=null)paid[i.p]+=v;const w=who(i);w.forEach(j=>share[j]+=v/w.length)});
+  const net=paid.map((b,i)=>b-share[i]);
+  (st.pay||[]).forEach(p=>{if(net[p.f]!=null&&net[p.t]!=null){net[p.f]+=p.a;net[p.t]-=p.a}});
+  const cr=net.map((v,i)=>[i,v]).filter(x=>x[1]>.5).sort((a,b)=>b[1]-a[1]),db=net.map((v,i)=>[i,-v]).filter(x=>x[1]>.5).sort((a,b)=>b[1]-a[1]),out=[];
+  let a=0,b=0;while(a<cr.length&&b<db.length){const m=Math.min(cr[a][1],db[b][1]);out.push([db[b][0],cr[a][0],m]);cr[a][1]-=m;db[b][1]-=m;if(cr[a][1]<.5)a++;if(db[b][1]<.5)b++}
+  return{paid,share,net,out};
+}
+function cuz(){
+  $('cz-h').hidden=st.cs!=='h';$('cz-b').hidden=st.cs!=='b';
+  document.querySelectorAll('[data-cs]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cs===st.cs));
+  const fpv=$('fp').value;$('fp').innerHTML=st.people.map((p,i)=>`<option value="${i}">${esc(p)} ödedi</option>`).join('');if(fpv&&+fpv<st.people.length)$('fp').value=fpv;
+  whoForm();
+  $('fs').textContent=edit!=null?'Kaydet':'Ekle';$('fx').hidden=edit==null;
+  const tot=spent(),ck=K.map((_,k)=>st.items.filter(i=>(K[i.k]?i.k:5)===k).reduce((s,i)=>s+tl(i),0));
+  $('cats').innerHTML=tot>0?`<div class="cats"><div class="sb" role="img" aria-label="Kategori dağılımı">${ck.map((v,k)=>v>0?`<i style="width:${v/tot*100}%;background:${K[k][1]}"></i>`:'').join('')}</div><div class="lg">${ck.map((v,k)=>v>0?`<span><i style="background:${K[k][1]}"></i>${K[k][0]}<em>%${Math.round(v/tot*100)}</em></span>`:'').join('')}</div></div>`:'';
+  const n=st.people.length;
+  $('items').innerHTML=st.items.map((i,x)=>[i,x]).reverse().map(([i,x])=>{const[k,c]=K[i.k]||K[5],w=who(i),sp=n>1&&w.length<n?', '+w.map(j=>st.people[j]).join(' + ')+' arasında':'';return `<div class="it${edit===x?' on':''}"><span class="ic" style="background:${c}">${k[0]}</span><button class="ed" data-e="${x}" aria-label="${esc(i.n)} harcamasını düzenle"><span class="n">${esc(i.n)}</span><br><span class="s">${esc(st.people[i.p]||'?')} ödedi · ${k}${esc(sp)}</span></button><span class="a">${money(tl(i))}${i.c!=='TRY'?`<small>${(+i.a).toLocaleString('tr-TR')} ${esc(i.c)}</small>`:''}</span><button class="del" data-d="${x}" aria-label="${esc(i.n)} harcamasını sil">×</button></div>`}).join('')||'<p class="note">Henüz harcama yok. Yukarıdan ilk harcamayı ekle; kim ödedi, kimler arasında bölünecek, hepsini seçebilirsin.</p>';
+  $('ppl').innerHTML=st.people.map((p,i)=>`<span class="chip">${esc(p)}${n>1?`<button data-rp="${i}" aria-label="${esc(p)} kişisini çıkar">×</button>`:''}</span>`).join('');
+  const L=ledger();
+  $('bal').innerHTML=st.people.map((p,i)=>`<div class="bal"><span>${esc(p)}<br><span class="s">${money(L.paid[i])} ödedi, payı ${money(L.share[i])}</span></span><span class="${L.net[i]>=-.5?'pos':'neg'}">${L.net[i]>=-.5?'+':''}${money(Math.abs(L.net[i])<.5?0:L.net[i])}</span></div>`).join('');
+  $('tr').innerHTML=L.out.map(([f,t,m])=>`<div class="tr"><span>${esc(st.people[f])}</span><span aria-hidden="true">→</span><span>${esc(st.people[t])}</span><span style="margin-left:auto">${money(m)}</span><button class="btn" data-pay="${f},${t},${Math.round(m)}" aria-label="${esc(st.people[f])}, ${esc(st.people[t])} kişisine ${money(m)} ödedi">Ödendi</button></div>`).join('')||`<p class="note">${n<2?'Hesaplaşma için en az iki kişi ekle.':'Herkes eşit, kimse kimseye borçlu değil.'}</p>`;
+  const P=st.pay||[];
+  $('pays').innerHTML=P.length?`<h2>Yapılan ödemeler</h2>`+P.map((p,i)=>`<div class="tr"><span>${esc(st.people[p.f]||'?')}</span><span aria-hidden="true">→</span><span>${esc(st.people[p.t]||'?')}</span><span style="margin-left:auto">${money(p.a)}</span><button class="del" data-pd="${i}" aria-label="Ödeme kaydını sil">×</button></div>`).join(''):'';
+}
+function summary(){
+  const L=ledger(),n=st.people.length,sp=spent(),r=[`${st.name||'Gezi'} hesap özeti`,`Toplam: ${money(sp)} (${st.items.length} harcama)`];
+  if(st.budget>0)r.push(`Bütçe: ${money(st.budget)}, kalan ${money(st.budget-sp)}`);
+  r.push('');st.people.forEach((p,i)=>r.push(`${p}: ${money(L.paid[i])} ödedi, payı ${money(L.share[i])}`));
+  if(n>1){r.push('');if(L.out.length){r.push('Kim kime ödeyecek:');L.out.forEach(([f,t,m])=>r.push(`${st.people[f]} → ${st.people[t]}: ${money(m)}`))}else r.push('Hesap kapandı, kimse borçlu değil.')}
+  r.push('','Gezicorn Yol Kiti, gezicorn.com');return r.join('\n');
+}
+/* vize */
+const TL={v:'Vizesiz',e:'E-vize / kapıda',x:'Önceden vize',u:'Teyit gerekli'};
+const norm=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i');
+function viz(){
+  document.querySelectorAll('[data-pp]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.pp===st.pp));
+  document.querySelectorAll('[data-vs]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.vs===st.vs));
+  $('vz-a').hidden=st.vs!=='a';$('vz-d').hidden=st.vs!=='d';
+  const q=norm($('q').value.trim()),f=$('vf').value;
+  const L=D.filter(r=>(!q||norm(r.u+' '+r.b).includes(q))&&(!f||r[st.pp].t===f));
+  L.sort((x,y)=>(!!y.s-!!x.s)||x.u.localeCompare(y.u,'tr'));
+  $('vc').textContent=L.length+' ülke'+(q||f?' bulundu':'')+(L.length?', rehberi olanlar üstte':'');
+  $('vl').innerHTML=L.map(r=>{const o=r[st.pp],bn=st.been.includes(r.u),nt=o.n&&o.n!==GEN[o.t]?o.n:'';return `<div class="vrow${r.s?' big':''}" data-t="${o.t}">${r.s?'<span class="tag" aria-hidden="true">Rehber</span>':''}<span><span class="n">${esc(r.u)}</span> <span class="s">${esc(r.b)}</span></span><button class="been" data-b="${esc(r.u)}" aria-pressed="${bn}" aria-label="${esc(r.u)}: gittim">${bn?'GİTTİM':'+'}</button><span class="k">${esc(o.k||TL[o.t])}</span>${nt?`<span class="nn">${esc(nt)}</span>`:''}${r.s?`<a href="https://www.gezicorn.com/yazi/${esc(r.s)}/" target="_blank" rel="noopener">Rehberi oku →</a>`:''}</div>`}).join('')||'<p class="note">Sonuç yok. Ülkenin Türkçe adını ya da başkentini dene.</p>';
+  const cols=['#b4441c','#0F766E','#1864ab','#7048e8','#c2255c'];
+  $('dc').textContent=`${st.been.length} / ${D.length} ülke damgalandı`+(st.been.length?', kaldırmak için damgaya dokun':'');
+  $('st').innerHTML=st.been.map((u,i)=>{const r=D.find(x=>x.u===u);return `<button class="stamp" data-us="${esc(u)}" aria-label="${esc(u)} damgasını kaldır" style="--c:${cols[i%5]};--r:${(i*37%15)-7}deg"><span>${esc(r?r.b:'')}<b>${esc(u)}</b>Gezicorn</span></button>`}).join('')||'<p class="note" style="grid-column:1/-1">Ülke ara sekmesinde gittiğin yerlere + ile damga bas.</p>';
+}
+/* schengen */
+const days=()=>{const s=new Set();st.sch.forEach(t=>{const a=day(t.a),b=day(t.b);for(let d=a;d<=b;d++)s.add(d)});return s};
+const used=(D0,ex)=>{const s=ex||days();let n=0;for(let d=D0-179;d<=D0;d++)if(s.has(d))n++;return n};
+function sch(){
+  const t=today(),u=used(t),r=Math.max(0,90-u),C=2*Math.PI*48;
+  $('ring').innerHTML=`<svg viewBox="0 0 120 120" role="img" aria-label="${u} gün kullanıldı"><circle cx="60" cy="60" r="48" fill="none" stroke="var(--line)" stroke-width="12"/><circle cx="60" cy="60" r="48" fill="none" stroke="${u>90?'#b3261e':'#0F766E'}" stroke-width="12" stroke-linecap="round" stroke-dasharray="${C*Math.min(1,u/90)} ${C}" transform="rotate(-90 60 60)"/><text x="60" y="66" text-anchor="middle" font-size="22" font-weight="800" fill="currentColor">${u}/90</text></svg><div><div class="big">${r} gün</div><div class="s">Bugün girersen kalan hakkın. Son 180 günde ${u} gün Schengen'deydin.</div></div>`;
+  $('sl').innerHTML=st.sch.map((x,i)=>[x,i]).sort((a,b)=>day(b[0].a)-day(a[0].a)).map(([x,i])=>`<div class="it" style="grid-template-columns:40px minmax(0,1fr) auto 44px"><span class="ic" style="background:#1864ab">AB</span><span><span class="n">${ds(day(x.a))}</span><br><span class="s">çıkış ${ds(day(x.b))}</span></span><span class="a">${day(x.b)-day(x.a)+1} gün</span><button class="del" data-sd="${i}" aria-label="Girişi sil">×</button></div>`).join('')||'<p class="note">Kayıt yok. Son 180 gündeki Schengen giriş ve çıkışlarını ekle.</p>';
+  $('s3').value=st.plan||'';
+  const P=day(st.plan);if(isNaN(P)){$('sr').innerHTML='';return}
+  const s=days();let k=0;while(k<90){s.add(P+k);if(used(P+k,s)>90)break;k++}
+  $('sr').innerHTML=k?`<div class="res"><b>${k} gün</b>${ds(P)} girişle en geç ${ds(P+k-1)} günü çıkmalısın.</div>`:`<div class="res bad"><b>0 gün</b>Bu tarihte hakkın dolu, daha ileri bir tarih dene.</div>`;
+}
+/* hazirlik */
+function haz(){
+  const t=today(),S=day(st.start),E=day(st.end),cd=S-t;
+  $('cd').textContent=isNaN(S)?'Tarih seç':t>E?'Bitti':cd>0?cd+' gün':'Yoldasın';
+  $('cdL').textContent=isNaN(S)?'':ds(S);
+  $('tn').value=st.name;$('tb').value=st.budget||'';$('ts').value=st.start;$('te').value=st.end;$('tx').value=st.pex||'';
+  const X=day(st.pex);let h='';
+  if(!isNaN(S)&&!isNaN(E)&&E<S)h+='<div class="pp bad">Dönüş tarihi gidişten önce görünüyor, tarihleri kontrol et.</div>';
+  if(!isNaN(X)&&!isNaN(E)){const m=(X-E)/30.44,ok6=m>=6,ok3=m>=3;h+=`<div class="pp ${ok6?'ok':'bad'}">${ok6?'Pasaportun dönüşten sonra 6 aydan uzun geçerli, çoğu ülke için yeterli.':ok3?'Dönüşten sonra '+Math.floor(m)+' ay kalıyor. Schengen için 3 ay yeter ama 6 ay isteyen ülkeler var, rehbere bak.':'Pasaportun dönüşe göre çok kısa. Yola çıkmadan yenile.'}</div>`}
+  $('pp').innerHTML=h;
+  const usedC=new Set(st.items.map(i=>i.c));
+  $('rates').innerHTML=Object.keys(st.rates).filter(c=>c!=='TRY').map(c=>`<div><label class="l" for="r-${c}">${c}</label><div style="display:flex;gap:6px"><input id="r-${c}" data-r="${c}" type="number" step="0.01" min="0" inputmode="decimal" value="${st.rates[c]}">${usedC.has(c)?'':`<button type="button" class="del" data-rd="${c}" aria-label="${c} kurunu sil">×</button>`}</div></div>`).join('');
+  $('chk').innerHTML=st.chk.map(([x,d],i)=>`<label><input type="checkbox" data-c="${i}"${d?' checked':''}><span>${esc(x)}</span></label>`).join('');
+}
+function fill(){
+  const cs=Object.keys(st.rates);$('fc').innerHTML=cs.map(c=>`<option>${c}</option>`).join('');$('fc').value=cs.includes(st.lastC)?st.lastC:cs.includes('EUR')?'EUR':'TRY';
+  $('fk').innerHTML=K.map(([n],k)=>`<option value="${k}">${n}</option>`).join('');
+}
+/* planla */
+const AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'],AYT=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const PF=[['deniz','Deniz, kum'],['kultur','Müze, tapınak'],['fest','Festival'],['sakin','Sakinlik'],['yemek','Sokak lezzeti'],['butce','Ucuz olsun']];
+const PL=[
+['Tayland',[2,2,1,1,0,0,0,0,0,1,2,2],'deniz kultur yemek butce',1,[[4,'Songkran su festivali (Nisan ortası)'],[11,'Loy Krathong ve Yi Peng fenerleri']],[['Bangkok',3],['Chiang Mai',3],['Krabi',4],['Koh Samui',3]]],
+['Vietnam',[2,2,2,2,1,1,1,1,0,0,1,2],'deniz kultur yemek butce',1,[[1,'Tet, ay yeni yılı (Ocak/Şubat)'],[2,'Tet, ay yeni yılı (Ocak/Şubat)']],[['Hanoi',2],['Ha Long',1],['Hoi An',3],['Ho Chi Minh',2],['Phu Quoc',3]]],
+['Kamboçya',[2,2,1,1,0,0,0,0,0,0,2,2],'kultur sakin butce deniz',1,[[4,'Khmer yeni yılı (Nisan ortası)'],[11,'Su festivali, Phnom Penh']],[['Siem Reap',3],['Phnom Penh',2],['Kampot',2],['Koh Rong',3]]],
+['Laos',[2,2,1,1,0,0,0,0,0,1,2,2],'kultur sakin butce',1,[[4,'Pi Mai yeni yıl (Nisan ortası)'],[11,'Boun That Luang, Vientiane']],[['Luang Prabang',3],['Vang Vieng',2],['Vientiane',2],['4000 Ada',3]]],
+['Malezya',[2,2,2,1,1,2,2,2,1,1,1,1],'deniz kultur yemek',2,[[1,'Thaipusam, Batu Mağaraları (Ocak/Şubat)'],[2,'Thaipusam, Batu Mağaraları (Ocak/Şubat)']],[['Kuala Lumpur',3],['Penang',3],['Langkawi',3],['Malakka',1]]],
+['Endonezya',[0,0,1,2,2,2,2,2,2,1,0,0],'deniz kultur sakin yemek',2,[[3,'Nyepi sessizlik günü, Bali (Mart)']],[['Ubud',3],['Canggu',3],['Nusa Penida',2],['Gili Adaları',3]],'Bali'],
+['Filipinler',[2,2,2,2,1,0,0,0,0,1,1,2],'deniz sakin butce',1,[[1,'Sinulog ve Ati-Atihan (Ocak)']],[['Manila',1],['El Nido',4],['Coron',3],['Bohol',3]]],
+['Singapur',[1,2,2,1,1,2,2,2,2,1,1,1],'kultur yemek',3,[[1,'Çin yeni yılı (Ocak/Şubat)'],[2,'Çin yeni yılı (Ocak/Şubat)']],[['Singapur',3],['Malakka (Malezya)',2]]],
+['Gürcistan',[0,0,1,1,2,2,1,1,2,2,1,0],'deniz kultur sakin yemek butce',1,[[9,'Rtveli bağ bozumu (Eylül/Ekim)'],[10,'Tbilisoba ve bağ bozumu']],[['Tiflis',3],['Kazbegi',2],['Kakheti',2],['Batum',3]]],
+['Özbekistan',[0,0,1,2,2,1,0,0,2,2,1,0],'kultur sakin butce',1,[[3,'Nevruz (21 Mart)']],[['Taşkent',2],['Semerkant',3],['Buhara',3],['Hive',2]]],
+['Japonya',[1,1,2,2,2,0,1,1,1,2,2,1],'kultur yemek',3,[[3,'Hanami, kiraz çiçeği (Mart sonu)'],[4,'Hanami, kiraz çiçeği (Nisan başı)'],[11,'Sonbahar yaprakları']],[['Tokyo',4],['Hakone',1],['Kyoto',3],['Osaka',2]]]];
+const CLI=['Yağışlı ya da çok sıcak','İdare eder','En iyi dönem'];
+function route(L,n){const o=[];let r=n;for(const [c,g] of L){if(r<=0)break;const t=Math.min(g,r);o.push([c,t]);r-=t}if(r>0)o[0][1]+=r;return o.map(([c,g])=>`${esc(c)} <b>${g}</b>`).join(' → ')}
+function pln(){
+  const P=st.pln||(st.pln={m:new Date().getMonth(),d:10,f:['deniz','yemek']}),m=P.m;
+  $('pm').innerHTML=AY.map((a,i)=>`<button type="button" data-pm="${i}" aria-pressed="${i===m}">${a}</button>`).join('');
+  $('pq').innerHTML=PF.map(([k,t])=>`<button type="button" data-pf="${k}" aria-pressed="${P.f.includes(k)}">${t}</button>`).join('');
+  if(document.activeElement!==$('pd'))$('pd').value=P.d;$('pps').value=st.pp;
+  const R=PL.map(([n,c,f,pr,fe,rt,alias])=>{const fs=f.split(' '),fm=fe.filter(x=>x[0]===m+1),v=(D.find(r=>r.u===n)||{})[st.pp]||{t:'?'},row=D.find(r=>r.u===n);
+    let s=c[m]*3;const miss=[];for(const k of P.f){if(k==='fest'){if(fm.length)s+=3;else miss.push('festival')}else if(k==='butce')s+=pr===1?2:pr===2?1:-1;else if(fs.includes(k))s+=2;else miss.push(PF.find(x=>x[0]===k)[1].toLocaleLowerCase('tr'))}
+    s+=v.t==='v'?1:v.t==='e'?.5:-1;return {n:alias?alias+' ('+n+')':n,c:c[m],s,fm,v,pr,rt,miss,sea:fs.includes('deniz'),slug:row&&row.s}})
+   .filter(x=>!(P.f.includes('deniz')&&!x.sea)).sort((a,b)=>b.s-a.s);
+  const VK={v:['Vizesiz',''],e:['E-vize/kapıda','w'],x:['Önceden vize','x'],'?':['Vizeyi kontrol et','w']};
+  $('pr').innerHTML=`<h2>${AYT[m]} için öneriler</h2>`+R.slice(0,6).map((x,i)=>`<div class="pc"><h3><span>${i+1}. ${esc(x.n)}</span><span class="sc">${'$'.repeat(x.pr)}</span></h3><div class="tg"><span class="${x.c===2?'':x.c===1?'w':'x'}">${CLI[x.c]}</span><span class="${VK[x.v.t][1]}">${VK[x.v.t][0]}</span>${x.fm.map(f=>`<span>${esc(f[1])}</span>`).join('')}${x.miss.length?`<span class="w">Zayıf: ${esc(x.miss.join(', '))}</span>`:''}</div><div class="rt">${P.d} günlük rota: ${route(x.rt,P.d)}</div>${x.slug?`<a href="https://www.gezicorn.com/yazi/${x.slug}/" target="_blank" rel="noopener">Vize ve giriş rehberi →</a>`:''}</div>`).join('');
+  st._top=R[0]?R[0].n:'';
+}
+$('pm').onclick=e=>{const b=e.target.closest('[data-pm]');if(b){st.pln.m=+b.dataset.pm;save();pln();head()}};
+$('pq').onclick=e=>{const b=e.target.closest('[data-pf]');if(!b)return;const f=st.pln.f,k=b.dataset.pf,i=f.indexOf(k);i<0?f.push(k):f.splice(i,1);save();pln();head()};
+$('pd').oninput=()=>{const v=parseInt($('pd').value);if(v>=3&&v<=30){st.pln.d=v;save();pln();head()}};
+$('pps').onchange=()=>{st.pp=$('pps').value;save();all()};
+function view(){document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+st.view));document.querySelectorAll('nav button').forEach(b=>b.dataset.v===st.view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));head()}
+function all(){fill();cuz();viz();sch();haz();pln();view()}
+const upd=()=>{save();head()};
+const clearForm=()=>{edit=null;sel=null;$('fn').value='';$('fa').value='';cuz()};
+$('fw').onchange=e=>{const c=e.target.closest('[data-w]');if(!c)return;sel=[...$('fw').querySelectorAll('[data-w]')].filter(x=>x.checked).map(x=>+x.dataset.w)};
+$('f').onsubmit=e=>{e.preventDefault();const a=parseFloat($('fa').value),nm=$('fn').value.trim().slice(0,80);if(!(a>0)||!nm)return;
+  const n=st.people.length,w=(sel||st.people.map((_,j)=>j)).filter(j=>j<n);if(!w.length){toast('Bölüşecek en az bir kişi seç');return}
+  const it={n:nm,a,c:$('fc').value,k:+$('fk').value,p:+$('fp').value};if(w.length<n)it.w=w;
+  st.lastC=it.c;
+  if(edit!=null&&st.items[edit]){st.items[edit]=it;toast('Harcama güncellendi')}else st.items.push(it);
+  clearForm();upd()};
+$('fx').onclick=clearForm;
+$('items').onclick=e=>{const d=e.target.closest('[data-d]');if(d){const s=snap(),x=+d.dataset.d,nm=st.items[x].n;st.items.splice(x,1);if(edit===x)clearForm();else if(edit>x)edit--;cuz();upd();toast(`"${nm}" silindi`,undoTo(s));return}
+  const ed=e.target.closest('[data-e]');if(ed){const x=+ed.dataset.e,i=st.items[x];edit=x;$('fn').value=i.n;$('fa').value=i.a;$('fc').value=i.c in st.rates?i.c:'TRY';$('fk').value=K[i.k]?i.k:5;$('fp').value=i.p<st.people.length?i.p:0;sel=who(i);cuz();$('fn').focus();document.querySelector('main').scrollTop=0}};
+$('pf').onsubmit=e=>{e.preventDefault();const v=$('pn').value.trim().slice(0,24);if(!v)return;if(st.people.includes(v)){toast(v+' zaten listede');return}st.people.push(v);sel=null;$('pn').value='';cuz();upd()};
+$('ppl').onclick=e=>{const b=e.target.closest('[data-rp]');if(!b)return;const s=snap(),i=+b.dataset.rp,nm=st.people[i],had=st.items.some(x=>x.p===i);st.people.splice(i,1);
+  st.items.forEach(x=>{if(x.p===i)x.p=0;else if(x.p>i)x.p--;if(x.w){x.w=x.w.filter(j=>j!==i).map(j=>j>i?j-1:j);if(!x.w.length||x.w.length>=st.people.length)delete x.w}});
+  st.pay=(st.pay||[]).filter(p=>p.f!==i&&p.t!==i).map(p=>({f:p.f>i?p.f-1:p.f,t:p.t>i?p.t-1:p.t,a:p.a}));
+  sel=null;edit=null;cuz();upd();toast(had?`${nm} çıkarıldı, ödedikleri ${st.people[0]} kişisine geçti`:`${nm} çıkarıldı`,undoTo(s))};
+$('tr').onclick=e=>{const b=e.target.closest('[data-pay]');if(!b)return;const[f,t,a]=b.dataset.pay.split(',').map(Number);(st.pay=st.pay||[]).push({f,t,a});cuz();upd();toast(`${st.people[f]} → ${st.people[t]} ödendi olarak işaretlendi`,undoTo((()=>{const c=JSON.parse(snap());c.pay.pop();return JSON.stringify(c)})()))};
+$('pays').onclick=e=>{const d=e.target.closest('[data-pd]');if(d){const s=snap();st.pay.splice(+d.dataset.pd,1);cuz();upd();toast('Ödeme kaydı silindi',undoTo(s))}};
+const mob=matchMedia('(pointer:coarse)').matches;if(mob&&navigator.share)$('share').textContent='Hesap özetini paylaş';
+$('share').onclick=async()=>{const t=summary();$('shr').innerHTML='';
+  try{if(mob&&navigator.share){await navigator.share({title:st.name||'Gezi',text:t});return}}catch(err){if(err&&err.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(t);toast('Özet kopyalandı, mesaja yapıştırabilirsin');return}catch(err){}
+  $('shr').innerHTML=`<label class="l" for="shx" style="margin-top:8px">Kopyalanamadı, buradan seçip kopyala:</label><textarea id="shx" rows="9" readonly></textarea>`;$('shx').value=t;$('shx').focus();$('shx').select()};
+document.querySelector('[aria-label="Cüzdan görünümü"]').onclick=e=>{const b=e.target.closest('[data-cs]');if(b){st.cs=b.dataset.cs;save();cuz()}};
+document.querySelector('[aria-label="Pasaport"]').onclick=e=>{const b=e.target.closest('[data-pp]');if(b){st.pp=b.dataset.pp;viz();upd()}};
+document.querySelector('[aria-label="Vize görünümü"]').onclick=e=>{const b=e.target.closest('[data-vs]');if(b){st.vs=b.dataset.vs;save();viz()}};
+$('q').oninput=viz;$('vf').onchange=viz;
+$('vl').onclick=e=>{const b=e.target.closest('[data-b]');if(!b)return;const u=b.dataset.b,i=st.been.indexOf(u);i<0?st.been.push(u):st.been.splice(i,1);viz();upd();const nb=$('vl').querySelector(`[data-b="${CSS.escape(u)}"]`);if(nb)nb.focus()};
+$('st').onclick=e=>{const b=e.target.closest('[data-us]');if(!b)return;const s=snap(),u=b.dataset.us;st.been=st.been.filter(x=>x!==u);viz();upd();toast(u+' damgası kaldırıldı',undoTo(s))};
+$('sf').onsubmit=e=>{e.preventDefault();const a=$('s1').value,b=$('s2').value,er=$('se');er.hidden=true;if(!a||!b)return;if(day(b)<day(a)){er.textContent='Çıkış tarihi girişten önce olamaz.';er.hidden=false;return}if(day(b)-day(a)>365){er.textContent='Tek kayıt bir yıldan uzun olamaz, tarihleri kontrol et.';er.hidden=false;return}st.sch.push({a,b});$('s1').value=$('s2').value='';sch();upd()};
+$('sl').onclick=e=>{const d=e.target.closest('[data-sd]');if(d){const s=snap();st.sch.splice(+d.dataset.sd,1);sch();upd();toast('Giriş kaydı silindi',undoTo(s))}};
+$('s3').oninput=()=>{st.plan=$('s3').value;save();sch()};
+$('v-haz').oninput=e=>{const t=e.target,v=t.value;if(t.dataset.r){st.rates[t.dataset.r]=Math.max(0,parseFloat(v)||0);save();head();cuz();return}if(t.id==='tn')st.name=v.slice(0,40);else if(t.id==='tb')st.budget=Math.max(0,parseFloat(v)||0);else if(t.id==='ts')st.start=v;else if(t.id==='te')st.end=v;else if(t.id==='tx')st.pex=v;else return;save();head();if(t.type==='date'){const id=t.id;haz();$(id).focus()}};
+$('rates').onclick=e=>{const d=e.target.closest('[data-rd]');if(!d)return;const s=snap(),c=d.dataset.rd;delete st.rates[c];save();fill();haz();toast(c+' kuru silindi',undoTo(s))};
+$('rf').onsubmit=e=>{e.preventDefault();const c=$('rc').value.trim().toLocaleUpperCase('en'),v=parseFloat($('rv').value);if(!/^[A-Z]{3}$/.test(c)){toast('Kod üç harf olmalı, örn. JPY');return}if(!(v>0)){toast('Kur sıfırdan büyük olmalı');return}if(c==='TRY')return;const was=c in st.rates;st.rates[c]=v;$('rc').value=$('rv').value='';save();fill();haz();cuz();head();toast(c+(was?' kuru güncellendi':' eklendi, harcamada seçebilirsin'))};
+$('chk').onchange=e=>{const i=e.target.dataset.c;if(i!=null){st.chk[i][1]=e.target.checked?1:0;save()}};
+$('cf').onsubmit=e=>{e.preventDefault();const v=$('cn').value.trim().slice(0,60);if(v){st.chk.push([v,0]);$('cn').value='';save();haz()}};
+$('reset').onclick=()=>{const s=snap();st=sample();st.view='haz';edit=null;sel=null;save();all();toast('Örnek Roma gezisi yüklendi',undoTo(s))};
+$('wipe').onclick=()=>{const s=snap(),keep=st.been;st=empty();st.been=keep;edit=null;sel=null;save();all();toast('Boş gezi başladı, damgaların duruyor',undoTo(s))};
+document.querySelector('nav').onclick=e=>{const b=e.target.closest('[data-v]');if(b){st.view=b.dataset.v;save();view();document.querySelector('main').scrollTop=0}};
+const ob=on=>{$('ob').hidden=!on;document.querySelectorAll('.phone>header,.phone>main,.phone>nav').forEach(x=>x.inert=on);if(on)$('obS').focus()};
+$('obS').onclick=()=>{st=sample();save();all();ob(false)};
+$('obE').onclick=()=>{st=empty();save();all();ob(false);$('tn').focus();$('tn').select()};
+const fix=s=>{const b=empty(),o=Object.assign(b,s);o.ob=1;if(!Array.isArray(o.pay))o.pay=[];if(!o.rates||typeof o.rates!=='object')o.rates={...RATES};o.rates.TRY=1;if(!Array.isArray(o.chk))o.chk=CHK.map(x=>[...x]);if(!o.people.length)o.people=['Ben'];return o};
+const start=d=>{let first=false;if(d&&d.items&&d.people)st=fix(d);else{let s=null;try{s=JSON.parse(localStorage.getItem('gyk'))}catch(e){}if(s&&s.items&&s.people)st=fix(s);else{st=sample();first=true}}all();if(first)ob(true)};
+window.claude?.hot?.snapshot(()=>st);
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}
+</script>
+<script>if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("/yol-kiti/sw.js",{scope:"/yol-kiti/"}))</script>
+</body>
+</html>
