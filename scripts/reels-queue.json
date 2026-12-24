@@ -2649,7 +2649,7 @@
   },
   {
     "id": "reel-clip-aghN1bSRrMA-6",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-25T15:30:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-6.mp4",
     "title": "Her şeyi Türkiye ile kıyaslama",
@@ -2668,7 +2668,7 @@
   },
   {
     "id": "reel-clip-7_MNfJlfdyc-7",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-26T15:30:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-7_MNfJlfdyc-7.mp4",
     "title": "Açık buz seni hasta edebilir",
@@ -2687,7 +2687,7 @@
   },
   {
     "id": "reel-clip-aghN1bSRrMA-7",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-27T08:45:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-7.mp4",
     "title": "Pazarlarda ağır kokular oluyor",
@@ -2706,7 +2706,7 @@
   },
   {
     "id": "reel-clip-7_MNfJlfdyc-8",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-28T08:45:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-7_MNfJlfdyc-8.mp4",
     "title": "Türkiye'den kıyafet getirmeyi tavsiye etmiyorum",
@@ -2725,7 +2725,7 @@
   },
   {
     "id": "reel-clip-aghN1bSRrMA-8",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-28T15:30:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-8.mp4",
     "title": "Ezan sesi duyulmuyor",
@@ -2740,7 +2740,7 @@
   },
   {
     "id": "reel-clip-aghN1bSRrMA-9",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-29T15:30:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-9.mp4",
     "title": "Dil bilmeden dükkan dükkan gezdim",
@@ -3136,7 +3136,7 @@
   },
   {
     "id": "reel-clip-QSa3ycHbmBw-1",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-26T08:45:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QSa3ycHbmBw-1.mp4",
     "title": "Hong Kong'da pasaport kontrolünde hiçbir şey sormadılar",
@@ -3162,11 +3162,12 @@
     "youtube_short": {
       "id": "PfOfbd-Y100",
       "publish_at": "2026-12-26T14:00:00.000Z"
-    }
+    },
+    "paused": "24 Ara: eski video (2023), guncel kesitler oncelikli"
   },
   {
     "id": "reel-clip-QSa3ycHbmBw-2",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-27T15:30:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QSa3ycHbmBw-2.mp4",
     "title": "Tayland otobüsünde buna hazırlıklı ol",
@@ -3192,11 +3193,12 @@
     "youtube_short": {
       "id": "u5dardthhQA",
       "publish_at": "2026-12-28T14:00:00.000Z"
-    }
+    },
+    "paused": "24 Ara: eski video (2023), guncel kesitler oncelikli"
   },
   {
     "id": "reel-clip-QSa3ycHbmBw-3",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-24T19:25:44.627Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QSa3ycHbmBw-3.mp4",
     "title": "Pattaya'dan Bangkok havalimanına 141 baht",
@@ -3229,11 +3231,12 @@
     "commented_at": "2026-12-24T19:26:58.455Z",
     "comment_result": {
       "facebook": "1642255170549047_1646042636848378"
-    }
+    },
+    "ig_deleted": "24 Ara kullanici IG den sildi"
   },
   {
     "id": "reel-clip-QSa3ycHbmBw-4",
-    "platform": "reel_both",
+    "platform": "reel_fb",
     "publish_at": "2026-12-29T08:45:00.000Z",
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QSa3ycHbmBw-4.mp4",
     "title": "Tayland'da tıraş kaç para?",
@@ -3259,7 +3262,8 @@
     "youtube_short": {
       "id": "fIGgLmt8CWI",
       "publish_at": "2026-12-30T14:00:00.000Z"
-    }
+    },
+    "paused": "24 Ara: eski video (2023), guncel kesitler oncelikli"
   },
   {
     "id": "hl-kam-1",
