@@ -1121,7 +1121,7 @@ Schengen dışında geçirilen süre sayımı sıfırlamaz, ama pencereyi kaydı
 
 ## Nereden hesaplanır?
 
-Avrupa Komisyonu'nun resmi internet sitesinde ücretsiz bir kısa kalış hesaplama aracı bulunuyor, giriş ve planlanan çıkış tarihlerini girerek kalan gün sayısını görebilirsiniz. [AB Giriş Çıkış Sistemi (EES) tam devreye girdiğinden](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) beri pasaport damgası yerine elektronik kayıt tutuluyor, bu da sayımı daha kesin ama hataya karşı daha az tolerans gösteren bir hale getirdi. [Vize süresi ile kalış süresi arasındaki fark](/yazi/vize-suresi-ile-kalis-suresi-arasindaki-fark/) da bu hesaplamayla doğrudan ilgili, vizenin geçerlilik tarihi bitmemiş olsa bile 90 günlük kalış hakkı dolmuşsa Schengen'de kalınamaz.
+En hızlı yol [Gezicorn Schengen 90/180 gün hesaplayıcı](/schengen-hesaplayici/): gezilerinizin giriş ve çıkış tarihlerini yazın, son 180 günde kaç gün kullandığınızı, kaç gün kaldığını ve yeni bir geziye girerseniz en geç hangi gün çıkmanız gerektiğini anında görün. Veriler sadece tarayıcınızda kalır. Avrupa Komisyonu'nun resmi internet sitesinde ücretsiz bir kısa kalış hesaplama aracı bulunuyor, giriş ve planlanan çıkış tarihlerini girerek kalan gün sayısını görebilirsiniz. [AB Giriş Çıkış Sistemi (EES) tam devreye girdiğinden](/yazi/ab-giris-cikis-sistemi-ees-tam-devrede/) beri pasaport damgası yerine elektronik kayıt tutuluyor, bu da sayımı daha kesin ama hataya karşı daha az tolerans gösteren bir hale getirdi. [Vize süresi ile kalış süresi arasındaki fark](/yazi/vize-suresi-ile-kalis-suresi-arasindaki-fark/) da bu hesaplamayla doğrudan ilgili, vizenin geçerlilik tarihi bitmemiş olsa bile 90 günlük kalış hakkı dolmuşsa Schengen'de kalınamaz.
 
 ## Sık sorulan sorular
 
@@ -1138,6 +1138,7 @@ Bölünebilir. Önemli olan tek seferlik kalışın uzunluğu değil, herhangi b
 Hayır, bir Schengen ülkesinden geçerli ulusal vize veya ikamet izni olanlar o ülkedeki kalış için farklı kurallara tabidir, 90/180 kuralı kısa süreli (turistik, aile ziyareti gibi) seyahatler için geçerlidir.
 
 Güncel sınır uygulamaları ve olası değişiklikler için [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sitesini ve ilgili ülke konsolosluğunu kontrol edin.
+
 
 ---
 

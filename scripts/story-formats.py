@@ -227,7 +227,136 @@ def preview():
     print('ok, 5 onizleme uretildi:', out)
 
 
-FORMATS = {'f1_kisaca': f1_kisaca, 'f2_sayi': f2_sayi, 'f3_mit': f3_mit, 'f4_liste': f4_liste, 'f5_karsilastir': f5_karsilastir}
+
+# ---------- Fotoğraflı formatlar (kullanıcı 24 Aralık 2026: "instagram hikayeleri daha yaratıcı olmalı") ----------
+# Düz turkuaz zemin yerine gerçek kare (canlı yayın / video karesi), etiket, soru-cevap ikilisi ve ikili seçim.
+def photo_bg(path, box=(W, H), dim=0.0):
+    from PIL import ImageOps
+    ph = ImageOps.fit(Image.open(path).convert('RGB'), box, Image.LANCZOS, centering=(0.5, 0.45)).convert('RGBA')
+    if dim:
+        ph = Image.alpha_composite(ph, Image.new('RGBA', box, (16, 27, 48, int(255 * dim))))
+    return ph
+
+
+def fade(im, y0, y1, top_alpha, bottom_alpha):
+    ov = Image.new('RGBA', im.size, (0, 0, 0, 0))
+    od = ImageDraw.Draw(ov)
+    for y in range(y0, y1):
+        t = (y - y0) / max(1, y1 - y0)
+        od.line([(0, y), (im.width, y)], fill=(16, 27, 48, int(top_alpha + (bottom_alpha - top_alpha) * t)))
+    return Image.alpha_composite(im, ov)
+
+
+def mini_head(im, place):
+    d = ImageDraw.Draw(im, "RGBA")
+    lg = LOGO.resize((96, 96), Image.LANCZOS)
+    im.alpha_composite(lg, (60, 70))
+    d.text((172, 118), 'gezicorn', font=font(44, 800, 24), fill=CREAM, anchor='lm')
+    if place:
+        f = font(34, 800, 24)
+        tw = d.textlength(place, font=f)
+        d.rounded_rectangle([W - 60 - tw - 56, 84, W - 60, 152], radius=34, fill=(16, 27, 48, 200))
+        d.ellipse([W - 60 - tw - 36, 110, W - 60 - tw - 20, 126], fill=(230, 60, 50))
+        d.text((W - 60 - tw / 2 - 18 + 14, 118), place, font=f, fill=CREAM, anchor='mm')
+    return d
+
+
+def f6_etiket(a):
+    """Gerçek kare + eğik fiyat etiketi. a: photo, place, item, price, sub, cta"""
+    im = fade(photo_bg(a['photo']), 0, 380, 170, 0)
+    im = fade(im, 1080, H, 0, 235)
+    mini_head(im, a.get('place', ''))
+    tag = Image.new('RGBA', (760, 420), (0, 0, 0, 0))
+    td = ImageDraw.Draw(tag, "RGBA")
+    td.polygon([(0, 210), (110, 40), (740, 40), (740, 380), (110, 380)], fill=SAND)
+    td.ellipse([70, 186, 118, 234], fill=(16, 27, 48, 0))
+    td.ellipse([70, 186, 118, 234], outline=NAVY, width=8)
+    fi = font(52, 700, 24)
+    td.text((440, 120), a['item'], font=fi, fill=NAVY, anchor='mm')
+    for sz in (170, 150, 130, 110):
+        fp = font(sz, 800, 96)
+        if td.textlength(a['price'], font=fp) <= 560:
+            break
+    td.text((440, 265), a['price'], font=fp, fill=RED, anchor='mm')
+    tag = tag.rotate(7, resample=Image.BICUBIC, expand=True)
+    im.alpha_composite(tag, ((W - tag.width) // 2, 1130))
+    d = ImageDraw.Draw(im, "RGBA")
+    y = 1640
+    for ln in wrap(d, a.get('sub', ''), font(46, 600, 24), W - 160)[:3]:
+        d.text((W // 2, y), ln, font=font(46, 600, 24), fill=CREAM, anchor='mm'); y += 60
+    footer_cta(d, *a.get('cta', ('Canlı yayının tamamı: ', 'YouTube @gezikorn')))
+    return im.convert('RGB')
+
+
+def _options(d, opts, y, hi=None):
+    f = font(50, 700, 24)
+    for k, o in enumerate(opts):
+        on = hi is not None and k == hi
+        off = hi is not None and k != hi
+        fill = ORANGE if on else ((38, 52, 78) if off else (250, 247, 239))
+        d.rounded_rectangle([110, y, W - 110, y + 120], radius=60, fill=fill)
+        tc = NAVY if not off else (150, 165, 185)
+        d.text((180, y + 60), 'ABC'[k], font=font(54, 800, 24), fill=tc, anchor='mm')
+        d.text((240, y + 60), o, font=f, fill=tc, anchor='lm')
+        if on:
+            d.text((W - 210, y + 60), 'DOĞRU', font=font(36, 800, 24), fill=NAVY, anchor='mm')
+        y += 140
+    return y
+
+
+def f7_tahmin(a, answer=False):
+    """Soru hikâyesi (answer=False) ve ertesi cevap hikâyesi. a: photo, place, q, opts[3], correct, why"""
+    im = fade(photo_bg(a['photo']), 0, 380, 170, 0)
+    im = fade(im, 760, H, 0, 245)
+    d = mini_head(im, a.get('place', ''))
+    chip(d, W // 2, 870, 'CEVAP' if answer else 'TAHMİN ET', anchor_center=True)
+    f, ls = fit(d, a['q'], W - 160, 3, [72, 64, 56])
+    y = 980
+    for ln in ls:
+        d.text((W // 2, y), ln, font=f, fill=CREAM, anchor='ma'); y += int(f.size * 1.15)
+    y = _options(d, a['opts'], y + 30, a['correct'] if answer else None)
+    fs = font(42, 600, 24)
+    if answer:
+        fs = font(38, 600, 24)
+        for ln in wrap(d, a.get('why', ''), fs, W - 180)[:2]:
+            d.text((W // 2, y + 10), ln, font=fs, fill=SOFT, anchor='mm'); y += 50
+    else:
+        d.text((W // 2, y + 30), 'Cevap bir sonraki hikâyede', font=font(44, 800, 24), fill=SAND, anchor='mm')
+    footer_cta(d, *a.get('cta', ('Canlı yayının tamamı: ', 'YouTube @gezikorn')))
+    return im.convert('RGB')
+
+
+def f7_cevap(a):
+    return f7_tahmin(a, answer=True)
+
+
+def f8_hangisi(a):
+    """İkili seçim: üstte/altta iki kare, ortada VS. a: photo1,label1,price1, photo2,label2,price2, q"""
+    im = Image.new('RGBA', (W, H), NAVY)
+    hh = H // 2
+    for k in (0, 1):
+        ph = fade(photo_bg(a[f'photo{k+1}'], (W, hh)), hh - 360, hh, 0, 225)
+        im.alpha_composite(ph, (0, k * hh))
+    d = ImageDraw.Draw(im, "RGBA")
+    for k in (0, 1):
+        yb = (k + 1) * hh - 90
+        d.text((70, yb - 70), a[f'label{k+1}'], font=font(54, 800, 24), fill=CREAM, anchor='ls')
+        fp = font(96, 800, 96)
+        tw = d.textlength(a[f'price{k+1}'], font=fp)
+        d.rounded_rectangle([60, yb - 50, 60 + tw + 60, yb + 70], radius=40, fill=ORANGE)
+        d.text((90, yb + 10), a[f'price{k+1}'], font=fp, fill=NAVY, anchor='lm')
+    d.ellipse([W // 2 - 95, hh - 95, W // 2 + 95, hh + 95], fill=SAND, outline=NAVY, width=10)
+    d.text((W // 2, hh), 'VS', font=font(80, 800, 96), fill=NAVY, anchor='mm')
+    q = a.get('q', 'Sen olsan hangisi?')
+    fq = font(50, 800, 24)
+    tw = d.textlength(q, font=fq)
+    d.rounded_rectangle([W // 2 - tw / 2 - 40, 60, W // 2 + tw / 2 + 40, 160], radius=50, fill=(16, 27, 48, 215))
+    d.text((W // 2, 110), q, font=fq, fill=CREAM, anchor='mm')
+    return im.convert('RGB')
+
+
+FORMATS = {'f1_kisaca': f1_kisaca, 'f2_sayi': f2_sayi, 'f3_mit': f3_mit, 'f4_liste': f4_liste, 'f5_karsilastir': f5_karsilastir,
+           'f6_etiket': f6_etiket, 'f7_tahmin': f7_tahmin, 'f7_cevap': f7_cevap, 'f8_hangisi': f8_hangisi}
 
 
 def render_cli(fmt, data_path, out_path):
