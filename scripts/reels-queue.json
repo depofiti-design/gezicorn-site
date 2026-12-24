@@ -3348,7 +3348,9 @@
     "published_id": {
       "instagram_story": "18663016357049784"
     },
-    "published_at": "2026-12-24T18:00:15.027Z"
+    "published_at": "2026-12-24T18:00:15.027Z",
+    "commented_at": "2026-12-24T22:02:54.462Z",
+    "comment_result": {}
   },
   {
     "id": "hl-avr-3",
@@ -3598,7 +3600,9 @@
     "published_id": {
       "instagram_carousel": "18477573463186870"
     },
-    "published_at": "2026-12-24T16:30:37.232Z"
+    "published_at": "2026-12-24T16:30:37.232Z",
+    "commented_at": "2026-12-24T22:04:48.061Z",
+    "comment_result": {}
   },
   {
     "id": "c03-pasaport-polisi-sorulari",
