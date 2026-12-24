@@ -9,6 +9,7 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 - Türkçe, kısa, net cevap. Onay sorma, yap sonra bildir. Metinde uzun tire yok. Marka adı "Gezicorn", kişi adı yazma.
 - **ElevenLabs kullanma** (sormadan asla, maliyetiyle sor). Türkçe reel sesi Gemini TTS (Algenib tek n / Fenrir çift n); kota bitince `tts.py` kendiliğinden Chatterbox'a düşer. Dublaj Chatterbox. edge-tts asla.
 - **23 Ara:** eski şablon reeller kötü bulundu: IG'den kullanıcı sildi, FB v9 reelleri silindi, kuyruktaki tüm reeller `paused`. Yeni şablon tasarlanmadan reel yok.
+- **24 Ara:** kalan FB reelleri DURUR, silme hatırlatması yok. reels-next.js düzeltildi (hikaye/carousel reel limitine takılıyordu); evergreen hikaye tekrar aralığı 30 gün.
 - Yayından önce 2 tur kontrol. Hukuki/vize iddiası birincil kaynaktan (Resmi Gazete, mfa.gov.tr, GİB, NVİ, AB siteleri). Doğrulanamayan yazılmaz.
 - **Instagram:** feed foto postu yok. Günde en fazla 2 reel, aralarında 4 saat. Hikaye 1080x1920, carousel 1080x1350, yatay asla. Sosyal carousel'de AI insan yok. Açıklamada en fazla 5 etiket.
 - **Facebook:** günde en fazla 3, 3 saat ara. Hashtag ve etkileşim yemi yok, tek samimi soru + yazı linki.
@@ -50,7 +51,6 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 1. **Bitti:** canlı iZqBd4ykGkU (araba fiyatları) TR kapak+başlık+18 bölüm+16 etiket+EN çeviri+liste+link yorumu; kaynak `D:\Gezicorn\05-Kapaklar\iZqBd4ykGkU`. EN kapak yüklendi (23 Ara).
 2. **Short planı** `scripts/yt-shorts-plan.json` (günde 1, 14:00Z): 5 yüklü (131,QSa-3,122,aghN-6,QSa-1). Kalan 9: `node scripts/yt-upload-short.mjs <prefix> <iso>` (kota ~1600/adet, günde 5), sonra reels-queue.json commit. FB kesitleri günde 2 (07:00Z, 17:00Z) kuyrukta.
 3. **Reel zinciri yarıda kesildi** (133 TTS sürüyordu): 133-136 TTS+render+gqa, 129, 128b/130. `scripts/reels-v9/` logları bak, TTS'i --force OLMADAN yeniden başlat (önbellek), bağımsız zincirle. Bitince take/gqa kontrol, commit, limitlere göre kuyruğa (11:45Z boşluğu).
-4. CLAUDE.md 12 KB üstü: eski günlükleri GECMIS.md'ye taşı.
 
 - **Referans stil kartları (22 Ara):** keşfet 17 reel analizi `D:\Gezicorn\referanslar\kesfet-2612\RAPOR.md` (4 stil kartı: Hukuk/Sistem Açığı, Fırsat Avcısı, Gamified, Adım Adım). Yeni reel şablonları buna göre; araç `~/.claude/tools/ref-analyze.mjs`.
 
