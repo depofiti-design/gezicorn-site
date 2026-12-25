@@ -353,5 +353,10 @@
   "pin_id": "284923113923082398",
   "board": "vize",
   "at": "2026-12-25T09:13:39.073Z"
+ },
+ "tc-kimlik-kartiyla-pasaportsuz-girilebilen-ulkeler": {
+  "pin_id": "284923113923095141",
+  "board": "pasaport",
+  "at": "2026-12-25T17:52:38.369Z"
  }
 }
