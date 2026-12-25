@@ -3337,7 +3337,9 @@
     "published_id": {
       "instagram_story": "17925464352240259"
     },
-    "published_at": "2026-12-24T15:00:17.098Z"
+    "published_at": "2026-12-24T15:00:17.098Z",
+    "commented_at": "2026-12-25T03:13:26.350Z",
+    "comment_result": {}
   },
   {
     "id": "hl-avr-2",
@@ -3582,7 +3584,9 @@
     "published_id": {
       "instagram_carousel": "17960013918338244"
     },
-    "published_at": "2026-12-24T07:30:36.909Z"
+    "published_at": "2026-12-24T07:30:36.909Z",
+    "commented_at": "2026-12-25T03:15:06.601Z",
+    "comment_result": {}
   },
   {
     "id": "c02-ees-parmak-izi",
