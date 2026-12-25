@@ -3409,7 +3409,11 @@
     "platform": "story_ig",
     "publish_at": "2026-12-25T18:00:00Z",
     "highlight": "Kamboçya",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-8.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-8.jpg",
+    "published_id": {
+      "instagram_story": "17975165033963153"
+    },
+    "published_at": "2026-12-25T18:00:16.422Z"
   },
   {
     "id": "hl-kam-11",
