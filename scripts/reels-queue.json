@@ -3370,7 +3370,11 @@
     "platform": "story_ig",
     "publish_at": "2026-12-25T09:30:00Z",
     "highlight": "Hazırlık",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-1.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-1.jpg",
+    "published_id": {
+      "instagram_story": "18114978947258891"
+    },
+    "published_at": "2026-12-25T09:30:14.508Z"
   },
   {
     "id": "hl-haz-2",
