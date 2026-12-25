@@ -3374,7 +3374,9 @@
     "published_id": {
       "instagram_story": "18114978947258891"
     },
-    "published_at": "2026-12-25T09:30:14.508Z"
+    "published_at": "2026-12-25T09:30:14.508Z",
+    "commented_at": "2026-12-25T12:22:04.194Z",
+    "comment_result": {}
   },
   {
     "id": "hl-haz-2",
@@ -3385,7 +3387,9 @@
     "published_id": {
       "instagram_story": "18114583288945308"
     },
-    "published_at": "2026-12-25T12:00:15.173Z"
+    "published_at": "2026-12-25T12:00:15.173Z",
+    "commented_at": "2026-12-25T12:20:04.658Z",
+    "comment_result": {}
   },
   {
     "id": "hl-kam-7",
