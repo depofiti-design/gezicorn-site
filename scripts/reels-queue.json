@@ -3672,8 +3672,14 @@
     "caption_fb": "1 Ocak 2027'den itibaren uçakta powerbank kuralı değişiyor.\n\n🔋 100 Wh üstü powerbank yolcuya tamamen yasak.\n🔋 Kişi başı en fazla 2 powerbank.\n🔋 Bagaja vermek zaten yasak, sadece kabinde.\n🔋 Kaç Wh olduğunu bulmak için: mAh × 3,7 ÷ 1000. 20.000 mAh yaklaşık 74 Wh eder, sorun yok. 30.000 mAh 111 Wh eder, artık alınmıyor.\n\nKural IATA'nın yeni düzenlemesinden, havayolları buna göre uyguluyor. Yılbaşı tatiline çıkacaksan şimdiden bak.\n\nSenin powerbankin kaç mAh?\n\nTüm ayrıntılar ve örnek hesaplar ilk yorumda 👇",
     "article_slug": "ucakta-powerbank-tasima-kurallari-nedir",
     "comment_fb": "Powerbank kuralının tamamı, Wh hesabı ve 2027 değişikliği: https://www.gezicorn.com/yazi/ucakta-powerbank-tasima-kurallari-nedir/",
-    "published_id": null,
-    "published_at": null
+    "published_id": {
+      "facebook": "144062395450039_122295306038056880"
+    },
+    "published_at": "2026-12-25T12:00:21.268Z",
+    "commented_at": "2026-12-25T12:00:25.521Z",
+    "comment_result": {
+      "facebook": "122295306038056880_1524282769647575"
+    }
   },
   {
     "id": "c04-nakit-beyan-siniri-fb",
