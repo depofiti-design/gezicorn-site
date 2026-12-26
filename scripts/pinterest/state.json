@@ -358,5 +358,10 @@
   "pin_id": "284923113923095141",
   "board": "pasaport",
   "at": "2026-12-25T17:52:38.369Z"
+ },
+ "yilbasinda-vizesiz-gidilecek-en-uygun-rotalar": {
+  "pin_id": "284923113923104890",
+  "board": "rehber",
+  "at": "2026-12-26T00:16:43.307Z"
  }
 }
