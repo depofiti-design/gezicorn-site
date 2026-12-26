@@ -3475,11 +3475,10 @@
     "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-10.jpg"
   },
   {
-    "id": "hl-avr-11",
+    "id": "sf-kahve-etiket",
     "platform": "story_ig",
     "publish_at": "2026-12-27T12:00:00Z",
-    "highlight": "Avrupa",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-11.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/kahve-etiket.jpg"
   },
   {
     "id": "hl-haz-4",
@@ -3503,18 +3502,16 @@
     "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-6.jpg"
   },
   {
-    "id": "hl-haz-7",
+    "id": "sf-yakit-tahmin",
     "platform": "story_ig",
     "publish_at": "2026-12-28T09:30:00Z",
-    "highlight": "Hazırlık",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-7.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/yakit-tahmin.jpg"
   },
   {
-    "id": "hl-haz-8",
+    "id": "sf-yakit-cevap",
     "platform": "story_ig",
     "publish_at": "2026-12-28T12:00:00Z",
-    "highlight": "Hazırlık",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-8.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/yakit-cevap.jpg"
   },
   {
     "id": "hl-kam-10",
@@ -3545,11 +3542,10 @@
     "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-15.jpg"
   },
   {
-    "id": "hl-avr-12",
+    "id": "sf-kahve-vs-yakit",
     "platform": "story_ig",
     "publish_at": "2026-12-29T12:00:00Z",
-    "highlight": "Avrupa",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-12.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/kahve-vs-yakit.jpg"
   },
   {
     "id": "hl-avr-15",
