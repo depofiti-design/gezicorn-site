@@ -3441,7 +3441,9 @@
     "published_id": {
       "instagram_story": "17958332331350773"
     },
-    "published_at": "2026-12-26T09:30:14.670Z"
+    "published_at": "2026-12-26T09:30:14.670Z",
+    "commented_at": "2026-12-26T11:46:02.222Z",
+    "comment_result": {}
   },
   {
     "id": "hl-kam-13",
@@ -3797,7 +3799,9 @@
     "published_id": {
       "instagram_carousel": "18101764406431387"
     },
-    "published_at": "2026-12-26T07:30:36.225Z"
+    "published_at": "2026-12-26T07:30:36.225Z",
+    "commented_at": "2026-12-26T11:47:40.617Z",
+    "comment_result": {}
   },
   {
     "id": "c06-pasaport-harci-2027-fb",
