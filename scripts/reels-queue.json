@@ -2666,6 +2666,10 @@
     "youtube_short": {
       "id": "V1FWFE23i9Q",
       "publish_at": "2026-12-25T14:00:00.000Z"
+    },
+    "commented_at": "2026-12-26T03:08:53.515Z",
+    "comment_result": {
+      "facebook": "1721046782905801_1853526922565796"
     }
   },
   {
@@ -3759,7 +3763,9 @@
     "published_id": {
       "instagram_carousel": "18187766692436452"
     },
-    "published_at": "2026-12-25T16:30:31.028Z"
+    "published_at": "2026-12-25T16:30:31.028Z",
+    "commented_at": "2026-12-26T03:06:55.573Z",
+    "comment_result": {}
   },
   {
     "id": "c05-cikis-harci-2027-fb",
