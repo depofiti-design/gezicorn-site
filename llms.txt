@@ -97,6 +97,7 @@ Tüm içeriğin tek dosyada tam metni (daha derin okuma için): https://www.gezi
 
 ## Seyahat rehberleri
 
+- [Yurt Dışında Dil Bilmeden Nasıl Anlaşılırsın? Çeviri Uygulamaları](https://www.gezicorn.com/yazi/yurt-disinda-dil-bilmeden-nasil-anlasilirsin-ceviri-uygulamalari/): İngilizcen zayıfsa bile yurt dışında dil bariyerini aşmak mümkün. Telefon kamerasıyla anlık çeviri yapan uygulamalar ve kullanım ipuçları.
 - [Bali'de İşe Yarayan Uygulamalar: Taksi, Yemek, Ödeme](https://www.gezicorn.com/yazi/balide-ise-yarayan-uygulamalar-taksi-yemek-odeme/): Bali'ye giden Türkler için Gojek, Grab ve GoPay gibi uygulamalar taksi, yemek siparişi ve ödemeyi nasıl kolaylaştırır, hangisi ne işe yarar burada.
 - [Yurt Dışında VPN Kullanmak Gerekir mi, Ne İşe Yarar?](https://www.gezicorn.com/yazi/yurt-disinda-vpn-kullanmak-gerekir-mi/): Yurt dışında VPN vize için şart değil, halka açık wifi'de güvenlik ve bazı uygulamalara erişim için kullanılır, bankacılık uygulaması açılmayınca devreye girer.
 - [Gürcistan'da İşe Yarayan Uygulamalar: Taksi, Yemek, Ödeme](https://www.gezicorn.com/yazi/gurcistanda-ise-yarayan-uygulamalar-taksi-yemek-odeme/): Gürcistan'a giderken hangi uygulamalar işe yarar? Taksi için Bolt, yemek siparişinde Wolt, ödemede kart kullanımı ve pratik ipuçları bu yazıda.
