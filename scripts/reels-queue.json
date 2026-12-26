@@ -3478,7 +3478,9 @@
     "published_id": {
       "instagram_story": "18224950222347472"
     },
-    "published_at": "2026-12-26T18:00:14.152Z"
+    "published_at": "2026-12-26T18:00:14.152Z",
+    "commented_at": "2026-12-26T20:58:29.288Z",
+    "comment_result": {}
   },
   {
     "id": "hl-avr-9",
@@ -3876,7 +3878,9 @@
     "published_id": {
       "instagram_carousel": "18100139111265573"
     },
-    "published_at": "2026-12-26T16:30:43.514Z"
+    "published_at": "2026-12-26T16:30:43.514Z",
+    "commented_at": "2026-12-26T21:00:23.114Z",
+    "comment_result": {}
   },
   {
     "id": "c08-gezgin-tipi-test",
