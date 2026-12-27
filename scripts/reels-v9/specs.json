@@ -2876,7 +2876,7 @@
           "label": "SINIR",
           "big": "10.000 €",
           "sub": "DOLAR + EURO TOPLAMI",
-          "at": "toplan",
+          "at": "dolar",
           "say": "Dolar, euro, hepsi toplanıyor. Toplamın euro karşılığına bakılıyor."
         },
         {
@@ -2917,7 +2917,7 @@
       "slug": "schengen-90-180",
       "layout": "pulse",
       "title": "Schengen 90/180 kuralı nasıl hesaplanır",
-      "article": "vize-suresi-ile-kalis-suresi-arasindaki-fark",
+      "article": "schengen-90-180-gun-kurali-nasil-hesaplanir",
       "caption": "Schengen'de 90/180 kuralını yanlış hesaplayan çok 🇪🇺\n\nTakvim yılı sayılmıyor, ocakta sıfırlanmıyor.\nHesap: bugünü seç, 180 gün geri git, o aralıktaki günleri topla. Toplam 90'ı geçmemeli.\nGiriş ve çıkış günü de sayılıyor.\n\nAB'nin resmi kısa kalış hesaplayıcısıyla da kontrol edebilirsin.\n\nSchengen vizesi olan birine gönder.\n\n#schengen #vize #9180 #avrupa #gezicorn",
       "scenes": [
         {
@@ -2951,7 +2951,7 @@
               "at": "bugün"
             },
             {
-              "t": "2. 180 GÜN GERİ GİT",
+              "t": "2. 180 GÜN GERİ",
               "at": "geri"
             },
             {
@@ -2966,12 +2966,764 @@
           "label": "SINIR",
           "big": "90 GÜN",
           "sub": "GİRİŞ VE ÇIKIŞ GÜNÜ DAHİL",
-          "at": "doksan",
+          "at": "toplam",
           "say": "Toplam doksanı geçmemeli. Giriş ve çıkış günü de sayılıyor."
         },
         {
           "type": "cta",
           "say": "Kaydet, Schengen vizesi olan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 212,
+      "slug": "pasaport-6-ay-kurali",
+      "layout": "pulse",
+      "title": "Pasaport 6 ay kuralı",
+      "article": "pasaport-gecerlilik-suresi-neden-6-ay-sart",
+      "caption": "Pasaportunun bitmesine 6 aydan az kaldıysa tatil kapıda bitebilir 🛂\n\nTayland gibi birçok Asya ülkesi girişten itibaren 6 ay geçerlilik ister.\nSchengen çıkıştan sonra 3 ay geçerlilik ve son 10 yılda verilmiş pasaport arar.\nPasaportun rengi fark etmez, şartı gideceğin ülke belirler.\n\nPasaportu eski olan birine gönder.\n\n#pasaport #seyahat #vize #yurtdışı #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "art": "passport",
+          "label": "6 AY KURALI",
+          "spark": true,
+          "chip": {
+            "t": "TEK KURAL DEĞİL",
+            "at": "tek"
+          },
+          "say": "Pasaportunun bitmesine altı aydan az kaldıysa dikkat. Altı ay kuralı tek bir kural değil.",
+          "must": [
+            "altı"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "ÜLKEYE GÖRE",
+          "rows": [
+            {
+              "t": "TAYLAND · 6 AY",
+              "at": "tayland"
+            },
+            {
+              "t": "SCHENGEN · 3 AY",
+              "at": "schengen"
+            }
+          ],
+          "say": "Tayland gibi birçok Asya ülkesi girişten itibaren altı ay geçerlilik ister. Schengen ise çıkıştan sonra üç ay arar."
+        },
+        {
+          "type": "big",
+          "label": "SCHENGEN",
+          "big": "10 YIL",
+          "sub": "SON 10 YILDA VERİLMİŞ OLMALI",
+          "at": "bir",
+          "say": "Bir de pasaportun son on yıl içinde verilmiş olmalı."
+        },
+        {
+          "type": "stamp",
+          "label": "PASAPORT RENGİ",
+          "stamp": "FARK ETMEZ",
+          "col": "gr",
+          "at": "fark",
+          "say": "Bordo, yeşil, gri fark etmez. Şartı gideceğin ülke belirler."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, pasaportu eski olan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 213,
+      "slug": "schengen-vize-harci",
+      "layout": "pulse",
+      "title": "Schengen vize harcı ne kadar?",
+      "article": "schengen-vizesi-ucreti-2026-ne-kadar",
+      "caption": "Schengen vize harcı yetişkin için 90 euro 💶\n\n6-12 yaş arası 45 euro, 6 yaş altı muaf.\nÜstüne aracı kurumun hizmet bedeli ve sigorta ekleniyor.\nRet gelirse harç geri ödenmiyor.\n\nVize başvurusu yapacak birine gönder.\n\n#schengen #vize #schengenvizesi #avrupa #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "art": "coin",
+          "coin": "90 €",
+          "label": "SCHENGEN VİZESİ",
+          "spark": true,
+          "chip": {
+            "t": "KİŞİ BAŞI",
+            "at": "euro"
+          },
+          "say": "Schengen vize harcı kişi başı doksan euro. Ama hesap burada bitmiyor.",
+          "must": [
+            "doksan"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "KİME NE KADAR?",
+          "rows": [
+            {
+              "t": "YETİŞKİN · 90 €",
+              "at": "yetişkin"
+            },
+            {
+              "t": "6-12 YAŞ · 45 €",
+              "at": "altı"
+            },
+            {
+              "t": "0-6 YAŞ · MUAF",
+              "at": "muaf"
+            }
+          ],
+          "say": "Yetişkin doksan euro, altı ile on iki yaş arası kırk beş euro, altı yaş altı muaf."
+        },
+        {
+          "type": "stamp",
+          "label": "ÜSTÜNE",
+          "stamp": "HİZMET BEDELİ",
+          "col": "co",
+          "at": "hizmet",
+          "say": "Üstüne aracı kurumun hizmet bedeli ve sigorta ekleniyor."
+        },
+        {
+          "type": "big",
+          "label": "RET GELİRSE",
+          "big": "0 €",
+          "sub": "HARÇ GERİ ÖDENMİYOR",
+          "at": "ret",
+          "say": "Ret gelirse harç geri ödenmiyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, vize başvurusu yapacak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 214,
+      "slug": "tax-free-3-adim",
+      "layout": "pulse",
+      "title": "Tax free iadesi 3 adım",
+      "article": "tax-free-kdv-iadesi-nasil-alinir",
+      "caption": "Yurt dışında aldığın ürünün vergisini geri alabilirsin, ama 3 adımı atlarsan para yanar 🧾\n\n1. Mağazada tax free formunu iste\n2. Ülkeden çıkarken gümrükte onaylat\n3. İade noktasından paranı al\n\nGümrük onayı olmayan formla iade yapılmıyor.\n\nAlışverişe çıkacak birine gönder.\n\n#taxfree #alışveriş #seyahat #yurtdışı #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "stampobj",
+          "label": "TAX FREE",
+          "spark": true,
+          "chip": {
+            "t": "VERGİN GERİ",
+            "at": "geri"
+          },
+          "say": "Yurt dışında aldığın ürünün vergisini geri alabilirsin. Ama üç adımı atlarsan para yanar.",
+          "must": [
+            "vergi"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "3 ADIM",
+          "rows": [
+            {
+              "t": "1. MAĞAZADA FORM",
+              "at": "mağaza"
+            },
+            {
+              "t": "2. ÇIKIŞTA ONAY",
+              "at": "çıkar"
+            },
+            {
+              "t": "3. PARANI AL",
+              "at": "iade"
+            }
+          ],
+          "say": "Mağazada tax free formunu iste. Ülkeden çıkarken gümrükte onaylat. Sonra iade noktasından paranı al."
+        },
+        {
+          "type": "stamp",
+          "label": "ONAYSIZ FORM",
+          "stamp": "İADE YOK",
+          "col": "co",
+          "at": "onay",
+          "say": "Gümrük onayı olmayan formla iade yapılmıyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, alışverişe çıkacak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 215,
+      "slug": "dcc-yerel-para-tuzagi",
+      "layout": "pulse",
+      "title": "TL mi yerel para mı?",
+      "article": "yurt-disinda-kartla-oderken-tl-mi-yerel-para-mi",
+      "caption": "Yurt dışında POS 'TL ile mi ödemek istersiniz?' diye sorarsa dikkat 💳\n\nTL seçersen çeviriyi senin bankan değil, işyerinin bankası yapar (DCC). Kur farkı genelde sana yansır.\nDoğru cevap neredeyse her zaman: yerel para.\n\nYurt dışına çıkacak birine gönder.\n\n#seyahat #yurtdışı #kredikartı #tatil #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "phone",
+          "label": "TL Mİ, YEREL PARA MI?",
+          "spark": true,
+          "chip": {
+            "t": "GİZLİ KUR FARKI",
+            "at": "gizli"
+          },
+          "say": "Yurt dışında kartla öderken cihaz Türk lirası mı diye sorarsa dikkat. Arkasında gizli bir kur farkı var.",
+          "must": [
+            "dikkat"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "HANGİSİ?",
+          "rows": [
+            {
+              "t": "TL · PAHALI KUR",
+              "at": "türk",
+              "ok": false
+            },
+            {
+              "t": "YEREL PARA",
+              "at": "senin",
+              "ok": true
+            }
+          ],
+          "say": "Türk lirası seçersen çeviriyi senin bankan değil, işyerinin bankası yapar. Buna dinamik kur dönüşümü deniyor."
+        },
+        {
+          "type": "stamp",
+          "label": "DOĞRU CEVAP",
+          "stamp": "YEREL PARA",
+          "col": "gr",
+          "at": "yerel",
+          "say": "Doğru cevap neredeyse her zaman yerel para. ATM aynı soruyu sorarsa da aynı cevap."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, yurt dışına çıkacak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 216,
+      "slug": "kayip-bagaj-tutanak",
+      "layout": "pulse",
+      "title": "Bagajın çıkmadıysa",
+      "article": "ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali",
+      "caption": "Bant döndü, bavul gelmedi. Havalimanından çıkmadan önce yapman gereken tek şey 🧳\n\nHavayolunun bagaj bankosunda tutanak tutturup takip numarası al. Sonradan yapılan başvurular çoğu zaman kabul edilmiyor.\nMontreal Sözleşmesi'nde kayıp bagaj tazminat tavanı yolcu başına 1.519 SDR.\n\nUçağa binecek birine gönder.\n\n#bagaj #havalimanı #seyahat #ucak #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "suitcase",
+          "label": "BAVULUN ÇIKMADI MI?",
+          "spark": true,
+          "chip": {
+            "t": "ÇIKMADAN ÖNCE",
+            "at": "çıkmadan"
+          },
+          "say": "Bant döndü, bavulun gelmedi. Havalimanından çıkmadan önce şunu yap.",
+          "must": [
+            "bavulun"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "BANKODA",
+          "rows": [
+            {
+              "t": "1. TUTANAK",
+              "at": "tutanak"
+            },
+            {
+              "t": "2. TAKİP NO AL",
+              "at": "takip"
+            },
+            {
+              "t": "3. ETİKETİ SAKLA",
+              "at": "etiket"
+            }
+          ],
+          "say": "Havayolunun bagaj bankosunda tutanak tutturur, takip numarası alırsın. Bagaj etiketini ve uçuş kartını sakla."
+        },
+        {
+          "type": "big",
+          "label": "TAZMİNAT TAVANI",
+          "big": "1.519 SDR",
+          "sub": "MONTREAL SÖZLEŞMESİ",
+          "at": "montreal",
+          "say": "Montreal Sözleşmesi'nde kayıp bagaj tavanı yolcu başına bin beş yüz on dokuz SDR."
+        },
+        {
+          "type": "stamp",
+          "label": "TUTANAKSIZ",
+          "stamp": "ZOR",
+          "col": "co",
+          "at": "sonradan",
+          "say": "Sonradan yapılan başvurular çoğu zaman kabul edilmiyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, uçağa binecek birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 217,
+      "slug": "100-ml-sivi-kurali",
+      "layout": "pulse",
+      "title": "100 ml kuralı hâlâ geçerli mi?",
+      "article": "ucakta-100-ml-sivi-kurali-hala-gecerli-mi",
+      "caption": "100 ml sıvı kuralı kalktı mı? Kısa cevap: çoğu havalimanında hayır ✈️\n\nHer kap en fazla 100 ml, hepsi yaklaşık 1 litrelik tek şeffaf poşette, kişi başı 1 poşet.\nYeni tarayıcılı birkaç Avrupa havalimanı limiti artırdı ama bu genel kural değil. Uçmadan önce kalkış havalimanının sitesine bak.\n\nBavul hazırlayan birine gönder.\n\n#havalimanı #seyahat #ucak #tatil #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "plane",
+          "label": "100 ML KALKTI MI?",
+          "spark": true,
+          "chip": {
+            "t": "ÇOĞU YERDE HAYIR",
+            "at": "çoğu"
+          },
+          "say": "Yüz mililitre sıvı kuralı kalktı mı? Çoğu havalimanında hayır.",
+          "must": [
+            "kalktı"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "KURAL",
+          "rows": [
+            {
+              "t": "HER KAP 100 ML",
+              "at": "kap"
+            },
+            {
+              "t": "1 LİTRE POŞET",
+              "at": "poşet"
+            },
+            {
+              "t": "KİŞİ BAŞI 1",
+              "at": "kişi"
+            }
+          ],
+          "say": "Her kap en fazla yüz mililitre. Hepsi bir litrelik şeffaf poşete. Kişi başı tek poşet."
+        },
+        {
+          "type": "stamp",
+          "label": "YENİ TARAYICI",
+          "stamp": "HER YERDE DEĞİL",
+          "col": "co",
+          "at": "birkaç",
+          "say": "Yeni tarayıcılı birkaç Avrupa havalimanı limiti artırdı ama bu genel kural değil."
+        },
+        {
+          "type": "cta",
+          "say": "Uçmadan önce havalimanının sitesine bak. Bavul hazırlayan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 218,
+      "slug": "pasaport-kaybolursa",
+      "layout": "pulse",
+      "title": "Yurt dışında pasaport kaybolursa",
+      "article": "pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali",
+      "caption": "Yurt dışında pasaportun kayboldu ya da çalındı. Panik yok, sıra belli 🛂\n\n1. Yerel polise bildir, tutanak al.\n2. Türk büyükelçiliği ya da konsolosluğuna başvur.\n3. Acil dönüş için geçici pasaport verilebilir. İlke olarak 1 ay geçerli.\n\nGezmeye çıkacak birine gönder.\n\n#pasaport #seyahat #yurtdışı #konsolosluk #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "art": "passport",
+          "label": "PASAPORT KAYBOLDU",
+          "spark": true,
+          "chip": {
+            "t": "PANİK YOK",
+            "at": "panik"
+          },
+          "say": "Yurt dışında pasaportun kayboldu ya da çalındı. Panik yok, sıra belli.",
+          "must": [
+            "pasaportun"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "SIRAYLA",
+          "rows": [
+            {
+              "t": "1. YEREL POLİS",
+              "at": "polis"
+            },
+            {
+              "t": "2. KONSOLOSLUK",
+              "at": "konsolos"
+            },
+            {
+              "t": "3. GEÇİCİ PASAPORT",
+              "at": "geçici"
+            }
+          ],
+          "say": "Önce yerel polise bildir. Sonra Türk büyükelçiliği ya da konsolosluğuna başvur. Acil dönüş için geçici pasaport verilebilir."
+        },
+        {
+          "type": "big",
+          "label": "GEÇİCİ PASAPORT",
+          "big": "1 AY",
+          "sub": "İLKE OLARAK GEÇERLİLİK",
+          "at": "geçici",
+          "say": "Geçici pasaport ilke olarak bir ay geçerli."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, gezmeye çıkacak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 219,
+      "slug": "schengen-sigorta-30000",
+      "layout": "pulse",
+      "title": "Schengen sigortası 30.000 €",
+      "article": "schengen-vizesi-seyahat-sigortasi-neden-zorunlu",
+      "caption": "Schengen vizesine sigorta ekledin ama teminatı 30.000 avronun altındaysa dosya eksik sayılır 🛡️\n\nPoliçe en az 30.000 € teminat vermeli, bütün Schengen ülkelerinde ve seyahat tarihlerinde geçerli olmalı.\n\nVize başvurusu yapacak birine gönder.\n\n#schengen #vize #seyahatsigortası #avrupa #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "globe",
+          "label": "SİGORTAN YETER Mİ?",
+          "spark": true,
+          "chip": {
+            "t": "EKSİK DOSYA",
+            "at": "eksik"
+          },
+          "say": "Schengen vizesine sigorta ekledin, ama teminat yetmiyorsa dosya eksik sayılır.",
+          "must": [
+            "teminat"
+          ]
+        },
+        {
+          "type": "big",
+          "label": "EN AZ TEMİNAT",
+          "big": "30.000 €",
+          "sub": "TÜM SCHENGEN'DE GEÇERLİ",
+          "at": "poliçe",
+          "say": "Poliçe en az otuz bin avro teminat vermeli."
+        },
+        {
+          "type": "list",
+          "label": "POLİÇEDE BAK",
+          "rows": [
+            {
+              "t": "30.000 € TEMİNAT",
+              "at": "teminat",
+              "ok": true
+            },
+            {
+              "t": "TÜM SCHENGEN",
+              "at": "bütün",
+              "ok": true
+            },
+            {
+              "t": "SEYAHAT TARİHİ",
+              "at": "tarih",
+              "ok": true
+            }
+          ],
+          "say": "Başvurmadan önce poliçede üç şeye bak: teminat tutarı, bütün Schengen ülkeleri, seyahat tarihleri."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, vize başvurusu yapacak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 220,
+      "slug": "gumruk-kirmizi-yesil-hat",
+      "layout": "pulse",
+      "title": "Gümrükte kırmızı mı yeşil mi",
+      "article": "gumrukte-kirmizi-hat-yesil-hat-ne-anlama-gelir",
+      "caption": "Türkiye'ye dönüşte gümrükte iki hat var: hangisinden geçeceğini biliyor musun? 🛃\n\nBeyan edeceğin eşya varsa kırmızı hat, hiçbir şeyin yoksa yeşil hat.\nAma hangisini seçersen seç, memur seni durdurup çantanı kontrol edebilir.\n\nYurt dışından dönecek birine gönder.\n\n#gümrük #havalimanı #seyahat #yurtdışı #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "suitcase",
+          "label": "KIRMIZI MI YEŞİL Mİ?",
+          "spark": true,
+          "chip": {
+            "t": "GÜMRÜKTE",
+            "at": "gümrükte"
+          },
+          "say": "Türkiye'ye dönüşte gümrükte iki hat var. Hangisinden geçeceğini biliyor musun?",
+          "must": [
+            "gümrükte"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "HANGİ HAT?",
+          "rows": [
+            {
+              "t": "KIRMIZI · BEYAN",
+              "at": "kırmızı"
+            },
+            {
+              "t": "YEŞİL · BEYANSIZ",
+              "at": "yeşil"
+            }
+          ],
+          "say": "Beyan edeceğin bir eşya varsa kırmızı hat, hiçbir şeyin yoksa yeşil hat."
+        },
+        {
+          "type": "stamp",
+          "label": "YEŞİL HATTA DA",
+          "stamp": "KONTROL VAR",
+          "col": "co",
+          "at": "durdurup",
+          "say": "Ama hangisini seçersen seç, memur seni durdurup çantanı kontrol edebilir."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, yurt dışından dönecek birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 221,
+      "slug": "kabin-bagaji-8-kg",
+      "layout": "pulse",
+      "title": "Kabin bagajı 8 kg",
+      "article": "ucakta-bagaj-agirlik-boyut-siniri-ekstra-ucretten-kacinma",
+      "caption": "Kabine bavul aldın, kapıda ekstra ücret çıktı. Sınır çoğu dış hat uçuşta 8 kg ✈️\n\nTHY ve Pegasus'ta kabin ölçüsü 55x40x23 cm.\nEn ucuz paketlerde kayıtlı bagaj yok, Pegasus Light'ta kabine sadece 3 kg koltuk altı çanta giriyor.\nValizini evde tart, havayolunun güncel sınırına bak.\n\nTatile çıkacak birine gönder.\n\n#bagaj #kabinbagajı #ucak #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "suitcase",
+          "label": "KABİNE KAÇ KİLO?",
+          "spark": true,
+          "chip": {
+            "t": "EKSTRA ÜCRET",
+            "at": "ekstra"
+          },
+          "say": "Kabine bavul aldın, kapıda ekstra ücret çıktı. Sınır çoğu uçuşta sekiz kilo.",
+          "must": [
+            "sekiz"
+          ]
+        },
+        {
+          "type": "big",
+          "label": "KABİN BAGAJI",
+          "big": "8 KG",
+          "sub": "55x40x23 CM · THY, PEGASUS",
+          "at": "yurt",
+          "say": "Yurt dışı uçuşlarda kabin bagajı genelde tek parça ve sekiz kilo. Ölçü elli beşe kırka yirmi üç santim."
+        },
+        {
+          "type": "list",
+          "label": "EN UCUZ PAKET",
+          "rows": [
+            {
+              "t": "BAGAJ YOK",
+              "at": "kayıtlı",
+              "ok": false
+            },
+            {
+              "t": "KABİNE 3 KG",
+              "at": "üç",
+              "ok": false
+            }
+          ],
+          "say": "En ucuz paketlerde kayıtlı bagaj yok. Pegasus Light'ta kabine sadece üç kiloluk çanta giriyor."
+        },
+        {
+          "type": "stamp",
+          "label": "EVDE",
+          "stamp": "TART",
+          "col": "gr",
+          "at": "valizini",
+          "say": "Valizini evde tart, havayolunun güncel sınırına bak."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, tatile çıkacak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 222,
+      "slug": "roaming-fatura-soku",
+      "layout": "pulse",
+      "title": "Roaming fatura şoku",
+      "article": "yurt-disinda-turk-hattini-kullanmak-roaming-nasil-calisir",
+      "caption": "Yurt dışında Türk hattını paketsiz kullandın mı, fatura şoku kapıda 📱\n\nHattını kapatmak zorunda değilsin, roaming ile çalışır. Ama önceden paket almazsan dakika ve veri ücretleri hızla yükselir.\nÇıkmadan önce operatörden paket al ya da yerel hat, eSIM kullan.\n\nYurt dışına çıkacak birine gönder.\n\n#roaming #esim #yurtdışı #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "phone",
+          "label": "FATURA ŞOKU",
+          "spark": true,
+          "chip": {
+            "t": "PAKETSİZ HAT",
+            "at": "paketsiz"
+          },
+          "say": "Yurt dışında Türk hattını paketsiz kullandın mı, fatura şoku kapıda.",
+          "must": [
+            "fatura"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "HATTIN",
+          "rows": [
+            {
+              "t": "HAT ÇALIŞIR",
+              "at": "kapatmak",
+              "ok": true
+            },
+            {
+              "t": "PAKETSİZ PAHALI",
+              "at": "almazsan",
+              "ok": false
+            }
+          ],
+          "say": "Hattını kapatmak zorunda değilsin, roaming ile çalışır. Ama önceden paket almazsan ücretler hızla yükselir."
+        },
+        {
+          "type": "list",
+          "label": "ÇIKMADAN ÖNCE",
+          "rows": [
+            {
+              "t": "1. PAKET AL",
+              "at": "operatörden"
+            },
+            {
+              "t": "2. YEREL HAT",
+              "at": "yerel"
+            }
+          ],
+          "say": "Çıkmadan önce operatörden paket al, ya da yerel hat veya eSIM kullan."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, yurt dışına çıkacak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 223,
+      "slug": "tax-free-3-adim",
+      "layout": "pulse",
+      "title": "Tax free 3 adım",
+      "article": "tax-free-kdv-iadesi-nasil-alinir",
+      "caption": "Yurt dışında alışverişin vergisini geri alabilirsin, ama 3 adımdan birini atlarsan iade yok 🛍️\n\n1. Mağazada doğru formu al\n2. Ülkeden çıkışta onaylat\n3. Belirtilen noktadan tahsil et\n\nAlışveriş seven birine gönder.\n\n#taxfree #alışveriş #yurtdışı #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "ticket",
+          "label": "VERGİNİ GERİ AL",
+          "spark": true,
+          "chip": {
+            "t": "3 ADIM",
+            "at": "adımdan"
+          },
+          "say": "Yurt dışında alışverişin vergisini geri alabilirsin. Ama üç adımdan birini atlarsan iade yok.",
+          "must": [
+            "vergisini"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "SIRAYLA",
+          "rows": [
+            {
+              "t": "1. MAĞAZADA FORM",
+              "at": "mağazada"
+            },
+            {
+              "t": "2. ÇIKIŞTA ONAY",
+              "at": "çıkışta"
+            },
+            {
+              "t": "3. NOKTADAN AL",
+              "at": "noktadan"
+            }
+          ],
+          "say": "Mağazada doğru formu al, ülkeden çıkışta onaylat, belirtilen noktadan tahsil et."
+        },
+        {
+          "type": "stamp",
+          "label": "ONAYSIZ FORM",
+          "stamp": "İADE YOK",
+          "col": "co",
+          "at": "eksikse",
+          "say": "Bunlardan biri eksikse iade gerçekleşmiyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, alışveriş seven birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 224,
+      "slug": "kimlikle-4-ulke",
+      "layout": "pulse",
+      "title": "Kimlikle gidilen 4 ülke",
+      "article": "tc-kimlik-kartiyla-pasaportsuz-girilebilen-ulkeler",
+      "caption": "Pasaportun yoksa da gidebileceğin 4 ülke var: yeni tip çipli kimlik yetiyor 🪪\n\nKKTC, Gürcistan, Azerbaycan, Moldova.\nEski tip çipsiz, fotoğrafsız kimlikle girilmiyor. Kalış süresi ve ek şartları gitmeden kontrol et.\n\nKısa kaçamak planlayan birine gönder.\n\n#kimlik #vizesiz #gürcistan #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "art": "passport",
+          "label": "PASAPORTSUZ 4 ÜLKE",
+          "spark": true,
+          "chip": {
+            "t": "ÇİPLİ KİMLİK",
+            "at": "çipli"
+          },
+          "say": "Pasaportun yoksa da gidebileceğin dört ülke var. Yeni tip çipli kimlik yetiyor.",
+          "must": [
+            "kimlik"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "KİMLİKLE",
+          "rows": [
+            {
+              "t": "KKTC",
+              "at": "kıbrıs",
+              "ok": true
+            },
+            {
+              "t": "GÜRCİSTAN",
+              "at": "gürcistan",
+              "ok": true
+            },
+            {
+              "t": "AZERBAYCAN",
+              "at": "azerbaycan",
+              "ok": true
+            },
+            {
+              "t": "MOLDOVA",
+              "at": "moldova",
+              "ok": true
+            }
+          ],
+          "say": "Kuzey Kıbrıs, Gürcistan, Azerbaycan ve Moldova."
+        },
+        {
+          "type": "stamp",
+          "label": "ESKİ TİP KİMLİK",
+          "stamp": "GEÇMEZ",
+          "col": "co",
+          "at": "eski",
+          "say": "Eski tip çipsiz kimlikle bu ülkelere giremezsin. Kalış süresini gitmeden kontrol et."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, kısa bir kaçamak planlayan birine gönder."
         }
       ]
     }

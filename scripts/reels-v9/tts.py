@@ -318,6 +318,29 @@ def gm_say(text, voice, out):
     raise RuntimeError('gemini tts: ' + err)
 
 
+NOTE_W = re.compile(r'transcript|below|director|aksan|seslendirme|note|speak', re.I)
+
+
+def strip_note(a, sr):
+    """28 Ara (210): Gemini bazen prompt'taki notu metinden önce okuyor. İlk 20 sn'de not kelimesi duyulursa
+    son not kelimesinden sonrasını tutar (kota yemeden kurtarır)."""
+    import numpy as np
+    if 'q' not in WM:
+        from faster_whisper import WhisperModel
+        WM['q'] = WhisperModel('medium', device='cpu', compute_type='int8')
+    head = a[:int(sr * 20)]
+    a16 = head[np.round(np.arange(0, len(head), sr / 16000)).astype(int).clip(0, len(head) - 1)]
+    cut = None
+    for seg in WM['q'].transcribe(a16, language='tr', vad_filter=False, word_timestamps=True)[0]:
+        for w in seg.words or ():
+            if NOTE_W.search(w.word):
+                cut = w.end
+    if cut is None:
+        return a
+    print(f'    NOT KESİLDİ: ilk {cut:.1f} sn atıldı', flush=True)
+    return trim(a[int((cut + 0.15) * sr):], sr)
+
+
 def gm_reel(r, mp3, js):
     """Tüm reel tek seferde okunur; sahne aralıkları metinden, harf zamanları whisper kelime eşlemesinden."""
     import numpy as np
@@ -327,8 +350,12 @@ def gm_reel(r, mp3, js):
     best = None
     with tempfile.TemporaryDirectory() as td:
         for k in range(int(os.environ.get('GM_TRIES', '2'))):
-            w = os.path.join(td, f'g{k}.wav'); gm_say(spoken(full), voice, w)
-            a = trim(pcm_filter(w, f'atempo={GM_TEMPO}') if GM_TEMPO != 1.0 else pcm(w), sr)
+            if k == 0 and os.environ.get('GM_REUSE') and os.path.exists(mp3):
+                a = trim(pcm_filter(mp3, 'anull'), sr); print('    GM_REUSE: mevcut mp3 kullanılıyor', flush=True)
+            else:
+                w = os.path.join(td, f'g{k}.wav'); gm_say(spoken(full), voice, w)
+                a = trim(pcm_filter(w, f'atempo={GM_TEMPO}') if GM_TEMPO != 1.0 else pcm(w), sr)
+            a = strip_note(a, sr)
             v, heard = hear(a, full, sr)
             low = heard.replace('İ', 'i').replace('I', 'ı').lower()
             miss = [m for s in r['scenes'] for m in s.get('must', ()) if m not in low]

@@ -675,3 +675,15 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - Web çıktı: `bash webify10.sh n..`; kapak t=1.6 (KAPAK_T ile değişir).
 - IG/FB ayrı saat için reel_ig + kopya `<id>-fb` reel_fb.
 - Tanıtım hikâyesi: reel kancası karesi + "YENİ REEL" + "Profilde izle" (story-reel/).
+
+### v10b dersleri 2 (28 Ara gece)
+- CoinArt: yazı uzunsa taşar ("600 €"). Font artık `min(170, 560/len)`. Spec'te `coin` yoksa varsayılan "€20", her coin hook'a `coin` yaz.
+- compare sahnesi SAYISAL (a, b, diff); metin karşılaştırma için `list` + `ok:false/true` kullan.
+- Gemini notu sesli okudu (210, iki take de): tts.py `strip_note()` ilk 20 sn'de not kelimesi duyarsa öncesini atar. Kotayı yakmadan kurtarma: `GM_REUSE=1 GM_TRIES=1 python tts.py <n> --force` (mevcut mp3'ü kullanır).
+- tts.py çıktısında `tail -3` RED satırını gizliyor: `tail -8` ile bak.
+- list satırı: 17+ harf iki satıra kırılıp tek kelime aşağı düşüyordu ("ET"). Font artık `730/(len*0.8)` + nowrap (22+ harf 2 satır, 54px). Satır metnini 16 harf altında tut.
+- big sahnesinde `at` sahnenin ilk kelimesi olmazsa halka 1-2 sn boş kalıyor; `at` ilk kelimeye.
+- (28 Ara gece, 2) enqueue.py'nin caption_fb'si IG metnini kopyalıyor: 5 hashtag + "birine gönder" (FB kuralına aykırı). 203-210 FB kopyaları temizlendi, tek samimi soru kondu. Bundan sonra kuyruğa ekleme `python reels-v9/qadd.py <n> <ig> <fb> <story> "<soru>"` ile (hashtag kalırsa assert, hikâye id'si slug'dan).
+- specs.json'u Python'la yazarken `indent=2` + sondaki newline; indent=1 diff'i 3600 satır şişirdi.
+- tts skoru "EKSİK ['schengen']" gibi ekli yazımda (Schengen'de) düşük çıkabilir: kota harcamadan whisper dökümüyle dinle, doğruysa geç.
+- (28 Ara) Kuyrukta link düzeltirken global sed kullanma, sadece hedef id'leri Python'la değiştir (114'e de bulaştı, geri alındı).

@@ -226,7 +226,7 @@ const CoinArt = ({ at, txt = '€20' }) => {
       <svg width="600" height="600" viewBox="0 0 600 600">
         <circle cx="300" cy="300" r="270" fill="#F4B400" stroke={K.ink} strokeWidth="16" />
         <circle cx="300" cy="300" r="215" fill="none" stroke="#B57F00" strokeWidth="12" strokeDasharray="10 16" />
-        <text x="300" y="350" textAnchor="middle" fill={K.ink} style={{ fontFamily: MF, fontWeight: 900, fontSize: 170 }}>{txt}</text>
+        <text x="300" y={300 + Math.round(Math.min(170, 560 / txt.length) * 0.3)} textAnchor="middle" fill={K.ink} style={{ fontFamily: MF, fontWeight: 900, fontSize: Math.min(170, Math.round(560 / txt.length)) }}>{txt}</text>
       </svg>
     </div>
   );
@@ -395,7 +395,7 @@ const List = ({ s, t0, wt, i }) => {
         const on = f >= r.m; const y = top + j * gap;
         return (
           <React.Fragment key={j}>
-            <div style={{ position: 'absolute', left: 70, top: y, width: 940, height: 150, borderRadius: 32, background: on ? (r.ok === false ? '#FFE4E1' : '#FFFFFF') : 'rgba(255,255,255,.85)', border: `7px solid ${K.ink}`, boxShadow: `0 10px 0 ${K.ink}`, display: 'flex', alignItems: 'center', boxSizing: 'border-box', lineHeight: 1.05, paddingLeft: 40, fontFamily: MF, fontWeight: 900, fontSize: r.t.length > 18 ? 58 : r.t.length > 13 ? 66 : 76, paddingRight: 150, color: K.ink, opacity: Math.min(1, k * 2), transform: `translateX(${interpolate(k, [0, 1], [j % 2 ? 300 : -300, 0])}px) scale(${on ? 1 + 0.05 * Math.max(0, 1 - (f - r.m) / 6) : 1})` }}>{r.t}</div>
+            <div style={{ position: 'absolute', left: 70, top: y, width: 940, height: 150, borderRadius: 32, background: on ? (r.ok === false ? '#FFE4E1' : '#FFFFFF') : 'rgba(255,255,255,.85)', border: `7px solid ${K.ink}`, boxShadow: `0 10px 0 ${K.ink}`, display: 'flex', alignItems: 'center', boxSizing: 'border-box', lineHeight: 1.05, paddingLeft: 40, fontFamily: MF, fontWeight: 900, fontSize: r.t.length > 22 ? 54 : Math.min(76, Math.floor(730 / (r.t.length * 0.8))), whiteSpace: r.t.length > 22 ? "normal" : "nowrap", paddingRight: 150, color: K.ink, opacity: Math.min(1, k * 2), transform: `translateX(${interpolate(k, [0, 1], [j % 2 ? 300 : -300, 0])}px) scale(${on ? 1 + 0.05 * Math.max(0, 1 - (f - r.m) / 6) : 1})` }}>{r.t}</div>
             <Mark ok={r.ok !== false} at={r.m} x={930} y={y + 75} r={70} />
             <Sfx at={r.m} src={r.ok === false ? 'hit.mp3' : 'pop.wav'} v={r.ok === false ? 0.45 : 0.55} />
           </React.Fragment>
