@@ -3530,7 +3530,11 @@
     "id": "sf-kahve-etiket",
     "platform": "story_ig",
     "publish_at": "2026-12-27T12:00:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/kahve-etiket.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/kahve-etiket.jpg",
+    "published_id": {
+      "instagram_story": "18061227878809248"
+    },
+    "published_at": "2026-12-27T12:00:19.611Z"
   },
   {
     "id": "hl-haz-4",
