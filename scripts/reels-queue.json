@@ -3534,7 +3534,9 @@
     "published_id": {
       "instagram_story": "18061227878809248"
     },
-    "published_at": "2026-12-27T12:00:19.611Z"
+    "published_at": "2026-12-27T12:00:19.611Z",
+    "commented_at": "2026-12-27T21:30:20.496Z",
+    "comment_result": {}
   },
   {
     "id": "hl-haz-4",
@@ -3947,7 +3949,9 @@
     "published_id": {
       "instagram_carousel": "18427461076085189"
     },
-    "published_at": "2026-12-27T07:30:36.040Z"
+    "published_at": "2026-12-27T07:30:36.040Z",
+    "commented_at": "2026-12-27T21:32:09.020Z",
+    "comment_result": {}
   },
   {
     "id": "c09-ucak-koltuk-test",
