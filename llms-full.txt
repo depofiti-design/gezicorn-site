@@ -4,6 +4,63 @@
 
 ---
 
+# Adli Sicil Kaydı Vize Başvurusunda Neden İstenir?
+
+URL: https://www.gezicorn.com/yazi/adli-sicil-kaydi-vize-basvurusunda-neden-istenir/
+Kategori: Güncel haberler
+
+> **Kısaca:** Bazı ülkeler, özellikle uzun süreli vize veya çalışma/öğrenci vizesi başvurularında, başvuranın sabıka kaydı olmadığını gösteren adli sicil kaydını (halk arasında iyi hal kağıdı) ister. Bu belge Türkiye'de e-Devlet üzerinden kolayca alınabilir.
+
+## Adli sicil kaydı (iyi hal kağıdı) nedir?
+
+Adli sicil kaydı, bir kişinin kesinleşmiş mahkumiyeti olup olmadığını gösteren resmi belgedir. Türkiye'de Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğü tarafından tutulur. Günlük dilde "iyi hal kağıdı" ya da "sabıka kaydı" olarak da anılır. Konsolosluklar ve göçmenlik idareleri bu belgeyi, başvuranın ülkelerinde güvenlik riski oluşturup oluşturmayacağını değerlendirmek için ister.
+
+Kısa turistik seyahatlerde bu belge neredeyse hiç istenmez. Asıl ihtiyaç uzun süreli oturma izni, çalışma vizesi, öğrenci vizesi, evlilik yoluyla göçmenlik ve bazı [dijital nomad vizesi](/yazi/dijital-nomad-vizesi-nedir-hangi-ulkeler/) başvurularında ortaya çıkar.
+
+## Hangi başvurularda istenir?
+
+- **Çalışma vizesi ve iş izni:** İşveren ülkesi, çalışacak kişinin geçmişinde ciddi bir suç kaydı olmadığını görmek ister.
+- **Öğrenci vizesi (bazı ülkeler):** Özellikle 18 yaş üstü ve uzun süreli programlarda istenebilir.
+- **Uzun süreli oturma izni / göçmenlik başvurusu:** Neredeyse her ülkede standart belgelerden biridir.
+- **Dijital nomad vizesi:** Birçok ülke bu vize türünde temiz sicil şartı koyar.
+
+Kısa süreli turist vizelerinde (Schengen dahil) bu belge genelde istenmez, ama her başvurunun kendi belge listesi esastır. Kesin liste her zaman ilgili ülkenin konsolosluğundan ya da vize başvuru merkezinden teyit edilmeli.
+
+## E-Devlet'ten adli sicil kaydı nasıl alınır?
+
+1. e-Devlet Kapısı'na giriş yap.
+2. "Adli Sicil Kaydı Sorgulama ve Alma" hizmetini ara.
+3. Belgenin hangi amaçla ve hangi kuruma sunulacağını seç (yurt dışı kullanım seçeneği genelde ayrıdır).
+4. Belgeyi PDF olarak indir, gerekirse çıktı al.
+
+Belge üzerinde karekod bulunur, bu sayede ıslak imza olmadan da resmiyeti doğrulanabilir. Yine de bazı konsolosluklar noter onaylı veya apostilli nüsha isteyebilir.
+
+## Apostil ve tercüme gerekir mi?
+
+Adli sicil kaydı yurt dışında resmi bir kurumda kullanılacaksa çoğu zaman [apostil](/yazi/apostil-nedir-hangi-belgeler-icin-gerekir/) şerhi istenir. Apostil, belgenin başka bir ülkede de geçerli resmi belge sayılmasını sağlayan bir onay şerhidir. Buna ek olarak belgenin yeminli tercüman tarafından hedef dile çevrilmesi de sık karşılaşılan bir şart. Hangi ülkenin apostil mi yoksa konsolosluk onayı mı istediği değişebileceği için başvuru öncesi ilgili ülkenin güncel belge listesine bakmak gerekir.
+
+## Sık sorulan sorular
+
+### Adli sicil kaydının geçerlilik süresi var mı?
+
+Belgenin kendisinde bir son kullanma tarihi yazmaz, ama çoğu konsolosluk son 3 ile 6 ay içinde alınmış belgeleri kabul eder. Bu süre ülkeden ülkeye değişir.
+
+### Hiç sabıka kaydı olmayan birinin belgesi nasıl görünür?
+
+Temiz sicilli kişiler için belgede herhangi bir kayıt bulunmadığı açıkça yazar, bu durum başvuru için olumlu kabul edilir.
+
+### Adli sicil kaydı ücretli mi?
+
+e-Devlet üzerinden resmi kuruma sunulmak üzere alınan adli sicil kaydı genelde ücretsizdir, ama güncel koşullar değişebileceği için e-Devlet'teki ilgili hizmet sayfasından teyit edilmesi en sağlıklısı.
+
+### Vize reddi adli sicil kaydından mı kaynaklanır?
+
+Sicilde kayıt bulunması tek başına otomatik red anlamına gelmez, konsolosluk başvuruyu bütün olarak değerlendirir. Reddedilen bir başvurudan sonra izlenecek yol için [vize reddi sonrası yapılacaklar](/yazi/vize-reddi-sonrasi-itiraz-yeniden-basvuru-sureci/) yazısına bakılabilir.
+
+Her ülkenin istediği belge listesi farklı olduğu için başvuru öncesi güncel koşulları [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) veya ilgili ülkenin konsolosluk sitesinden teyit etmek gerekir.
+
+---
+
 # Yurt Dışında Dil Bilmeden Nasıl Anlaşılırsın? Çeviri Uygulamaları
 
 URL: https://www.gezicorn.com/yazi/yurt-disinda-dil-bilmeden-nasil-anlasilirsin-ceviri-uygulamalari/
