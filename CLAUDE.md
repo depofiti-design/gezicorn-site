@@ -58,4 +58,6 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 
 **Yol Kiti uygulaması (23 Ara):** Claude artifact slug `3167c59f-52a4-435c-a371-48e28cb8e9f4` (cüzdan bölüşme, vize 201 ülke, Schengen 90/180, hazırlık). Mağaza öncesi: AdSense, Play geliştirici hesabı (kullanıcı).
 
-**27 Ara v10b durumu:** 203-207 render+2 tur QA bitti, web `webify10.sh n` (720p, loudnorm, kapak t=1.6, masaüstü `v10b\`). Kuyruk: IG reel_ig 29-31 Ara, FB ayrı `-fb` id 30 Ara-1 Oca, tanıtım hikâyesi `img/social/story-reel/sr-<n>-<slug>.jpg` (reel+~3s). 208-211 spec hazır (TTS bekliyor). Ders listesi GECMIS.md "v10b dersleri".
+**27 Ara v10b durumu:** 203-211 bitti ve kuyrukta (commit 2f25f0fe). Akış: `webify10.sh n` → `mkstory.py n` → `enqueue.py n:ISO` → `qadd.py n ig fb story "FB sorusu"` (FB metni etiketsiz+soru), sonra caption_fb linkini kontrol et. 212-224 spec hazır, TTS bekliyor (kota 11:00 TR); boş slot IG 2 Oca 15:00Z+, FB 3 Oca 15:30+. Hedef 22 reel. Ders listesi GECMIS.md "v10b dersleri".
+
+**KAPANIŞ (27 Ara akşam) "devam" deyince:** iki yeni canlı yayın (etiket 0): `MMtvMAzwjSw` (Kamboçya ligi maçı, 22,8 bin izlenme) ve `ctIcrC_XLOM` (Pazar öğlen gurbet). Klasör `D:\Gezicorn\05-Kapaklar\<id>\` (audio.m4a indirildi). MMtv kapağı hazır `kapak-tr.jpg` (yüklenmedi). Sıra: `python trs.py <id>` (D:\Gezicorn\05-Kapaklar, whisper small, arka planda) → bölümler+başlık+açıklama+16 etiket (şablon `MDNAB2tVj9U/meta.mjs`, EN localization dahil) → ctIc kapağı (Higgsfield+`thumb_s1.py`, bayrak yok) → `th.mjs`, `pl.mjs` (CANLI listesi), link yorumu.
