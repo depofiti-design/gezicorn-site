@@ -2716,6 +2716,10 @@
     "youtube_short": {
       "id": "ICBGUBk03nk",
       "publish_at": "2026-12-29T14:00:00.000Z"
+    },
+    "commented_at": "2026-12-27T11:55:05.887Z",
+    "comment_result": {
+      "facebook": "1123596130704181_1528279585865574"
     }
   },
   {
@@ -3518,7 +3522,9 @@
     "published_id": {
       "instagram_story": "18148320373624829"
     },
-    "published_at": "2026-12-27T09:30:13.860Z"
+    "published_at": "2026-12-27T09:30:13.860Z",
+    "commented_at": "2026-12-27T11:53:09.552Z",
+    "comment_result": {}
   },
   {
     "id": "sf-kahve-etiket",
