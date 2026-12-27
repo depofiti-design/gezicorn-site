@@ -3514,7 +3514,11 @@
     "platform": "story_ig",
     "publish_at": "2026-12-27T09:30:00Z",
     "highlight": "Avrupa",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-10.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-avr-10.jpg",
+    "published_id": {
+      "instagram_story": "18148320373624829"
+    },
+    "published_at": "2026-12-27T09:30:13.860Z"
   },
   {
     "id": "sf-kahve-etiket",
