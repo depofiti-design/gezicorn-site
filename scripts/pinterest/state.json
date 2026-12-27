@@ -378,5 +378,10 @@
   "pin_id": "284923113923133744",
   "board": "haber",
   "at": "2026-12-26T21:00:20.726Z"
+ },
+ "rusyada-odeme-ve-banka-hesabi-turistler-icin-rehber": {
+  "pin_id": "284923113923140783",
+  "board": "rehber",
+  "at": "2026-12-27T02:42:15.778Z"
  }
 }
