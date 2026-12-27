@@ -666,3 +666,12 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 5. 15-16 Ara: 7_MNfJlfdyc kapak etkisi (günlük 11 Ara'ya kadar 75, 44, 37, 25). 2027 asgari ücret ve pasaport harcı reelleri resmi rakamı bekliyor. Ocak başı "2026" başlıkları 2027 olacak.
 6. **SEO (16 Ara):** GSC tıklama düşüşte (Eki 30, Kas 20). İlk sayfada 0 tıklama alan 9 yazının başlığı/açıklaması CTR için yenilendi (`scratchpad/seo-ctr-1612.json`); 2-3 hafta sonra GSC CTR karşılaştır. Büyük sorgular (schengen ülkeleri, dubai vize, e-pasaport, çin vizesi) 56-83. sıradaydı, hedef ilk 20. **16 Ara (7ce13fe0):** Çin (1500 kelime, 18 Ara ücret tablosu, Maslak adresi), Schengen (1220, 29 ülke tablosu), Dubai (880) baştan yazıldı (kaynak `scratchpad/p-*.md`, `build-pillar.py`); pasaportumu-kaybettim-turkiye ana kayıp yazısına birleşti + 301; BAE Altın Vize'deki "90 gün vizesiz" hatası düzeltildi. **17 Ara:** 5 güçlü sayfadan pillarlara iç link (bf8ba5f1), 5 YouTube açıklamasına pillar linki (`scripts/yt-pillar-links.local.mjs`, Kamboçya/Çin alışveriş videoları hariç). Story tekrarı düzeldi (4ddf0651: evergreen 21 gün hafıza, Tayland çıkarıldı, altta düz yazı gezicorn.com). **18 Ara:** 6 ay kuralı yazısı genişletildi + Schengen 3 ay düzeltmesi (c5942ed3). E-pasaport pillar birincil kaynak (NVİ PDF 404, PRADO 403) açılmadığı için bekliyor. SFX/animasyon için earshot, sfxwright, lemo-wake, animation-styles; ElevenLabs yok, Higgsfield çok az. AI görünürlük testi kota (429) yüzünden ölçülemiyordu, script artık yedek model dener ve "ölçülemedi" yazar; Gemini kotası (free tier) dolu.
 
+
+## 27 Ara v10b dersleri
+- numify: "doksan yüz seksen" onluk+yüz birleşmez (Reel.jsx run kırılır), 90 + 180 => "90/180".
+- receipt sahnesi her zaman TOPLAM gösterir: kademeli değerde list kullan.
+- Etiket/görselde "→" ve "▶" glifi Bricolage'da yok (kutu çıkar): çiz ya da kaldır.
+- big auto font min(230, 1500/len); list pill metin alanı ~750 px (76/66/58 px).
+- Web çıktı: `bash webify10.sh n..`; kapak t=1.6 (KAPAK_T ile değişir).
+- IG/FB ayrı saat için reel_ig + kopya `<id>-fb` reel_fb.
+- Tanıtım hikâyesi: reel kancası karesi + "YENİ REEL" + "Profilde izle" (story-reel/).

@@ -3,8 +3,12 @@ import React from 'react';
 import { Reel, FPS } from './Reel';
 import specs from '../specs.json';
 import { Guide } from './Guide';
+import { Pulse } from './Pulse';
 
-const Any = (p) => (specs.reels.find((x) => x.n === p.n)?.layout === 'guide' ? <Guide {...p} /> : <Reel {...p} />);
+const Any = (p) => {
+  const l = specs.reels.find((x) => x.n === p.n)?.layout;
+  return l === 'pulse' ? <Pulse {...p} /> : l === 'guide' ? <Guide {...p} /> : <Reel {...p} />;
+};
 
 const calc = async ({ props }) => {
   const al = await fetch(staticFile(`audio/${props.aud || props.n}.json`)).then((r) => r.json());

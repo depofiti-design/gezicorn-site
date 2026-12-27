@@ -35,7 +35,7 @@ def tts(text):
 
 CB_PY = r'C:\Users\Lenovo\Projeler\_tts\cb\Scripts\python.exe'
 CB_WORKER = os.path.join(ROOT, 'scripts', 'tts', 'cb_worker.py')
-CB_REF = os.environ.get('CB_REF', r'C:\Users\Lenovo\Projeler\_tts\ref-gezicorn.wav')
+CB_REF = os.environ.get('CB_REF', '')  # kullanıcının sesi (ref-gezicorn.wav) ASLA referans olmaz
 CB_TEMPO = float(os.environ.get('CB_TEMPO', '1.05'))
 GAP = 0.22
 CB = {}
@@ -55,6 +55,7 @@ def cb_say(text, out):
                                    text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
         while not CB['p'].stdout.readline().startswith('ready'):
             pass
+    if not CB_REF or 'ref-gezicorn' in CB_REF: sys.exit('CB_REF yok ya da kullanıcının sesi: Chatterbox kapalı')
     CB['p'].stdin.write(json.dumps({'text': spoken(text), 'lang': 'tr', 'ref': CB_REF, 'out': out}, ensure_ascii=False) + '\n')
     CB['p'].stdin.flush()
     while not (ln := CB['p'].stdout.readline()).startswith('ok'):
@@ -89,6 +90,12 @@ def word_times(a, text, sr=44100):
     a16 = a[::1][np.round(np.arange(0, len(a), sr / 16000)).astype(int).clip(0, len(a) - 1)]
     segs, _ = WM['m'].transcribe(a16, language='tr', word_timestamps=True, vad_filter=False, initial_prompt=text)
     hw = [w for s in segs for w in s.words]
+    # 27 Ara (203): initial_prompt bazen ilk 18 sn'yi yutuyor; ilk kelime geç başlarsa istemsiz tekrar
+    if not hw or hw[0].start > 2.0:
+        segs, _ = WM['m'].transcribe(a16, language='tr', word_timestamps=True, vad_filter=True)
+        hw2 = [w for s in segs for w in s.words]
+        if hw2 and (not hw or hw2[0].start < hw[0].start):
+            hw = hw2
     sw = text.split()
     tm = [None] * len(sw)
     sm = difflib.SequenceMatcher(None, [norm_w(w) for w in sw], [norm_w(w.word) for w in hw], autojunk=False)
@@ -326,6 +333,9 @@ def gm_reel(r, mp3, js):
             low = heard.replace('İ', 'i').replace('I', 'ı').lower()
             miss = [m for s in r['scenes'] for m in s.get('must', ()) if m not in low]
             v -= 0.2 * len(miss)
+            # 27 Ara (203): Gemini yönetmen notunu sesli okudu; böyle take'i reddet
+            if re.search(r'transcript|director|aksan yok|seslendirmesi|note', low):
+                v = 0.0; print('    RED: talimat sesli okunmuş', flush=True)
             print(f'    deneme {k + 1}: {v:.2f}' + (f'  EKSİK {miss}' if miss else ''), flush=True)
             if not best or v > best[0]:
                 best = (v, a)
@@ -392,9 +402,9 @@ def main():
                 print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', gm_voice(r['n']), flush=True); continue
             except RuntimeError as e:
                 # Gemini kotası bitti: profesyonel yedek Chatterbox (çoklu take + hear() kontrolü). edge-tts/ElevenLabs asla.
-                print('  gemini olmadı, Chatterbox yedeği:', e, flush=True)
-                engine = 'cb'
-                prepare([x for x in specs if (not args or str(x['n']) in args) and (force or not os.path.exists(os.path.join(OUT, f"{prefix}{x['n']}.mp3")))])
+                # 27 Ara: Chatterbox yedeği CB_REF=kullanıcının sesi (ref-gezicorn.wav) -> YASAK. Kota bitince dur, sıfırlanınca devam.
+                print('  KOTA: gemini olmadı, duruyorum (Chatterbox yedeği kapalı):', e, flush=True)
+                sys.exit(3)
         if engine in ('cb', 'edge'):
             nc, dur = cb_reel(r, mp3, mp3[:-4] + '.json', engine)
             print('ok', r['n'], nc, 'karakter', round(dur, 1), 'sn', flush=True); continue

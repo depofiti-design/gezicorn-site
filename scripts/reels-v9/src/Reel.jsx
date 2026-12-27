@@ -81,6 +81,8 @@ const numify = (ws) => {
     while (j < ws.length) {
       const p = splitNum(ws[j].w);
       if (!p) break;
+      // "doksan yüz seksen": onluk + yüz geçersiz Türkçe sayı, iki ayrı sayıdır
+      if (p.v === 100 && run.length && run[run.length - 1].v >= 10 && run[run.length - 1].v < 100) break;
       run.push(p);
       j++;
       if (p.suf || p.post) break;
@@ -105,6 +107,7 @@ const numify = (ws) => {
     const txt = (year ? String(total) : total.toLocaleString('tr-TR')) + (last.suf ? "'" + last.suf : '');
     const prevPct = out.length && out[out.length - 1].w === '%';
     if (prevPct) { const pc = out.pop(); out.push({ w: run[0].pre + '%' + txt + last.post, s: pc.s, e: ws[j - 1].e }); }
+    else if (txt === '180' && out.length && out[out.length - 1].w === '90') { const pv = out.pop(); out.push({ w: '90/180' + last.post, s: pv.s, e: ws[j - 1].e }); }
     else out.push({ w: run[0].pre + txt + last.post, s: ws[i].s, e: ws[j - 1].e });
     i = j - 1;
   }

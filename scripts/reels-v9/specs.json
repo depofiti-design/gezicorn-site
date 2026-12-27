@@ -2156,6 +2156,824 @@
           "say": "Kaydet, ilk kez yurt dışına çıkacak birine gönder. Ayrıntılar gezicorn nokta kom'da."
         }
       ]
+    },
+    {
+      "n": 201,
+      "slug": "kambocya-1-ay-kac-dolar",
+      "layout": "pulse",
+      "title": "Kamboçya'da 1 ay kaç dolar?",
+      "article": "kambocyada-yasam-maliyeti-phnom-penh-ayda-kac-dolar",
+      "caption": "Kamboçya'da 1 ay kaç dolar? Kendi masraflarım 🇰🇭\n\nBuzlu kahve 1,25 $\nMeyve suyu, yoğurt 1 $'dan başlıyor\nBenzin litresi ~1 $\nHavuzlu sitede daire ~250 $\n\nKişisel gözlemim, herkese göre değişir. Kaydet, gidecek birine gönder.\n\n#kambocya #yurtdisindayasam #dijitalgocebe #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "clip": "tuktuk.mp4",
+          "from": 4,
+          "label": "1 AY = ? $",
+          "say": "Kamboçya'da bir ay kaç dolara yaşanır? Kendi masraflarımı gösteriyorum.",
+          "must": [
+            "kamboçya"
+          ]
+        },
+        {
+          "type": "price",
+          "clip": "kahve.mp4",
+          "from": 3,
+          "zoom": 2.0,
+          "label": "BUZLU KAHVE",
+          "price": 1.25,
+          "dec": 2,
+          "say": "Buzlu kahve, bir dolar yirmi beş sent.",
+          "origin": "50% 85%",
+          "at": "bir"
+        },
+        {
+          "type": "price",
+          "clip": "menu.mp4",
+          "from": 2,
+          "label": "MEYVE SUYU",
+          "price": 1,
+          "dec": 0,
+          "say": "Taze meyve suyu ve yoğurt bir dolardan başlıyor.",
+          "at": "bir"
+        },
+        {
+          "type": "price",
+          "clip": "yakit.mp4",
+          "from": 4,
+          "label": "BENZİN / LİTRE",
+          "price": 1,
+          "dec": 0,
+          "pre": "~",
+          "say": "Benzinin litresi yaklaşık bir dolar.",
+          "zoom": 1.2,
+          "origin": "45% 45%",
+          "at": "yaklaşık"
+        },
+        {
+          "type": "price",
+          "clip": "sokak.mp4",
+          "from": 2,
+          "blur": true,
+          "icon": "house",
+          "label": "HAVUZLU DAİRE",
+          "price": 250,
+          "dec": 0,
+          "pre": "~",
+          "say": "Havuzlu sitelerde iki yüz elli dolara daire var.",
+          "at": "iki"
+        },
+        {
+          "type": "total",
+          "clip": "tuktuk.mp4",
+          "from": 9,
+          "blur": true,
+          "label": "AYLIK TOPLAM",
+          "price": 1000,
+          "dec": 0,
+          "say": "Online gelirin varsa, ayda bin dolar yeter.",
+          "at": "bin"
+        },
+        {
+          "type": "cta",
+          "say": "Kendi gözlemim, herkese göre değişir. Kaydet, Kamboçya'ya gidecek birine gönder.",
+          "note": "Kişisel gözlem"
+        }
+      ]
+    },
+    {
+      "n": 202,
+      "slug": "bavul-hazirlarken-5-hata",
+      "layout": "pulse",
+      "title": "Bavul hazırlarken yapılan 5 hata",
+      "article": "yurt-disina-cikarken-bavula-ne-konulur-liste",
+      "caption": "Bavul hazırlarken yapılan 5 hata 🧳 Kaydet.\n\n1. Değerli eşyayı bagaja koymak\n2. 100 ml üstü sıvıyı kabine almak\n3. Powerbank'i bagaja koymak (sadece kabin)\n4. Bavulu evde tartmamak\n5. İsim etiketi takmamak\n\nBavul hazırlayan birine gönder.\n\n#bavul #seyahat #seyahatipuclari #havalimani #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "suitcase",
+          "label": "5 HATA",
+          "say": "Bavul hazırlarken yapılan beş hata. Üçüncüsü havalimanında el konuyor.",
+          "must": [
+            "bavul"
+          ],
+          "chip": {
+            "t": "3. HATA = EL KONUR",
+            "at": "üçüncü"
+          }
+        },
+        {
+          "type": "mistake",
+          "k": 1,
+          "icon": "cash",
+          "img": "passport",
+          "label": "DEĞERLİ EŞYA",
+          "fix": "KABİNE AL",
+          "say": "Bir: para, ilaç ve elektroniği bagaja koymak. Bunlar hep kabinde kalmalı."
+        },
+        {
+          "type": "mistake",
+          "k": 2,
+          "icon": "drop",
+          "label": "100 ML ÜSTÜ SIVI",
+          "fix": "100 ML ALTI",
+          "say": "İki: yüz mililitre üstü sıvıyı kabine almak. Çoğu havalimanında güvenlikte çöpe gider."
+        },
+        {
+          "type": "mistake",
+          "k": 3,
+          "icon": "battery",
+          "label": "POWERBANK BAGAJDA",
+          "fix": "SADECE KABİN",
+          "say": "Üç: powerbank'i bagaja koymak. Lityum piller sadece kabinde taşınır.",
+          "must": [
+            "powerbank"
+          ]
+        },
+        {
+          "type": "mistake",
+          "k": 4,
+          "icon": "bag",
+          "label": "TARTMADAN GİTMEK",
+          "fix": "EVDE TART",
+          "say": "Dört: bavulu evde tartmamak. Fazla kilo havalimanında pahalıya patlar."
+        },
+        {
+          "type": "mistake",
+          "k": 5,
+          "icon": "ticket",
+          "label": "ETİKETSİZ BAVUL",
+          "fix": "İSİM + TELEFON",
+          "say": "Beş: bavula isim ve telefon etiketi takmamak.",
+          "fixAt": "isim"
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, bavul hazırlayan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 203,
+      "slug": "pasaport-harci-2027",
+      "layout": "pulse",
+      "title": "2027 pasaport harcı ne kadar",
+      "article": "2027-pasaport-harci-ne-kadar",
+      "caption": "Pasaport harcı 1 Ocak 2027'de yaklaşık %28 artıyor 🛂\n\n10 yıllık: 13.410,40 TL → 17.142,50 TL\n1 yıllık: 4.103 TL → 5.244,80 TL\nDefter bedeli dahil 10 yıllık toplam ≈ 18.868 TL\n\nBu yıl çıkaracaksan ödeme ve başvuruyu 31 Aralık'a kadar tamamla. Tutarı NVİ ekranından kontrol et.\n\nPasaport çıkaracak birine gönder.\n\n#pasaport #pasaportharcı #2027 #yurtdışı #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "art": "passport",
+          "pcol": "#7A1E2B",
+          "label": "1 OCAK'TA ZAM",
+          "spark": true,
+          "chip": {
+            "t": "+%27,83",
+            "at": "yüzde"
+          },
+          "say": "Pasaport harcı bir Ocak'ta yaklaşık yüzde yirmi sekiz artıyor. Yeni rakamlar şöyle.",
+          "must": [
+            "pasaport"
+          ]
+        },
+        {
+          "type": "compare",
+          "label": "10 YILLIK PASAPORT",
+          "a": 13410.4,
+          "b": 17142.5,
+          "dec": 2,
+          "fs": 92,
+          "at": "on@2",
+          "at2": "yedi",
+          "diff": "+3.732 TL",
+          "say": "On yıllık pasaport, on üç bin dört yüz liradan on yedi bin yüz liranın üstüne çıkıyor."
+        },
+        {
+          "type": "compare",
+          "label": "1 YILLIK PASAPORT",
+          "a": 4103,
+          "b": 5244.8,
+          "dec": 2,
+          "at": "dört",
+          "at2": "beş",
+          "diff": "+1.142 TL",
+          "say": "Bir yıllık, dört bin yüz üç liradan beş bin iki yüz kırk beş liraya."
+        },
+        {
+          "type": "receipt",
+          "label": "10 YIL TOPLAM",
+          "head": "PASAPORT · 10 YIL",
+          "lines": [
+            {
+              "t": "HARÇ",
+              "v": "17.142,50"
+            },
+            {
+              "t": "DEFTER",
+              "v": "1.726",
+              "at": "bin"
+            }
+          ],
+          "total": "≈ 18.868 TL",
+          "totalAt": "toplam",
+          "say": "Üstüne bin yedi yüz yirmi altı lira defter bedeli eklenince toplam on sekiz bin sekiz yüz lirayı geçiyor."
+        },
+        {
+          "type": "calendar",
+          "label": "SON GÜN",
+          "from": {
+            "d": "31",
+            "m": "ARALIK",
+            "c": "co"
+          },
+          "ringAt": "otuz",
+          "say": "Bu yıl çıkaracaksan ödemeyi ve başvuruyu otuz bir Aralık'a kadar tamamla."
+        },
+        {
+          "type": "cta",
+          "note": "Tutarı NVİ ekranından kontrol et",
+          "say": "Kaydet, pasaport çıkaracak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 204,
+      "slug": "cikis-harci-2027",
+      "layout": "pulse",
+      "title": "Yurt dışı çıkış harcı 2027",
+      "article": "yurt-disi-cikis-harci-nedir-kimler-muaf",
+      "caption": "Yurt dışı çıkış harcı 1 Ocak 2027'de 1.250 TL'den 1.590 TL'ye çıkıyor ✈️\n\nTüyo: 31 Aralık'a kadar ödersen 10 Ocak'a kadar eski harçla çıkabilirsin.\n\nMuaf: 7 yaş altı, yurt dışında oturum izni olanlar, kimlikle KKTC'ye geçenler. Yeşil pasaportun ayrı muafiyeti yok.\n\nÖdeme: GİB Dijital Vergi Dairesi veya bankalar.\n\nYurt dışına çıkacak birine gönder.\n\n#çıkışharcı #yurtdışı #2027 #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "plane",
+          "label": "ÇIKIŞ HARCI ZAM",
+          "spark": true,
+          "chip": {
+            "t": "1.590 TL",
+            "at": "bin"
+          },
+          "say": "Yurt dışı çıkış harcı bir Ocak'ta bin beş yüz doksan lira oluyor. Ama bir yolu var.",
+          "must": [
+            "harcı"
+          ]
+        },
+        {
+          "type": "compare",
+          "label": "ÇIKIŞ HARCI",
+          "a": 1250,
+          "b": 1590,
+          "at": "bin",
+          "at2": "yeni",
+          "diff": "+340 TL",
+          "say": "Bugün bin iki yüz elli lira. Yeni yılda üç yüz kırk lira daha pahalı."
+        },
+        {
+          "type": "calendar",
+          "label": "TÜYO",
+          "from": {
+            "d": "31",
+            "m": "ARALIK",
+            "c": "bl"
+          },
+          "to": {
+            "d": "10",
+            "m": "OCAK",
+            "c": "gr"
+          },
+          "flipAt": "on",
+          "chip": {
+            "t": "ESKİ HARÇLA ÇIK",
+            "at": "eski"
+          },
+          "say": "Otuz bir Aralık'a kadar ödersen, on Ocak'a kadar eski harçla çıkabilirsin."
+        },
+        {
+          "type": "list",
+          "label": "KİM MUAF?",
+          "rows": [
+            {
+              "t": "7 YAŞ ALTI",
+              "at": "yedi"
+            },
+            {
+              "t": "YURT DIŞI OTURUM",
+              "at": "yurt"
+            },
+            {
+              "t": "KKTC (KİMLİKLE)",
+              "at": "kimlikle"
+            }
+          ],
+          "say": "Yedi yaşından küçükler, yurt dışında oturum izni olanlar ve kimlikle Kuzey Kıbrıs'a geçenler muaf."
+        },
+        {
+          "type": "stamp",
+          "label": "YEŞİL PASAPORT",
+          "art": "passport",
+          "pcol": "#1F6B3A",
+          "stamp": "MUAF DEĞİL",
+          "col": "co",
+          "at": "yok",
+          "say": "Yeşil pasaportun ayrı bir muafiyeti yok."
+        },
+        {
+          "type": "cta",
+          "note": "GİB · Dijital Vergi Dairesi",
+          "say": "Dijital Vergi Dairesi'nden öde. Kaydet, yurt dışına çıkacak birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 205,
+      "slug": "karadag-vize",
+      "layout": "pulse",
+      "title": "Karadağ Türklere vize getirdi",
+      "article": "karadag-turklere-vize-sarti-getirdi-1-kasim-2026",
+      "caption": "Karadağ'a artık vizesiz girilmiyor: 1 Kasım 2026'dan beri Türk vatandaşlarına vize şart 🇲🇪\n\nSebep: AB vize politikasına uyum. Rusya ve Çin de aynı listede.\nÖnceden 180 günde 30 gün vizesizdi.\n\nBalkanlarda vizesiz rota hâlâ var: Sırbistan, Bosna-Hersek, Kuzey Makedonya, Arnavutluk.\n\nBalkan turu planlayan birine gönder.\n\n#karadağ #vize #balkanlar #vizesizülkeler #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "pin",
+          "label": "KARADAĞ ARTIK VİZELİ",
+          "lsize": 110,
+          "spark": true,
+          "chip": {
+            "t": "1 KASIM 2026",
+            "at": "kasım"
+          },
+          "say": "Karadağ'a artık vizesiz gidemiyorsun. Bir Kasım'dan beri vize şart.",
+          "must": [
+            "karadağ"
+          ]
+        },
+        {
+          "type": "stamp",
+          "label": "KARADAĞ",
+          "stamp": "VİZE ŞART",
+          "col": "co",
+          "at": "vize",
+          "say": "Sebep Avrupa Birliği vize uyumu. Rusya ve Çin de aynı listede."
+        },
+        {
+          "type": "big",
+          "label": "ESKİDEN",
+          "big": "30 GÜN",
+          "sub": "VİZESİZ (180 GÜNDE)",
+          "at": "otuz",
+          "say": "Önceden yüz seksen günde otuz gün vizesiz kalabiliyordun."
+        },
+        {
+          "type": "list",
+          "label": "BALKANLAR VİZESİZ",
+          "rows": [
+            {
+              "t": "SIRBİSTAN",
+              "at": "sırbistan"
+            },
+            {
+              "t": "BOSNA-HERSEK",
+              "at": "bosna"
+            },
+            {
+              "t": "K. MAKEDONYA",
+              "at": "kuzey"
+            },
+            {
+              "t": "ARNAVUTLUK",
+              "at": "arnavutluk"
+            }
+          ],
+          "say": "Ama Balkanlarda vizesiz rota hâlâ var: Sırbistan, Bosna-Hersek, Kuzey Makedonya, Arnavutluk."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, Balkan turu planlayan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 206,
+      "slug": "etias-turkler",
+      "layout": "pulse",
+      "title": "ETIAS Türkleri ilgilendiriyor mu",
+      "article": "etias-nedir-turkleri-ilgilendiriyor-mu",
+      "caption": "Türkler Avrupa'ya giderken ETIAS ödeyecek mi? Hayır 🇪🇺\n\nETIAS sadece vizesiz girenler için (ABD, İngiltere, Japonya gibi). Türk pasaportuyla yine Schengen vizesi gerekiyor.\n\nAsıl değişen EES: sınırda damga yerine parmak izi ve yüz taraması. Kayıt 3 yıl saklanıyor, 90/180 kuralını sistem sayıyor.\n\nAvrupa'ya gidecek birine gönder.\n\n#etias #schengen #schengenvizesi #avrupa #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "art": "coin",
+          "coin": "€20",
+          "label": "ETIAS PARASI?",
+          "spark": true,
+          "chip": {
+            "t": "HAYIR",
+            "at": "hayır",
+            "bg": "#FF5A4E"
+          },
+          "say": "Türkler Avrupa'ya giderken yirmi Euro ETIAS ödeyecek mi? Hayır.",
+          "must": [
+            "avrupa"
+          ]
+        },
+        {
+          "type": "stamp",
+          "label": "ETIAS KİMİN İÇİN?",
+          "stamp": "TÜRKLER DEĞİL",
+          "col": "co",
+          "at": "sadece",
+          "say": "ETIAS sadece vizesiz girenler için: Amerika, İngiltere, Japonya gibi."
+        },
+        {
+          "type": "stamp",
+          "label": "TÜRK PASAPORTU",
+          "art": "passport",
+          "pcol": "#7A1E2B",
+          "stamp": "VİZE ŞART",
+          "col": "yl",
+          "at": "schengen",
+          "say": "Türk pasaportuyla yine Schengen vizesi gerekiyor."
+        },
+        {
+          "type": "scan",
+          "label": "EES: DAMGA YOK",
+          "at": "parmak",
+          "at2": "yüz",
+          "say": "Asıl değişen şu: sınırda damga yerine parmak izi ve yüz taraması var."
+        },
+        {
+          "type": "big",
+          "label": "SİSTEM SAYIYOR",
+          "big": "90/180",
+          "sub": "KAYIT 3 YIL",
+          "subAt": "kayıt",
+          "at": "doksan",
+          "say": "Kayıt üç yıl saklanıyor, doksan yüz seksen kuralını sistem kendisi sayıyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, Avrupa'ya gidecek birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 207,
+      "slug": "suudi-vize-muafiyeti",
+      "layout": "pulse",
+      "title": "Suudi Arabistan vizesiz mi",
+      "article": "suudi-arabistan-vize-muafiyeti-anlasmasi-yururlukte",
+      "caption": "Suudi Arabistan Türklere vizesiz oldu mu? Herkes için değil 🇸🇦\n\nAnlaşma 6 Kasım 2026'da yürürlüğe girdi. Vizesiz: sadece diplomatik ve hususi (yeşil) pasaport.\n\nBordo pasaportla hâlâ vize gerekiyor: e-vize ya da varışta vize.\n\nUmreye gidecek birine gönder.\n\n#suudiarabistan #umre #vize #yeşilpasaport #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "art": "passport",
+          "pcol": "#1F6B3A",
+          "label": "SUUDİ VİZESİZ Mİ?",
+          "spark": true,
+          "chip": {
+            "t": "HERKESE DEĞİL",
+            "at": "herkes",
+            "bg": "#FF5A4E"
+          },
+          "say": "Suudi Arabistan Türklere vizesiz oldu mu? Herkes için değil.",
+          "must": [
+            "suudi"
+          ]
+        },
+        {
+          "type": "calendar",
+          "label": "YÜRÜRLÜKTE",
+          "from": {
+            "d": "6",
+            "m": "KASIM",
+            "c": "gr"
+          },
+          "ringAt": "altı",
+          "say": "Anlaşma altı Kasım'da yürürlüğe girdi."
+        },
+        {
+          "type": "list",
+          "label": "KİMLER VİZESİZ?",
+          "rows": [
+            {
+              "t": "DİPLOMATİK",
+              "at": "diplomatik"
+            },
+            {
+              "t": "HUSUSİ (YEŞİL)",
+              "at": "hususi"
+            }
+          ],
+          "say": "Sadece diplomatik ve hususi, yani yeşil pasaport sahipleri."
+        },
+        {
+          "type": "stamp",
+          "label": "BORDO PASAPORT",
+          "art": "passport",
+          "pcol": "#7A1E2B",
+          "stamp": "VİZE ŞART",
+          "col": "co",
+          "at": "vize",
+          "say": "Bordo pasaportla hâlâ vize gerekiyor: e-vize ya da varışta."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, umreye gidecek birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 208,
+      "slug": "yilbasi-vizesiz",
+      "layout": "pulse",
+      "title": "Yılbaşı vizesiz rotalar",
+      "article": "yilbasinda-vizesiz-gidilecek-en-uygun-rotalar",
+      "caption": "Yılbaşına vize başvurusu yetişmez. Bu ülkelere pasaportla bugün bilet alıp gidebilirsin 🌍\n\nKısa uçuş: Sırbistan, Kuzey Makedonya, Gürcistan, Azerbaycan.\nGürcistan: 2026'dan beri sağlık sigortası zorunlu.\n\nSıcak isteyene: Tayland 30 gün (varıştan önce TDAC formu), Malezya 90 gün (MDAC formu).\n\nKaradağ artık vizeli, listeye koyma.\n\nYılbaşı planı yapan birine gönder.\n\n#yılbaşı #vizesizülkeler #seyahat #tatil #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "globe",
+          "label": "YILBAŞI VİZESİZ",
+          "spark": true,
+          "chip": {
+            "t": "BAŞVURU YOK",
+            "at": "bilet"
+          },
+          "say": "Yılbaşına vize yetişmez. Bu ülkelere bugün bilet alıp gidebilirsin.",
+          "must": [
+            "yılbaşına"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "KISA UÇUŞ",
+          "rows": [
+            {
+              "t": "SIRBİSTAN",
+              "at": "sırbistan"
+            },
+            {
+              "t": "K. MAKEDONYA",
+              "at": "kuzey"
+            },
+            {
+              "t": "GÜRCİSTAN",
+              "at": "gürcistan"
+            },
+            {
+              "t": "AZERBAYCAN",
+              "at": "azerbaycan"
+            }
+          ],
+          "say": "Kısa uçuş: Sırbistan, Kuzey Makedonya, Gürcistan, Azerbaycan."
+        },
+        {
+          "type": "stamp",
+          "label": "GÜRCİSTAN",
+          "stamp": "SİGORTA ŞART",
+          "col": "co",
+          "at": "sigorta",
+          "say": "Gürcistan'da dikkat: artık sağlık sigortası zorunlu."
+        },
+        {
+          "type": "list",
+          "label": "UZAK AMA SICAK",
+          "rows": [
+            {
+              "t": "TAYLAND · 30 GÜN",
+              "at": "tayland"
+            },
+            {
+              "t": "MALEZYA · 90 GÜN",
+              "at": "malezya"
+            }
+          ],
+          "say": "Sıcak istersen Tayland otuz gün, Malezya doksan gün vizesiz."
+        },
+        {
+          "type": "big",
+          "label": "UNUTMA",
+          "big": "FORM",
+          "sub": "VARIŞTAN ÖNCE ONLINE",
+          "at": "varış",
+          "say": "İkisinde de varıştan önce dijital varış formu dolduruluyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, yılbaşı planı yapan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 209,
+      "slug": "ab261-tazminat",
+      "layout": "pulse",
+      "title": "Uçuş rötarında 600 euro tazminat",
+      "article": "ucus-rotarinda-iptalinde-tazminat-hakki-ab261",
+      "caption": "Uçağın 3 saatten fazla geç indiyse ya da iptal olduysa 600 euroya kadar tazminat hakkın olabilir ✈️\n\nAB261'e göre mesafeye bağlı:\n1.500 km'ye kadar 250 €\n1.500-3.500 km 400 €\n3.500 km üstü 600 €\n\nKapsam: AB, Norveç, İzlanda ya da İsviçre'den kalkan her uçuş (havayolu Türk olsa bile). İstanbul'dan AB'ye THY ya da Pegasus uçuşu kapsam dışı.\n\nKötü hava ve hava trafiği kısıtlamasında tazminat yok. Sıradan teknik arıza genelde mazeret sayılmıyor.\n\nSık uçan birine gönder.\n\n#ab261 #uçuşrötarı #tazminat #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "art": "coin",
+          "coin": "600 €",
+          "label": "RÖTAR PARASI",
+          "spark": true,
+          "chip": {
+            "t": "3 SAAT+",
+            "at": "üç"
+          },
+          "say": "Uçağın üç saatten fazla geciktiyse altı yüz euroya kadar tazminat hakkın olabilir.",
+          "must": [
+            "tazminat"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "MESAFEYE GÖRE",
+          "rows": [
+            {
+              "t": "KISA · 250 €",
+              "at": "kısa"
+            },
+            {
+              "t": "ORTA · 400 €",
+              "at": "orta"
+            },
+            {
+              "t": "UZUN · 600 €",
+              "at": "uzun"
+            }
+          ],
+          "say": "Kısa uçuşta iki yüz elli, orta mesafede dört yüz, uzun uçuşta altı yüz euro."
+        },
+        {
+          "type": "stamp",
+          "label": "İSTANBUL'DAN AB'YE",
+          "stamp": "KAPSAM DIŞI",
+          "col": "co",
+          "at": "kapsam",
+          "say": "Dikkat: İstanbul'dan kalkan THY ve Pegasus uçuşu kapsam dışı."
+        },
+        {
+          "type": "stamp",
+          "label": "AB'DEN DÖNÜŞ",
+          "stamp": "KAPSAMDA",
+          "col": "gr",
+          "at": "kapsamda",
+          "say": "Ama Avrupa'dan dönüş uçuşu, havayolu Türk olsa bile kapsamda."
+        },
+        {
+          "type": "list",
+          "label": "TAZMİNAT VAR MI?",
+          "rows": [
+            {
+              "t": "KÖTÜ HAVA",
+              "at": "kötü",
+              "ok": false
+            },
+            {
+              "t": "HAVA TRAFİĞİ",
+              "at": "trafi",
+              "ok": false
+            },
+            {
+              "t": "TEKNİK ARIZA",
+              "at": "teknik"
+            }
+          ],
+          "say": "Kötü hava ve hava trafiği engelinde yok. Teknik arıza ise genelde mazeret sayılmıyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, sık uçan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 210,
+      "slug": "nakit-beyan-siniri",
+      "layout": "pulse",
+      "title": "Yurt dışına nakit çıkarma sınırı",
+      "article": "yurt-disina-ne-kadar-nakit-cikarilabilir-beyan-siniri",
+      "caption": "Yurt dışına çıkarken yanındaki nakit 10.000 euro karşılığını geçiyorsa gümrükte beyan etmek zorunlu 💶\n\nDolar ve euro ayrı değil, toplamın euro karşılığına bakılıyor.\nBeyan edilmeyen paraya el konulabiliyor, geri almak uzun bir süreç.\n\nÇıkmadan önce paranı say, gümrükte beyan et, belgeyi sakla.\n\nDöviz taşıyan birine gönder.\n\n#nakit #gümrük #döviz #yurtdışı #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "suitcase",
+          "label": "NAKİT SINIRI",
+          "spark": true,
+          "chip": {
+            "t": "10.000 €",
+            "at": "bin"
+          },
+          "say": "Yurt dışına çıkarken çantandaki nakit on bin euroyu geçiyorsa dikkat.",
+          "must": [
+            "nakit"
+          ]
+        },
+        {
+          "type": "big",
+          "label": "SINIR",
+          "big": "10.000 €",
+          "sub": "DOLAR + EURO TOPLAMI",
+          "at": "toplan",
+          "say": "Dolar, euro, hepsi toplanıyor. Toplamın euro karşılığına bakılıyor."
+        },
+        {
+          "type": "stamp",
+          "label": "BEYAN ETMEZSEN",
+          "stamp": "EL KONULABİLİR",
+          "col": "co",
+          "at": "konul",
+          "say": "Beyan etmezsen paraya el konulabiliyor. Geri almak uzun bir süreç."
+        },
+        {
+          "type": "list",
+          "label": "NE YAPMALI?",
+          "rows": [
+            {
+              "t": "PARANI SAY",
+              "at": "say"
+            },
+            {
+              "t": "GÜMRÜKTE BEYAN ET",
+              "at": "gümrük"
+            },
+            {
+              "t": "BELGEYİ SAKLA",
+              "at": "belge"
+            }
+          ],
+          "say": "Çıkmadan önce paranı say, gümrükte beyan et, belgeyi sakla."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, döviz taşıyan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 211,
+      "slug": "schengen-90-180",
+      "layout": "pulse",
+      "title": "Schengen 90/180 kuralı nasıl hesaplanır",
+      "article": "vize-suresi-ile-kalis-suresi-arasindaki-fark",
+      "caption": "Schengen'de 90/180 kuralını yanlış hesaplayan çok 🇪🇺\n\nTakvim yılı sayılmıyor, ocakta sıfırlanmıyor.\nHesap: bugünü seç, 180 gün geri git, o aralıktaki günleri topla. Toplam 90'ı geçmemeli.\nGiriş ve çıkış günü de sayılıyor.\n\nAB'nin resmi kısa kalış hesaplayıcısıyla da kontrol edebilirsin.\n\nSchengen vizesi olan birine gönder.\n\n#schengen #vize #9180 #avrupa #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "passport",
+          "label": "90/180 KURALI",
+          "spark": true,
+          "chip": {
+            "t": "TAKVİM YILI DEĞİL",
+            "at": "takvim"
+          },
+          "say": "Schengen'de doksan yüz seksen kuralını yanlış hesaplayan çok. Takvim yılı sayılmıyor.",
+          "must": [
+            "schengen"
+          ]
+        },
+        {
+          "type": "stamp",
+          "label": "1 OCAK",
+          "stamp": "SIFIRLANMAZ",
+          "col": "co",
+          "at": "ocak",
+          "say": "Ocakta sıfırlanmıyor. Her gün geriye doğru bakılıyor."
+        },
+        {
+          "type": "list",
+          "label": "NASIL HESAPLANIR?",
+          "rows": [
+            {
+              "t": "1. BUGÜNÜ SEÇ",
+              "at": "bugün"
+            },
+            {
+              "t": "2. 180 GÜN GERİ GİT",
+              "at": "geri"
+            },
+            {
+              "t": "3. GÜNLERİ TOPLA",
+              "at": "topla"
+            }
+          ],
+          "say": "Bugünü seç, yüz seksen gün geri git, o aralıktaki günleri topla."
+        },
+        {
+          "type": "big",
+          "label": "SINIR",
+          "big": "90 GÜN",
+          "sub": "GİRİŞ VE ÇIKIŞ GÜNÜ DAHİL",
+          "at": "doksan",
+          "say": "Toplam doksanı geçmemeli. Giriş ve çıkış günü de sayılıyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, Schengen vizesi olan birine gönder."
+        }
+      ]
     }
   ]
 }
