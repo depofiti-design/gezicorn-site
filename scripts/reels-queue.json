@@ -2691,6 +2691,10 @@
     "youtube_short": {
       "id": "JvWEo194ObU",
       "publish_at": "2026-12-27T14:00:00.000Z"
+    },
+    "commented_at": "2026-12-27T02:40:37.836Z",
+    "comment_result": {
+      "facebook": "2976279746064724_1168039729331807"
     }
   },
   {
@@ -3467,7 +3471,9 @@
     "published_id": {
       "instagram_story": "18494042275119144"
     },
-    "published_at": "2026-12-26T15:00:22.709Z"
+    "published_at": "2026-12-26T15:00:22.709Z",
+    "commented_at": "2026-12-27T02:42:37.982Z",
+    "comment_result": {}
   },
   {
     "id": "hl-avr-8",
