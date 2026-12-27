@@ -2742,13 +2742,17 @@
     "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-aghN1bSRrMA-8.mp4",
     "title": "Ezan sesi duyulmuyor",
     "caption_ig": "Kamboçya'da cami sayısı çok az olduğu için ezan sesi duyulmuyor. Türkiye'deki dini atmosferi arayanlar için bu durum büyük bir eksiklik yaratabilir.\n\nVideonun tamamı YouTube kanalımızda: Gezicorn\n\n#kamboçya #phnompenh #yurtdışındayaşam #gurbet",
-    "caption_fb": "Kamboçya'da cami sayısı çok az olduğu için ezan sesi duyulmuyor. Türkiye'deki dini atmosferi arayanlar için bu durum büyük bir eksiklik yaratabilir.\n\nVideonun tamamı: https://youtu.be/aghN1bSRrMA",
+    "caption_fb": "Kamboçya'da cami sayısı çok az olduğu için ezan sesi duyulmuyor. Türkiye'deki dini atmosferi arayanlar için bu durum büyük bir eksiklik yaratabilir. Kişisel gözlemim, genelleme değil.\n\nVideonun tamamı: https://youtu.be/aghN1bSRrMA",
     "published_id": null,
     "published_at": null,
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-8-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-22T13:33:00Z"
+    "yt_at": "2026-12-22T13:33:00Z",
+    "youtube_short": {
+      "id": "U3F5oHO9XPA",
+      "publish_at": "2026-12-30T14:00:00.000Z"
+    }
   },
   {
     "id": "reel-clip-aghN1bSRrMA-9",
@@ -2763,7 +2767,11 @@
     "article_slug": null,
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-aghN1bSRrMA-9-cover.jpg",
     "source_video": "aghN1bSRrMA",
-    "yt_at": "2026-12-23T13:20:00Z"
+    "yt_at": "2026-12-23T13:20:00Z",
+    "youtube_short": {
+      "id": "kBx6LMp5hJg",
+      "publish_at": "2026-12-28T14:00:00.000Z"
+    }
   },
   {
     "id": "reel-clip-WSNdPu9Yuac-1",
@@ -4342,5 +4350,40 @@
     "publish_at": "2026-12-27T17:00:00Z",
     "image_url": "https://www.gezicorn.com/img/social/carousel/c38-1-ocak-2027-neler-degisiyor/fb.jpg",
     "caption_fb": "1 Ocak 2027'de seyahat edenin cebine dokunan değişiklikler:\n\n10 yıllık pasaport harcı 13.410 TL'den 17.142 TL'ye çıkıyor.\nYurt dışı çıkış harcı 1.250 TL'den 1.590 TL'ye çıkıyor.\nDefter bedelinin yaklaşık 1.726 TL olması bekleniyor.\nUçakta 100 Wh üstü powerbank yasak, kişi başı en fazla 2 adet.\n\nZamdan kaçmak için: pasaport harcını ödeyip başvurunu 31 Aralık'a kadar tamamla. Çıkış harcını da 31 Aralık'a kadar eski tutarla ödersen 10 Ocak'a kadarki çıkışta fark istenmiyor.\n\nSen 2027'nin ilk gezisini ne zaman yapıyorsun?\n\nTüm tutarlar ve hesap: https://www.gezicorn.com/yazi/2027-pasaport-harci-ne-kadar/"
+  },
+  {
+    "platform": "photo_fb",
+    "id": "c21-pasaport-kaybolursa-fb",
+    "publish_at": "2026-12-31T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c21-pasaport-kaybolursa/01.jpg",
+    "caption_fb": "Yurt dışında pasaportun kaybolursa ya da çalınırsa panik yapma.\n\nİlk iş yerel polise bildirip tutanak al. Sonra en yakın Türk büyükelçiliği ya da konsolosluğuna başvur. Pasaportunun fotokopisi ve dijital kopyası yanındaysa her şey çok daha hızlı ilerler.\n\nSen pasaportunun kopyasını telefonunda saklıyor musun?\n\nAdım adım rehber: https://www.gezicorn.com/yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/"
+  },
+  {
+    "platform": "photo_fb",
+    "id": "c20-phnom-penh-fiyatlar-fb",
+    "publish_at": "2027-01-01T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c20-phnom-penh-fiyatlar/01.jpg",
+    "caption_fb": "Phnom Penh'de lahmacun 11 dolar, ikinci el Porsche ise 19 bin dolar. Kamboçya'da bazı fiyatlar şaşırtıcı derecede ucuz, bazıları da Türkiye'den pahalı.\n\nBunlar canlı yayında kendi gözümle gördüğüm fiyatlar.\n\nSence bu fiyat dengesizliği neden oluyor?\n\nAylık yaşam maliyeti hesabı: https://www.gezicorn.com/yazi/kambocyada-yasam-maliyeti-phnom-penh-ayda-kac-dolar/"
+  },
+  {
+    "platform": "photo_fb",
+    "id": "c11-dcc-yerel-para-birimi-fb",
+    "publish_at": "2027-01-02T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c11-dcc-yerel-para-birimi/01.jpg",
+    "caption_fb": "Yurt dışında kartla öderken cihaz \"TL mi, yerel para mı?\" diye sorarsa çoğu zaman yerel para birimini seç.\n\nTL seçeneğinde kuru satıcının bankası belirliyor ve genelde aleyhine bir kur uygulanıyor. Küçük bir tuş, büyük bir fark.\n\nSen bu ekranla hiç karşılaştın mı?\n\nNedeni ve örnek hesap: https://www.gezicorn.com/yazi/yurt-disinda-kartla-oderken-tl-mi-yerel-para-mi/"
+  },
+  {
+    "platform": "photo_fb",
+    "id": "c14-internet-karsilastirma-fb",
+    "publish_at": "2027-01-03T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c14-internet-karsilastirma/01.jpg",
+    "caption_fb": "Yurt dışında internet için üç yol var: hattına yurt dışı paketi, yerel SIM kart ya da eSIM.\n\nKısa gezide eSIM çoğu zaman en pratik seçenek, uzun kalışta yerel SIM daha ekonomik olabiliyor.\n\nSen yurt dışında interneti nasıl hallediyorsun?\n\neSIM nasıl çalışır: https://www.gezicorn.com/yazi/yurt-disinda-esim-kullanimi-nasil-calisir/"
+  },
+  {
+    "platform": "photo_fb",
+    "id": "c19-kambocya-kahve-maliyeti-fb",
+    "publish_at": "2027-01-04T12:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/carousel/c19-kambocya-kahve-maliyeti/01.jpg",
+    "caption_fb": "Phnom Penh'de sabah rutinim: mahalle kahvecisinden 1,25 dolara kocaman bir buzlu kahve alıp yürümek.\n\nKamboçya'da günlük küçük harcamalar böyle. Büyük kalemler ise başka bir hikâye.\n\nSen güne kahveyle mi başlarsın, çayla mı?\n\nPhnom Penh'de ayda kaç dolar lazım: https://www.gezicorn.com/yazi/kambocyada-yasam-maliyeti-phnom-penh-ayda-kac-dolar/"
   }
 ]
