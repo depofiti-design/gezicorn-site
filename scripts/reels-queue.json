@@ -4787,7 +4787,11 @@
     "id": "sx-tayland-60-30",
     "platform": "story_ig",
     "publish_at": "2026-12-28T12:00:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-fmt/tayland-60-30.jpg?v=2"
+    "image_url": "https://www.gezicorn.com/img/social/story-fmt/tayland-60-30.jpg?v=2",
+    "published_id": {
+      "instagram_story": "18448640083195777"
+    },
+    "published_at": "2026-12-28T12:00:15.991Z"
   },
   {
     "id": "sx-vize-garanti-mit",
