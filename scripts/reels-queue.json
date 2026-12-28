@@ -4769,7 +4769,11 @@
     "id": "sx-schengen-90-euro",
     "platform": "story_ig",
     "publish_at": "2026-12-28T10:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-fmt/schengen-90-euro.jpg?v=2"
+    "image_url": "https://www.gezicorn.com/img/social/story-fmt/schengen-90-euro.jpg?v=2",
+    "published_id": {
+      "instagram_story": "17925044925522197"
+    },
+    "published_at": "2026-12-28T10:30:15.086Z"
   },
   {
     "id": "sx-tayland-60-30",
