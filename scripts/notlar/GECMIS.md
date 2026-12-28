@@ -687,3 +687,9 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - specs.json'u Python'la yazarken `indent=2` + sondaki newline; indent=1 diff'i 3600 satır şişirdi.
 - tts skoru "EKSİK ['schengen']" gibi ekli yazımda (Schengen'de) düşük çıkabilir: kota harcamadan whisper dökümüyle dinle, doğruysa geç.
 - (28 Ara) Kuyrukta link düzeltirken global sed kullanma, sadece hedef id'leri Python'la değiştir (114'e de bulaştı, geri alındı).
+
+## 28 Ara (öğle) yeni yıl paketi
+- 2027 başlıkları (doğrulandı, YIL2027.md): Schengen ücreti/ülkeleri, Kırgızistan, Özbekistan, Tayland. Çıkış harcı 2027 rakamı resmi değil, yazılmadı.
+- Rakip analizi `D:\Gezicorn\analiz-2812\RAKIP.md` (agy; takipçi ve 2027 harç rakamları tahmini). 15 fikrin çoğu 203-224'te var; boşluklar 225 (TDAC sahte site) ve 226 (garantili vize yalanı) olarak specs'e eklendi, TTS sonraki kota.
+- Retro `D:\Gezicorn\analiz-2812\RETRO.md`. Yol Kiti: 5 tema, SVG görseller, yedek al/yükle (sürüm 1798441811-f30d).
+- audiolang 120/142, kalan 22: 29 Ara 07:00Z sonrası `node scripts/yt-fix-audiolang.mjs --limit 30`.
