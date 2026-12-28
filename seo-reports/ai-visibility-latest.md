@@ -1,5 +1,5 @@
 # Gezicorn AI gorunurluk testi
-Olusturulma: 2026-12-21
+Olusturulma: 2026-12-28
 
 Yontem: Gemini (google_search grounding) uzerinden sabit 10 soruluk alici-niyetli portfoy, her soru 1 kez calistirildi. Bu SADECE Gemini'yi olcer, ChatGPT/Perplexity ayri API anahtari gerektirir (henuz yok), onlar icin bu rapor temsili degil.
 
