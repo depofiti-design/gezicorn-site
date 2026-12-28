@@ -2179,7 +2179,7 @@
           "type": "price",
           "clip": "kahve.mp4",
           "from": 3,
-          "zoom": 2.0,
+          "zoom": 2,
           "label": "BUZLU KAHVE",
           "price": 1.25,
           "dec": 2,
@@ -3724,6 +3724,133 @@
         {
           "type": "cta",
           "say": "Kaydet, kısa bir kaçamak planlayan birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 225,
+      "slug": "tdac-sahte-site",
+      "layout": "pulse",
+      "title": "TDAC sahte site tuzağı",
+      "article": "tayland-vize-muafiyeti-kuru-sezon-rehberi",
+      "caption": "Tayland'a gitmeden TDAC formunu dolduruyorsun ama para mı ödedin? 🇹🇭\n\nTDAC, Tayland'ın dijital varış kartı ve resmi sitesinde ücretsiz. Varıştan önceki 3 gün içinde doldurulur.\nArama sonuçlarında ücret isteyen benzer siteler var, adres tdac.immigration.go.th değilse dur.\n\nTayland'a gidecek birine gönder.\n\n#tayland #tdac #vizesiz #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "phone",
+          "label": "TDAC",
+          "spark": true,
+          "chip": {
+            "t": "ÜCRET İSTEYEN SİTE",
+            "at": "para"
+          },
+          "say": "Tayland'ın TDAC formu için para mı ödedin? Büyük ihtimalle sahte siteye girdin.",
+          "must": [
+            "sahte"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "RESMİ TDAC",
+          "rows": [
+            {
+              "t": "ÜCRETSİZ",
+              "at": "ücretsiz",
+              "ok": true
+            },
+            {
+              "t": "VARIŞTAN 3 GÜN ÖNCE",
+              "at": "üç"
+            }
+          ],
+          "say": "Resmi TDAC formu tamamen ücretsiz. Varıştan önceki üç gün içinde doldurulur."
+        },
+        {
+          "type": "list",
+          "label": "DİKKAT",
+          "rows": [
+            {
+              "t": "ÜCRET İSTİYOR",
+              "at": "ücret",
+              "ok": false
+            },
+            {
+              "t": "ADRESE BAK",
+              "at": "adres"
+            }
+          ],
+          "say": "Arama sonuçlarında ücret isteyen benzer siteler var. Adres immigration nokta go nokta th değilse kapat."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, Tayland'a gidecek birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 226,
+      "slug": "sahte-vize-danismani",
+      "layout": "pulse",
+      "title": "Garantili vize yalanı",
+      "article": "vize-danismanligi-secerken-nelere-dikkat-etmeli",
+      "caption": "\"Garantili Schengen vizesi\" reklamı gördün mü? Parayı göndermeden önce bak 🚩\n\nVize kararını sadece konsolosluk verir, kimse onay garantisi veremez.\nRandevu satan, belgeye \"ayarlama\" öneren, faturasız ödeme isteyen yerden uzak dur.\n\nVize başvurusu yapacak birine gönder.\n\n#schengen #vize #dolandırıcılık #seyahat #gezicorn",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "phone",
+          "label": "GARANTİLİ VİZE",
+          "spark": true,
+          "chip": {
+            "t": "%100 ONAY",
+            "at": "garantili"
+          },
+          "say": "Garantili vize diyen biri sana yalan söylüyor. Parayı göndermeden önce dinle.",
+          "must": [
+            "garantili"
+          ]
+        },
+        {
+          "type": "list",
+          "label": "GERÇEK",
+          "rows": [
+            {
+              "t": "KARAR KONSOLOSLUKTA",
+              "at": "konsolosluk",
+              "ok": true
+            },
+            {
+              "t": "GARANTİ YOK",
+              "at": "kimse",
+              "ok": false
+            }
+          ],
+          "say": "Vize kararını sadece konsolosluk verir. Kimse onay garantisi veremez."
+        },
+        {
+          "type": "list",
+          "label": "KIRMIZI BAYRAK",
+          "rows": [
+            {
+              "t": "RANDEVU SATIŞI",
+              "at": "randevu",
+              "ok": false
+            },
+            {
+              "t": "BELGE AYARLAMA",
+              "at": "belge",
+              "ok": false
+            },
+            {
+              "t": "FATURASIZ ÖDEME",
+              "at": "faturasız",
+              "ok": false
+            }
+          ],
+          "say": "Randevu satan, belgede ayarlama öneren ya da faturasız ödeme isteyen yerden uzak dur."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, vize başvurusu yapacak birine gönder."
         }
       ]
     }
