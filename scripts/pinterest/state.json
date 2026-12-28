@@ -398,5 +398,10 @@
   "pin_id": "284923113923172645",
   "board": "rehber",
   "at": "2026-12-28T00:02:26.464Z"
+ },
+ "arnavutluka-vizesiz-kac-gun-kalinabilir-turkler-icin": {
+  "pin_id": "284923113923184853",
+  "board": "vize",
+  "at": "2026-12-28T09:59:50.406Z"
  }
 }
