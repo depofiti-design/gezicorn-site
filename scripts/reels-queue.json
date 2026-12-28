@@ -3575,7 +3575,11 @@
     "id": "sf-yakit-tahmin",
     "platform": "story_ig",
     "publish_at": "2026-12-28T10:00:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/yakit-tahmin.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/yakit-tahmin.jpg",
+    "published_id": {
+      "instagram_story": "18106940552431078"
+    },
+    "published_at": "2026-12-28T10:00:14.369Z"
   },
   {
     "id": "sf-yakit-cevap",
