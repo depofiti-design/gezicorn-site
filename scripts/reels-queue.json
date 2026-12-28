@@ -4605,7 +4605,11 @@
     "id": "sr-203-pasaport-harci-2027",
     "platform": "story_ig",
     "publish_at": "2026-12-28T12:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-203-pasaport-harci-2027.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-203-pasaport-harci-2027.jpg",
+    "published_id": {
+      "instagram_story": "18136577852479616"
+    },
+    "published_at": "2026-12-28T12:30:22.360Z"
   },
   {
     "id": "sr-204-cikis-harci-2027",
