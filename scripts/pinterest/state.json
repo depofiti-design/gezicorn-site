@@ -403,5 +403,10 @@
   "pin_id": "284923113923184853",
   "board": "vize",
   "at": "2026-12-28T09:59:50.406Z"
+ },
+ "apis-nedir-check-inde-pasaport-bilgisi-neden-isteniyor": {
+  "pin_id": "284923113923204360",
+  "board": "pasaport",
+  "at": "2026-12-28T21:36:49.712Z"
  }
 }
