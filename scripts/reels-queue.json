@@ -3589,7 +3589,11 @@
     "id": "sf-yakit-cevap",
     "platform": "story_ig",
     "publish_at": "2026-12-28T11:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/yakit-cevap.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/yakit-cevap.jpg",
+    "published_id": {
+      "instagram_story": "17985286224171229"
+    },
+    "published_at": "2026-12-28T11:30:15.118Z"
   },
   {
     "id": "hl-kam-10",
