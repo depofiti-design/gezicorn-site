@@ -3561,7 +3561,11 @@
     "platform": "story_ig",
     "publish_at": "2026-12-28T06:30:00Z",
     "highlight": "Hazırlık",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-6.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-6.jpg",
+    "published_id": {
+      "instagram_story": "18258723934309539"
+    },
+    "published_at": "2026-12-28T07:09:53.972Z"
   },
   {
     "id": "sf-yakit-tahmin",
