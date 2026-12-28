@@ -4805,7 +4805,11 @@
     "id": "sx-vize-garanti-mit",
     "platform": "story_ig",
     "publish_at": "2026-12-28T13:00:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-fmt/vize-garanti-mit.jpg?v=2"
+    "image_url": "https://www.gezicorn.com/img/social/story-fmt/vize-garanti-mit.jpg?v=2",
+    "published_id": {
+      "instagram_story": "17920074474489399"
+    },
+    "published_at": "2026-12-28T13:00:14.460Z"
   },
   {
     "id": "sx-yilbasi-3-kontrol",
