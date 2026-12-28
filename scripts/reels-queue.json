@@ -4623,7 +4623,11 @@
     "id": "sr-204-cikis-harci-2027",
     "platform": "story_ig",
     "publish_at": "2026-12-28T14:00:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-204-cikis-harci-2027.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-204-cikis-harci-2027.jpg",
+    "published_id": {
+      "instagram_story": "17963401719293811"
+    },
+    "published_at": "2026-12-28T14:31:15.484Z"
   },
   {
     "id": "sr-205-karadag-vize",
