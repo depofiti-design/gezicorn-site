@@ -3474,7 +3474,9 @@
     "published_id": {
       "instagram_story": "18043174784909438"
     },
-    "published_at": "2026-12-26T12:00:24.098Z"
+    "published_at": "2026-12-26T12:00:24.098Z",
+    "commented_at": "2026-12-28T02:55:58.904Z",
+    "comment_result": {}
   },
   {
     "id": "hl-avr-5",
@@ -3511,7 +3513,9 @@
     "published_id": {
       "instagram_story": "18117606890233387"
     },
-    "published_at": "2026-12-27T06:30:14.551Z"
+    "published_at": "2026-12-27T06:30:14.551Z",
+    "commented_at": "2026-12-28T02:54:35.176Z",
+    "comment_result": {}
   },
   {
     "id": "hl-avr-10",
