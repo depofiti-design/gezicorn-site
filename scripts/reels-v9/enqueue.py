@@ -21,7 +21,7 @@ for arg in sys.argv[1:]:
         if not os.path.exists(p):
             sys.exit('eksik dosya: ' + p)
     L.append({
-        'id': rid, 'platform': r.get('platform', 'reel_both'), 'publish_at': when + ':00.000Z',
+        'id': rid, 'platform': r.get('platform', 'reel_both'), 'publish_at': (when if when.endswith('Z') else when + ':00.000Z'),
         'video_url': f'https://www.gezicorn.com/img/social/reels-web/{name}.mp4',
         'title': r['title'], 'caption_ig': r['caption'],
         'caption_fb': (lambda c: c if 'gezicorn.com/yazi' in c else c + '\n\nDetaylar: https://www.gezicorn.com/' + (f"yazi/{r['article']}/" if r.get('article') else ''))(r.get('caption_fb', r['caption'])),
