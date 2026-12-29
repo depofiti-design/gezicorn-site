@@ -408,5 +408,10 @@
   "pin_id": "284923113923204360",
   "board": "pasaport",
   "at": "2026-12-28T21:36:49.712Z"
+ },
+ "ucakta-bagaj-agirlik-boyut-siniri-ekstra-ucretten-kacinma": {
+  "pin_id": "284923113923213489",
+  "board": "rehber",
+  "at": "2026-12-29T04:44:37.819Z"
  }
 }
