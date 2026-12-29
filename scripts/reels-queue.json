@@ -3613,7 +3613,11 @@
     "platform": "story_ig",
     "publish_at": "2026-12-29T13:30:00Z",
     "highlight": "Kamboçya",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-14.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-14.jpg",
+    "published_id": {
+      "instagram_story": "18162559567520663"
+    },
+    "published_at": "2026-12-29T13:40:18.760Z"
   },
   {
     "id": "hl-kam-16",
