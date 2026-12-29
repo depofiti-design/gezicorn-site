@@ -2715,7 +2715,7 @@
     "yt_at": "2026-12-19T13:41:00Z",
     "youtube_short": {
       "id": "ICBGUBk03nk",
-      "publish_at": "2026-12-29T14:00:00.000Z"
+      "publish_at": "2026-12-29T09:40:00Z"
     },
     "commented_at": "2026-12-27T11:55:05.887Z",
     "comment_result": {
@@ -2740,7 +2740,7 @@
     "yt_at": "2026-12-21T14:48:00Z",
     "youtube_short": {
       "id": "9GWMv_dZjKA",
-      "publish_at": "2026-12-31T14:00:00.000Z"
+      "publish_at": "2026-12-31T09:20:00Z"
     }
   },
   {
@@ -2759,7 +2759,7 @@
     "yt_at": "2026-12-22T13:33:00Z",
     "youtube_short": {
       "id": "U3F5oHO9XPA",
-      "publish_at": "2026-12-30T14:00:00.000Z"
+      "publish_at": "2026-12-30T08:10:00Z"
     }
   },
   {
@@ -3289,7 +3289,7 @@
     },
     "youtube_short": {
       "id": "fIGgLmt8CWI",
-      "publish_at": "2026-12-30T14:00:00.000Z"
+      "publish_at": "2026-12-30T15:10:00Z"
     },
     "paused": "24 Ara: eski video (2023), guncel kesitler oncelikli"
   },
@@ -4981,7 +4981,7 @@
     },
     "youtube_short": {
       "id": "__5ZvnX1ThM",
-      "publish_at": "2026-12-29T14:00:00.000Z"
+      "publish_at": "2026-12-29T16:20:00Z"
     }
   },
   {
@@ -5018,6 +5018,10 @@
         "tayland",
         "yurtdışında yaşam"
       ]
+    },
+    "youtube_short": {
+      "id": "-QwGfihsRF4",
+      "publish_at": "2026-12-31T17:05:00.000Z"
     }
   },
   {
@@ -5053,6 +5057,10 @@
         "kamboçya gece hayatı",
         "yurtdışında yaşam"
       ]
+    },
+    "youtube_short": {
+      "id": "cqSQ2z_2K-g",
+      "publish_at": "2027-01-01T08:30:00.000Z"
     }
   },
   {
@@ -5090,6 +5098,10 @@
         "dolar",
         "yurtdışında yaşam"
       ]
+    },
+    "youtube_short": {
+      "id": "s0XwQcj5SzQ",
+      "publish_at": "2027-01-01T15:40:00.000Z"
     }
   },
   {
@@ -5127,6 +5139,10 @@
         "motor kiralama",
         "bangkok bts"
       ]
+    },
+    "youtube_short": {
+      "id": "WTnJmI0PD4c",
+      "publish_at": "2027-01-02T10:20:00.000Z"
     }
   },
   {
@@ -5163,6 +5179,10 @@
         "çamaşırhane",
         "yurtdışında yaşam"
       ]
+    },
+    "youtube_short": {
+      "id": "qID1cWQDjCE",
+      "publish_at": "2027-01-02T17:45:00.000Z"
     }
   }
 ]
