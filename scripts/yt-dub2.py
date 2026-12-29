@@ -225,7 +225,10 @@ def main():
         nxt = segs[k + 1]['start'] if k + 1 < len(segs) else s['end'] + 1.5
         slot[s['i']] = max(0.8, nxt - s['start'] - 0.12)
     shortened = 0
-    reuse = sys.argv[sys.argv.index('--reuse') + 1] if '--reuse' in sys.argv else None
+    reuse = None
+    if '--reuse' in sys.argv:  # değer verilmezse çıktı klasöründeki plan_LANG.json
+        nxt = sys.argv[sys.argv.index('--reuse') + 1:][:1]
+        reuse = nxt[0] if nxt and not nxt[0].startswith('--') else os.path.join(outdir, f'plan_{lang}.json')
     if reuse:  # önceki final metni (kısaltma/genişletme tekrar yapılmaz, TTS önbelleği tutar)
         prev = {}
         for c in json.load(open(reuse, encoding='utf8')):
