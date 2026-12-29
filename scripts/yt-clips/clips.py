@@ -177,9 +177,9 @@ def make_ass(words, path, y):
     if cur:
         chunks.append(cur)
     ev = []
-    for ch in chunks:
+    for ci, ch in enumerate(chunks):
         for k, w in enumerate(ch):
-            st = w[0]; en = ch[k + 1][0] if k + 1 < len(ch) else w[1] + 0.15
+            st = w[0]; en = ch[k + 1][0] if k + 1 < len(ch) else min(w[1] + 0.15, chunks[ci + 1][0][0] if ci + 1 < len(chunks) else 1e9)
             txt = ' '.join(('{\\c&H3CCDFF&}' + x[2] + '{\\c&H00EFF7FA&}') if j == k else x[2] for j, x in enumerate(ch))
             ev.append(f'Dialogue: 0,{ass_time(st)},{ass_time(en)},C,,0,0,0,,{txt}')
     open(path, 'w', encoding='utf8').write(head + '\n'.join(ev) + '\n')
@@ -196,10 +196,11 @@ def render(d, only=None):
     lay = json.load(open(os.path.join(d, 'layout.json'), encoding='utf8')) if os.path.exists(os.path.join(d, 'layout.json')) else {}
     crop = ''
     if lay.get('aspect'):
-        cw = int(sh * lay['aspect']) // 2 * 2
+        ch = int(sh * lay.get('keep_h', 1)) // 2 * 2  # keep_h 0.82: alttaki gömülü altyazı kadraj dışı kalır
+        cw = int(ch * lay['aspect']) // 2 * 2
         cx0 = max(0, min(sw - cw, int(sw * lay.get('cx', 0.5) - cw / 2)))
-        crop = f'crop={cw}:{sh}:{cx0}:0,'
-        vh = int(W * sh / cw) // 2 * 2
+        crop = f'crop={cw}:{ch}:{cx0}:0,'
+        vh = int(W * ch / cw) // 2 * 2
     fontsdir = os.path.join(ROOT, 'scripts', 'fonts').replace('\\', '/')
     for p in picks:
         if only and str(p['no']) not in only:
@@ -209,7 +210,7 @@ def render(d, only=None):
         subprocess.run([ff(), '-v', 'error', '-y', '-ss', str(st), '-to', str(en), '-i', src, '-vn', '-ac', '1', '-ar', '16000', wav], check=True)
         wj = os.path.join(d, 'words.json')
         if os.path.exists(wj):
-            words = [(a - st, b - st, t) for a, b, t in json.load(open(wj, encoding='utf8')) if a >= st - 0.05 and b <= en + 0.3]
+            words = [(a - st, b - st, t) for a, b, t in json.load(open(wj, encoding='utf8')) if a >= st - 0.05 and a < en - 0.05 and b <= en + 0.3]
         else:
             words = words_of(wav)
         fx = {'kambuca': 'Kamboçya', 'kambucu': 'Kamboçya', 'kamboça': 'Kamboçya', 'kambuçya': 'Kamboçya', 'gerel': 'genel', 'yükse': 'yükseğe'}
