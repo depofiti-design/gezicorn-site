@@ -709,3 +709,5 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - Kesit dersleri: yt-dlp dikey canlıda `height<=1080` 360p verir, `bv*[height>=1280]+ba/bv*+ba` + `--js-runtimes node`; whisper "Motorsiklet"i küfür duydu, elle `words.json` yaz (clips.py whisper yerine onu kullanır); `fixes.json` önek eşleşmesi tehlikeli (kas→kask).
 - NQZU çeviri agy ile 103/103; plan rakam düzeltmesi script ile (24/7, 7-Eleven, aralıklar "to", AM/PM harf harf).
 - Kullanıcı bot/sahte etkileşim istemedi; öneri YouTube Promote / Meta Boost.
+
+**29 Ara SEO turu 2:** meta kısaltma (ana sayfa, Schengen, vize tablosu), 3D görsellere width/height, iç link dengesi, Gürcistan taksi yazısı yenilendi (yanlış bilgi vardı: Bolt'a Türk numarasıyla kayıt OLUNUR).
