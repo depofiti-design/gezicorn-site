@@ -52,7 +52,10 @@ jobs:
             elif grep -q "already exists" <<< "$OUT"; then echo "Zaten ekli: $f"; git rm -q "$f"
             else echo "$OUT"; echo "::error::Eklenemedi: $f"; HATA=1; fi
           done
-          timeout 280 node build-static.js
+          # 29 Aralık: Firestore bağlantısı anlık kopunca yazının sayfası üretilmedi (404). 3 kez denenir.
+          URETILDI=0
+          for i in 1 2 3; do if timeout 280 node build-static.js; then URETILDI=1; break; fi; echo "Üretim denemesi $i başarısız"; sleep 20; done
+          if [ $URETILDI -eq 0 ]; then echo "::error::Sayfalar üretilemedi"; exit 1; fi
           cd ..
           # Yollar tek tek eklenir: biri yoksa (boşalan scripts/pending gibi) git add hepsini reddediyordu (13 Aralık hatası).
           for p in yazi sitemap.xml llms.txt llms-full.txt index.html assets/site-data.json; do
