@@ -1,14 +1,73 @@
 {
-  "_kural": "Kullanıcı 29 Aralık 2026: atılmış hikaye konusu BİR DAHA atılmaz. re = konuyu tanıyan ifade (küçük harf, Türkçe harfsiz). Yeni hikaye çıkınca buraya satır ekle.",
-  "used": [
-    {"re": "tdac|arrival card|varis kart|giris kart", "konu": "TDAC / dijital giriş kartı"},
-    {"re": "90 (euro|avro)|schengen.*(ucret|harc)", "konu": "Schengen 90 euro"},
-    {"re": "90.?180|90 gun.*schengen|schengen.*90 gun", "konu": "Schengen 90/180"},
-    {"re": "6 ay kural|pasaport.*6 ay", "konu": "Pasaport 6 ay kuralı"},
-    {"re": "10\\.?000 ?(euro|avro)|nakit beyan", "konu": "Nakit beyan sınırı"},
-    {"re": "ab ?261|ucus tazminat", "konu": "Uçuş tazminatı"},
-    {"re": "tayland.*(60|30) gun|60-30", "konu": "Tayland 60/30 gün"},
-    {"re": "pasaport har|cikis harci|pasaport.*zam", "konu": "Pasaport / çıkış harcı 2027"},
-    {"re": "vize garanti", "konu": "Vize garantisi miti"}
-  ]
+ "_kural": "Kullanıcı 29 Aralık 2026: atılmış hikaye konusu BİR DAHA atılmaz. re = konuyu tanıyan ifade (küçük harf, Türkçe harfsiz). Yeni hikaye çıkınca buraya satır ekle.",
+ "used": [
+  {
+   "re": "tdac|arrival card|varis kart|giris kart",
+   "konu": "TDAC / dijital giriş kartı"
+  },
+  {
+   "re": "90 (euro|avro)|schengen.*(ucret|harc)",
+   "konu": "Schengen 90 euro"
+  },
+  {
+   "re": "90.?180|90 gun.*schengen|schengen.*90 gun",
+   "konu": "Schengen 90/180"
+  },
+  {
+   "re": "6 ay kural|pasaport.*6 ay",
+   "konu": "Pasaport 6 ay kuralı"
+  },
+  {
+   "re": "10\\.?000 ?(euro|avro)|nakit beyan",
+   "konu": "Nakit beyan sınırı"
+  },
+  {
+   "re": "ab ?261|ucus tazminat",
+   "konu": "Uçuş tazminatı"
+  },
+  {
+   "re": "tayland.*(60|30) gun|60-30",
+   "konu": "Tayland 60/30 gün"
+  },
+  {
+   "re": "pasaport har|cikis harci|pasaport.*zam",
+   "konu": "Pasaport / çıkış harcı 2027"
+  },
+  {
+   "re": "vize garanti",
+   "konu": "Vize garantisi miti"
+  },
+  {
+   "re": "kimlik",
+   "konu": "Kimlikle gidilen 4 ülke"
+  },
+  {
+   "re": "kabin bagaj",
+   "konu": "Kabin bagajı 8 kg"
+  },
+  {
+   "re": "dcc|yerel para",
+   "konu": "TL mi yerel para mı (DCC)"
+  },
+  {
+   "re": "100 ml|sivi kural",
+   "konu": "100 ml sıvı kuralı"
+  },
+  {
+   "re": "pasaport kayb",
+   "konu": "Pasaport kaybolursa"
+  },
+  {
+   "re": "roaming",
+   "konu": "Roaming fatura şoku"
+  },
+  {
+   "re": "schengen sigorta",
+   "konu": "Schengen sigortası 30.000"
+  },
+  {
+   "re": "gumruk",
+   "konu": "Gümrük kırmızı/yeşil hat"
+  }
+ ]
 }
