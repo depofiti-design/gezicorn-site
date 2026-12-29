@@ -84,7 +84,7 @@ def chatterbox(text, out, ref, lang):
     """Ücretsiz yerel Chatterbox (9 Ara 2026, kullanıcı: yabancı dil dublajı bununla). voice = referans ses dosyası."""
     if 'p' not in CB:
         CB['p'] = subprocess.Popen([CB_PY, os.path.join(HERE, 'tts', 'cb_worker.py')], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                                   stderr=subprocess.DEVNULL, text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
+                                   stderr=open('cb_worker.err', 'a', encoding='utf8'), text=True, encoding='utf8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8'})
         if os.name == 'nt':  # üretim sürerken uyku yok
             import ctypes; ctypes.windll.kernel32.SetThreadExecutionState(0x80000001)
         while not CB['p'].stdout.readline().startswith('ready'):

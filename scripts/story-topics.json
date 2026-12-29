@@ -68,6 +68,10 @@
   {
    "re": "gumruk",
    "konu": "Gümrük kırmızı/yeşil hat"
+  },
+  {
+   "re": "kayip bagaj|bagaj kaybol",
+   "konu": "Kayıp bagaj tutanağı"
   }
  ]
 }

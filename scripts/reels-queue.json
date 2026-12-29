@@ -5450,5 +5450,37 @@
     "platform": "story_ig",
     "publish_at": "2027-01-07T17:30:00.000Z",
     "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-220-gumruk-kirmizi-yesil-hat.jpg"
+  },
+  {
+    "id": "reel-216-reel-v9-216-kayip-bagaj-tutanak",
+    "platform": "reel_ig",
+    "publish_at": "2027-01-08T10:00:00.000Z",
+    "video_url": "https://www.gezicorn.com/img/social/reels-web/reel-v9-216-kayip-bagaj-tutanak.mp4",
+    "title": "Bagajın çıkmadıysa",
+    "caption_ig": "Bant döndü, bavul gelmedi. Havalimanından çıkmadan önce yapman gereken ilk şey 🧳\n\nHavayolunun bagaj bankosunda tutanak tutturup takip numarası al. Sonra havayoluna yazılı başvur: hasarlı bagajda 7 gün, geciken bagajda 21 gün içinde.\nMontreal Sözleşmesi'nde kayıp bagaj tazminat tavanı yolcu başına 1.519 SDR.\n\nUçağa binecek birine gönder.\n\n#bagaj #havalimanı #seyahat #ucak #gezicorn",
+    "caption_fb": "Bant döndü, bavul gelmedi. Havalimanından çıkmadan önce yapman gereken ilk şey 🧳\n\nHavayolunun bagaj bankosunda tutanak tutturup takip numarası al. Sonra havayoluna yazılı başvur: hasarlı bagajda 7 gün, geciken bagajda 21 gün içinde.\nMontreal Sözleşmesi'nde kayıp bagaj tazminat tavanı yolcu başına 1.519 SDR.\n\nUçağa binecek birine gönder.\n\n#bagaj #havalimanı #seyahat #ucak #gezicorn\n\nDetaylar: https://www.gezicorn.com/yazi/ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali/",
+    "published_id": null,
+    "published_at": null,
+    "article_slug": "ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali",
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/kayip-bagaj-tutanak-cover.jpg"
+  },
+  {
+    "id": "reel-216-reel-v9-216-kayip-bagaj-tutanak-fb",
+    "platform": "reel_fb",
+    "publish_at": "2027-01-10T15:30:00.000Z",
+    "video_url": "https://www.gezicorn.com/img/social/reels-web/reel-v9-216-kayip-bagaj-tutanak.mp4",
+    "title": "Bagajın çıkmadıysa",
+    "caption_ig": "Bant döndü, bavul gelmedi. Havalimanından çıkmadan önce yapman gereken ilk şey 🧳\n\nHavayolunun bagaj bankosunda tutanak tutturup takip numarası al. Sonra havayoluna yazılı başvur: hasarlı bagajda 7 gün, geciken bagajda 21 gün içinde.\nMontreal Sözleşmesi'nde kayıp bagaj tazminat tavanı yolcu başına 1.519 SDR.\n\nUçağa binecek birine gönder.\n\n#bagaj #havalimanı #seyahat #ucak #gezicorn",
+    "caption_fb": "Bant döndü, bavul gelmedi. Havalimanından çıkmadan önce yapman gereken ilk şey 🧳\n\nHavayolunun bagaj bankosunda tutanak tutturup takip numarası al. Sonra havayoluna yazılı başvur: hasarlı bagajda 7 gün, geciken bagajda 21 gün içinde.\nMontreal Sözleşmesi'nde kayıp bagaj tazminat tavanı yolcu başına 1.519 SDR.\n\nBagajın hiç kayboldu mu, kaç günde geri geldi?\n\nDetaylar: https://www.gezicorn.com/yazi/ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali/",
+    "published_id": null,
+    "published_at": null,
+    "article_slug": "ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali",
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/kayip-bagaj-tutanak-cover.jpg"
+  },
+  {
+    "id": "sr-216-kayip-bagaj-tutanak",
+    "platform": "story_ig",
+    "publish_at": "2027-01-08T13:30:00.000Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-216-kayip-bagaj-tutanak.jpg"
   }
 ]
