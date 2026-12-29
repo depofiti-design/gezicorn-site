@@ -6,7 +6,7 @@ const queue = JSON.parse(readFileSync(new URL('./reels-queue.json', import.meta.
 const H = 3600 * 1000, TR = 3 * H, MAX = Number(process.env.MAX_WAIT || 9) * H;
 const ok = (x) => Number.isFinite(Date.parse(x.publish_at));
 const now = process.env.NOW ? Date.parse(process.env.NOW) : Date.now();
-const LIMITS = { ig: { max: 2, gap: 4 * H }, fb: { max: 3, gap: 3 * H } };
+const LIMITS = { ig: { max: 2, gap: 4 * H }, fb: { max: 4, gap: 2 * H } };
 const plats = (x) => ['story_ig', 'carousel_ig'].includes(x.platform) ? [] : ['reel_fb', 'facebook_link', 'photo_fb'].includes(x.platform) ? ['fb'] : x.platform === 'reel_ig' ? ['ig'] : ['ig', 'fb'];
 const day = (t) => Math.floor((t + TR) / (24 * H));
 const free = {};
