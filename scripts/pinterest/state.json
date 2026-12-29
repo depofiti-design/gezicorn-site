@@ -413,5 +413,10 @@
   "pin_id": "284923113923213489",
   "board": "rehber",
   "at": "2026-12-29T04:44:37.819Z"
+ },
+ "qazeta-nedir-kazakistan-elektronik-izin": {
+  "pin_id": "284923113923226267",
+  "board": "vize",
+  "at": "2026-12-29T13:44:23.337Z"
  }
 }
