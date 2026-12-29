@@ -47,10 +47,12 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 - Log'da sadece `tail`, klasörde sayı al (tts_cache gibi klasörleri listeleme). Bu dosyayı ve GECMIS.md'yi tam okuma.
 - Uzun işleri arka planda başlat, arada yoklama yapma. Konu bitince yeni sohbet öner.
 
-## KAPANIŞ NOTU (22 Ara, PC kapandı) "devam" deyince ÖNCE bunlar
-1. **Bitti:** canlı iZqBd4ykGkU (araba fiyatları) TR kapak+başlık+18 bölüm+16 etiket+EN çeviri+liste+link yorumu; kaynak `D:\Gezicorn\05-Kapaklar\iZqBd4ykGkU`. EN kapak yüklendi (23 Ara).
-2. **Short planı** `scripts/yt-shorts-plan.json` (günde 1, 14:00Z): 5 yüklü (131,QSa-3,122,aghN-6,QSa-1). Kalan 9: `node scripts/yt-upload-short.mjs <prefix> <iso>` (kota ~1600/adet, günde 5), sonra reels-queue.json commit. FB kesitleri günde 2 (07:00Z, 17:00Z) kuyrukta.
-3. **Reel zinciri yarıda kesildi** (133 TTS sürüyordu): 133-136 TTS+render+gqa, 129, 128b/130. `scripts/reels-v9/` logları bak, TTS'i --force OLMADAN yeniden başlat (önbellek), bağımsız zincirle. Bitince take/gqa kontrol, commit, limitlere göre kuyruğa (11:45Z boşluğu).
+## KAPANIŞ NOTU (29 Ara) "devam" deyince ÖNCE bunlar
+1. **Reel zinciri 215-222, 224:** `scripts/reels-v9/zincir10.sh` nohup ile çalışıyor (11:05 TR bekler, render edilmişi atlar, log `z10.log`, "--- yeniden" sonrası BITTI'ye bak). Durduysa --force OLMADAN yeniden başlat. Bitince her n: `gqa.sh n` → `webify10.sh n` → `mkstory.py n` → `enqueue.py n:ISO` → `qadd.py n ig fb story "FB sorusu"`. Boş slot: IG 4 Oca+ (10:00Z/15:00Z), FB 6 Oca+ (08:30/15:30), hikaye 13:30/17:30. Sonra commit+push. 212-214 kuyrukta (commit 2ed04945).
+2. **NQZU EN dublaj** (`scratchpad/ml/NQZUBw_kILU`): plan düzeltildi (rakamlar yazıyla, yedek `cb/plan_en.orig.json`). `dubwait.sh` nohup: zincir BITTI olunca Chatterbox `--reuse` başlar (ses ref-gezicorn.wav, kullanıcı EN dublaj için onayladı), log `dub.log`, "DUB BITTI" bekle. Sonra `yt-dub-qa.py`, arşiv `D:/Gezicorn/04-Dublaj-Arsiv/`, Studio `audio.mjs`. Sıradaki: tZQAHQKnscY, iZqBd4ykGkU, NI-5 (yayınlanınca). PP (xPEahGagzjw) EN dublajı Studio'da işlendi mi bak.
+3. **Kesitler hazır, yüklenmedi:** masaüstü `Gezicorn-Kesitler-2912` (q1 kasklar 27s, q2 apartman sesi 59s, not dosyası). Kaynak `D:/Gezicorn/06-Kesitler-Canli/`. Kullanıcı "yükle" deyince FB+YT Shorts. J2CA zayıf, atlandı.
+4. **Haber reelleri:** h1-tayland örneği kullanıcı onayı bekliyor (`scripts/news-reel.py`).
+5. Kanal fragmanı 7_MNfJlfdyc ayarlı. vidIQ, MDNA yorum sabitleme, raflar: kullanıcı "sonra hallederim" dedi, hatırlatma. instagram-data yetkilendirildi, yeni sohbette yüklenmeli.
 
 - **Referans stil kartları (22 Ara):** keşfet 17 reel analizi `D:\Gezicorn\referanslar\kesfet-2612\RAPOR.md` (4 stil kartı: Hukuk/Sistem Açığı, Fırsat Avcısı, Gamified, Adım Adım). Yeni reel şablonları buna göre; araç `~/.claude/tools/ref-analyze.mjs`.
 
@@ -60,4 +62,3 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 
 **27 Ara v10b durumu:** 203-211 bitti ve kuyrukta (commit 2f25f0fe). Akış: `webify10.sh n` → `mkstory.py n` → `enqueue.py n:ISO` → `qadd.py n ig fb story "FB sorusu"` (FB metni etiketsiz+soru), sonra caption_fb linkini kontrol et. 212-224 spec hazır, TTS bekliyor (kota 11:00 TR); boş slot IG 2 Oca 15:00Z+, FB 3 Oca 15:30+. Hedef 22 reel. Ders listesi GECMIS.md "v10b dersleri".
 
-**28 Ara durumu:** MMtv ve ctIc canlıları bitti (başlık, açıklama, etiket, EN, CANLI listesi, link yorumu `05-Kapaklar/cm.mjs`, EN kapak). tZQA/NQZU EN altyazı yüklendi. Kuyruk 27 Ara'dan beri bozuk tarih (209/210) yüzünden duruyordu: düzeltildi, reels-next geçersiz tarihi atlar, enqueue.py `Z` ile biten tarihi bozmaz; gecikmiş öğeler limitlere göre dağıtıldı. 212-224 (223 atlandı, 214 ile aynı) `zincir10.sh` ile TTS+render (log `z10.log`); sonra kare/ses QA, webify10, mkstory, enqueue (IG 2 Oca 15:00Z+, FB 3 Oca 15:30Z+), qadd. Özel EN dublaj için ses seçimi kullanıcıda (YouTube otomatik en-US dublaj açık).

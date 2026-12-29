@@ -693,3 +693,19 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - Rakip analizi `D:\Gezicorn\analiz-2812\RAKIP.md` (agy; takipçi ve 2027 harç rakamları tahmini). 15 fikrin çoğu 203-224'te var; boşluklar 225 (TDAC sahte site) ve 226 (garantili vize yalanı) olarak specs'e eklendi, TTS sonraki kota.
 - Retro `D:\Gezicorn\analiz-2812\RETRO.md`. Yol Kiti: 5 tema, SVG görseller, yedek al/yükle (sürüm 1798441811-f30d).
 - audiolang 120/142, kalan 22: 29 Ara 07:00Z sonrası `node scripts/yt-fix-audiolang.mjs --limit 30`.
+
+
+## Arşiv: eski kapanış notu (22 Ara) ve 28 Ara durumu (29 Ara taşındı)
+## KAPANIŞ NOTU (22 Ara, PC kapandı) "devam" deyince ÖNCE bunlar
+1. **Bitti:** canlı iZqBd4ykGkU (araba fiyatları) TR kapak+başlık+18 bölüm+16 etiket+EN çeviri+liste+link yorumu; kaynak `D:\Gezicorn\05-Kapaklar\iZqBd4ykGkU`. EN kapak yüklendi (23 Ara).
+2. **Short planı** `scripts/yt-shorts-plan.json` (günde 1, 14:00Z): 5 yüklü (131,QSa-3,122,aghN-6,QSa-1). Kalan 9: `node scripts/yt-upload-short.mjs <prefix> <iso>` (kota ~1600/adet, günde 5), sonra reels-queue.json commit. FB kesitleri günde 2 (07:00Z, 17:00Z) kuyrukta.
+3. **Reel zinciri yarıda kesildi** (133 TTS sürüyordu): 133-136 TTS+render+gqa, 129, 128b/130. `scripts/reels-v9/` logları bak, TTS'i --force OLMADAN yeniden başlat (önbellek), bağımsız zincirle. Bitince take/gqa kontrol, commit, limitlere göre kuyruğa (11:45Z boşluğu).
+
+**28 Ara durumu:** MMtv ve ctIc canlıları bitti (başlık, açıklama, etiket, EN, CANLI listesi, link yorumu `05-Kapaklar/cm.mjs`, EN kapak). tZQA/NQZU EN altyazı yüklendi. Kuyruk 27 Ara'dan beri bozuk tarih (209/210) yüzünden duruyordu: düzeltildi, reels-next geçersiz tarihi atlar, enqueue.py `Z` ile biten tarihi bozmaz; gecikmiş öğeler limitlere göre dağıtıldı. 212-224 (223 atlandı, 214 ile aynı) `zincir10.sh` ile TTS+render (log `z10.log`); sonra kare/ses QA, webify10, mkstory, enqueue (IG 2 Oca 15:00Z+, FB 3 Oca 15:30Z+), qadd. Özel EN dublaj için ses seçimi kullanıcıda (YouTube otomatik en-US dublaj açık).
+
+## 29 Ara günlüğü
+- 212-214 kuyruğa (IG 2-3 Oca, FB 3-5 Oca, hikaye), commit 2ed04945. FB metinleri etiketsiz, linkler 200.
+- zincir10.sh render edilmiş reeli atlıyor; 215'teki "KOTA" aslında mkl_malloc RAM hatasıydı (Studio Chrome kapatılınca düzeldi).
+- Kesit dersleri: yt-dlp dikey canlıda `height<=1080` 360p verir, `bv*[height>=1280]+ba/bv*+ba` + `--js-runtimes node`; whisper "Motorsiklet"i küfür duydu, elle `words.json` yaz (clips.py whisper yerine onu kullanır); `fixes.json` önek eşleşmesi tehlikeli (kas→kask).
+- NQZU çeviri agy ile 103/103; plan rakam düzeltmesi script ile (24/7, 7-Eleven, aralıklar "to", AM/PM harf harf).
+- Kullanıcı bot/sahte etkileşim istemedi; öneri YouTube Promote / Meta Boost.
