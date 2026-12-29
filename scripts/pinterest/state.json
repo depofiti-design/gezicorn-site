@@ -418,5 +418,10 @@
   "pin_id": "284923113923226267",
   "board": "vize",
   "at": "2026-12-29T13:44:23.337Z"
+ },
+ "yesil-pasaport-kimler-alabilir-vizesiz-ulkeler": {
+  "pin_id": "284923113923239758",
+  "board": "pasaport",
+  "at": "2026-12-29T21:22:31.473Z"
  }
 }
