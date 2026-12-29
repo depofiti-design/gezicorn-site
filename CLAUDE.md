@@ -52,7 +52,7 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 2. **NQZU EN dublaj** (`scratchpad/ml/NQZUBw_kILU`): plan düzeltildi (rakamlar yazıyla, yedek `cb/plan_en.orig.json`). `dubwait.sh` nohup: zincir BITTI olunca Chatterbox `--reuse` başlar (ses ref-gezicorn.wav, kullanıcı EN dublaj için onayladı), log `dub.log`, "DUB BITTI" bekle. Sonra `yt-dub-qa.py`, arşiv `D:/Gezicorn/04-Dublaj-Arsiv/`, Studio `audio.mjs`. Sıradaki: tZQAHQKnscY, iZqBd4ykGkU, NI-5 (yayınlanınca). PP (xPEahGagzjw) EN dublajı Studio'da işlendi mi bak.
 3. **Kesitler hazır, yüklenmedi:** masaüstü `Gezicorn-Kesitler-2912` (q1 kasklar 27s, q2 apartman sesi 59s, not dosyası). Kaynak `D:/Gezicorn/06-Kesitler-Canli/`. Kullanıcı "yükle" deyince FB+YT Shorts. J2CA zayıf, atlandı.
 4. **Haber reelleri:** h1-tayland örneği kullanıcı onayı bekliyor (`scripts/news-reel.py`).
-5. Kanal fragmanı 7_MNfJlfdyc ayarlı. vidIQ, MDNA yorum sabitleme, raflar: kullanıcı "sonra hallederim" dedi, hatırlatma. instagram-data yetkilendirildi, yeni sohbette yüklenmeli.
+5. Kanal fragmanı 7_MNfJlfdyc ayarlı. vidIQ, MDNA yorum sabitleme, raflar: kullanıcı "sonra hallederim" dedi, HATIRLATMA YOK. instagram-data yetkilendirildi, yeni sohbette yüklenmeli.
 
 - **Referans stil kartları (22 Ara):** keşfet 17 reel analizi `D:\Gezicorn\referanslar\kesfet-2612\RAPOR.md` (4 stil kartı: Hukuk/Sistem Açığı, Fırsat Avcısı, Gamified, Adım Adım). Yeni reel şablonları buna göre; araç `~/.claude/tools/ref-analyze.mjs`.
 
