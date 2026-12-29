@@ -72,6 +72,22 @@
   {
    "re": "kayip bagaj|bagaj kaybol",
    "konu": "Kayıp bagaj tutanağı"
+  },
+  {
+   "re": "etias",
+   "konu": "ETIAS"
+  },
+  {
+   "re": "karadag",
+   "konu": "Karadağ vize şartı"
+  },
+  {
+   "re": "suudi",
+   "konu": "Suudi Arabistan vizesi"
+  },
+  {
+   "re": "tax free|kdv iade",
+   "konu": "Tax free / KDV iadesi"
   }
  ]
 }

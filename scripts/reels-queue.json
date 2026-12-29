@@ -4620,24 +4620,6 @@
     "comment_result": {}
   },
   {
-    "id": "sr-205-karadag-vize",
-    "platform": "story_ig",
-    "publish_at": "2026-12-30T17:30:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-205-karadag-vize.jpg"
-  },
-  {
-    "id": "sr-206-etias-turkler",
-    "platform": "story_ig",
-    "publish_at": "2026-12-29T17:30:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-206-etias-turkler.jpg"
-  },
-  {
-    "id": "sr-207-suudi-vize-muafiyeti",
-    "platform": "story_ig",
-    "publish_at": "2026-12-30T10:00:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-207-suudi-vize-muafiyeti.jpg"
-  },
-  {
     "id": "reel-208-reel-v9-208-yilbasi-vizesiz",
     "platform": "reel_ig",
     "publish_at": "2026-12-30T10:00:00.000Z",
@@ -4888,12 +4870,6 @@
     "published_at": null,
     "article_slug": "tax-free-kdv-iadesi-nasil-alinir",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/tax-free-3-adim-cover.jpg"
-  },
-  {
-    "id": "sr-214-tax-free-3-adim",
-    "platform": "story_ig",
-    "publish_at": "2027-01-03T17:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-214-tax-free-3-adim.jpg"
   },
   {
     "id": "sn-yeni-yil-kiritimati",
@@ -5222,12 +5198,6 @@
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/kimlikle-4-ulke-cover.jpg"
   },
   {
-    "id": "sr-224-kimlikle-4-ulke",
-    "platform": "story_ig",
-    "publish_at": "2027-01-04T13:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-224-kimlikle-4-ulke.jpg"
-  },
-  {
     "id": "reel-221-reel-v9-221-kabin-bagaji-8-kg",
     "platform": "reel_ig",
     "publish_at": "2027-01-04T15:00:00.000Z",
@@ -5286,12 +5256,6 @@
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/dcc-yerel-para-tuzagi-cover.jpg"
   },
   {
-    "id": "sr-215-dcc-yerel-para-tuzagi",
-    "platform": "story_ig",
-    "publish_at": "2027-01-05T13:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-215-dcc-yerel-para-tuzagi.jpg"
-  },
-  {
     "id": "reel-217-reel-v9-217-100-ml-sivi-kurali",
     "platform": "reel_ig",
     "publish_at": "2027-01-05T15:00:00.000Z",
@@ -5316,12 +5280,6 @@
     "published_at": null,
     "article_slug": "ucakta-100-ml-sivi-kurali-hala-gecerli-mi",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/100-ml-sivi-kurali-cover.jpg"
-  },
-  {
-    "id": "sr-217-100-ml-sivi-kurali",
-    "platform": "story_ig",
-    "publish_at": "2027-01-05T17:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-217-100-ml-sivi-kurali.jpg"
   },
   {
     "id": "reel-218-reel-v9-218-pasaport-kaybolursa",
@@ -5382,12 +5340,6 @@
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/roaming-fatura-soku-cover.jpg"
   },
   {
-    "id": "sr-222-roaming-fatura-soku",
-    "platform": "story_ig",
-    "publish_at": "2027-01-06T17:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-222-roaming-fatura-soku.jpg"
-  },
-  {
     "id": "reel-219-reel-v9-219-schengen-sigorta-30000",
     "platform": "reel_ig",
     "publish_at": "2027-01-07T10:00:00.000Z",
@@ -5412,12 +5364,6 @@
     "published_at": null,
     "article_slug": "schengen-vizesi-seyahat-sigortasi-neden-zorunlu",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/schengen-sigorta-30000-cover.jpg"
-  },
-  {
-    "id": "sr-219-schengen-sigorta-30000",
-    "platform": "story_ig",
-    "publish_at": "2027-01-07T13:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-219-schengen-sigorta-30000.jpg"
   },
   {
     "id": "reel-220-reel-v9-220-gumruk-kirmizi-yesil-hat",
@@ -5446,12 +5392,6 @@
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/gumruk-kirmizi-yesil-hat-cover.jpg"
   },
   {
-    "id": "sr-220-gumruk-kirmizi-yesil-hat",
-    "platform": "story_ig",
-    "publish_at": "2027-01-07T17:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-220-gumruk-kirmizi-yesil-hat.jpg"
-  },
-  {
     "id": "reel-216-reel-v9-216-kayip-bagaj-tutanak",
     "platform": "reel_ig",
     "publish_at": "2027-01-08T10:00:00.000Z",
@@ -5476,11 +5416,5 @@
     "published_at": null,
     "article_slug": "ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/kayip-bagaj-tutanak-cover.jpg"
-  },
-  {
-    "id": "sr-216-kayip-bagaj-tutanak",
-    "platform": "story_ig",
-    "publish_at": "2027-01-08T13:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-216-kayip-bagaj-tutanak.jpg"
   }
 ]

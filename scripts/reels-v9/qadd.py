@@ -22,6 +22,9 @@ for x in (f, s):
     if x['id'] in ids: L[:] = [y for y in L if y['id'] != x['id']]
 T = json.load(open('C:/Users/Lenovo/Projeler/gezicorn-site/scripts/story-topics.json', encoding='utf-8'))['used']
 used = [t['konu'] for t in T if re.search(t['re'], slug.replace('-', ' '))]
+import os
+# 29 Ara: eski otomatik hikâyeler listede yoktu, yazının auto hikâyesi varsa konu atılmıştır
+if r.get('article_slug') and os.path.exists(f"C:/Users/Lenovo/Projeler/gezicorn-site/img/social/auto/{r['article_slug']}-story.jpg"): used.append(r['article_slug'])
 if used: print('HİKAYE EKLENMEDİ, konu daha önce atıldı:', used)
 L += [f] if used else [f, s]
 json.dump(q, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
