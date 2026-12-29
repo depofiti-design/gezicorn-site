@@ -2781,6 +2781,10 @@
     "youtube_short": {
       "id": "kBx6LMp5hJg",
       "publish_at": "2026-12-28T14:00:00.000Z"
+    },
+    "commented_at": "2026-12-29T22:46:01.198Z",
+    "comment_result": {
+      "facebook": "1223777616989000_1165111656358166"
     }
   },
   {
@@ -4051,7 +4055,9 @@
     "published_id": {
       "instagram_carousel": "17973165522236032"
     },
-    "published_at": "2026-12-29T16:30:35.649Z"
+    "published_at": "2026-12-29T16:30:35.649Z",
+    "commented_at": "2026-12-29T22:47:40.716Z",
+    "comment_result": {}
   },
   {
     "id": "c14-internet-karsilastirma",
