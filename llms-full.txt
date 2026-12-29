@@ -6773,7 +6773,7 @@ Güncel durumu her zaman resmi kaynaktan teyit et, örneğin [T.C. Dışişleri 
 URL: https://www.gezicorn.com/yazi/ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali/
 Kategori: Seyahat rehberleri
 
-> **Kısaca:** Bagajın çıkmazsa ya da hasarlı gelirse havalimanından ayrılmadan ilgili havayolu bankosunda tutanak tutturmak gerekiyor, aksi halde sonradan yapılan başvurular çoğu zaman kabul edilmiyor.
+> **Kısaca:** Bagajın çıkmazsa ya da hasarlı gelirse havalimanından ayrılmadan ilgili havayolu bankosunda tutanak tuttur. Ardından havayoluna yazılı başvur: hasarlı bagajda en geç 7 gün, geciken bagajda teslim aldığın günden itibaren en geç 21 gün.
 
 ## Bagaj çıkmadıysa ilk ne yapılmalı
 
@@ -6783,7 +6783,7 @@ Seyahat öncesinde [yurt dışına çıkarken bavul ve çanta listesi](/yazi/yur
 
 ## Kayıp ile gecikme arasındaki fark
 
-Havayolları bagajı hemen resmen kayıp saymıyor, önce gecikmiş olarak işleme alıyor. Bagaj belirli bir süre bulunamazsa dosya kayıp statüsüne geçiyor ve tazminat süreci başlıyor. Bu sürenin uzunluğu havayoluna göre değişiyor, bu yüzden tutanaktaki takip numarasıyla düzenli aralıklarla durumu sorgulamak en garantili yol. Bazı havayollarının kendi uygulaması veya web sitesi üzerinden anlık takip imkanı da bulunuyor.
+Havayolları bagajı hemen resmen kayıp saymıyor, önce gecikmiş olarak işleme alıyor. Montreal Sözleşmesi kapsamındaki uçuşlarda 21 gün içinde teslim edilmeyen ya da havayolunun kaybolduğunu kabul ettiği bagaj kayıp sayılıyor ve tazminat isteyebiliyorsun. Bu sürede tutanaktaki takip numarasıyla düzenli aralıklarla durumu sorgulamak en garantili yol. Bazı havayollarının kendi uygulaması veya web sitesi üzerinden anlık takip imkanı da bulunuyor.
 
 ## Hak talebi için neler gerekiyor
 
@@ -6794,7 +6794,7 @@ Bagaj kaybı veya hasarında tazminat talebi genelde şu belgelerle yapılıyor:
 - Valizin içeriğine dair fatura veya makul bir liste
 - Varsa seyahat sigortası poliçe numarası
 
-Her havayolunun kendi sorumluluk sınırı ve başvuru süresi bulunuyor, bunlar bilet koşullarında veya havayolunun web sitesinde yazıyor. [Seyahat sigortası neden şart, nasıl seçilir](/yazi/seyahat-sigortasi-neden-sart-nasil-secilir/) yazımızda anlattığımız gibi bazı poliçeler bagaj gecikmesi ve kaybını da ayrıca karşılıyor, havayolunun ödediği tutarın üzerine ek koruma sağlayabiliyor.
+Havalimanındaki tutanak iyi bir delil ama yazılı başvurunun yerine geçmeyebiliyor, bu yüzden havayoluna ayrıca yazılı başvur ve kopyasını sakla. Süreler <a href="https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" rel="noopener">Avrupa Birliği yolcu hakları sayfasında</a> ve <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F11370?lang=en" rel="noopener">Fransa resmi hizmet sitesinde</a> yazıyor: hasarda 7 gün, gecikmede 21 gün. [Seyahat sigortası neden şart, nasıl seçilir](/yazi/seyahat-sigortasi-neden-sart-nasil-secilir/) yazımızda anlattığımız gibi bazı poliçeler bagaj gecikmesi ve kaybını da ayrıca karşılıyor, havayolunun ödediği tutarın üzerine ek koruma sağlayabiliyor.
 
 ## Kaybı azaltmak için pratik öneriler
 
@@ -6807,11 +6807,11 @@ Valize göze çarpan bir etiket ve içine iletişim bilgisi olan bir kağıt koy
 
 ### Bagaj kalıcı olarak kaybolursa ne oluyor?
 
-Belirli bir süre bulunamayan bagaj havayolu tarafından resmen kayıp ilan ediliyor ve tutanaktaki bilgilere göre bir tazminat süreci başlatılıyor.
+Bagaj 21 gün içinde teslim edilmezse ya da havayolu kaybı kabul ederse kayıp sayılıyor. Vakit geçirmeden havayoluna yazılı tazminat başvurusu yap, tutanağı ve bagaj etiketini ekle.
 
 ### Bagaj tutanağı havalimanından ayrıldıktan sonra da tutulabilir mi?
 
-Çoğu havayolu bunu kabul etmiyor, bu yüzden bagaj sorununu havalimanından çıkmadan bildirmek en güvenli yol.
+Havalimanından çıkmadan tutturmak en güvenlisi, çünkü sonradan sorunu kanıtlamak zorlaşıyor. Çıktıysan da hakkın hemen bitmiyor: havayoluna yazılı başvur, hasarda 7 günü, gecikmede 21 günü geçirme.
 
 ### Bagaj sigortası havayolunun sorumluluğunun yerine mi geçiyor?
 

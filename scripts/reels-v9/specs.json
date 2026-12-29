@@ -3212,7 +3212,7 @@
       "layout": "pulse",
       "title": "Bagajın çıkmadıysa",
       "article": "ucakta-bagaj-kaybolursa-gecikirse-ne-yapmali",
-      "caption": "Bant döndü, bavul gelmedi. Havalimanından çıkmadan önce yapman gereken tek şey 🧳\n\nHavayolunun bagaj bankosunda tutanak tutturup takip numarası al. Sonradan yapılan başvurular çoğu zaman kabul edilmiyor.\nMontreal Sözleşmesi'nde kayıp bagaj tazminat tavanı yolcu başına 1.519 SDR.\n\nUçağa binecek birine gönder.\n\n#bagaj #havalimanı #seyahat #ucak #gezicorn",
+      "caption": "Bant döndü, bavul gelmedi. Havalimanından çıkmadan önce yapman gereken ilk şey 🧳\n\nHavayolunun bagaj bankosunda tutanak tutturup takip numarası al. Sonra havayoluna yazılı başvur: hasarlı bagajda 7 gün, geciken bagajda 21 gün içinde.\nMontreal Sözleşmesi'nde kayıp bagaj tazminat tavanı yolcu başına 1.519 SDR.\n\nUçağa binecek birine gönder.\n\n#bagaj #havalimanı #seyahat #ucak #gezicorn",
       "scenes": [
         {
           "type": "hook",
@@ -3257,11 +3257,11 @@
         },
         {
           "type": "stamp",
-          "label": "TUTANAKSIZ",
-          "stamp": "ZOR",
+          "label": "YAZILI BAŞVUR",
+          "stamp": "7 VE 21 GÜN",
           "col": "co",
-          "at": "sonradan",
-          "say": "Sonradan yapılan başvurular çoğu zaman kabul edilmiyor."
+          "at": "hasarlı",
+          "say": "Yazılı başvuru süresi hasarlı bagajda yedi gün, geciken bagajda yirmi bir gün."
         },
         {
           "type": "cta",
