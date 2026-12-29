@@ -4627,7 +4627,9 @@
     "published_id": {
       "instagram_story": "17963401719293811"
     },
-    "published_at": "2026-12-28T14:31:15.484Z"
+    "published_at": "2026-12-28T14:31:15.484Z",
+    "commented_at": "2026-12-29T01:09:57.503Z",
+    "comment_result": {}
   },
   {
     "id": "sr-205-karadag-vize",
@@ -4829,6 +4831,8 @@
     "published_id": {
       "instagram_story": "18104642858662339"
     },
-    "published_at": "2026-12-28T14:31:03.698Z"
+    "published_at": "2026-12-28T14:31:03.698Z",
+    "commented_at": "2026-12-29T01:11:51.742Z",
+    "comment_result": {}
   }
 ]
