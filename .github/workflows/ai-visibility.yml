@@ -6,7 +6,7 @@ name: AI gorunurluk testi
 # icin ayri ucretli API anahtari gerekir, henuz yok).
 on:
   schedule:
-    - cron: '30 6 * * 1'
+    - cron: '30 8 * * 1'   # 11:30 TR: Gemini kotasi 11:00 TR'de sifirlaniyor, once calisinca kota hatasi veriyordu
   workflow_dispatch: {}
 
 permissions:

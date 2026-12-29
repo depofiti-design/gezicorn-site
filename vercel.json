@@ -18,7 +18,17 @@
       "permanent": true
     },
     {
+      "source": "/yazi/kamboca-e-vize-basvurusu-adim-adim",
+      "destination": "/yazi/kambocya-vizesi-turkler-icin-e-vize-sureci/",
+      "permanent": true
+    },
+    {
       "source": "/yazi/pasaportumu-kaybettim-ne-yapmaliyim-turkiye/",
+      "destination": "/yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/",
+      "permanent": true
+    },
+    {
+      "source": "/yazi/pasaportumu-kaybettim-ne-yapmaliyim-turkiye",
       "destination": "/yazi/pasaport-kaybolursa-calinirsa-yurt-disinda-ne-yapmali/",
       "permanent": true
     }
