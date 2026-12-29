@@ -28,7 +28,7 @@ Kazakistan Türk vatandaşlarına hâlâ vizesiz, bu değişmedi. 180 günde 90 
 
 1. **qazeta.kz** sitesine gir ya da QazETA uygulamasını indir.
 2. Pasaport bilgilerini pasaporttaki gibi yaz. Pasaportun **en az 6 ay** geçerli olmalı.
-3. Kullandığın bir e-posta adresi ver, sonuç oradan geliyor.
+3. Kullandığın bir e-posta adresi ver, başvurunu takip ederken lazım olabilir.
 4. Uygulamadaki yüz doğrulamasını tamamla.
 5. Onayı telefonuna kaydet, bir de çıktı al.
 
@@ -879,16 +879,38 @@ Güncel teminat şartları ve ülkeye göre farklılıklar için [T.C. Dışişl
 
 ---
 
-# Gürcistan'da İşe Yarayan Uygulamalar: Taksi, Yemek, Ödeme
+# Gürcistan Taksi Uygulaması: Bolt, Maxim, Yemek ve Ödeme
 
 URL: https://www.gezicorn.com/yazi/gurcistanda-ise-yarayan-uygulamalar-taksi-yemek-odeme/
 Kategori: Seyahat rehberleri
 
-> **Kısaca:** Gürcistan'da taksi için en yaygın uygulama Bolt, yemek siparişinde Wolt öne çıkıyor; çoğu yerde kart geçerli ama cüzdanında biraz Lari bulundurmak işini kolaylaştırır.
+> **Kısaca:** Gürcistan'da en yaygın taksi uygulaması **Bolt**, yedeği **Maxim**. Kendi Türk numaranla kayıt olabilirsin, onay kodu SMS ile geldiği için bunu yola çıkmadan yap. Tiflis Havalimanı'ndan merkeze Bolt yaklaşık **30-35 lari** (Eylül 2026). Yemek siparişinde Wolt öne çıkıyor.
 
-## Taksi: Bolt ilk tercih
+## Gürcistan'da hangi taksi uygulaması kullanılıyor?
 
-Tiflis ve Batum'da sokakta taksi çevirmek yerine uygulama kullanmak hem daha güvenli hem daha ucuz oluyor. Bolt, şehirde en çok sürücüsü olan ve en kolay bulunan uygulama. Yolculuk öncesi tahmini ücreti gösteriyor, bu yüzden pazarlık derdi kalmıyor. Maxim, yerel halkın sıkça kullandığı daha bütçe dostu bir alternatif; Bolt'ta araç bulamadığın saatlerde işe yarayabilir. Havalimanından şehir merkezine çıkarken de aynı uygulamaları açman, kapıda bekleyen sabit fiyatlı taksilerden genelde daha avantajlı oluyor.
+| Uygulama | Nerede çalışıyor | Ne zaman işe yarar |
+| --- | --- | --- |
+| **Bolt** | Tiflis, Batum, Kutaisi, Kazbegi/Gudauri, Telavi, Gori, Poti | İlk tercih |
+| **Maxim** | Tiflis, Batum, Kutaisi ve Bolt'un olmadığı bazı küçük şehirler | Bolt'ta araç bulamayınca |
+| **Yandex Go** | Tiflis, diğer şehirler için kaynaklar çelişiyor | Yabancı numarayla kayıtta sorun yaşayanlar var |
+
+Türkiye'de alıştığın standart Uber uygulaması Gürcistan'da çalışmıyor.
+
+## Taksi ne kadar tutar?
+
+Bolt'un tahmini fiyatlarına göre, Eylül 2026 itibarıyla Tiflis'te:
+
+- **Havalimanından merkeze:** yaklaşık 30-35 lari
+- **Kısa şehir içi yolculuk:** yaklaşık 7-12 lari
+- **Şehrin bir ucundan diğerine:** yaklaşık 15-25 lari
+
+Yoğun saatte fiyat yükselebilir. Uygulama ücreti sen çağırmadan önce gösterir.
+
+## Havalimanında ve sokakta taksi tuzağı
+
+- Terminalde yanına gelip "Bolt'um" diyen sürücüyle gitme, aracı her zaman uygulamadan çağır.
+- Binmeden önce plakayı, araç modelini ve sürücüyü uygulamadakiyle karşılaştır.
+- Sokak taksilerinin çoğunda taksimetre yok. Binmek zorundaysan fiyatı baştan konuş. Turistik noktalarda ve havalimanında bekleyenler normalin birkaç katını isteyebiliyor.
 
 ## Yemek siparişi: Wolt önde, Glovo yedek
 
@@ -896,7 +918,7 @@ Wolt, Gürcistan'da yemek siparişinde en geniş restoran ağına sahip uygulama
 
 ## Ödeme: Kart her yerde geçiyor mu?
 
-Tiflis'te market, restoran ve çoğu taksi uygulamasında kartla ödeme sorunsuz çalışıyor; temassız ödeme de yaygın. Yine de küçük esnafta, minibüs (marshrutka) gibi toplu taşımada veya kırsal bölgelerde nakit Lari (GEL) işini görür. ATM'ler şehir merkezinde yaygın, kartının yurt dışı çekim ve komisyon şartlarını gitmeden önce bankandan kontrol etmekte fayda var.
+Bolt'ta kart ya da nakit seçebiliyorsun. Yabancı kartların çoğu çalışıyor ama kartı reddedilen de var, bu yüzden yanında bir miktar nakit lari olsun. Tiflis'te market ve restoranların çoğunda kartla ödeme sorunsuz çalışıyor; temassız ödeme de yaygın. Yine de küçük esnafta, minibüs (marshrutka) gibi toplu taşımada veya kırsal bölgelerde nakit Lari (GEL) işini görür. ATM'ler şehir merkezinde yaygın, kartının yurt dışı çekim ve komisyon şartlarını gitmeden önce bankandan kontrol etmekte fayda var.
 
 ## İnternet olmadan bu uygulamalar çalışmaz
 
@@ -908,13 +930,19 @@ Taksi çağırmak veya yemek sipariş etmek için sürekli internete ihtiyacın 
 
 Türk vatandaşları kimlik kartıyla belirli bir süre vizesiz giriş yapabiliyor; güncel süre ve koşullar için [Gürcistan vizesi Türkler için](/yazi/gurcistan-vizesi-turkler-icin-kimlikle-giris-sigorta/) yazısına bakabilirsin. Giriş kuralları zamanla değişebileceğinden gitmeden önce [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sitesinden teyit etmen önerilir.
 
-### Bolt ve Wolt için Türkiye'deki hesabım işe yarar mı?
+### Bolt'a Türk telefon numarasıyla kayıt olunur mu?
 
-Hayır, bu uygulamalara ülke bazlı kayıt olman ve yerel numaranla doğrulama yapman gerekiyor; Türkiye'deki hesabın otomatik olarak geçerli olmuyor.
+Evet, kayıt SMS koduyla yapılıyor ve yabancı numara kabul ediliyor. Kaydı Türkiye'deyken tamamla. Gürcistan'da araç çağırmak için internet yeterli.
+
+### Gürcistan'da Uber var mı?
+
+Bildiğimiz standart Uber uygulaması çalışmıyor. Onun yerine Bolt kullanılıyor.
 
 ### Her yerde kart kullanabilir miyim?
 
 Şehir merkezinde büyük ölçüde evet, ama küçük dükkanlarda ve kırsalda nakit Lari bulundurmak işini kolaylaştırır.
+
+*Kaynaklar: [Bolt Tiflis Havalimanı sayfası](https://bolt.eu/en-tz/airports/tbs), [Wander-Lush Tiflis taksi rehberi](https://wander-lush.org/taxi-tbilisi/) (Eylül 2026), [Madloba](https://madloba.info/en/blog/transport-in-georgia/all-information-about-taxi-in-georgia/) (Kasım 2026). Fiyatlar tahminidir.*
 
 ---
 

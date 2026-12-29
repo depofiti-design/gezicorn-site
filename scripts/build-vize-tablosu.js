@@ -26,7 +26,7 @@ const HEAD_FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com"><
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Nunito+Sans:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <link rel="stylesheet" href="/assets/gz.css?v=${CSS_V}">`;
 
-const TITLE = 'Pasaportunu Seç: Bordo ve Yeşil Pasaportla Vizesiz Ülkeler';
+const TITLE = 'Vizesiz Ülkeler Tablosu: Bordo ve Yeşil Pasaport';
 const DESC = 'Bordo ya da yeşil pasaportunu seç, vizesiz gidebileceğin, e-vize alabileceğin ve vize gerektiren ülkeleri gör. Kalış süreleri ve rehber linkleri tek sayfada.';
 const url = `${BASE}/vize-tablosu/`;
 
@@ -118,7 +118,7 @@ ${cards}
 ${minis}
 </ul>
 <p class="vt-empty" id="vte" hidden>Bu grupta aradığın ülke yok. <a href="/yazi/">Tüm rehberlere</a> bak ya da <a href="/danismanlik.html">bize sor</a>.</p>
-<aside class="vt-note"><b>Önemli:</b> Vize kuralları ve kalış süreleri değişebilir. Yola çıkmadan önce mutlaka <a href="https://www.mfa.gov.tr" rel="noopener">T.C. Dışişleri Bakanlığı</a> ve ilgili ülkenin resmi kaynağından teyit et. Yeşil pasaport için yalnızca resmi kaynakta gördüğümüz ülkeleri işaretledik, gerisi "teyit gerekli" grubunda. Pasaport renklerinin farkını <a href="/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/">bu yazıda</a> anlattık.</aside>
+<aside class="vt-note"><b>Önemli:</b> Vize kuralları ve kalış süreleri değişebilir. Yola çıkmadan önce mutlaka <a href="https://www.mfa.gov.tr" rel="noopener">T.C. Dışişleri Bakanlığı</a> ve ilgili ülkenin resmi kaynağından teyit et. Yeşil pasaport için yalnızca resmi kaynakta gördüğümüz ülkeleri işaretledik, gerisi "teyit gerekli" grubunda. Yeşil pasaportu kimlerin alabildiğini <a href="/yazi/yesil-pasaport-kimler-alabilir-vizesiz-ulkeler/">yeşil pasaport rehberinde</a> anlattık. Pasaport renklerinin farkını <a href="/yazi/pasaport-turleri-bordo-yesil-hususi-gri-fark/">bu yazıda</a> anlattık.</aside>
 </main>
 ${FOOT_HTML}
 <script>

@@ -178,7 +178,7 @@ function countryOf(p) {
   return COUNTRIES.filter(c => containsWord(t, trLower(c)));
 }
 
-function related(post, all) {
+function relatedRank(post, all) {
   const cs = countryOf(post);
   const words = new Set(post.slug.split('-').filter(w => w.length > 3));
   return all.filter(o => o.slug !== post.slug).map(o => {
@@ -187,7 +187,26 @@ function related(post, all) {
     else if (cs.length && countryOf(o).length) score += 3;   // ülke yazıları birbirine bağlansın
     for (const w of o.slug.split('-')) if (words.has(w)) score += 1;
     return { o, score };
-  }).sort((a, b) => b.score - a.score || b.o.ts - a.o.ts).slice(0, 4).map(x => x.o);
+  }).sort((a, b) => b.score - a.score || b.o.ts - a.o.ts);
+}
+
+// Her yazı en az 2 "ilgili yazı" kutusunda görünsün: az link alan yazı, kendisine en yakın yazılara 5./6. sırada eklenir.
+let relMap = null;
+function related(post, all) {
+  if (!relMap) {
+    relMap = new Map();
+    const inbound = new Map(all.map(p => [p.slug, 0]));
+    const add = (from, o) => { relMap.get(from).push(o); inbound.set(o.slug, inbound.get(o.slug) + 1); };
+    for (const p of all) { relMap.set(p.slug, []); for (const x of relatedRank(p, all).slice(0, 4)) add(p.slug, x.o); }
+    for (const p of all) {
+      for (const { o } of relatedRank(p, all)) {
+        if (inbound.get(p.slug) >= 2) break;
+        const list = relMap.get(o.slug);
+        if (list.length < 6 && !list.includes(p)) add(o.slug, p);
+      }
+    }
+  }
+  return relMap.get(post.slug) || relatedRank(post, all).slice(0, 4).map(x => x.o);
 }
 
 const AD_SCRIPT = `<script>(function(){var B='https://firestore.googleapis.com/v1/projects/gezicorn/databases/(default)/documents/banners/';document.querySelectorAll('.ad[data-slot]').forEach(function(el){fetch(B+el.dataset.slot).then(function(r){return r.ok?r.json():null}).then(function(d){if(!d||!d.fields)return;var f=d.fields,on=f.active&&f.active.booleanValue,img=f.image_url&&f.image_url.stringValue;if(!on||!img)return;var a=document.createElement('a');a.href=(f.link_url&&f.link_url.stringValue)||'#';a.rel='sponsored noopener';a.target='_blank';var i=document.createElement('img');i.src=img;i.alt=(f.alt_text&&f.alt_text.stringValue)||'Reklam';i.loading='lazy';a.appendChild(i);var s=document.createElement('small');s.textContent='Reklam';el.appendChild(a);el.appendChild(s);el.classList.add('on');}).catch(function(){});});})();</script>`;
