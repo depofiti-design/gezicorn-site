@@ -67,8 +67,8 @@ async function buildStory(tag, fmt, data) {
 
 async function storyA() {
   const today = new Date().toISOString().slice(0, 10);
-  const hlA = JSON.parse(readFileSync(path.join(HERE, 'story-highlights.json'), 'utf-8')).items;
-  if (!process.env.FORCE_SLUG && hlA.some((h) => h.at.slice(0, 10) === today)) { console.log('[A] Bugün öne çıkan serisi var (günde 5), atlanıyor.'); return null; }
+
+  // 29 Aralık 2026: öne çıkan serisi günlerinde A atlanıyordu, günün yazısı hikayesiz kalıyordu. Artık atlanmaz.
   const snap = await getDocs(collection(db, 'posts'));
   const posts = snap.docs.map((d) => d.data()).filter((p) => p.published);
   posts.sort((a, b) => (b.created_at?.seconds || 0) - (a.created_at?.seconds || 0));
@@ -84,6 +84,8 @@ async function storyA() {
     if ((stateSnap.exists() ? stateSnap.data().last_posted_slug : null) === latest.slug) { console.log(`[A] ${latest.slug} zaten paylaşıldı, atlanıyor.`); return null; }
   }
 
+  const usedA = usedTopic(latest.title);
+  if (!force && usedA) { console.log(`[A] Konu daha önce hikaye oldu (${usedA}), atlanıyor.`); return null; }
   const hook = strip(pickKisaca(latest.content) || latest.excerpt || latest.title);
   // KURAL (kullanıcı 23 Aralık 2026): hikayeler birbirine benziyordu. Kısaca satırında belirgin bir tutar/süre varsa
   // A hikayesi "büyük sayı" (f2_sayi) düzeniyle çıkar, yoksa f1_kisaca. Böylece A her gün aynı düzende olmaz.
@@ -102,7 +104,11 @@ async function storyA() {
 // hafızası yoktu (8 kayıt = her biri 8 günde bir). Artık settings/social_automation.evergreen_last'ta her kaydın son
 // paylaşım zamanı tutulur, EVERGREEN_GAP_DAYS dolmadan aynı kayıt atılmaz; uygun kayıt yoksa B o gün atlanır.
 // Haber niteliğindeki kayıt evergreen değildir; zorunluysa "until": "YYYY-MM-DD" ile süre verilir, sonra hiç atılmaz.
-const EVERGREEN_GAP_DAYS = 30;
+// KURAL (kullanıcı 29 Aralık 2026): atılmış hikaye BİR DAHA atılmaz. Kayıt ömründe tek kez çıkar; story-topics.json'daki
+// kullanılmış konular da elenir. Havuz bitince B atlanır, yeni kayıt eklenir.
+const norm = (t) => String(t).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i');
+const USED = JSON.parse(readFileSync(path.join(HERE, 'story-topics.json'), 'utf-8')).used;
+const usedTopic = (t) => USED.find((u) => new RegExp(u.re).test(norm(t)))?.konu;
 const egKey = (e) => (e.data.title || e.data.myth || JSON.stringify(e.data)).toLowerCase().normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '').replace(/ı/g, 'i').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
 
@@ -119,9 +125,8 @@ async function storyB() {
   if (hl.some((h) => h.at.slice(0, 10) === today)) { console.log('[B] Bugün öne çıkan serisi var, atlanıyor.'); return null; }
   for (const h of hl) { const t = Date.parse(h.at), k = egKey(h); if (t <= now && (!last[k] || last[k] < t)) last[k] = t; }
   const ok = pool.filter((e) => !(e.until && e.until < today) && !(e.from && e.from > today))
-    .filter((e) => !last[egKey(e)] || now - last[egKey(e)] > EVERGREEN_GAP_DAYS * 864e5)
-    .sort((x, y) => (last[egKey(x)] || 0) - (last[egKey(y)] || 0));
-  if (!ok.length) { console.log(`[B] Son ${EVERGREEN_GAP_DAYS} günde atılmamış evergreen kayıt yok, atlanıyor.`); return null; }
+    .filter((e) => !last[egKey(e)] && !usedTopic(e.data.title || e.data.myth || ''));
+  if (!ok.length) { console.log(`[B] Atılmamış evergreen kayıt kalmadı, atlanıyor.`); return null; }
   const entry = ok[0];
   const key = egKey(entry);
   const url = await buildStory(`evergreen-${key}`, entry.format, entry.data);

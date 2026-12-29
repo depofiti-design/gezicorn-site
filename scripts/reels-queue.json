@@ -3626,12 +3626,6 @@
     "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-kam-15.jpg"
   },
   {
-    "id": "sf-kahve-vs-yakit",
-    "platform": "story_ig",
-    "publish_at": "2027-01-01T10:00:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/kahve-vs-yakit.jpg"
-  },
-  {
     "id": "hl-avr-15",
     "platform": "story_ig",
     "publish_at": "2026-12-31T06:30:00Z",
@@ -3651,13 +3645,6 @@
     "publish_at": "2027-01-01T06:30:00Z",
     "highlight": "Hazırlık",
     "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-10.jpg"
-  },
-  {
-    "id": "hl-haz-11",
-    "platform": "story_ig",
-    "publish_at": "2027-01-01T13:30:00Z",
-    "highlight": "Hazırlık",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-11.jpg"
   },
   {
     "id": "hl-haz-12",
@@ -4712,12 +4699,6 @@
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/ab261-tazminat-cover.jpg"
   },
   {
-    "id": "sr-209-ab261-tazminat",
-    "platform": "story_ig",
-    "publish_at": "2026-12-31T10:00:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-209-ab261-tazminat.jpg"
-  },
-  {
     "id": "reel-210-reel-v9-210-nakit-beyan-siniri",
     "platform": "reel_ig",
     "publish_at": "2027-01-01T15:00:00Z",
@@ -4744,12 +4725,6 @@
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/nakit-beyan-siniri-cover.jpg"
   },
   {
-    "id": "sr-210-nakit-beyan-siniri",
-    "platform": "story_ig",
-    "publish_at": "2026-12-31T17:30:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-210-nakit-beyan-siniri.jpg"
-  },
-  {
     "id": "reel-211-reel-v9-211-schengen-90-180",
     "platform": "reel_ig",
     "publish_at": "2027-01-02T10:00:00Z",
@@ -4774,12 +4749,6 @@
     "published_at": null,
     "article_slug": "vize-suresi-ile-kalis-suresi-arasindaki-fark",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/schengen-90-180-cover.jpg"
-  },
-  {
-    "id": "sr-211-schengen-90-180",
-    "platform": "story_ig",
-    "publish_at": "2027-01-01T17:30:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-211-schengen-90-180.jpg"
   },
   {
     "id": "sx-tdac-ucretsiz-mit",
@@ -4888,12 +4857,6 @@
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/pasaport-6-ay-kurali-cover.jpg"
   },
   {
-    "id": "sr-212-pasaport-6-ay-kurali",
-    "platform": "story_ig",
-    "publish_at": "2027-01-02T17:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-212-pasaport-6-ay-kurali.jpg"
-  },
-  {
     "id": "reel-213-reel-v9-213-schengen-vize-harci-fb",
     "platform": "reel_fb",
     "publish_at": "2027-01-05T08:30:00.000Z",
@@ -4905,12 +4868,6 @@
     "published_at": null,
     "article_slug": "schengen-vizesi-ucreti-2026-ne-kadar",
     "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/schengen-vize-harci-cover.jpg"
-  },
-  {
-    "id": "sr-213-schengen-vize-harci",
-    "platform": "story_ig",
-    "publish_at": "2027-01-03T13:30:00.000Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-213-schengen-vize-harci.jpg"
   },
   {
     "id": "reel-214-reel-v9-214-tax-free-3-adim-fb",
@@ -4930,5 +4887,104 @@
     "platform": "story_ig",
     "publish_at": "2027-01-03T17:30:00.000Z",
     "image_url": "https://www.gezicorn.com/img/social/story-reel/sr-214-tax-free-3-adim.jpg"
+  },
+  {
+    "id": "sn-yeni-yil-kiritimati",
+    "platform": "story_ig",
+    "publish_at": "2026-12-31T10:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/yeni-yil-kiritimati.jpg"
+  },
+  {
+    "id": "sn-yeni-yil-kambocya",
+    "platform": "story_ig",
+    "publish_at": "2026-12-31T17:30:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/yeni-yil-kambocya.jpg"
+  },
+  {
+    "id": "sn-tayland-2570",
+    "platform": "story_ig",
+    "publish_at": "2027-01-01T10:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/tayland-2570.jpg"
+  },
+  {
+    "id": "sn-camasir-tahmin",
+    "platform": "story_ig",
+    "publish_at": "2027-01-01T17:30:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/camasir-tahmin.jpg"
+  },
+  {
+    "id": "sn-camasir-cevap",
+    "platform": "story_ig",
+    "publish_at": "2027-01-02T10:00:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/camasir-cevap.jpg"
+  },
+  {
+    "id": "sn-evde-yok",
+    "platform": "story_ig",
+    "publish_at": "2027-01-02T17:30:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/evde-yok.jpg"
+  },
+  {
+    "id": "sn-gece-bakkal",
+    "platform": "story_ig",
+    "publish_at": "2027-01-03T06:30:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/gece-bakkal.jpg"
+  },
+  {
+    "id": "sn-para-ustu",
+    "platform": "story_ig",
+    "publish_at": "2027-01-03T13:30:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/para-ustu.jpg"
+  },
+  {
+    "id": "sn-hayir-demek",
+    "platform": "story_ig",
+    "publish_at": "2027-01-04T06:30:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/hayir-demek.jpg"
+  },
+  {
+    "id": "sn-kart-mit",
+    "platform": "story_ig",
+    "publish_at": "2027-01-05T06:30:00Z",
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/kart-mit.jpg"
+  },
+  {
+    "id": "reel-clip-QzE1lYRKjzE-1",
+    "platform": "reel_fb",
+    "publish_at": "2026-12-30T08:30:00.000Z",
+    "video_url": "https://www.gezicorn.com/img/social/reels-web/clip-QzE1lYRKjzE-1.mp4",
+    "title": "Kamboçya'da kasklar motorda kalıyor",
+    "caption_ig": "Phnom Penh'te motor parkında kasklar ortada duruyor. Kamboçya güvenli mi diye soranlara canlı yayından küçük bir cevap.\n\n#kamboçya #phnompenh",
+    "caption_fb": "Phnom Penh'te motor parkında kasklar ortada duruyor. Kamboçya güvenli mi diye soranlara canlı yayından küçük bir cevap. Senin şehrinde kask motorda bırakılır mı?\n\nVideonun tamamı: https://youtu.be/QzE1lYRKjzE",
+    "published_id": null,
+    "published_at": null,
+    "article_slug": null,
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/clip-QzE1lYRKjzE-1-cover.jpg",
+    "source_video": "QzE1lYRKjzE",
+    "yt": {
+      "title": "Kamboçya'da kasklar motorda kalıyor #shorts",
+      "description": "Phnom Penh'te motor parkında kasklar ortada duruyor. Kamboçya güvenli mi diye soranlara canlı yayından küçük bir cevap.\n\n▶ Yayının tamamı: https://youtu.be/QzE1lYRKjzE\n\n#shorts #kamboçya #phnompenh",
+      "tags": [
+        "kamboçya",
+        "kamboçya güvenli mi",
+        "phnom penh",
+        "kamboçyada yaşam",
+        "motosiklet",
+        "kask",
+        "güneydoğu asya",
+        "yurt dışında yaşam",
+        "gezi",
+        "seyahat",
+        "vlog",
+        "cambodia",
+        "phnom penh cambodia",
+        "living in cambodia",
+        "gezicorn"
+      ]
+    },
+    "youtube_short": {
+      "id": "__5ZvnX1ThM",
+      "publish_at": "2026-12-29T14:00:00.000Z"
+    }
   }
 ]

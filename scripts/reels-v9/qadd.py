@@ -20,6 +20,9 @@ s = {'id': f'sr-{n}-{slug}', 'platform': 'story_ig', 'publish_at': st,
 ids = {x['id'] for x in L}
 for x in (f, s):
     if x['id'] in ids: L[:] = [y for y in L if y['id'] != x['id']]
-L += [f, s]
+T = json.load(open('C:/Users/Lenovo/Projeler/gezicorn-site/scripts/story-topics.json', encoding='utf-8'))['used']
+used = [t['konu'] for t in T if re.search(t['re'], slug.replace('-', ' '))]
+if used: print('HİKAYE EKLENMEDİ, konu daha önce atıldı:', used)
+L += [f] if used else [f, s]
 json.dump(q, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
 print('ok', r['id'], ig, '| fb', fb, '| story', s['id'], st)

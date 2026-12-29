@@ -62,7 +62,7 @@ def f1_kisaca(a, cover=None):
         for ln in lines:
             d.text((W // 2, answer_y), ln, font=fb, fill=SOFT, anchor='mm')
             answer_y += line_h
-    footer_cta(d)
+    footer_cta(d, *a.get('cta', ()))
     return im.convert('RGB')
 
 
@@ -89,7 +89,7 @@ def f2_sayi(a):
     for ln in wrap(d, a.get('sub', ''), fsub, W - 180):
         d.text((W // 2, y), ln, font=fsub, fill=SOFT, anchor='mm')
         y += 64
-    footer_cta(d)
+    footer_cta(d, *a.get('cta', ()))
     return im.convert('RGB')
 
 
@@ -120,7 +120,7 @@ def f3_mit(a):
     for ln in wrap(d, a['truth'], fa, W - 180):
         d.text((W // 2, y), ln, font=fa, fill=CREAM, anchor='mm')
         y += 78
-    footer_cta(d)
+    footer_cta(d, *a.get('cta', ()))
     return im.convert('RGB')
 
 
@@ -154,7 +154,7 @@ def f4_liste(a):
             ty += 56
         y += card_h + gap
         d = ImageDraw.Draw(im)
-    footer_cta(d)
+    footer_cta(d, *a.get('cta', ()))
     return im.convert('RGB')
 
 
@@ -187,7 +187,7 @@ def f5_karsilastir(a):
             d.text((x0 + colw / 2, ty), ln, font=fs, fill=SOFT, anchor='mm')
             ty += 50
     d.text((W // 2, top + 300), '→', font=font(70, 800, 24), fill=SAND, anchor='mm')
-    footer_cta(d)
+    footer_cta(d, *a.get('cta', ()))
     return im.convert('RGB')
 
 
@@ -321,7 +321,7 @@ def f7_tahmin(a, answer=False):
         for ln in wrap(d, a.get('why', ''), fs, W - 180)[:2]:
             d.text((W // 2, y + 10), ln, font=fs, fill=SOFT, anchor='mm'); y += 50
     else:
-        d.text((W // 2, y + 30), 'Cevap bir sonraki hikâyede', font=font(44, 800, 24), fill=SAND, anchor='mm')
+        d.text((W // 2, y + 30), a.get('sonra', 'Cevap bir sonraki hikâyede'), font=font(44, 800, 24), fill=SAND, anchor='mm')
     footer_cta(d, *a.get('cta', ('Canlı yayının tamamı: ', 'YouTube @gezikorn')))
     return im.convert('RGB')
 
@@ -355,7 +355,30 @@ def f8_hangisi(a):
     return im.convert('RGB')
 
 
-FORMATS = {'f1_kisaca': f1_kisaca, 'f2_sayi': f2_sayi, 'f3_mit': f3_mit, 'f4_liste': f4_liste, 'f5_karsilastir': f5_karsilastir,
+def f9_yok(a):
+    """Gerçek kare üstünde çarpılı liste. a: photo, place, kicker, title, items[str], note, cta"""
+    im = fade(photo_bg(a['photo']), 0, 380, 170, 0)
+    im = fade(im, 620, H, 0, 250)
+    d = mini_head(im, a.get('place', ''))
+    chip(d, W // 2, 800, a['kicker'], anchor_center=True)
+    f, ls = fit(d, a['title'], W - 160, 2, [84, 76, 68])
+    y = 900
+    for ln in ls:
+        d.text((W // 2, y), ln, font=f, fill=CREAM, anchor='ma'); y += int(f.size * 1.12)
+    y += 90
+    for it in a['items'][:4]:
+        d.ellipse([110, y - 36, 182, y + 36], fill=RED)
+        for q in (1, -1):
+            d.line([146 - 16, y - 16 * q, 146 + 16, y + 16 * q], fill=CREAM, width=9)
+        d.text((220, y), it, font=font(54, 700, 24), fill=CREAM, anchor='lm'); y += 112
+    y += 5
+    for ln in wrap(d, a.get('note', ''), font(42, 600, 24), W - 180)[:2]:
+        d.text((W // 2, y), ln, font=font(42, 600, 24), fill=SAND, anchor='mm'); y += 54
+    footer_cta(d, *a.get('cta', ()))
+    return im.convert('RGB')
+
+
+FORMATS = {'f9_yok': f9_yok, 'f1_kisaca': f1_kisaca, 'f2_sayi': f2_sayi, 'f3_mit': f3_mit, 'f4_liste': f4_liste, 'f5_karsilastir': f5_karsilastir,
            'f6_etiket': f6_etiket, 'f7_tahmin': f7_tahmin, 'f7_cevap': f7_cevap, 'f8_hangisi': f8_hangisi}
 
 
