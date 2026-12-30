@@ -3623,7 +3623,9 @@
     "published_id": {
       "instagram_story": "18162559567520663"
     },
-    "published_at": "2026-12-29T13:40:18.760Z"
+    "published_at": "2026-12-29T13:40:18.760Z",
+    "commented_at": "2026-12-30T03:35:20.625Z",
+    "comment_result": {}
   },
   {
     "id": "hl-kam-16",
@@ -4038,7 +4040,9 @@
     "published_id": {
       "instagram_carousel": "18666870619018549"
     },
-    "published_at": "2026-12-29T07:30:53.815Z"
+    "published_at": "2026-12-29T07:30:53.815Z",
+    "commented_at": "2026-12-30T03:36:59.609Z",
+    "comment_result": {}
   },
   {
     "id": "c13-jet-lag-cozumleri",
