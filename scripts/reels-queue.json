@@ -5477,7 +5477,11 @@
     "id": "sn-nepal-saat-cevap",
     "platform": "story_ig",
     "publish_at": "2026-12-30T09:20:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/nepal-saat-cevap.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/nepal-saat-cevap.jpg",
+    "published_id": {
+      "instagram_story": "18084752756475575"
+    },
+    "published_at": "2026-12-30T09:20:15.460Z"
   },
   {
     "id": "sn-kti-kod",
