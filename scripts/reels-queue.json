@@ -3631,7 +3631,9 @@
     "published_id": {
       "instagram_story": "17918178777565218"
     },
-    "published_at": "2026-12-30T10:45:13.484Z"
+    "published_at": "2026-12-30T10:45:13.484Z",
+    "commented_at": "2026-12-30T12:56:33.645Z",
+    "comment_result": {}
   },
   {
     "id": "hl-haz-9",
@@ -5492,7 +5494,9 @@
     "published_id": {
       "instagram_story": "18132806872918949"
     },
-    "published_at": "2026-12-30T10:15:12.939Z"
+    "published_at": "2026-12-30T10:15:12.939Z",
+    "commented_at": "2026-12-30T12:58:02.366Z",
+    "comment_result": {}
   },
   {
     "id": "haber-h1-tayland-fb",
