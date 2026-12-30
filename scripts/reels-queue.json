@@ -5479,7 +5479,11 @@
     "id": "sn-kti-kod",
     "platform": "story_ig",
     "publish_at": "2026-12-30T08:15:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/kti-kod.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/kti-kod.jpg",
+    "published_id": {
+      "instagram_story": "18658030762030525"
+    },
+    "published_at": "2026-12-30T08:15:20.290Z"
   },
   {
     "id": "sn-ucmadan-indir",
