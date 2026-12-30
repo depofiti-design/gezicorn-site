@@ -5223,38 +5223,88 @@ Güncel durumu her zaman resmi kaynaktan teyit et: [T.C. Dışişleri Bakanlığ
 
 ---
 
-# Soyadı Değişince Pasaport Nasıl Güncellenir?
+# Soyadı Değişince Pasaport Yenileme: Harç ve Kalan Süre
 
 URL: https://www.gezicorn.com/yazi/soyadi-degisince-pasaport-nasil-guncellenir/
 Kategori: Güncel haberler
 
-> **Kısaca:** Soyadı değişikliği pasaporta otomatik işlenmiyor. Nüfus kaydındaki değişiklik onaylandıktan sonra eski pasaport geçersiz hale geliyor ve yeni soyadla yeni bir pasaport başvurusu yapılması gerekiyor.
+> **Kısaca:** Evlilik, boşanma veya mahkeme kararıyla soyadın değiştiyse pasaportunu yenilemen gerekiyor, değişiklik eski pasaporta işlenmiyor. İyi haber: Nüfus ve Vatandaşlık İşleri'ne (NVİ) göre geçerliliği devam eden bordo pasaporttaki **kalan süre yeni pasaporta aktarılıyor**. Yani sıfırdan 10 yıllık harç ödemek zorunda değilsin.
 
-## Pasaport kendiliğinden güncellenmiyor
-Türkiye'de pasaport, nüfus kayıt sistemindeki (MERNİS) güncel bilgilerle eşleşmek zorunda. Evlilik, boşanma veya mahkeme kararıyla soyadı değişen birinin elindeki eski pasaport artık güncel kimlik bilgisini taşımıyor demektir. Bu durumda beklemeden yeni pasaport başvurusu yapılması öneriliyor, özellikle yurt dışına çıkış planı varsa.
+## Soyadı değişince pasaport değiştirmek zorunlu mu?
 
-## İlk adım nüfus kaydının güncellenmesi
-Pasaport başvurusundan önce nüfus kaydının yeni soyadla güncellenmiş olması şart. Evlilik durumunda bu genelde evlilik işlemiyle birlikte otomatik yürüyor, boşanma veya mahkeme kararlı isim/soyadı değişikliklerinde ise ilgili karar nüfus müdürlüğüne bildirilip kayda işlenmeli. E-devlet üzerinden nüfus kayıt örneğiyle güncel soyadın işlenip işlenmediği kontrol edilebilir.
+Evet. NVİ'nin pasaport soru cevap sayfasındaki ifade net: pasaport alındıktan sonra kimlik bilgilerinde değişiklik olursa **pasaportun yenilenmesi gerekiyor**. Pasaportta düzeltme ya da süre uzatma diye bir işlem yok, her başvuruda yeni defter basılıyor. Yeni defterle birlikte **pasaport numaran da değişiyor**.
 
-## Yeni pasaport başvurusu nasıl yapılıyor
-Nüfus kaydı güncellendikten sonra pasaport müdürlüğünden veya nüfus müdürlüklerinin pasaport biriminden e-randevu alınıyor. Başvuruda eski pasaport, kimlik belgesi ve soyadı değişikliğini gösteren belge (evlilik cüzdanı, mahkeme kararı gibi) isteniyor. Eski pasaport iptal edilip yeni soyadla yeni bir pasaport basılıyor. Harç ve belge listesi zaman zaman değiştiği için başvurudan önce [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) veya e-devlet üzerinden güncel bilgiyi teyit etmek gerekiyor.
+Bu yüzden eski numarayla yapılmış uçuş kaydı, e-vize veya otel ön kaydı varsa hepsini gözden geçirmen gerekiyor.
 
-## Diğer belgeler de güncellenmeli
-Sadece pasaport değil, ehliyet, banka kartları, uçak bileti rezervasyonları gibi kimlik bilgisi gerektiren her belgenin de yeni soyadla eşleşmesi gerekiyor. Bilet eski soyadla alınmışsa ve pasaport yeni soyadla basılmışsa check in sırasında sorun çıkabiliyor, bu yüzden değişiklik sürecinde aynı anda hem pasaport hem de uçuş rezervasyonlarının güncellenmesi öneriliyor. Pasaportun genel geçerlilik ve yenileme kuralları için [Pasaport Yenileme Süreci Nasıl İşliyor?](/yazi/pasaport-yenileme-sureci-nasil-isliyor/) yazımıza da bakılabilir.
+## Sıralama: önce kimlik, sonra pasaport
 
-## Yurt dışındayken soyadı değişirse
-Yurt dışında yaşarken soyadı değişen vatandaşlar için süreç biraz daha uzun sürebiliyor, çünkü nüfus kaydı güncellemesi ve yeni pasaport başvurusu bulunulan ülkedeki konsolosluk üzerinden yapılıyor. Konsolosluk randevu sistemleri ve bekleme süreleri hakkında [Konsolosluk Randevusu Beklerken Bilinmesi Gerekenler](/yazi/konsoloslukta-randevu-beklerken-ogrendiklerim/) yazımızda daha fazla bilgi var.
+1. **Nüfus kaydını kontrol et.** Yeni soyadının işlenip işlenmediğini e-Devlet'teki nüfus kayıt örneğinden görebilirsin. Yurt dışındaki bir evlilik veya boşanma Türkiye'deki kayda kendiliğinden geçmez, önce tescil edilmesi gerekir.
+2. **Kimlik kartını yenile.** Pasaport başvurusunda kimlik kartın isteniyor, bu yüzden kartın yeni soyadını taşıması işini kolaylaştırır.
+3. **Pasaport randevusu al.** Randevu [randevu.nvi.gov.tr](https://randevu.nvi.gov.tr), e-Devlet, NVİ Mobil veya Alo 199 üzerinden alınıyor. Bordo pasaport başvurusu il ve ilçe nüfus müdürlüklerine, yeşil ve gri pasaport başvurusu il nüfus müdürlüğüne yapılıyor.
+4. **Biletini en son al.** Bilet hangi soyadıyla alınırsa, yolculukta göstereceğin pasaport da o soyadını taşımalı.
+
+## Kalan süre ve harç: ne ödeyeceksin?
+
+En çok karıştırılan kısım burası.
+
+| Durum | Ne oluyor? |
+|---|---|
+| Bordo pasaportunun süresi devam ediyor | Kalan süre yeni pasaporta aktarılıyor. NVİ'nin Düzce sayfasına göre defter bedelini ödemek yeterli |
+| Pasaportunun süresi dolmuş | Aktarılacak süre yok, seçtiğin süreye göre harç ve defter bedeli ödeniyor |
+| Yeşil (hususi) pasaport | Harçtan muaf, defter bedeli ödeniyor |
+
+Kalan süre çok kısaysa aktarma işine yaramayabilir, çünkü birçok ülke girişte en az 6 ay geçerlilik istiyor. Daha uzun süre almak istersen ödenecek tutarı randevudan önce nüfus müdürlüğüne sor. Güncel tutarlar [2027 pasaport harcı](/yazi/2027-pasaport-harci-ne-kadar) yazımızda.
+
+## Başvuruda istenen belgeler
+
+NVİ'nin bordo pasaport listesi kısa:
+
+- T.C. kimlik kartı veya geçici kimlik belgesi
+- Son altı ayda çekilmiş bir adet [biyometrik fotoğraf](/yazi/pasaport-fotografi-nasil-olmali-icao-standartlari)
+- Eski pasaport
+- Başvurudan önce ödenmiş bedel (sistemde göründüğü için dekont istenmiyor)
+
+Listede evlilik cüzdanı veya mahkeme kararı yok, çünkü bilgiler nüfus kaydından geliyor. Kayıt yeni güncellendiyse belgeyi yine de yanında bulundurmak zarar vermez.
+
+## Eski pasaporttaki vizeler ne oluyor?
+
+Eski pasaportunda vize veya oturum izni varsa o sayfalar **iptal edilmeden** pasaport sana geri veriliyor. Yani eski defteri atma.
+
+Ancak vizenin üzerinde eski soyadın yazmaya devam eder. Böyle bir vizeyle seyahat edip edemeyeceğine vizeyi veren ülke karar verir ve uygulama ülkeden ülkeye değişir. Yola çıkmadan önce o ülkenin konsolosluğuna yazılı olarak sor.
+
+## Balayı veya yakın tarihli uçuş varsa
+
+Düğünden hemen sonra uçacaksan takvimine göre karar ver:
+
+- **Yolculuk çok yakınsa:** Bilet ve pasaport en azından aynı soyadını taşısın. Nüfus kaydın değiştiği halde eski pasaportla çıkmayı düşünüyorsan önce nüfus müdürlüğüne ve havayoluna danış, sorunu kontuarda öğrenme.
+- **Vaktin varsa:** Önce kimlik ve pasaport, sonra bilet. Basılan pasaport il merkezlerine 1 veya 2 günde, ilçe merkezlerine en geç 4 iş gününde teslim ediliyor. Bu süreye randevu ve basım dahil değil.
+
+Bilet eski soyadıyla kaldıysa havayolunu ara. İsim değişikliği kuralı ve ücreti şirkete göre değişiyor.
+
+## Yurt dışında yaşıyorsan
+
+Başvuru Türk büyükelçiliği veya başkonsolosluğuna yapılıyor. Evliliğin ya da boşanman yurt dışında gerçekleştiyse önce Türkiye'deki kayda işlenmesi gerekiyor. Randevu sürecini [konsolosluk randevusu](/yazi/konsoloslukta-randevu-beklerken-ogrendiklerim) yazımızda anlattık.
 
 ## Sık sorulan sorular
 
-### Eski soyadımla uçağa binebilir miyim?
-Pasaport ve kimlik üzerindeki soyadı, bilet üzerindeki adla eşleşmediğinde havayolu check in sırasında ek belge isteyebilir ya da uçuşa izin vermeyebilir. Soyadı değiştiyse biletin de mümkünse güncellenmesi en güvenli yol.
+### Evlendikten sonra kendi soyadımı da kullanabilir miyim?
 
-### Soyadı değişikliği pasaport harcını etkiler mi?
-Harç, yeni pasaport başvurusu normal bir yenileme gibi işlendiği için standart pasaport harcı ve defter bedeli üzerinden hesaplanıyor. Güncel tutarlar zaman zaman değiştiği için başvuru öncesi e-devletten kontrol edilmeli.
+Evet. NVİ'ye göre eşinin soyadıyla birlikte önceki soyadını da kullanmak isteyen kadın, bunu evlenirken evlendirme memurundan, sonrasında ise e-Devlet üzerinden veya nüfus müdürlüğünden yazılı olarak isteyebilir. Pasaporttan önce bu kararı ver, yoksa defteri iki kez yeniletmen gerekebilir.
 
-### Vize başvurusu sırasında soyadım değişirse ne olmalı?
-Vize başvurusu sürecinde soyadı değişirse konsolosluğa durum bildirilmeli ve başvuru güncel kimlik bilgileriyle, gerekirse ek belgeyle (evlilik cüzdanı gibi) tamamlanmalı, aksi halde pasaport ile vize başvurusundaki isim uyuşmazlığı sorun yaratabilir.
+### Pasaportumun süresi yanar mı?
+
+Hayır, süresi devam eden bordo pasaporttaki kalan süre yeni pasaporta aktarılıyor.
+
+### Pasaport numaram değişir mi?
+
+Evet. Yeni defter yeni numara demek. Eski numarayla alınmış e-vize ve seyahat kayıtlarını kontrol et.
+
+### Eski soyadımla alınmış biletle uçabilir miyim?
+
+Bilet ile pasaporttaki soyadı uyuşmazsa havayolu seni uçağa almayabilir. Uçuştan önce havayolunu arayıp bileti düzelttir.
+
+**Kaynaklar:** [NVİ pasaport hizmetleri soru cevap](https://www.nvi.gov.tr/sss-pasaport-hizmetleri), [NVİ nüfus hizmetleri soru cevap](https://www.nvi.gov.tr/sss-nufus-hizmetleri), [Düzce İl Nüfus Müdürlüğü](https://www.nvi.gov.tr/duzce/52-pasaport-aldiktan-sonra-nufus-cuzdaninda-evlilik-bosanma-vs-degisiklik-olmasi-nedeniyle-pasaportumu-degistirmem-gerekir-mi). Son kontrol: 30 Aralık 2026.
+
 
 ---
 
