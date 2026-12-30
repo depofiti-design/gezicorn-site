@@ -5467,7 +5467,11 @@
     "id": "sn-nepal-saat-tahmin",
     "platform": "story_ig",
     "publish_at": "2026-12-30T08:55:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/nepal-saat-tahmin.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/nepal-saat-tahmin.jpg",
+    "published_id": {
+      "instagram_story": "17922630261509170"
+    },
+    "published_at": "2026-12-30T08:55:31.834Z"
   },
   {
     "id": "sn-nepal-saat-cevap",
