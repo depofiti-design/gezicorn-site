@@ -4,6 +4,53 @@
 
 ---
 
+# Yurt Dışına İlaç Götürme Kuralları: Reçete Gerekir mi?
+
+URL: https://www.gezicorn.com/yazi/yurt-disina-ilac-goturme-kurallari-recete/
+Kategori: Seyahat rehberleri
+
+> **Kısaca:** Yurt dışına düzenli kullandığın ilaçları götürebilirsin ama reçeteyi ve mümkünse doktor raporunu orijinal kutuyla birlikte yanında taşıman, özellikle psikotrop veya narkotik etkili ilaçlarda bu belgeleri göstermen gerekebilir.
+
+Geçen sene havaalanında valizimi açtırdıkları an aklıma ilk gelen şey ilaç kutularımın torbanın dibinde kalmış olmasıydı. Memur kutuların üzerindeki ismi okuyup reçeteyi sordu, cebimde fotoğrafı vardı, sorun çıkmadı. O günden sonra ilaçları her zaman ayrı ve görünür bir cepte, reçeteyle birlikte taşıyorum.
+
+## Hangi belgeler yanında olmalı
+
+Kronik bir rahatsızlığın için düzenli ilaç kullanıyorsan en azından şu üçü yanında olsun:
+
+- Doktorun yazdığı güncel reçete, mümkünse İngilizce çevirisi veya doktor raporu.
+- İlacın etken maddesini ve dozunu gösteren kutu, ilacı başka bir kaba aktarmadan orijinal ambalajında taşı.
+- Uzun süreli tedavi görüyorsan kısa bir hastane/doktor yazısı, ne için kullanıldığını açıklayan birkaç cümle yeterli.
+
+Bu belgeler ilacın sana ait, meşru ve tedavi amaçlı olduğunu gösterir. Sınırda veya havaalanında soru gelirse işini kolaylaştırır.
+
+## Narkotik ve psikotrop ilaçlarda ekstra dikkat
+
+Uyku ilacı, güçlü ağrı kesici, bazı sakinleştirici veya ADHD ilaçları gibi narkotik ya da psikotrop etkili maddeler çoğu ülkede normal ilaçlardan daha sıkı kontrol edilir. Bu tür ilaçları götürecekse doktorundan konuyla ilgili ayrıntılı rapor iste, gittiğin ülkenin bu ilaca bakışını önceden öğren. Bazı ülkelerde Türkiye'de reçetesiz satılan bir ilaç bile yasaklı liste içinde olabilir, bazı ülkelerde serbest satılan bir ilaç Türkiye'de kısıtlı olabilir. Varış ülkesinin büyükelçiliğine veya [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) aracılığıyla ilgili temsilciliğe önceden sormak en güvenli yol.
+
+## Ne kadarlık ilaç götürülebilir
+
+Genel kural kişisel kullanım miktarını aşmamak. Seyahatin süresine uygun, makul bir miktar (örneğin birkaç haftalık doz) sorun çıkarmaz, ama aile veya arkadaşların için büyük miktarda ilaç taşımak, özellikle kutusuz ve reçetesiz olursa, gümrükte ticari miktar şüphesi doğurabilir. Kesin gün veya kutu sayısı ülkeden ülkeye değiştiği için seyahat öncesi gideceğin ülkenin güncel kuralını resmi kaynaktan kontrol et.
+
+## Uçakta ve el bagajında ilaç taşıma
+
+Sıvı ilaçlar (şurup, enjeksiyon, damla) genelde 100 ml sıvı kısıtlamasının dışında tutulur ama bunu kanıtlayan reçete veya rapor yanında olmalı, kontrol noktasında ayrıca beyan etmek işini hızlandırır. İğne, kalem tipi ilaç (insülin gibi) taşıyorsan benzer şekilde reçeteni hazır tut. Valizin kaybolma ihtimaline karşı en az birkaç günlük ilacını el bagajında taşımak akıllıca bir alışkanlık.
+
+## Sık sorulan sorular
+
+### Reçetemi Türkçe mi yoksa İngilizce mi taşımalıyım?
+Mümkünse ikisi de olsun. Türkçe reçete yanında kısa bir İngilizce çeviri veya doktorun İngilizce yazdığı bir rapor, gittiğin ülkede anlaşılmayı kolaylaştırır.
+
+### İlacı kutusundan çıkarıp organizer kutuya koyabilir miyim?
+Günlük kullanım için küçük bir organizer pratik olabilir ama en azından birkaç kutuyu orijinal ambalajında yanında bulundur, kimlik ve doz bilgisi orada yazar.
+
+### Reçetesiz satılan bir ilacı götürmek sorun olur mu?
+Çoğunlukla hayır, ama bazı ülkelerde Türkiye'de serbest satılan bir ilaç kısıtlı listede olabilir. Özellikle sakinleştirici, ağrı kesici veya uyku ilacı gibi etkin maddeler için önceden kontrol etmek daha güvenli.
+
+İlaçların yanında pasaport ve diğer belgelerin de eksiksiz olması gerekiyor, [yurt dışına ilk kez çıkacaklar için hazırlık rehberi](/yazi/yurt-disina-ilk-kez-cikacaklar-icin-hazirlik-rehberi/) yazımızda genel kontrol listesini bulabilirsin. Seyahat sırasında kartın bloke olursa ne yapman gerektiğini de [yurt dışında kartın bloke olması](/yazi/yurt-disinda-kartin-bloke-olursa-ne-yapmali/) yazımızda anlattık.
+
+
+---
+
 # QazETA Nedir? Kazakistan Elektronik İzni Nasıl Alınır
 
 URL: https://www.gezicorn.com/yazi/qazeta-nedir-kazakistan-elektronik-izin/

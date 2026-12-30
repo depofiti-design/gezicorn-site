@@ -100,6 +100,7 @@ Tüm içeriğin tek dosyada tam metni (daha derin okuma için): https://www.gezi
 
 ## Seyahat rehberleri
 
+- [Yurt Dışına İlaç Götürme Kuralları: Reçete Gerekir mi?](https://www.gezicorn.com/yazi/yurt-disina-ilac-goturme-kurallari-recete/): Yurt dışına ilaç götürürken reçete, doktor raporu ve orijinal kutu neden önemli, hangi ilaçlar sınırda sorun çıkarır, işte pratik rehber.
 - [Azerbaycan'da İşe Yarayan Uygulamalar: Taksi, Yemek, Ödeme](https://www.gezicorn.com/yazi/azerbaycanda-ise-yarayan-uygulamalar-taksi-yemek-odeme/): Bakü'ye gidenler taksi için Bolt, yemek siparişi için Wolt kullanabilir. Azerbaycan'da işine yarayacak başlıca uygulamalar ve ödeme yöntemleri rehberi.
 - [Yurt Dışında Dil Bilmeden Nasıl Anlaşılırsın? Çeviri Uygulamaları](https://www.gezicorn.com/yazi/yurt-disinda-dil-bilmeden-nasil-anlasilirsin-ceviri-uygulamalari/): İngilizcen zayıfsa bile yurt dışında dil bariyerini aşmak mümkün. Telefon kamerasıyla anlık çeviri yapan uygulamalar ve kullanım ipuçları.
 - [Bali'de İşe Yarayan Uygulamalar: Taksi, Yemek, Ödeme](https://www.gezicorn.com/yazi/balide-ise-yarayan-uygulamalar-taksi-yemek-odeme/): Bali'ye giden Türkler için Gojek, Grab ve GoPay gibi uygulamalar taksi, yemek siparişi ve ödemeyi nasıl kolaylaştırır, hangisi ne işe yarar burada.
