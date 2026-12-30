@@ -39,7 +39,7 @@ jobs:
         run: |
           git config user.name "gezicorn-bot"
           git config user.email "bot@gezicorn.com"
-          for tur in 1 2 3 4 5; do
+          for tur in $(seq 1 15); do
             git pull -q --rebase origin main
             W=$(node scripts/reels-next.js)
             echo "tur $tur: bekleme $W sn"

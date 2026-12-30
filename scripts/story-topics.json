@@ -88,6 +88,26 @@
   {
    "re": "tax free|kdv iade",
    "konu": "Tax free / KDV iadesi"
+  },
+  {
+   "re": "saat dilimi",
+   "konu": "En çok saat dilimi (Fransa 12)"
+  },
+  {
+   "re": "nepal.*saat|saat farki",
+   "konu": "Nepal saat farkı 2:45"
+  },
+  {
+   "re": "\\bkti\\b|havalimani kodu",
+   "konu": "Phnom Penh havalimanı kodu KTI"
+  },
+  {
+   "re": "cevrimdisi|ucmadan.*indir",
+   "konu": "Uçmadan önce çevrimdışı indirilecekler"
+  },
+  {
+   "re": "bahsis",
+   "konu": "Bahşiş kültürü (Japonya)"
   }
  ]
 }
