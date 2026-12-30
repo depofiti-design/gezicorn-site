@@ -5610,7 +5610,11 @@
     },
     "published_at": "2026-12-30T17:05:12.552Z",
     "article_slug": null,
-    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/imei-son-gun-bandrol-cover.jpg"
+    "cover_url": "https://www.gezicorn.com/img/social/reels-web/covers/imei-son-gun-bandrol-cover.jpg",
+    "commented_at": "2026-12-30T22:51:29.031Z",
+    "comment_result": {
+      "facebook": "1506646771440140_1503087348057100"
+    }
   },
   {
     "id": "sr-227-imei-son-gun-bandrol",
@@ -5620,6 +5624,8 @@
     "published_id": {
       "instagram_story": "18040869878902973"
     },
-    "published_at": "2026-12-30T18:30:12.989Z"
+    "published_at": "2026-12-30T18:30:12.989Z",
+    "commented_at": "2026-12-30T22:49:25.339Z",
+    "comment_result": {}
   }
 ]
