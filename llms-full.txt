@@ -5771,7 +5771,7 @@ Yurt dışında yaşanan ciddi sorunlarda (kayıp belge, sağlık, güvenlik) g�
 URL: https://www.gezicorn.com/yazi/karadag-turklere-vize-sarti-getirdi-1-kasim-2026/
 Kategori: Güncel haberler
 
-> **Kısaca:** Karadağ hükümeti, Avrupa Birliği'ne üyelik sürecindeki vize uyum şartı kapsamında Türk vatandaşlarına vize zorunluluğu getirdi. Yeni kural 1 Kasım 2026'da yürürlüğe girdi, artık Karadağ'a bordo pasaportla vizesiz giriş yok.
+> **Kısaca:** Karadağ hükümeti, Avrupa Birliği'ne üyelik sürecindeki vize uyum şartı kapsamında Türk vatandaşlarına vize zorunluluğu getirdi. Yeni kural 1 Kasım 2026'da yürürlüğe girdi, bordo pasaportla vizesiz giriş bitti. Geçerli Schengen, ABD ya da Birleşik Krallık vizesi olanlar 30 güne kadar girebiliyor, yeşil pasaport 90 gün muaf.
 
 ## Karar ne zaman alındı, kimleri kapsıyor?
 
@@ -5779,11 +5779,19 @@ Karadağ hükümeti düzenlemeyi 23 Temmuz 2026'da kabul etti, karar 25 Temmuz 2
 
 ## Geçiş dönemi ve yeni kural ne zaman başlıyor?
 
-31 Ekim 2026'ya kadar Türk vatandaşları Karadağ'a vizesiz girebiliyordu, 180 gün içinde 30 güne kadar kalış hakkı vardı. 1 Kasım 2026 itibarıyla bu muafiyet sona erdi, artık seyahatten önce vize alınması şart. THY de yolculara bu değişikliği hatırlatan bir uyarı yayınladı: geçerli bir Karadağ vizesi ya da (bazı kaynaklara göre) geçerli bir Schengen vizesi olmadan check-in yapılamayabiliyor.
+31 Ekim 2026'ya kadar Türk vatandaşları Karadağ'a vizesiz girebiliyordu, 180 gün içinde 30 güne kadar kalış hakkı vardı. 1 Kasım 2026 itibarıyla bu muafiyet sona erdi, artık seyahatten önce vize alınması şart. Karadağ vizen ya da aşağıdaki istisnalardan birine uyan bir belgen yoksa uçuşta check-in aşamasında sorun yaşayabilirsin.
+
+## Kimler Karadağ vizesi almadan girebilir?
+
+[Dışişleri Bakanlığı vize listesi](https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa) şu istisnaları sayıyor:
+
+- **Geçerli vizesi olanlar:** Schengen, ABD, Birleşik Krallık, İrlanda, Kanada, Avustralya, Yeni Zelanda ya da Japonya vizesi varsa 30 güne kadar.
+- **Oturma izni olanlar:** aynı ülkelerden birinin verdiği oturma izniyle yine 30 güne kadar.
+- **Yeşil, gri ve siyah pasaport:** 90 gün vizeden muaf.
 
 ## Vize başvurusu nasıl yapılacak?
 
-Haberlere göre başvurular VFS Global üzerinden yapılacak. Bazı kaynaklar, geçerli bir Schengen, ABD ya da İngiltere vizesi olan yolcuların yeni kuraldan muaf tutulabileceğini yazıyor, ancak bu detay henüz tek kaynakta geçiyor ve resmi metinle teyit edilmiş değil. 1 Kasım 2026 sonrasında Karadağ'a gitmeyi planlayanların, başvuru koşullarını ve gerekli belgeleri VFS Global'in resmi sayfasından ya da Karadağ'ın Türkiye'deki temsilciliğinden teyit etmesi öneriliyor.
+Haberlere göre başvurular VFS Global üzerinden yapılacak. Yukarıdaki istisnalara giriyorsan ayrıca Karadağ vizesi gerekmiyor. 1 Kasım 2026 sonrasında Karadağ'a gitmeyi planlayanların, başvuru koşullarını ve gerekli belgeleri VFS Global'in resmi sayfasından ya da Karadağ'ın Türkiye'deki temsilciliğinden teyit etmesi öneriliyor.
 
 Karadağ, Türklerin Balkanlar'daki en popüler rotalarından biriydi, diğer Balkan ülkelerinin güncel vize durumu için [Balkanlara vizesiz gidilir mi](/yazi/balkanlara-vizesiz-gidilir-mi-turkler-icin/) yazısına bakabilirsin.
 
@@ -5791,17 +5799,21 @@ Karadağ, Türklerin Balkanlar'daki en popüler rotalarından biriydi, diğer Ba
 
 ### Karadağ'a artık vize mi gerekiyor?
 
-Evet, Karadağ 1 Kasım 2026 itibarıyla Türk vatandaşlarına vize zorunluluğu getirdi ve bu kural şu anda yürürlükte. Vizesiz giriş dönemi sona erdi.
+Evet, Karadağ 1 Kasım 2026 itibarıyla Türk vatandaşlarına vize zorunluluğu getirdi ve bu kural şu anda yürürlükte. Bordo pasaportla vizesiz giriş dönemi sona erdi.
 
 ### Elimde geçerli Schengen vizesi varsa yine de vize almam gerekir mi?
 
-Bazı kaynaklar geçerli Schengen, ABD ya da İngiltere vizesi olanların muaf tutulabileceğini yazıyor, ama bu resmi metinle net şekilde teyit edilmiş değil. Seyahatten önce VFS Global'in resmi sayfasından ya da Karadağ temsilciliğinden bu detayı mutlaka doğrula.
+Hayır. Dışişleri Bakanlığı'na göre geçerli Schengen vizesi olanlar Karadağ'a 30 güne kadar seyahat edebiliyor. Vizenin seyahat boyunca geçerli olmasına dikkat et.
+
+### Yeşil pasaporta Karadağ vizesi gerekiyor mu?
+
+Hayır. Hususi, hizmet ve diplomatik pasaport sahipleri 90 gün vizeden muaf.
 
 ### Karadağ vizesi nereden alınır?
 
 Haberlere göre başvurular VFS Global üzerinden yapılacak. Kesin belge listesi ve ücret için VFS Global'in resmi sayfası ya da Karadağ temsilciliği takip edilmeli, kurallar netleşirken değişebilir.
 
-Bu haber, kararın alındığı dönemde çıkan kaynaklara dayanıyor. 1 Kasım 2026'ya yaklaşırken [T.C. Dışişleri Bakanlığı](https://www.mfa.gov.tr) sitesinden güncel durumu doğrulamanı öneririz.
+Vize durumu 30 Aralık 2026'da [Dışişleri Bakanlığı vize listesi](https://www.mfa.gov.tr/turk-vatandaslarinin-tabi-oldugu-vize-uygulamalari.tr.mfa) üzerinden kontrol edildi. Yola çıkmadan önce aynı sayfaya tekrar bak.
 
 ---
 
