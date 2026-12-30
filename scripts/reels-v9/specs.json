@@ -3853,6 +3853,167 @@
           "say": "Kaydet, vize başvurusu yapacak birine gönder."
         }
       ]
+    },
+    {
+      "n": 227,
+      "slug": "imei-son-gun-bandrol",
+      "layout": "pulse",
+      "title": "IMEI harcı: yarın son gün",
+      "article": null,
+      "caption": "Yurt dışından telefon getirdiysen 31 Aralık son gün 📱\n\nIMEI kayıt harcı bu yıl 54.258 TL. 1 Ocak'ta yüzde 27,83 yeniden değerlemeyle yaklaşık 69.358 TL'ye çıkıyor.\nTRT bandrolü ise değişmedi: 29 Aralık tarihli 12171 sayılı Cumhurbaşkanı Kararı'yla 2027'de de 2019 tarifesi geçerli, telefonda 20 avro.\nHarcı yıl bitmeden öde, girişten sonra 120 gün içinde kaydı yaptır.\n\nYurt dışından telefon getiren birine gönder.\n\n#imei #telefon #gümrük #seyahat #gezicorn",
+      "caption_fb": "Yurt dışından telefon getirdiysen 31 Aralık son gün.\n\nIMEI kayıt harcı bu yıl 54.258 TL, 1 Ocak'ta yeniden değerlemeyle yaklaşık 69.358 TL'ye çıkıyor. TRT bandrolü ise 2027'de değişmedi (12171 sayılı Cumhurbaşkanı Kararı, telefonda 20 avro).\n\nSen telefonu yurt dışından mı alıyorsun, Türkiye'den mi?",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "phone",
+          "label": "YURT DIŞI TELEFON",
+          "spark": true,
+          "chip": {
+            "t": "YARIN SON GÜN",
+            "at": "yarın"
+          },
+          "say": "Yurt dışından telefon getirdiysen yarın son gün. Bir Ocak'ta kayıt harcı on beş bin lira artıyor.",
+          "must": [
+            "telefon"
+          ]
+        },
+        {
+          "type": "compare",
+          "label": "IMEI KAYIT HARCI",
+          "a": 54258,
+          "b": 69358,
+          "dec": 0,
+          "fs": 92,
+          "at": "elli",
+          "at2": "altmış",
+          "diff": "+15.100 TL",
+          "say": "Kayıt harcı elli dört bin iki yüz elli sekiz liradan, yeniden değerlemeyle altmış dokuz bin üç yüz elli sekiz liraya çıkıyor."
+        },
+        {
+          "type": "stamp",
+          "label": "TRT BANDROLÜ 2027",
+          "art": "passport",
+          "stamp": "DEĞİŞMEDİ",
+          "at": "değişmedi",
+          "say": "Bandrolde ise zam yok. Bugün yayımlanan kararla TRT bandrolü değişmedi, telefon için yine yirmi avro."
+        },
+        {
+          "type": "list",
+          "label": "ŞİMDİ NE YAPMALI?",
+          "rows": [
+            {
+              "t": "HARCI 31 ARALIK'TA ÖDE",
+              "at": "harcı",
+              "ok": true
+            },
+            {
+              "t": "120 GÜNDE KAYIT",
+              "at": "yüz"
+            }
+          ],
+          "say": "Harcı otuz bir Aralık'a kadar öde. Girişten sonra yüz yirmi gün içinde kayıt yaptırmazsan telefon şebekeye kapanıyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, yurt dışından telefon getiren birine gönder."
+        }
+      ]
+    },
+    {
+      "n": 228,
+      "slug": "yilbasi-3-sehir-fiyat",
+      "layout": "pulse",
+      "title": "Yılbaşı: vizesiz 3 şehir fiyatları",
+      "article": "yilbasinda-vizesiz-gidilecek-en-uygun-rotalar",
+      "caption": "Yılbaşına 1 gün kaldı, vize gerekmeyen 3 şehir hâlâ seçenek ✈️\n\n1 Ocak cuma: 31 Aralık'ta 1 gün izinle 4 gün tatil.\nYılbaşı gecelik otel başlangıç fiyatları (ENUYGUN): Üsküp 4.500 TL, Saraybosna 6.600 TL, Belgrad 12.500 TL.\nUçuş: Üsküp 1 sa 25 dk, Belgrad 1 sa 45 dk, Saraybosna yaklaşık 2 sa.\nKaradağ'a artık vize gerekiyor (1 Kasım 2026'dan beri, bordo pasaport).\nFiyatlar değişebilir, rezervasyondan önce kontrol et.\n\nYılbaşı planı yapan birine gönder.\n\n#yılbaşı #vizesiz #belgrad #saraybosna #gezicorn",
+      "caption_fb": "Yılbaşına 1 gün kaldı. Vize gerekmeyen 3 yakın şehirde yılbaşı gecelik otel başlangıç fiyatları: Üsküp 4.500 TL, Saraybosna 6.600 TL, Belgrad 12.500 TL (ENUYGUN verisi). Karadağ'a ise artık vize gerekiyor.\n\nSen yılbaşını nerede geçiriyorsun?",
+      "scenes": [
+        {
+          "type": "hook",
+          "img": "plane",
+          "label": "YILBAŞI KAÇAMAĞI",
+          "spark": true,
+          "chip": {
+            "t": "VİZESİZ",
+            "at": "vize"
+          },
+          "say": "Yılbaşına bir gün kaldı ama vize gerekmeyen üç şehre hâlâ gidebilirsin. Fiyatlar burada.",
+          "must": [
+            "vize"
+          ]
+        },
+        {
+          "type": "calendar",
+          "label": "1 GÜN İZİN = 4 GÜN",
+          "from": {
+            "d": "31",
+            "m": "ARALIK",
+            "c": "co"
+          },
+          "ringAt": "otuz",
+          "say": "Bir Ocak cumaya denk geliyor. Otuz bir Aralık'ta bir gün izin alırsan dört gün tatil."
+        },
+        {
+          "type": "receipt",
+          "label": "YILBAŞI OTEL",
+          "head": "GECELİK · BAŞLANGIÇ",
+          "lines": [
+            {
+              "t": "ÜSKÜP",
+              "v": "4.500",
+              "at": "üsküp"
+            },
+            {
+              "t": "SARAYBOSNA",
+              "v": "6.600",
+              "at": "saraybosna"
+            },
+            {
+              "t": "BELGRAD",
+              "v": "12.500",
+              "at": "belgrad"
+            }
+          ],
+          "total": "TL'DEN BAŞLIYOR",
+          "totalAt": "başlıyor",
+          "say": "Yılbaşı gecelik otel fiyatları Üsküp'te dört bin beş yüz liradan, Saraybosna'da altı bin altı yüzden, Belgrad'da on iki bin beş yüzden başlıyor."
+        },
+        {
+          "type": "list",
+          "label": "UÇUŞ SÜRESİ",
+          "rows": [
+            {
+              "t": "ÜSKÜP 1 SA 25 DK",
+              "at": "üsküp",
+              "ok": true
+            },
+            {
+              "t": "BELGRAD 1 SA 45 DK",
+              "at": "belgrad",
+              "ok": true
+            },
+            {
+              "t": "SARAYBOSNA ~2 SA",
+              "at": "saraybosna",
+              "ok": true
+            }
+          ],
+          "say": "Uçuş Üsküp'e bir saat yirmi beş dakika, Belgrad'a bir saat kırk beş, Saraybosna'ya yaklaşık iki saat."
+        },
+        {
+          "type": "stamp",
+          "label": "KARADAĞ",
+          "art": "passport",
+          "stamp": "VİZE GEREKLİ",
+          "col": "co",
+          "at": "karadağ",
+          "say": "Karadağ'ı listeden çıkar. Bir Kasım'dan beri bordo pasaportlulardan vize istiyor."
+        },
+        {
+          "type": "cta",
+          "say": "Kaydet, yılbaşı planı yapan birine gönder."
+        }
+      ]
     }
   ]
 }
