@@ -5497,7 +5497,11 @@
     "id": "sn-ucmadan-indir",
     "platform": "story_ig",
     "publish_at": "2026-12-30T09:45:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/ucmadan-indir.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/ucmadan-indir.jpg",
+    "published_id": {
+      "instagram_story": "17928295128223088"
+    },
+    "published_at": "2026-12-30T09:45:12.310Z"
   },
   {
     "id": "sn-bahsis-mit",
