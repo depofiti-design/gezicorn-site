@@ -5507,7 +5507,11 @@
     "id": "sn-bahsis-mit",
     "platform": "story_ig",
     "publish_at": "2026-12-30T10:15:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/bahsis-mit.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/bahsis-mit.jpg",
+    "published_id": {
+      "instagram_story": "18132806872918949"
+    },
+    "published_at": "2026-12-30T10:15:12.939Z"
   },
   {
     "id": "haber-h1-tayland-fb",
