@@ -28,7 +28,7 @@ ov = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 g = Image.new('L', (1, H))
 for y in range(H):
     t = max(0, (y - H * 0.38) / (H * 0.62))
-    g.putpixel((0, y), int(235 * min(1, t ** 0.9)) if y > H * 0.38 else int(90 * max(0, 1 - y / 260)))
+    g.putpixel((0, y), int(235 * min(1, t ** 0.9)) if y > H * 0.38 else int(190 * max(0, 1 - y / 520)))
 ov.paste(Image.new('RGBA', (W, H), (8, 12, 18, 255)), (0, 0), g.resize((W, H)))
 d = ImageDraw.Draw(ov)
 logo = Image.open(os.path.join(ROOT, 'brand/gezicorn-logo-seffaf-512.png')).convert('RGBA').resize((120, 120), Image.LANCZOS)
