@@ -4137,7 +4137,9 @@
     "published_id": {
       "instagram_carousel": "18129007412284585"
     },
-    "published_at": "2026-12-31T16:30:33.838Z"
+    "published_at": "2026-12-31T16:30:33.838Z",
+    "commented_at": "2026-12-31T22:45:20.445Z",
+    "comment_result": {}
   },
   {
     "id": "c18-bilet-alirken-bakilacaklar",
@@ -4948,7 +4950,9 @@
     "published_id": {
       "instagram_story": "18132749342013940"
     },
-    "published_at": "2026-12-31T17:30:14.595Z"
+    "published_at": "2026-12-31T17:30:14.595Z",
+    "commented_at": "2026-12-31T22:43:29.653Z",
+    "comment_result": {}
   },
   {
     "id": "sn-tayland-2570",
