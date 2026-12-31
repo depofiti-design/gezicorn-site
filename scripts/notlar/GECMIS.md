@@ -711,3 +711,11 @@ Kredi: ağır okuma/çeviri Gemini'ye (gemini-ask.mjs), Claude sadece kontrol/ka
 - Kullanıcı bot/sahte etkileşim istemedi; öneri YouTube Promote / Meta Boost.
 
 **29 Ara SEO turu 2:** meta kısaltma (ana sayfa, Schengen, vize tablosu), 3D görsellere width/height, iç link dengesi, Gürcistan taksi yazısı yenilendi (yanlış bilgi vardı: Bolt'a Türk numarasıyla kayıt OLUNUR).
+
+
+## 31 Ara: CLAUDE.md'den taşınan referans notları
+- **Referans stil kartları (22 Ara):** keşfet 17 reel analizi `D:\Gezicorn\referanslar\kesfet-2612\RAPOR.md` (4 stil kartı: Hukuk/Sistem Açığı, Fırsat Avcısı, Gamified, Adım Adım). Yeni reel şablonları buna göre; araç `~/.claude/tools/ref-analyze.mjs`.
+
+**Higgsfield görselleri (22 Ara):** kaynak `D:\Gezicorn\higgsfield\`, kesilmişleri `scripts/reels-v9/public/img/hf/{ikon,kanca,gecis}`. Guide: kanca sahnesinde `"photo":"k1..k4"` (k1 bavul, k2 pist, k3 otel zili, k4 kum saati) fotoğraf kartı; sahne aralarında ışık sızması (`r.leak:false` kapatır); 3D ikon yalnız reelin TÜM item ikonları `HF` haritasındaysa (karışık stil yok). Kullanıcı prompt'ları tek tek girmeli, toplu girince model ızgara/kolaj üretiyor.
+
+**Yol Kiti uygulaması (23 Ara):** Claude artifact slug `3167c59f-52a4-435c-a371-48e28cb8e9f4` (cüzdan bölüşme, vize 201 ülke, Schengen 90/180, hazırlık). Mağaza öncesi: AdSense, Play geliştirici hesabı (kullanıcı).

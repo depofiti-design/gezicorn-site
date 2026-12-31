@@ -14,6 +14,7 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 - Yayından önce 2 tur kontrol. Hukuki/vize iddiası birincil kaynaktan (Resmi Gazete, mfa.gov.tr, GİB, NVİ, AB siteleri). Doğrulanamayan yazılmaz.
 - **Instagram:** feed foto postu yok. Günde en fazla 2 reel, aralarında 4 saat. Hikaye 1080x1920, carousel 1080x1350, yatay asla. Sosyal carousel'de AI insan yok. Açıklamada en fazla 5 etiket.
 - **Facebook (30 Ara: kullanıcı "daha çok önem verelim" dedi, öncelikli):** günde en fazla 5, en az 2 saat ara, yeni reel oraya da mutlaka girer. Hashtag ve etkileşim yemi yok, tek samimi soru + yazı linki.
+- **Haftalık plan (31 Ara, onaylı):** IG reels 7-8 (günde 1, en fazla 2; 3 "7 şey/7 tuzak" + 2-3 geniş haber + 1-2 test; TR 12-21 arası, arada en az 4 sa 15 dk), IG hikâye 7-10 (dar haberler buraya), IG carousel 2, FB ~21 (reels 10-12 + kesit 5-7 + foto/link 4-5), YT Short "yükle" deyince. **Dar kitleli haber (IMEI, yeşil pasaport, tekrar harç) IG reels'e girmez:** `qadd.py n fb story`. Neden: v10 dar haberler 32-200 izlenme, geniş konular 1200-2600; v10 kanca karesinde clip-art + 3 kat yazı yerine gerçek foto + tek rakamlı vaat.
 - **Kapaklar (YouTube ve blog):** AI sinematik sahne (Higgsfield `gpt_image_2_5` + yüz referansları `8547c253-0373-4243-8030-5ba7c57f0983`, `e63fb125-aef4-45d1-996d-9aabe4eb0074`), yüz inceltilmiş, sade 2 satır yazı. Ham video karesi/rozet şablonu, sahte pasaport/bayrak yasak.
 - YouTube'a Short sadece kullanıcı "yükle" deyince. İlişki/yerel halk genellemesi olan kesitte "genelleme değil" notu.
 - Yorumlar: kendinden emin, kısa, esprili; küfürlü/siyasi yoruma cevap yok, gizleme de yok.
@@ -57,11 +58,8 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 5. Kanal fragmanı 7_MNfJlfdyc ayarlı. vidIQ, MDNA yorum sabitleme, raflar: kullanıcı "sonra hallederim" dedi, HATIRLATMA YOK. instagram-data yetkilendirildi, yeni sohbette yüklenmeli.
 6. **SEO (29 Ara, bitti):** 10 yazı güncellendi, 2 yeni (yeşil pasaport, QazETA; ikisi kapaksız, eski 19 yazı da). `related()` her yazıya en az 2 iç link verir. Fırsat raporu: `node scripts/gsc-opp.local.mjs`. Sıradaki adaylar: arrival card (9), yeşil/bordo pasaport farkı (9), Ürdün kapıda vize ücreti (10), dövizle askerlik (12). Soyadı-pasaport yazısı 30 Ara'da NVİ kaynağıyla yenilendi. seed.html robots ile kapalı, dokunulmadı.
 
-- **Referans stil kartları (22 Ara):** keşfet 17 reel analizi `D:\Gezicorn\referanslar\kesfet-2612\RAPOR.md` (4 stil kartı: Hukuk/Sistem Açığı, Fırsat Avcısı, Gamified, Adım Adım). Yeni reel şablonları buna göre; araç `~/.claude/tools/ref-analyze.mjs`.
 
-**Higgsfield görselleri (22 Ara):** kaynak `D:\Gezicorn\higgsfield\`, kesilmişleri `scripts/reels-v9/public/img/hf/{ikon,kanca,gecis}`. Guide: kanca sahnesinde `"photo":"k1..k4"` (k1 bavul, k2 pist, k3 otel zili, k4 kum saati) fotoğraf kartı; sahne aralarında ışık sızması (`r.leak:false` kapatır); 3D ikon yalnız reelin TÜM item ikonları `HF` haritasındaysa (karışık stil yok). Kullanıcı prompt'ları tek tek girmeli, toplu girince model ızgara/kolaj üretiyor.
 
-**Yol Kiti uygulaması (23 Ara):** Claude artifact slug `3167c59f-52a4-435c-a371-48e28cb8e9f4` (cüzdan bölüşme, vize 201 ülke, Schengen 90/180, hazırlık). Mağaza öncesi: AdSense, Play geliştirici hesabı (kullanıcı).
 
 - **31 Ara dersi:** IG reelleri tam 4 saat arayla koyma: yayın 1-2 dk gecikince sonraki reel sessiz saate kayıyor (227 "yarın son gün" ertesi sabaha kaydı). Aradaki boşluk en az 4 sa 15 dk olsun; tarihe bağlı reeli öğlene koy.
 
