@@ -63,5 +63,7 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 
 **Yol Kiti uygulaması (23 Ara):** Claude artifact slug `3167c59f-52a4-435c-a371-48e28cb8e9f4` (cüzdan bölüşme, vize 201 ülke, Schengen 90/180, hazırlık). Mağaza öncesi: AdSense, Play geliştirici hesabı (kullanıcı).
 
+- **31 Ara dersi:** IG reelleri tam 4 saat arayla koyma: yayın 1-2 dk gecikince sonraki reel sessiz saate kayıyor (227 "yarın son gün" ertesi sabaha kaydı). Aradaki boşluk en az 4 sa 15 dk olsun; tarihe bağlı reeli öğlene koy.
+
 **27 Ara v10b durumu:** 203-211 bitti ve kuyrukta (commit 2f25f0fe). Akış: `webify10.sh n` → `mkstory.py n` → `enqueue.py n:ISO` → `qadd.py n ig fb story "FB sorusu"` (FB metni etiketsiz+soru), sonra caption_fb linkini kontrol et. 212-224 spec hazır, TTS bekliyor (kota 11:00 TR); boş slot IG 2 Oca 15:00Z+, FB 3 Oca 15:30+. Hedef 22 reel. Ders listesi GECMIS.md "v10b dersleri".
 
