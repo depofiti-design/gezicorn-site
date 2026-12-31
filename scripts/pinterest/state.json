@@ -438,5 +438,10 @@
   "pin_id": "284923113923272111",
   "board": "vize",
   "at": "2026-12-30T20:50:57.290Z"
+ },
+ "pasaportta-bos-vize-sayfasi-sarti-kac-sayfa-gerekir": {
+  "pin_id": "284923113923281442",
+  "board": "pasaport",
+  "at": "2026-12-31T03:47:14.818Z"
  }
 }
