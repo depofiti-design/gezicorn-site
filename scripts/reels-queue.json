@@ -4944,7 +4944,11 @@
     "id": "sn-yeni-yil-kambocya",
     "platform": "story_ig",
     "publish_at": "2026-12-31T17:30:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/yeni-yil-kambocya.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/yeni-yil-kambocya.jpg",
+    "published_id": {
+      "instagram_story": "18132749342013940"
+    },
+    "published_at": "2026-12-31T17:30:14.595Z"
   },
   {
     "id": "sn-tayland-2570",
