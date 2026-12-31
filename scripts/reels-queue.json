@@ -4914,7 +4914,11 @@
     "id": "sn-yeni-yil-kiritimati",
     "platform": "story_ig",
     "publish_at": "2026-12-31T10:00:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/yeni-yil-kiritimati.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/yeni-yil-kiritimati.jpg",
+    "published_id": {
+      "instagram_story": "18121598969026085"
+    },
+    "published_at": "2026-12-31T10:00:14.121Z"
   },
   {
     "id": "sn-yeni-yil-kambocya",
