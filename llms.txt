@@ -196,6 +196,7 @@ Tüm içeriğin tek dosyada tam metni (daha derin okuma için): https://www.gezi
 
 ## Güncel haberler
 
+- [Yurt Dışı Çıkış Yasağı Nedir? Nasıl Öğrenilir, Nasıl Kalkar?](https://www.gezicorn.com/yazi/yurt-disi-cikis-yasagi-nedir-nasil-kalkar/): Yurt dışı çıkış yasağı genelde mahkeme kararına dayanan adli kontrol tedbiridir; e-Devlet'ten nasıl öğrenilir, hangi yollarla kaldırılır, kısaca anlatıyoruz.
 - [Adli Sicil Kaydı Vize Başvurusunda Neden İstenir?](https://www.gezicorn.com/yazi/adli-sicil-kaydi-vize-basvurusunda-neden-istenir/): Bazı ülkeler vize başvurusunda adli sicil kaydı (iyi hal kağıdı) ister. Nedeni, e-Devlet'ten alma yolu ve apostil gerekip gerekmediği anlatılıyor.
 - [Yurt Dışında Vefat Edilirse Cenaze Türkiye'ye Nasıl Gelir?](https://www.gezicorn.com/yazi/yurt-disinda-vefat-edilirse-cenaze-nasil-getirilir/): Yurt dışında vefat eden Türk vatandaşının cenazesi konsolosluğa bildirim, yerel ölüm belgesi ve nakil firması ile Türkiye'ye getirilebiliyor.
 - [Dövizle Askerlik Nedir? 2026 Şartları, Ücreti ve Başvuru](https://www.gezicorn.com/yazi/dovizle-askerlik-nedir-yurt-disinda-sartlari/): Dövizle askerlik için yurt dışında en az 3 yıl çalışmak gerekiyor. Kışlaya gidilmiyor, eğitim uzaktan. 2026 ücreti, başvuru adımları ve bedelliden farkı.
