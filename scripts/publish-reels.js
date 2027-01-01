@@ -18,7 +18,8 @@ const now = Date.now();
 // Instagram günde en fazla 2 / arada 4 saat (eski kural aynen), Facebook günde en fazla 3 / arada 3 saat.
 // Dağıtım (kullanıcı 3 Ara): IG günde 2 stok reel; FB günde 1 stok (akşam reel_both) + 2 günde 1 kesit (reel_fb);
 // YouTube'a stok Shorts yok, sadece kesitler (yt-upload-short.mjs, düzensiz günler).
-const LIMITS = { ig: { max: 2, gap: 4 * 3600 * 1000 }, fb: { max: 5, gap: 2 * 3600 * 1000 } };
+// 1 Oca 2027: IG arası 4 sa 15 dk (tam 4 saatte 1-2 dk gecikme sonraki reeli sessiz saate itiyordu), IG reel sadece TR 12-21.
+const LIMITS = { ig: { max: 2, gap: 4.25 * 3600 * 1000 }, fb: { max: 5, gap: 2 * 3600 * 1000 } };
 const TR_OFFSET_MS = 3 * 3600 * 1000; // Türkiye saati UTC+3, takvim günü buna göre hesaplanır
 const trDay = (iso) => new Date(new Date(iso).getTime() + TR_OFFSET_MS).toISOString().slice(0, 10);
 // story_ig (23 Ara 2026, öne çıkan serisi): hikaye reel limitine sayılmaz.
@@ -31,7 +32,9 @@ for (const k of Object.keys(LIMITS)) {
   const pub = queue.filter((x) => x.published_at && plats(x).includes(k)).map((x) => new Date(x.published_at).getTime());
   state[k] = { today: pub.filter((t) => trDay(new Date(t).toISOString()) === todayKey).length, last: pub.length ? Math.max(...pub) : 0 };
 }
-const why = (x) => plats(x).map((k) => state[k].today >= LIMITS[k].max ? `${k} günlük limit (${state[k].today}/${LIMITS[k].max})`
+const trHour = ((now + TR_OFFSET_MS) % 86400000) / 3600000;
+const why = (x) => plats(x).map((k) => k === 'ig' && (trHour < 12 || trHour >= 21) ? 'ig saat penceresi dışı (TR 12-21)'
+  : state[k].today >= LIMITS[k].max ? `${k} günlük limit (${state[k].today}/${LIMITS[k].max})`
   : now - state[k].last < LIMITS[k].gap ? `${k} son yayından ${((now - state[k].last) / 3600000).toFixed(1)} saat geçti` : '').filter(Boolean);
 
 const due = queue.filter((x) => !x.published_id && !x.paused && new Date(x.publish_at).getTime() <= now).sort((a, b) => new Date(a.publish_at) - new Date(b.publish_at));

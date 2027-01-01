@@ -61,7 +61,7 @@ Gezicorn: YouTube @gezikorn (k ile; `youtube.com/@gezicorn` 404 verir, 15 Ara'da
 
 
 
-- **31 Ara dersi:** IG reelleri tam 4 saat arayla koyma: yayın 1-2 dk gecikince sonraki reel sessiz saate kayıyor (227 "yarın son gün" ertesi sabaha kaydı). Aradaki boşluk en az 4 sa 15 dk olsun; tarihe bağlı reeli öğlene koy.
+- **1 Oca 2027 zamanlama:** IG reel kodda zorunlu TR 12-21 ve en az 4 sa 15 dk ara (`publish-reels.js`, `reels-next.js`); `enqueue.py n:auto` IG reelsiz ilk güne 16:00Z koyar, kurala uymayan saati reddeder. Kuyruk: IG reels 2-16 Oca günde 1 (16:00Z), carousel haftada 2 (Cmt/Çar 10:00Z, 13 Mar'a kadar). Cloudflare Worker tetikleyici `scripts/cf-worker/` (kurulum KURULUM.md, kullanıcı yapacak).
 
 **27 Ara v10b durumu:** 203-211 bitti ve kuyrukta (commit 2f25f0fe). Akış: `webify10.sh n` → `mkstory.py n` → `enqueue.py n:ISO` → `qadd.py n ig fb story "FB sorusu"` (FB metni etiketsiz+soru), sonra caption_fb linkini kontrol et. 212-224 spec hazır, TTS bekliyor (kota 11:00 TR); boş slot IG 2 Oca 15:00Z+, FB 3 Oca 15:30+. Hedef 22 reel. Ders listesi GECMIS.md "v10b dersleri".
 

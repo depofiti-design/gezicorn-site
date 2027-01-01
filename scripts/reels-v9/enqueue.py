@@ -1,7 +1,8 @@
 """v9 reels'i reels-queue.json'a ekler (sadece IG + FB, YouTube'a otomatik gitmez).
-Kullanım: python enqueue.py 101:2026-12-03T17:00 109:2026-12-03T09:30 ...   (saat UTC)
+Kullanım: python enqueue.py 101:2026-12-03T17:00 109:auto ...   (saat UTC)
+"auto": IG reeli olmayan ilk güne 16:00Z (19:00 TR). IG reeli TR 12-21 dışına ya da başka IG reeline 4 sa 15 dk'dan yakına konamaz (1 Oca 2027).
 Video ve kapak render_all.sh ile zaten img/social/reels-web altında olmalı. Var olan id tekrar eklenmez."""
-import json, os, sys
+import json, os, sys, datetime as D
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -11,8 +12,20 @@ ART = {101: '2027-pasaport-harci-ne-kadar', 102: '2027-pasaport-harci-ne-kadar',
 specs = {r['n']: r for r in json.load(open(os.path.join(HERE, 'specs.json'), encoding='utf8'))['reels']}
 L = json.load(open(QP, encoding='utf8'))
 ids = {x['id'] for x in L}
+P = lambda w: D.datetime.fromisoformat(w.replace('Z', '').split('.')[0])
+def ig_times(): return [P(x['publish_at']) for x in L if x.get('platform') in ('reel_ig', 'reel_both') and not x.get('paused')]
 for arg in sys.argv[1:]:
     n, when = arg.split(':', 1); r = specs[int(n)]
+    if r.get('platform', 'reel_both') in ('reel_ig', 'reel_both'):
+        if when == 'auto':
+            days = {t.date() for t in ig_times()}; d = D.datetime.utcnow().date() + D.timedelta(days=1)
+            while d in days: d += D.timedelta(days=1)
+            when = f'{d}T16:00'
+        t = P(when); h = (t.hour + 3) % 24 + t.minute / 60
+        if not 12 <= h < 21: sys.exit(f'{n}: IG reeli TR 12-21 dışında ({when}Z)')
+        near = [x for x in ig_times() if abs((x - t).total_seconds()) < 4.25 * 3600]
+        if near: sys.exit(f'{n}: başka IG reeline 4 sa 15 dk\'dan yakın ({near[0]}Z)')
+    elif when == 'auto': sys.exit(f'{n}: auto sadece IG reeli için')
     name = f"reel-v9-{r['n']}-{r['slug']}"
     rid = f"reel-{r['n']}-{name}"
     if rid in ids:
