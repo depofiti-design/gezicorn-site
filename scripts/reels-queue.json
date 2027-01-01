@@ -4996,7 +4996,11 @@
     "id": "sn-camasir-tahmin",
     "platform": "story_ig",
     "publish_at": "2027-01-01T17:30:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/camasir-tahmin.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/camasir-tahmin.jpg",
+    "published_id": {
+      "instagram_story": "17919442314283642"
+    },
+    "published_at": "2027-01-01T17:30:13.733Z"
   },
   {
     "id": "sn-camasir-cevap",
