@@ -5000,7 +5000,9 @@
     "published_id": {
       "instagram_story": "17919442314283642"
     },
-    "published_at": "2027-01-01T17:30:13.733Z"
+    "published_at": "2027-01-01T17:30:13.733Z",
+    "commented_at": "2027-01-01T22:51:11.769Z",
+    "comment_result": {}
   },
   {
     "id": "sn-camasir-cevap",
@@ -5296,6 +5298,10 @@
     "youtube_short": {
       "id": "qID1cWQDjCE",
       "publish_at": "2027-01-02T17:45:00.000Z"
+    },
+    "commented_at": "2027-01-01T22:49:09.823Z",
+    "comment_result": {
+      "facebook": "1723596909165346_1523276553220569"
     }
   },
   {
