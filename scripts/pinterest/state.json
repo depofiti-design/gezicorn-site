@@ -463,5 +463,10 @@
   "pin_id": "284923113923329636",
   "board": "vize",
   "at": "2027-01-01T13:49:52.766Z"
+ },
+ "urdun-vizesi-turkler-icin-on-kapida-vize": {
+  "pin_id": "284923113923342961",
+  "board": "vize",
+  "at": "2027-01-01T21:25:19.294Z"
  }
 }
