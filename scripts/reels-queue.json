@@ -4972,7 +4972,11 @@
     "id": "sn-tayland-2570",
     "platform": "story_ig",
     "publish_at": "2027-01-01T10:00:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/tayland-2570.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/tayland-2570.jpg",
+    "published_id": {
+      "instagram_story": "18423278353095482"
+    },
+    "published_at": "2027-01-01T10:00:20.382Z"
   },
   {
     "id": "sn-camasir-tahmin",
