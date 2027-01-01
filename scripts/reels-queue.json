@@ -4500,7 +4500,11 @@
     "published_id": {
       "facebook": "144062395450039_122295959444056880"
     },
-    "published_at": "2027-01-01T12:00:10.233Z"
+    "published_at": "2027-01-01T12:00:10.233Z",
+    "commented_at": "2027-01-01T13:45:30.657Z",
+    "comment_result": {
+      "facebook": "122295959444056880_1174710575443891"
+    }
   },
   {
     "platform": "photo_fb",
@@ -4984,7 +4988,9 @@
     "published_id": {
       "instagram_story": "18423278353095482"
     },
-    "published_at": "2027-01-01T10:00:20.382Z"
+    "published_at": "2027-01-01T10:00:20.382Z",
+    "commented_at": "2027-01-01T13:47:32.756Z",
+    "comment_result": {}
   },
   {
     "id": "sn-camasir-tahmin",
