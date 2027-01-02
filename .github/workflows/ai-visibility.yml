@@ -30,4 +30,4 @@ jobs:
           git config user.name "gezicorn-bot"
           git config user.email "bot@gezicorn.com"
           git add seo-reports/ai-visibility-latest.md
-          git diff --cached --quiet || (git commit -m "AI gorunurluk raporu $(date -u +%F)" && git push)
+          git diff --cached --quiet || (git commit -m "AI gorunurluk raporu $(date -u +%F)" && for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q && break; sleep $((i*7)); done)

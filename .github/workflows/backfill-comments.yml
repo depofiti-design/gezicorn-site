@@ -38,4 +38,4 @@ jobs:
           git config user.name "gezicorn-bot"
           git config user.email "bot@gezicorn.com"
           git add scripts/reels-queue.json
-          git diff --cached --quiet || (git commit -m "Eski reels yorumlari: durum guncellendi" && git push)
+          git diff --cached --quiet || (git commit -m "Eski reels yorumlari: durum guncellendi" && for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q && break; sleep $((i*7)); done)
