@@ -478,5 +478,10 @@
   "pin_id": "284923113923362499",
   "board": "rehber",
   "at": "2027-01-02T12:26:49.074Z"
+ },
+ "fas-vizesi-turkler-icin-gerekli-mi": {
+  "pin_id": "284923113923373472",
+  "board": "vize",
+  "at": "2027-01-02T19:32:10.189Z"
  }
 }
