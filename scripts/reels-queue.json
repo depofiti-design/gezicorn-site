@@ -5052,7 +5052,11 @@
     "id": "sn-evde-yok",
     "platform": "story_ig",
     "publish_at": "2027-01-02T17:30:00Z",
-    "image_url": "https://www.gezicorn.com/img/social/story-foto/evde-yok.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-foto/evde-yok.jpg",
+    "published_id": {
+      "instagram_story": "18122143616159559"
+    },
+    "published_at": "2027-01-02T17:30:13.007Z"
   },
   {
     "id": "sn-gece-bakkal",
