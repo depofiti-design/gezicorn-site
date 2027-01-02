@@ -3664,7 +3664,11 @@
     "platform": "story_ig",
     "publish_at": "2027-01-02T06:30:00Z",
     "highlight": "Hazırlık",
-    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-12.jpg"
+    "image_url": "https://www.gezicorn.com/img/social/story-hl/hl-haz-12.jpg",
+    "published_id": {
+      "instagram_story": "17902222539416420"
+    },
+    "published_at": "2027-01-02T06:30:14.867Z"
   },
   {
     "id": "c01-powerbank-2027",
